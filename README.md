@@ -2,7 +2,7 @@
 
 We forecast the answers to real public surveys with Minds Mosaic before the survey is in the field or before its result is released. Every forecast is hashed into an append-only ledger and timestamped in the Bitcoin blockchain with OpenTimestamps, so anyone can check that it existed before the deadline. While a survey is pending only the hashes are public. Once the publisher releases its result, every locked forecast is scored, misses included.
 
-Page refreshed **2026-11-29T12:23:29Z**. Latest recorded forecast or score: **2026-11-29T12:22:30Z**. 59 surveys scored; 120 awaiting a verified result. A page refresh does not add survey results.
+Page refreshed **2026-11-29T17:21:30Z**. Latest recorded forecast or score: **2026-11-29T17:20:32Z**. 59 surveys scored; 122 awaiting a verified result. A page refresh does not add survey results.
 
 <section id="forecast-timeline" class="not-prose" aria-label="Forecast timeline">
 <p>Loading the latest forecasts…</p>
@@ -38,7 +38,7 @@ Attitude: opinions and ratings. Stated intent: what people say they will do. Beh
 
 ## Social Simulation Arena
 
-Arena data published 29 Nov 2026, 07:23 UTC; checked 29 Nov 2026, 12:05 UTC.
+Arena data published 29 Nov 2026, 07:23 UTC; checked 29 Nov 2026, 17:05 UTC.
 
 Minds Mosaic ranks **25 of 29** on the official overall board, with **18 of 165** resolved questions answered. The overall ranking counts missing answers against each entrant, including questions before it joined.
 
@@ -48,7 +48,7 @@ Minds Mosaic ranks **25 of 29** on the official overall board, with **18 of 165*
 | civiqs-profile-2026-w45 | Scored | 04 Nov 2026, 22:00 UTC | 4.9625 |
 | civiqs-profile-2026-w46 | Scored | 11 Nov 2026, 22:00 UTC | 4.7742 |
 | yougov-xtab-2026-w47 | Awaiting result | 15 Nov 2026, 14:00 UTC | — |
-| yougov-xtab-2026-w49 | Submitted; sealed | 29 Nov 2026, 14:00 UTC | — |
+| yougov-xtab-2026-w49 | Awaiting result | 29 Nov 2026, 14:00 UTC | — |
 
 Audience profiles use the Arena’s energy score to measure error across the whole group of answers; lower is better. These external benchmark results have their own scoring and are excluded from the survey TVD totals above. [Official Arena](https://social-simulation-arena.com/) · [Snapshot data](arena.json).
 
@@ -72,7 +72,7 @@ python3 verify.py --online   # also checks each proof against the Bitcoin block 
 
 A forecast counts only if its Bitcoin timestamp is before the deadline (`cutoff_utc` in `index.json`). The official OpenTimestamps client works too: `ots info proofs/batches/<batch>.json.ots`.
 
-Ledger chain head `5444f6e861a4c11ab8f76ae1dbfc64922444915bd96eb72903cf2215d8e3de81`.
+Ledger chain head `065ac51c7b066bbc8781caa08de8d74ca83e9b57854272224621c5185f063d4e`.
 
 ## Methodology
 
