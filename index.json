@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-11-28T20:15:00Z",
+  "as_of": "2026-11-29T06:07:38Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-11-28T12:09:26Z",
+  "latest_event_at": "2026-11-29T06:07:36Z",
   "chain_head_sha256": "1e05d60205f44aabc5d48d7db0b1dba7a48479eaf2c50f75aa6ae6f2169e9257",
   "proof_only_entries": 6,
   "counts": {
     "targets": 181,
-    "targets_scored": 58,
-    "targets_pending": 120,
+    "targets_scored": 59,
+    "targets_pending": 119,
     "targets_not_scoreable": 3,
     "entries": 3285,
     "batches": 410,
-    "entries_scored": 1331,
-    "entries_pending": 1717,
+    "entries_scored": 1332,
+    "entries_pending": 1716,
     "entries_not_scoreable": 237,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -62,11 +62,11 @@
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
-      "surveys": 50,
-      "questions": 169,
-      "tvd": 0.057512,
-      "mae_pp": 1.7385,
-      "pearson_r": 0.961951,
+      "surveys": 51,
+      "questions": 170,
+      "tvd": 0.057339,
+      "mae_pp": 1.734862,
+      "pearson_r": 0.961971,
       "ordinal_questions": 97,
       "wasserstein": 0.017331
     },
@@ -94,11 +94,11 @@
     },
     "by_evidence_type": {
       "attitude": {
-        "surveys": 29,
-        "questions": 115,
-        "tvd": 0.035668,
-        "mae_pp": 1.589641,
-        "pearson_r": 0.991757,
+        "surveys": 30,
+        "questions": 116,
+        "tvd": 0.035602,
+        "mae_pp": 1.585592,
+        "pearson_r": 0.991744,
         "ordinal_questions": 86,
         "wasserstein": 0.016511
       },
@@ -241,10 +241,10 @@
       }
     },
     "approximation": {
-      "value": 0.956178,
+      "value": 0.95649,
       "series": 51,
-      "surveys": 58,
-      "questions": 177,
+      "surveys": 59,
+      "questions": 178,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
@@ -273,10 +273,10 @@
     "attitude": {
       "research-1": {
         "overall": {
-          "n": 124,
-          "n_distribution": 124,
-          "tvd": 0.147467,
-          "mae_pp": 5.426075,
+          "n": 125,
+          "n_distribution": 125,
+          "tvd": 0.146511,
+          "mae_pp": 5.391627,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -290,10 +290,10 @@
           "mae_pp": 6.317645
         },
         "all": {
-          "n": 284,
-          "n_distribution": 284,
-          "tvd": 0.125957,
-          "mae_pp": 5.928368,
+          "n": 285,
+          "n_distribution": 285,
+          "tvd": 0.125613,
+          "mae_pp": 5.911497,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -21407,10 +21407,10 @@
         }
       ],
       "display": {
-        "label": "ECB Consumer Expectations Survey",
+        "label": "Consumer Expectations",
         "country": "Euro area",
         "country_code": "ea",
-        "topic": "Other",
+        "topic": "Economy",
         "source": "European Central Bank",
         "categories": [
           "Attitude",
@@ -21531,10 +21531,10 @@
         }
       ],
       "display": {
-        "label": "ECB Consumer Expectations Survey",
+        "label": "Consumer Expectations",
         "country": "Euro area",
         "country_code": "ea",
-        "topic": "Other",
+        "topic": "Economy",
         "source": "European Central Bank",
         "categories": [
           "Attitude"
@@ -22794,10 +22794,10 @@
         }
       ],
       "display": {
-        "label": "US Census Bureau Business Trends and Outlook Survey",
+        "label": "Business AI Use",
         "country": "United States",
         "country_code": "us",
-        "topic": "Other",
+        "topic": "B2B",
         "source": "US Census Bureau",
         "categories": [
           "Stated intent",
@@ -22968,16 +22968,16 @@
         "label": "GameFAQs voters"
       },
       "wave": "Poll 10481, opened 2026-11-28",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "evidence_class": "before_release",
       "evidence_types": [
         "attitude"
       ],
       "cutoff_utc": "2026-11-29T05:00:00Z",
       "first_lock_utc": "2026-11-28T05:07:19Z",
-      "released_at": null,
+      "released_at": "2026-11-28T10:00:00Z",
       "publication_url": "https://gamefaqs.gamespot.com/poll/10481-x",
       "forecasts_count": 1,
       "variants": [
@@ -22986,7 +22986,7 @@
       "forecasts": {
         "mosaic": "forecasts/readerpoll-gamefaqs-10481/mosaic.json"
       },
-      "results": null,
+      "results": "results/readerpoll-gamefaqs-10481.json",
       "batches": [
         {
           "batch_id": "readerpoll-gamefaqs-10481__20261128T050719888263Z__s3170",
@@ -23002,7 +23002,33 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "attitude",
+          "scope": "overall",
+          "bucket": "4-6",
+          "questions": 1,
+          "accuracy_sum": 0.9888,
+          "sums": {
+            "tvd": 0.028
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 5,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.230525,
+            "syy": 0.22364766,
+            "sxy": 0.22663425
+          }
+        }
+      ],
+      "series": "readerpoll-gamefaqs"
     },
     {
       "target_id": "netflix-global-english-films-2026-12-06-rolling-v3",
@@ -23507,7 +23533,7 @@
       ],
       "display": {
         "label": "Consumer Confidence",
-        "country": "Country not specified",
+        "country": "Estonia",
         "country_code": "ee",
         "topic": "Economy",
         "source": "European Commission",
@@ -23557,7 +23583,7 @@
           }
         ],
         "subgroups": [],
-        "label": "Country not specified adults"
+        "label": "Estonia adults"
       },
       "wave": "December 2026 Estonia consumer survey wave; EC release of country answer shares expected late December 2026",
       "status": "pending",
@@ -25389,6 +25415,42 @@
       "what": "not locked before the cutoff"
     },
     {
+      "target_id": "us-youtube-views-2026-walmart-3-dec25",
+      "survey": "YouTube views of a US Christmas 2026 ad: Walmart \"Walmart Presents: A Who Knew Carol\", count at the end of 25 December 2026 (UTC)",
+      "cutoff_utc": "2026-10-26T11:54:18Z",
+      "what": "not locked before the cutoff"
+    },
+    {
+      "target_id": "us-youtube-views-2026-walmart-3-jan06",
+      "survey": "YouTube views of a US Christmas 2026 ad: Walmart \"Walmart Presents: A Who Knew Carol\", count at the end of 6 January 2027 (UTC)",
+      "cutoff_utc": "2026-10-26T11:54:18Z",
+      "what": "not locked before the cutoff"
+    },
+    {
+      "target_id": "us-youtube-views-2026-sephora-dec25",
+      "survey": "YouTube views of a US Christmas 2026 ad: Sephora \"Holiday Shopping with Seth Rogen\", count at the end of 25 December 2026 (UTC)",
+      "cutoff_utc": "2026-10-26T12:30:24Z",
+      "what": "not locked before the cutoff"
+    },
+    {
+      "target_id": "us-youtube-views-2026-sephora-jan06",
+      "survey": "YouTube views of a US Christmas 2026 ad: Sephora \"Holiday Shopping with Seth Rogen\", count at the end of 6 January 2027 (UTC)",
+      "cutoff_utc": "2026-10-26T12:30:24Z",
+      "what": "not locked before the cutoff"
+    },
+    {
+      "target_id": "us-youtube-views-2026-kohls-2-dec25",
+      "survey": "YouTube views of a US Christmas 2026 ad: Kohl's \"Welcome to The North Kohl's.\", count at the end of 25 December 2026 (UTC)",
+      "cutoff_utc": "2026-10-26T21:40:20Z",
+      "what": "not locked before the cutoff"
+    },
+    {
+      "target_id": "us-youtube-views-2026-kohls-2-jan06",
+      "survey": "YouTube views of a US Christmas 2026 ad: Kohl's \"Welcome to The North Kohl's.\", count at the end of 6 January 2027 (UTC)",
+      "cutoff_utc": "2026-10-26T21:40:20Z",
+      "what": "not locked before the cutoff"
+    },
+    {
       "target_id": "us-youtube-views-2026-target-3-dec25",
       "survey": "YouTube views of a US Christmas 2026 ad: Target \"Letters To Santa\", count at the end of 25 December 2026 (UTC)",
       "cutoff_utc": "2026-10-28T17:46:25Z",
@@ -25422,6 +25484,18 @@
       "target_id": "gb-youtube-views-2026-sainsburys-jan06",
       "survey": "YouTube views of a UK Christmas 2026 ad: Sainsbury's \"Sainsbury’s big delivery.\", count at the end of 6 January 2027 (UTC)",
       "cutoff_utc": "2026-11-01T08:00:11Z",
+      "what": "not locked before the cutoff"
+    },
+    {
+      "target_id": "gb-youtube-views-2026-argos-dec25",
+      "survey": "YouTube views of a UK Christmas 2026 ad: Argos \"Argos Christmas Advert 2026\", count at the end of 25 December 2026 (UTC)",
+      "cutoff_utc": "2026-11-01T08:30:16Z",
+      "what": "not locked before the cutoff"
+    },
+    {
+      "target_id": "gb-youtube-views-2026-argos-jan06",
+      "survey": "YouTube views of a UK Christmas 2026 ad: Argos \"Argos Christmas Advert 2026\", count at the end of 6 January 2027 (UTC)",
+      "cutoff_utc": "2026-11-01T08:30:16Z",
       "what": "not locked before the cutoff"
     },
     {
@@ -25761,6 +25835,66 @@
       "what": "not locked before the cutoff"
     },
     {
+      "target_id": "gb-youtube-views-2026-lidl-2-dec25",
+      "survey": "YouTube views of a UK Christmas 2026 ad: Lidl \"Lidl Presents: Find your Lidl wonderland | TV Advert 2026 | Lidl GB\", count at the end of 25 December 2026 (UTC)",
+      "cutoff_utc": "2026-11-07T12:00:16Z",
+      "what": "not locked before the cutoff"
+    },
+    {
+      "target_id": "gb-youtube-views-2026-lidl-2-jan06",
+      "survey": "YouTube views of a UK Christmas 2026 ad: Lidl \"Lidl Presents: Find your Lidl wonderland | TV Advert 2026 | Lidl GB\", count at the end of 6 January 2027 (UTC)",
+      "cutoff_utc": "2026-11-07T12:00:16Z",
+      "what": "not locked before the cutoff"
+    },
+    {
+      "target_id": "gb-youtube-views-2026-morrisons-dec25",
+      "survey": "YouTube views of a UK Christmas 2026 ad: Morrisons \"Morrisons Christmas made just right 2026\", count at the end of 25 December 2026 (UTC)",
+      "cutoff_utc": "2026-11-08T09:51:28Z",
+      "what": "not locked before the cutoff"
+    },
+    {
+      "target_id": "gb-youtube-views-2026-morrisons-jan06",
+      "survey": "YouTube views of a UK Christmas 2026 ad: Morrisons \"Morrisons Christmas made just right 2026\", count at the end of 6 January 2027 (UTC)",
+      "cutoff_utc": "2026-11-08T09:51:28Z",
+      "what": "not locked before the cutoff"
+    },
+    {
+      "target_id": "gb-youtube-views-2026-mands-clothing-and-home-dec25",
+      "survey": "YouTube views of a UK Christmas 2026 ad: M&S Clothing & Home \"Love That List | Ian Wright Family Gifting\", count at the end of 25 December 2026 (UTC)",
+      "cutoff_utc": "2026-11-09T11:23:31Z",
+      "what": "not locked before the cutoff"
+    },
+    {
+      "target_id": "gb-youtube-views-2026-mands-clothing-and-home-jan06",
+      "survey": "YouTube views of a UK Christmas 2026 ad: M&S Clothing & Home \"Love That List | Ian Wright Family Gifting\", count at the end of 6 January 2027 (UTC)",
+      "cutoff_utc": "2026-11-09T11:23:31Z",
+      "what": "not locked before the cutoff"
+    },
+    {
+      "target_id": "gb-youtube-views-2026-disney-2-dec25",
+      "survey": "YouTube views of a UK Christmas 2026 ad: Disney \"A Disney Holiday Short: The Invisible Horse\", count at the end of 25 December 2026 (UTC)",
+      "cutoff_utc": "2026-11-09T13:00:33Z",
+      "what": "not locked before the cutoff"
+    },
+    {
+      "target_id": "gb-youtube-views-2026-disney-2-jan06",
+      "survey": "YouTube views of a UK Christmas 2026 ad: Disney \"A Disney Holiday Short: The Invisible Horse\", count at the end of 6 January 2027 (UTC)",
+      "cutoff_utc": "2026-11-09T13:00:33Z",
+      "what": "not locked before the cutoff"
+    },
+    {
+      "target_id": "gb-youtube-views-2026-waitrose-dec25",
+      "survey": "YouTube views of a UK Christmas 2026 ad: Waitrose \"The Perfect Gift 2 | Christmas Advert 2026 | Waitrose\", count at the end of 25 December 2026 (UTC)",
+      "cutoff_utc": "2026-11-10T06:29:17Z",
+      "what": "not locked before the cutoff"
+    },
+    {
+      "target_id": "gb-youtube-views-2026-waitrose-jan06",
+      "survey": "YouTube views of a UK Christmas 2026 ad: Waitrose \"The Perfect Gift 2 | Christmas Advert 2026 | Waitrose\", count at the end of 6 January 2027 (UTC)",
+      "cutoff_utc": "2026-11-10T06:29:17Z",
+      "what": "not locked before the cutoff"
+    },
+    {
       "target_id": "us-youtube-views-2026-coca-cola-dec25",
       "survey": "YouTube views of a US Christmas 2026 ad: Coca-Cola \"Esperaste estas fiestas\", count at the end of 25 December 2026 (UTC)",
       "cutoff_utc": "2026-11-11T15:11:40Z",
@@ -25794,6 +25928,18 @@
       "target_id": "us-youtube-views-2026-verizon-3-jan06",
       "survey": "YouTube views of a US Christmas 2026 ad: Verizon \"Busy Season | Verizon | Simplicity\", count at the end of 6 January 2027 (UTC)",
       "cutoff_utc": "2026-11-13T15:07:55Z",
+      "what": "not locked before the cutoff"
+    },
+    {
+      "target_id": "gb-youtube-views-2026-sky-dec25",
+      "survey": "YouTube views of a UK Christmas 2026 ad: Sky \"That’s Christmas Sorted | Sky\", count at the end of 25 December 2026 (UTC)",
+      "cutoff_utc": "2026-11-13T17:00:08Z",
+      "what": "not locked before the cutoff"
+    },
+    {
+      "target_id": "gb-youtube-views-2026-sky-jan06",
+      "survey": "YouTube views of a UK Christmas 2026 ad: Sky \"That’s Christmas Sorted | Sky\", count at the end of 6 January 2027 (UTC)",
+      "cutoff_utc": "2026-11-13T17:00:08Z",
       "what": "not locked before the cutoff"
     },
     {
@@ -26058,15 +26204,15 @@
   "arena": {
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
-    "source_generated_at": "2026-11-28T07:48:02+00:00",
-    "checked_at": "2026-11-28T20:05:01.148613+00:00",
+    "source_generated_at": "2026-11-28T20:02:55+00:00",
+    "checked_at": "2026-11-29T06:05:29.905236+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
       "rank": 25,
-      "methods": 28,
+      "methods": 29,
       "answered": 12,
-      "scored_questions": 157
+      "scored_questions": 159
     },
     "profiles": [
       {
