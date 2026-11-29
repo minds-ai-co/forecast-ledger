@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-11-29T17:21:30Z",
+  "as_of": "2026-11-29T17:51:20Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-11-29T17:20:32Z",
-  "chain_head_sha256": "065ac51c7b066bbc8781caa08de8d74ca83e9b57854272224621c5185f063d4e",
+  "latest_event_at": "2026-11-29T17:50:20Z",
+  "chain_head_sha256": "100fc4fb76665641370d6ef6e3bbf2cc5f06c6f40bd7a0ed9bae160f404a83f7",
   "proof_only_entries": 6,
   "counts": {
     "targets": 184,
     "targets_scored": 59,
     "targets_pending": 122,
     "targets_not_scoreable": 3,
-    "entries": 3380,
-    "batches": 415,
+    "entries": 3381,
+    "batches": 416,
     "entries_scored": 1332,
-    "entries_pending": 1811,
+    "entries_pending": 1812,
     "entries_not_scoreable": 237,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 885,
+        "forecasts_locked": 886,
         "scored": {
           "surveys": 42,
           "questions": 158,
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 2590,
+    "attitude": 2591,
     "stated_intent": 602,
     "behaviour": 188
   },
@@ -23762,11 +23762,13 @@
       "first_lock_utc": "2026-11-29T17:20:16Z",
       "released_at": null,
       "publication_url": "https://system1group.com/christmas",
-      "forecasts_count": 1,
+      "forecasts_count": 2,
       "variants": [
+        "research-1",
         "mosaic"
       ],
       "forecasts": {
+        "research-1": "forecasts/us-system1-xmas-2026-macys/research-1.json",
         "mosaic": "forecasts/us-system1-xmas-2026-macys/mosaic.json"
       },
       "results": null,
@@ -23779,6 +23781,20 @@
           "manifest": "proofs/batches/us-system1-xmas-2026-macys__anchored3__20261129T172016272688Z__s3384.json",
           "manifest_sha256": "dee826f832c2fa90838e4cedbc85e578f50e73e31342b537d868a9de5cf67f23",
           "ots_proof": "proofs/batches/us-system1-xmas-2026-macys__anchored3__20261129T172016272688Z__s3384.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "us-system1-xmas-2026-macys__20261129T175020674902Z__s3386",
+          "locked_at": "2026-11-29T17:50:20Z",
+          "entries": 1,
+          "merkle_root": "e8b25213f11f86c453893a5c94d8c09b1cca6dca975360a7bec61072266b6607",
+          "manifest": "proofs/batches/us-system1-xmas-2026-macys__20261129T175020674902Z__s3386.json",
+          "manifest_sha256": "2d3bd9e77b4bc51184a5249b7a1b428d2eafb0f162a3469bb05475f692d0955f",
+          "ots_proof": "proofs/batches/us-system1-xmas-2026-macys__20261129T175020674902Z__s3386.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
