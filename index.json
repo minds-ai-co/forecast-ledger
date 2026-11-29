@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-11-29T08:15:00Z",
+  "as_of": "2026-11-29T12:16:12Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-11-29T06:07:36Z",
-  "chain_head_sha256": "1e05d60205f44aabc5d48d7db0b1dba7a48479eaf2c50f75aa6ae6f2169e9257",
+  "latest_event_at": "2026-11-29T12:15:14Z",
+  "chain_head_sha256": "9a358ca54f96a6780999f1606f4ab7c5ed700b8a7f16764822b16631826e68ee",
   "proof_only_entries": 6,
   "counts": {
-    "targets": 181,
+    "targets": 182,
     "targets_scored": 59,
-    "targets_pending": 119,
+    "targets_pending": 120,
     "targets_not_scoreable": 3,
-    "entries": 3285,
-    "batches": 410,
+    "entries": 3333,
+    "batches": 412,
     "entries_scored": 1332,
-    "entries_pending": 1716,
+    "entries_pending": 1764,
     "entries_not_scoreable": 237,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 1132,
+    "forecasts_locked": 1135,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -226,6 +226,11 @@
           "wasserstein": 0.052968
         }
       },
+      "research-8": {
+        "label": "Additional research forecast 8",
+        "forecasts_locked": 45,
+        "scored": null
+      },
       "research-6": {
         "label": "Additional research forecast 6",
         "forecasts_locked": 16,
@@ -265,8 +270,8 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 2526,
-    "stated_intent": 571,
+    "attitude": 2558,
+    "stated_intent": 587,
     "behaviour": 188
   },
   "results_by_evidence_type": {
@@ -23520,6 +23525,168 @@
       ]
     },
     {
+      "target_id": "de-ard-deutschlandtrend-2026-12",
+      "survey": "ARD-DeutschlandTrend (infratest dimap for ARD tagesthemen)",
+      "publisher": "infratest dimap for ARD",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/ard.png",
+          "alt": "ARD",
+          "width": 152,
+          "height": 152
+        },
+        {
+          "src": "/assets/source-logos/infratest-dimap.png",
+          "alt": "infratest dimap",
+          "width": 600,
+          "height": 170
+        }
+      ],
+      "display": {
+        "label": "Political Opinions",
+        "country": "Germany",
+        "country_code": "de",
+        "topic": "Politics",
+        "source": "ARD / infratest dimap",
+        "categories": [
+          "Attitude",
+          "Stated intent"
+        ]
+      },
+      "audience": {
+        "sample": "infratest dimap for ARD tagesthemen: random-sample telephone and online survey of eligible voters (German citizens 18+) in Germany, about 60% telephone and 40% online (Nov 2026: 775 telephone, 522 online); early December 2026, with a CDU/CSU-SPD federal government under Chancellor Friedrich Merz; in November 2026 11% were satisfied with the government and 12% with the Chancellor",
+        "n": 1300,
+        "field_period": "early December 2026",
+        "composition": [
+          {
+            "label": "Sex (eligible voters, Bundestag election 2025; men include 'divers' and no entry)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.4856
+              },
+              {
+                "label": "Female",
+                "share": 0.5144
+              }
+            ]
+          },
+          {
+            "label": "Age in late 2026 (eligible-voter structure of Feb 2025 by birth-year group; newly eligible 2007/08 cohorts not included)",
+            "values": [
+              {
+                "label": "About 18-30 (born 1996-2007)",
+                "share": 0.1297
+              },
+              {
+                "label": "About 31-50 (born 1976-1995)",
+                "share": 0.2797
+              },
+              {
+                "label": "About 51-60 (born 1966-1975)",
+                "share": 0.1646
+              },
+              {
+                "label": "About 61-70 (born 1956-1965)",
+                "share": 0.1907
+              },
+              {
+                "label": "About 71 and older (born 1955 or earlier)",
+                "share": 0.2352
+              }
+            ]
+          },
+          {
+            "label": "Region (eligible voters 2025 by Land)",
+            "values": [
+              {
+                "label": "West Germany (excl. Berlin)",
+                "share": 0.796
+              },
+              {
+                "label": "Berlin",
+                "share": 0.0404
+              },
+              {
+                "label": "East Germany (5 eastern Laender)",
+                "share": 0.1636
+              }
+            ]
+          }
+        ],
+        "subgroups": [
+          "West Germany (10 western Laender, excl. Berlin)",
+          "East Germany (5 eastern Laender, excl. Berlin)",
+          "Age 18-34",
+          "Age 35-49",
+          "Age 50-64",
+          "Age 65 and older",
+          "Education low (Hauptschulabschluss or no school qualification)",
+          "Education medium (Realschulabschluss or POS)",
+          "Education high (Fachhochschul- or Hochschulreife)",
+          "2025 CDU/CSU voters (second vote)",
+          "2025 SPD voters (second vote)",
+          "2025 AfD voters (second vote)",
+          "2025 Gruene voters (second vote)",
+          "2025 Die Linke voters (second vote)"
+        ],
+        "label": "German voters"
+      },
+      "wave": "December 2026",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude",
+        "stated_intent"
+      ],
+      "cutoff_utc": "2026-11-29T22:00:00Z",
+      "first_lock_utc": "2026-11-29T12:13:10Z",
+      "released_at": null,
+      "publication_url": "https://www.infratest-dimap.de/umfragen-analysen/bundesweit/ard-deutschlandtrend/",
+      "forecasts_count": 48,
+      "variants": [
+        "mosaic",
+        "research-8"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/de-ard-deutschlandtrend-2026-12/mosaic.json",
+        "research-8": "forecasts/de-ard-deutschlandtrend-2026-12/research-8.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "de-ard-deutschlandtrend-2026-12__anchored3__20261129T121310346552Z__s3291",
+          "locked_at": "2026-11-29T12:13:10Z",
+          "entries": 3,
+          "merkle_root": "ced079eea85979148140c54a8f0adbfa0084d5efec680591b957f61dbf63f1c5",
+          "manifest": "proofs/batches/de-ard-deutschlandtrend-2026-12__anchored3__20261129T121310346552Z__s3291.json",
+          "manifest_sha256": "d198c820251cdcde6be6390f01df29de7e150aaa7d180531fe65ee0b8a086157",
+          "ots_proof": "proofs/batches/de-ard-deutschlandtrend-2026-12__anchored3__20261129T121310346552Z__s3291.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "de-ard-deutschlandtrend-2026-12__partner6__20261129T121514962931Z__s3294",
+          "locked_at": "2026-11-29T12:15:14Z",
+          "entries": 45,
+          "merkle_root": "9f026b8790046163a84ac38f4db1ee6c3db45ea6676883e9ce29ca05a0fcaf3d",
+          "manifest": "proofs/batches/de-ard-deutschlandtrend-2026-12__partner6__20261129T121514962931Z__s3294.json",
+          "manifest_sha256": "e7426922a491d7e8d42d99593aa802869ff479b04a554842f4601144930a639a",
+          "ots_proof": "proofs/batches/de-ard-deutschlandtrend-2026-12__partner6__20261129T121514962931Z__s3294.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "ee-ec-consumer-survey-2026-12",
       "survey": "European Commission Joint Harmonised Consumer Survey, Estonia (fieldwork Statistics Estonia), monthly questions, December 2026",
       "publisher": "European Commission, DG ECFIN (Business and Consumer Surveys); Estonia partner institute Statistics Estonia",
@@ -26205,7 +26372,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-11-29T07:23:25+00:00",
-    "checked_at": "2026-11-29T08:05:35.153189+00:00",
+    "checked_at": "2026-11-29T12:05:59.907486+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
