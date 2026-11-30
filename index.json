@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-11-30T01:08:35Z",
+  "as_of": "2026-11-30T01:29:23Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-11-30T01:08:26Z",
-  "chain_head_sha256": "13163746132f2ccd50222983d6e5692fb4b90670f7e54de75c05713ff7a8e5f8",
+  "latest_event_at": "2026-11-30T01:29:18Z",
+  "chain_head_sha256": "05fb91d66473e8b877e04bf2f612330c9ed000046f8d1b3f36c8937e9a818ea2",
   "proof_only_entries": 6,
   "counts": {
-    "targets": 203,
+    "targets": 208,
     "targets_scored": 59,
-    "targets_pending": 141,
+    "targets_pending": 146,
     "targets_not_scoreable": 3,
-    "entries": 3401,
-    "batches": 435,
+    "entries": 3408,
+    "batches": 440,
     "entries_scored": 1332,
-    "entries_pending": 1832,
+    "entries_pending": 1839,
     "entries_not_scoreable": 237,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 1157,
+    "forecasts_locked": 1164,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 2595,
     "stated_intent": 602,
-    "behaviour": 204
+    "behaviour": 211
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -27080,6 +27080,390 @@
           "manifest": "proofs/batches/global-worldwide-gross-wikipedia-artificial-2027-01-11__20261130T003137324500Z__s3396.json",
           "manifest_sha256": "364fc58b063838cf036e0567bab99c3c090754455c82c0e168bdf47c90f3d540",
           "ots_proof": "proofs/batches/global-worldwide-gross-wikipedia-artificial-2027-01-11__20261130T003137324500Z__s3396.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-worldwide-gross-wikipedia-jumanji-open-world-2027-01-11",
+      "survey": "Worldwide box office of Jumanji: Open World as stated on English Wikipedia on 11 Jan 2027",
+      "publisher": "English Wikipedia (worldwide box office as stated in the film article)",
+      "source_logos": [],
+      "display": {
+        "label": "Jumanji: Open World Worldwide Box Office",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Film & TV",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Cinema-goers worldwide who buy tickets for the film",
+        "n": null,
+        "field_period": "22 Dec 2026 to 11 Jan 2027",
+        "composition": [],
+        "subgroups": [],
+        "label": "Cinema-goers worldwide"
+      },
+      "wave": "stated at 2027-01-11T00:00:00Z",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-22T00:00:00Z",
+      "first_lock_utc": "2026-11-30T01:28:10Z",
+      "released_at": null,
+      "publication_url": "https://en.wikipedia.org/wiki/Jumanji:_Open_World",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-worldwide-gross-wikipedia-jumanji-open-world-2027-01-11/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-worldwide-gross-wikipedia-jumanji-open-world-2027-01-11__20261130T012810956952Z__s3407",
+          "locked_at": "2026-11-30T01:28:10Z",
+          "entries": 1,
+          "merkle_root": "f8c46548187218ffef636c1594d95a5bb47b6ada4f511c6a8bdd5a039cfaf49d",
+          "manifest": "proofs/batches/global-worldwide-gross-wikipedia-jumanji-open-world-2027-01-11__20261130T012810956952Z__s3407.json",
+          "manifest_sha256": "0f57e35682babe5381658515e050e783f879b943dc048d971c38d4cbb4cbbf61",
+          "ots_proof": "proofs/batches/global-worldwide-gross-wikipedia-jumanji-open-world-2027-01-11__20261130T012810956952Z__s3407.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-worldwide-gross-wikipedia-mr-irrelevant-2027-01-11",
+      "survey": "Worldwide box office of Mr. Irrelevant as stated on English Wikipedia on 11 Jan 2027",
+      "publisher": "English Wikipedia (worldwide box office as stated in the film article)",
+      "source_logos": [],
+      "display": {
+        "label": "Mr. Irrelevant Worldwide Box Office",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Film & TV",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Cinema-goers worldwide who buy tickets for the film",
+        "n": null,
+        "field_period": "22 Dec 2026 to 11 Jan 2027",
+        "composition": [],
+        "subgroups": [],
+        "label": "Cinema-goers worldwide"
+      },
+      "wave": "stated at 2027-01-11T00:00:00Z",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-22T00:00:00Z",
+      "first_lock_utc": "2026-11-30T01:28:25Z",
+      "released_at": null,
+      "publication_url": "https://en.wikipedia.org/wiki/Mr._Irrelevant_",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-worldwide-gross-wikipedia-mr-irrelevant-2027-01-11/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-worldwide-gross-wikipedia-mr-irrelevant-2027-01-11__20261130T012825842503Z__s3408",
+          "locked_at": "2026-11-30T01:28:25Z",
+          "entries": 1,
+          "merkle_root": "eb3a74748dc033887ee339be69864decc94b9420e82edfa8fd80feaa7859ef54",
+          "manifest": "proofs/batches/global-worldwide-gross-wikipedia-mr-irrelevant-2027-01-11__20261130T012825842503Z__s3408.json",
+          "manifest_sha256": "d5e86128e78ab77b47ab8e11fe16bb9b17260e8dd10984bc085e24696d281a94",
+          "ots_proof": "proofs/batches/global-worldwide-gross-wikipedia-mr-irrelevant-2027-01-11__20261130T012825842503Z__s3408.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-worldwide-gross-wikipedia-werwulf-2027-01-11",
+      "survey": "Worldwide box office of Werwulf as stated on English Wikipedia on 11 Jan 2027",
+      "publisher": "English Wikipedia (worldwide box office as stated in the film article)",
+      "source_logos": [],
+      "display": {
+        "label": "Werwulf Worldwide Box Office",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Film & TV",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Cinema-goers worldwide who buy tickets for the film",
+        "n": null,
+        "field_period": "22 Dec 2026 to 11 Jan 2027",
+        "composition": [],
+        "subgroups": [],
+        "label": "Cinema-goers worldwide"
+      },
+      "wave": "stated at 2027-01-11T00:00:00Z",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-22T00:00:00Z",
+      "first_lock_utc": "2026-11-30T01:28:40Z",
+      "released_at": null,
+      "publication_url": "https://en.wikipedia.org/wiki/Werwulf",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-worldwide-gross-wikipedia-werwulf-2027-01-11/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-worldwide-gross-wikipedia-werwulf-2027-01-11__20261130T012840315802Z__s3409",
+          "locked_at": "2026-11-30T01:28:40Z",
+          "entries": 1,
+          "merkle_root": "32edfc38753cbd2fdf1203501b2e5e5253b0f38acc55e849b6f11efc91e9c1e2",
+          "manifest": "proofs/batches/global-worldwide-gross-wikipedia-werwulf-2027-01-11__20261130T012840315802Z__s3409.json",
+          "manifest_sha256": "888679910ca417d38f9f0402c40818fb2651323a5b77ba5844cb2a44a0fb031b",
+          "ots_proof": "proofs/batches/global-worldwide-gross-wikipedia-werwulf-2027-01-11__20261130T012840315802Z__s3409.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "us-census-retail-sales-2026-12",
+      "survey": "US retail sales (Census advance estimate), December 2026",
+      "publisher": "US Census Bureau (Advance Monthly Retail Trade Survey)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/census.png",
+          "alt": "US Census Bureau",
+          "width": 256,
+          "height": 256
+        }
+      ],
+      "display": {
+        "label": "US Retail Sales, Dec 2026",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Shopping",
+        "source": "US Census Bureau",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "US consumers: the households and people whose purchases at retailers and restaurants the Census Bureau's monthly retail sales aggregate",
+        "n": null,
+        "field_period": "December 2026 (calendar month)",
+        "composition": [
+          {
+            "label": "Age",
+            "values": [
+              {
+                "label": "18-29",
+                "share": 0.205
+              },
+              {
+                "label": "30-49",
+                "share": 0.33
+              },
+              {
+                "label": "50-64",
+                "share": 0.226
+              },
+              {
+                "label": "65+",
+                "share": 0.24
+              }
+            ]
+          },
+          {
+            "label": "Gender",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.485
+              },
+              {
+                "label": "Female",
+                "share": 0.515
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "US consumers"
+      },
+      "wave": "December 2026",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2027-01-08T13:30:00Z",
+      "first_lock_utc": "2026-11-30T01:29:00Z",
+      "released_at": null,
+      "publication_url": "https://www.census.gov/retail/sales.html",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/us-census-retail-sales-2026-12/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-census-retail-sales-2026-12__20261130T012900151993Z__s3410",
+          "locked_at": "2026-11-30T01:29:00Z",
+          "entries": 2,
+          "merkle_root": "00d90dc9481209a8ef669c61d1f82afd65b60b21eab46d3114170e70832d5fc4",
+          "manifest": "proofs/batches/us-census-retail-sales-2026-12__20261130T012900151993Z__s3410.json",
+          "manifest_sha256": "4a191791f672ce1fd582fa203f11bb6ed06b34588bb0c4c29e83b01c10580233",
+          "ots_proof": "proofs/batches/us-census-retail-sales-2026-12__20261130T012900151993Z__s3410.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "us-census-retail-sales-2027-01",
+      "survey": "US retail sales (Census advance estimate), January 2027",
+      "publisher": "US Census Bureau (Advance Monthly Retail Trade Survey)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/census.png",
+          "alt": "US Census Bureau",
+          "width": 256,
+          "height": 256
+        }
+      ],
+      "display": {
+        "label": "US Retail Sales, Jan 2027",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Shopping",
+        "source": "US Census Bureau",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "US consumers: the households and people whose purchases at retailers and restaurants the Census Bureau's monthly retail sales aggregate",
+        "n": null,
+        "field_period": "January 2027 (calendar month)",
+        "composition": [
+          {
+            "label": "Age",
+            "values": [
+              {
+                "label": "18-29",
+                "share": 0.205
+              },
+              {
+                "label": "30-49",
+                "share": 0.33
+              },
+              {
+                "label": "50-64",
+                "share": 0.226
+              },
+              {
+                "label": "65+",
+                "share": 0.24
+              }
+            ]
+          },
+          {
+            "label": "Gender",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.485
+              },
+              {
+                "label": "Female",
+                "share": 0.515
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "US consumers"
+      },
+      "wave": "January 2027",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2027-02-10T13:30:00Z",
+      "first_lock_utc": "2026-11-30T01:29:18Z",
+      "released_at": null,
+      "publication_url": "https://www.census.gov/retail/sales.html",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/us-census-retail-sales-2027-01/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-census-retail-sales-2027-01__20261130T012918237350Z__s3412",
+          "locked_at": "2026-11-30T01:29:18Z",
+          "entries": 2,
+          "merkle_root": "dc3780654c7db2979678b1a25b2af3613526287628f422c080416e2d80808605",
+          "manifest": "proofs/batches/us-census-retail-sales-2027-01__20261130T012918237350Z__s3412.json",
+          "manifest_sha256": "ac2109ce2e321856c4adab9c5ace4cd66527f9211decf1b264e0f810e06dbfa4",
+          "ots_proof": "proofs/batches/us-census-retail-sales-2027-01__20261130T012918237350Z__s3412.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
