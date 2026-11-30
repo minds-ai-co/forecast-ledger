@@ -3,15 +3,47 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "entries": [
     {
       "entry_id": "global-wikipedia-pageviews-game-awards-goty-2026-12-13__game_article_views__overall__r1",
       "entry_sha256": "e5c22c488c9c8bb4d8b6c8a85b9d40d7784ed332621d6a8f34090bc0d2d0aa13",
       "seq": 3388,
       "batch_id": "global-wikipedia-pageviews-game-awards-goty-2026-12-13__20261130T002914397950Z__s3388",
-      "locked_at": "2026-11-30T00:29:14Z"
+      "locked_at": "2026-11-30T00:29:14Z",
+      "state": "pending",
+      "question": {
+        "id": "game_article_views",
+        "text": "Share of the six Game of the Year nominees' Wikipedia article views in the week",
+        "type": "categorical",
+        "options": [
+          "007 First Light",
+          "Control Resonant",
+          "Grand Theft Auto VI",
+          "The Legend of Zelda: Ocarina of Time (2026)",
+          "Phantom Blade Zero",
+          "Resident Evil Requiem"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.08499999999999999,
+        0.05,
+        0.54,
+        0.08,
+        0.065,
+        0.18
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

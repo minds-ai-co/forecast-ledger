@@ -3,22 +3,90 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "entries": [
     {
       "entry_id": "global-wikipedia-share-mental-health-2026-12-13__article_views__overall__r1",
       "entry_sha256": "a7c1cf3a441433cecc0ad5813f639df6f765196b53079cc61b195988b1a2cc6f",
       "seq": 3428,
       "batch_id": "global-wikipedia-share-mental-health-2026-12-13__20261130T065127525571Z__s3428",
-      "locked_at": "2026-11-30T06:51:27Z"
+      "locked_at": "2026-11-30T06:51:27Z",
+      "state": "pending",
+      "question": {
+        "id": "article_views",
+        "text": "Which of these five mental health condition articles on English Wikipedia will a randomly chosen view from Monday 7 December 2026 to Sunday 13 December 2026 be for?",
+        "type": "categorical",
+        "options": [
+          "Major depressive disorder",
+          "Anxiety disorder",
+          "Seasonal affective disorder",
+          "Insomnia",
+          "Attention deficit hyperactivity disorder"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.195,
+        0.1,
+        0.11,
+        0.11499999999999999,
+        0.48
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     },
     {
       "entry_id": "global-wikipedia-share-mental-health-2026-12-13__combined_views__overall__r1",
       "entry_sha256": "ec25f862ac784a2a880271d1fa1c5fed73fb3f29fabb7308dd92b28f68ebd1a1",
       "seq": 3429,
       "batch_id": "global-wikipedia-share-mental-health-2026-12-13__20261130T065127525571Z__s3428",
-      "locked_at": "2026-11-30T06:51:27Z"
+      "locked_at": "2026-11-30T06:51:27Z",
+      "state": "pending",
+      "question": {
+        "id": "combined_views",
+        "text": "How many times in total will people view these five mental health condition articles on English Wikipedia from Monday 7 December 2026 to Sunday 13 December 2026?",
+        "type": "ordinal",
+        "options": [
+          "Under 10,000",
+          "10,000 to 19,999",
+          "20,000 to 49,999",
+          "50,000 to 99,999",
+          "100,000 to 199,999",
+          "200,000 to 499,999",
+          "500,000 to 999,999",
+          "1 million to 1.99 million",
+          "2 million or more"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.0035,
+        0.009000000000000001,
+        0.0475,
+        0.22999999999999998,
+        0.445,
+        0.22499999999999998,
+        0.03,
+        0.0075,
+        0.0025
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

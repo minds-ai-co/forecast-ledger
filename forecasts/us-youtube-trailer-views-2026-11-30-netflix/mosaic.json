@@ -3,15 +3,55 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "entries": [
     {
       "entry_id": "us-youtube-trailer-views-2026-11-30-netflix__views__overall__r1",
       "entry_sha256": "ae156250ea0338334df3c563fa0e93f59f4afb6590c5d9219bcde62a96efd710",
       "seq": 3487,
       "batch_id": "us-youtube-trailer-views-2026-11-30-netflix__20261130T092022455154Z__s3487",
-      "locked_at": "2026-11-30T09:20:22Z"
+      "locked_at": "2026-11-30T09:20:22Z",
+      "state": "pending",
+      "question": {
+        "id": "views",
+        "text": "YouTube views 7 days after upload",
+        "type": "ordinal",
+        "options": [
+          "Under 3,000",
+          "3,000 to 9,999",
+          "10,000 to 29,999",
+          "30,000 to 99,999",
+          "100,000 to 299,999",
+          "300,000 to 999,999",
+          "1 million to 2.99 million",
+          "3 million to 9.99 million",
+          "10 million to 29.99 million",
+          "30 million or more"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.002,
+        0.010499999999999999,
+        0.1025,
+        0.395,
+        0.33,
+        0.12,
+        0.032,
+        0.006,
+        0.00125,
+        0.00075
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

@@ -3,22 +3,94 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "entries": [
     {
       "entry_id": "global-wikipedia-share-ai-assistants-2026-12-13__article_views__overall__r1",
       "entry_sha256": "6cfbbb6fa3c42cc44d3992fd1ee2701941954c5ddcd0057b156dd119c6ce5552",
       "seq": 3418,
       "batch_id": "global-wikipedia-share-ai-assistants-2026-12-13__20261130T064710461943Z__s3418",
-      "locked_at": "2026-11-30T06:47:10Z"
+      "locked_at": "2026-11-30T06:47:10Z",
+      "state": "pending",
+      "question": {
+        "id": "article_views",
+        "text": "Which of these seven AI assistant articles on English Wikipedia will a randomly chosen view from Monday 7 December 2026 to Sunday 13 December 2026 be for?",
+        "type": "categorical",
+        "options": [
+          "ChatGPT",
+          "Google Gemini",
+          "Claude (language model)",
+          "Microsoft Copilot",
+          "Grok (chatbot)",
+          "DeepSeek",
+          "Perplexity AI"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.52,
+        0.12,
+        0.08,
+        0.06,
+        0.08,
+        0.09,
+        0.05
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     },
     {
       "entry_id": "global-wikipedia-share-ai-assistants-2026-12-13__combined_views__overall__r1",
       "entry_sha256": "572c653fa30e46452cbb7a9f1486d768863a5f6f93df397addebf69d7829d123",
       "seq": 3419,
       "batch_id": "global-wikipedia-share-ai-assistants-2026-12-13__20261130T064710461943Z__s3418",
-      "locked_at": "2026-11-30T06:47:10Z"
+      "locked_at": "2026-11-30T06:47:10Z",
+      "state": "pending",
+      "question": {
+        "id": "combined_views",
+        "text": "How many times in total will people view these seven AI assistant articles on English Wikipedia from Monday 7 December 2026 to Sunday 13 December 2026?",
+        "type": "ordinal",
+        "options": [
+          "Under 10,000",
+          "10,000 to 19,999",
+          "20,000 to 49,999",
+          "50,000 to 99,999",
+          "100,000 to 199,999",
+          "200,000 to 499,999",
+          "500,000 to 999,999",
+          "1 million to 1.99 million",
+          "2 million or more"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.001,
+        0.002,
+        0.0095,
+        0.052500000000000005,
+        0.25,
+        0.46499999999999997,
+        0.165,
+        0.045,
+        0.01
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
