@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-11-30T17:11:57Z",
+  "as_of": "2026-11-30T17:27:07Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-11-30T17:11:51Z",
-  "chain_head_sha256": "83eeabec1d26122713b5c30250164f2e42a58979ba5128ace904f4e017a05c03",
+  "latest_event_at": "2026-11-30T17:26:59Z",
+  "chain_head_sha256": "f1556ee8b03c9e03c1e0e0f21c1c344d70db9a3f4e8c5da772bcb93070674689",
   "proof_only_entries": 6,
   "counts": {
-    "targets": 242,
+    "targets": 245,
     "targets_scored": 59,
-    "targets_pending": 180,
+    "targets_pending": 183,
     "targets_not_scoreable": 3,
-    "entries": 3638,
-    "batches": 481,
+    "entries": 3716,
+    "batches": 492,
     "entries_scored": 1332,
-    "entries_pending": 2069,
+    "entries_pending": 2147,
     "entries_not_scoreable": 237,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 1303,
+    "forecasts_locked": 1319,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 932,
+        "forecasts_locked": 963,
         "scored": {
           "surveys": 42,
           "questions": 158,
@@ -176,7 +176,7 @@
       },
       "research-3": {
         "label": "Additional research forecast 3",
-        "forecasts_locked": 146,
+        "forecasts_locked": 177,
         "scored": {
           "surveys": 6,
           "questions": 46,
@@ -270,9 +270,9 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 2602,
+    "attitude": 2650,
     "stated_intent": 602,
-    "behaviour": 434
+    "behaviour": 464
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -24650,12 +24650,16 @@
       "first_lock_utc": "2026-11-30T17:10:04Z",
       "released_at": null,
       "publication_url": "https://yougov.com/en-gb/articles/53980-uk-advertisers-of-the-month",
-      "forecasts_count": 15,
+      "forecasts_count": 45,
       "variants": [
-        "mosaic"
+        "research-1",
+        "mosaic",
+        "research-3"
       ],
       "forecasts": {
-        "mosaic": "forecasts/gb-yougov-advertisers-2026-12/mosaic.json"
+        "research-1": "forecasts/gb-yougov-advertisers-2026-12/research-1.json",
+        "mosaic": "forecasts/gb-yougov-advertisers-2026-12/mosaic.json",
+        "research-3": "forecasts/gb-yougov-advertisers-2026-12/research-3.json"
       },
       "results": null,
       "batches": [
@@ -24667,6 +24671,310 @@
           "manifest": "proofs/batches/gb-yougov-advertisers-2026-12__anchored3__20261130T171004010957Z__s3628.json",
           "manifest_sha256": "3e2a5ffde1a5f7be390f73dd7765abc1a5441d7637bf40eb0a531ecfcf6cb1a8",
           "ots_proof": "proofs/batches/gb-yougov-advertisers-2026-12__anchored3__20261130T171004010957Z__s3628.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "gb-yougov-advertisers-2026-12__20261130T171649252818Z__s3644",
+          "locked_at": "2026-11-30T17:16:49Z",
+          "entries": 15,
+          "merkle_root": "ae38c2cfc9ce32eab488db0def1399519cbf99d3a1d00a507762acbe6765995e",
+          "manifest": "proofs/batches/gb-yougov-advertisers-2026-12__20261130T171649252818Z__s3644.json",
+          "manifest_sha256": "c28c8ee33f45ffdf1422322abc8a49f5b9d4fbc6e1386baa3e893a9fbc2e2e22",
+          "ots_proof": "proofs/batches/gb-yougov-advertisers-2026-12__20261130T171649252818Z__s3644.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "gb-yougov-advertisers-2026-12__blend__20261130T171655873001Z__s3659",
+          "locked_at": "2026-11-30T17:16:55Z",
+          "entries": 15,
+          "merkle_root": "fca4cfc200b4b0bb63ba5781fe20b94db24c0e25da4c05a30be60e4f7ea145f5",
+          "manifest": "proofs/batches/gb-yougov-advertisers-2026-12__blend__20261130T171655873001Z__s3659.json",
+          "manifest_sha256": "d72adacc3ed8d303870ef318d3efe8feb89d884dd2cf89133df3b80bfbe34302",
+          "ots_proof": "proofs/batches/gb-yougov-advertisers-2026-12__blend__20261130T171655873001Z__s3659.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "us-gallup-economy-2026-12",
+      "survey": "Gallup Poll Social Series, monthly: Economic Confidence Index components",
+      "publisher": "Gallup",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/gallup.png",
+          "alt": "Gallup",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Political Approval",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Politics",
+        "source": "Gallup",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": null,
+      "wave": "First Gallup monthly wave with fieldwork starting in December 2026 (expected to start on the first weekday of the month)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-11-30T23:00:00Z",
+      "first_lock_utc": "2026-11-30T17:17:57Z",
+      "released_at": null,
+      "publication_url": "https://news.gallup.com/poll/1609/consumer-views-economy.aspx",
+      "forecasts_count": 9,
+      "variants": [
+        "research-1",
+        "mosaic",
+        "research-3"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/us-gallup-economy-2026-12/research-1.json",
+        "mosaic": "forecasts/us-gallup-economy-2026-12/mosaic.json",
+        "research-3": "forecasts/us-gallup-economy-2026-12/research-3.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-gallup-economy-2026-12__anchored3__20261130T171757356636Z__s3674",
+          "locked_at": "2026-11-30T17:17:57Z",
+          "entries": 3,
+          "merkle_root": "50d24632ea9ef4e639f995e6b87555fc0754b50ae254f1dc4ac049977f267243",
+          "manifest": "proofs/batches/us-gallup-economy-2026-12__anchored3__20261130T171757356636Z__s3674.json",
+          "manifest_sha256": "d0e306131720d944ecb89ac74cbb0e051a763d04828d3e977fe5434c5d1d7728",
+          "ots_proof": "proofs/batches/us-gallup-economy-2026-12__anchored3__20261130T171757356636Z__s3674.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "us-gallup-economy-2026-12__20261130T171837156361Z__s3677",
+          "locked_at": "2026-11-30T17:18:37Z",
+          "entries": 3,
+          "merkle_root": "9869eb43166d6d8b10193e216618f58ab300aeecbf5fd58469ba52543e8b9798",
+          "manifest": "proofs/batches/us-gallup-economy-2026-12__20261130T171837156361Z__s3677.json",
+          "manifest_sha256": "77d01e22eec3e6a26fee3c51a44a0dda9500b243f7c4b8ac8853eb00d25f1492",
+          "ots_proof": "proofs/batches/us-gallup-economy-2026-12__20261130T171837156361Z__s3677.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "us-gallup-economy-2026-12__blend__20261130T171842907963Z__s3680",
+          "locked_at": "2026-11-30T17:18:42Z",
+          "entries": 3,
+          "merkle_root": "b454eaf2d951afdbe6ac29dba11e5a0b52b86dd9199017f8556515c2e8135ac1",
+          "manifest": "proofs/batches/us-gallup-economy-2026-12__blend__20261130T171842907963Z__s3680.json",
+          "manifest_sha256": "0139bbd26cbe1c235f40e465f0d5de468e35ddf5ce501cc05f6310bd261b94a9",
+          "ots_proof": "proofs/batches/us-gallup-economy-2026-12__blend__20261130T171842907963Z__s3680.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "us-gallup-mip-2026-12",
+      "survey": "Gallup Poll Social Series, monthly: most important problem (coded open-ended mentions)",
+      "publisher": "Gallup",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/gallup.png",
+          "alt": "Gallup",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Political Approval",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Politics",
+        "source": "Gallup",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": null,
+      "wave": "First Gallup monthly wave with fieldwork starting in December 2026 (expected to start on the first weekday of the month)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-11-30T23:00:00Z",
+      "first_lock_utc": "2026-11-30T17:18:57Z",
+      "released_at": null,
+      "publication_url": "https://news.gallup.com/poll/1675/most-important-problem.aspx",
+      "forecasts_count": 36,
+      "variants": [
+        "research-1",
+        "mosaic",
+        "research-3"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/us-gallup-mip-2026-12/research-1.json",
+        "mosaic": "forecasts/us-gallup-mip-2026-12/mosaic.json",
+        "research-3": "forecasts/us-gallup-mip-2026-12/research-3.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-gallup-mip-2026-12__anchored3__20261130T171857757722Z__s3683",
+          "locked_at": "2026-11-30T17:18:57Z",
+          "entries": 12,
+          "merkle_root": "46424b2f2efdadc290a4327bccafd59453f3b62916016208b606c8a06bd1c17d",
+          "manifest": "proofs/batches/us-gallup-mip-2026-12__anchored3__20261130T171857757722Z__s3683.json",
+          "manifest_sha256": "f9eced0b13b848f429e5f5ce4b7d72c8b19de731ba85eada94f8cb2e3423ddb5",
+          "ots_proof": "proofs/batches/us-gallup-mip-2026-12__anchored3__20261130T171857757722Z__s3683.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "us-gallup-mip-2026-12__20261130T172552281299Z__s3695",
+          "locked_at": "2026-11-30T17:25:52Z",
+          "entries": 12,
+          "merkle_root": "0b867f90ed924008ff28f8c9239bd174aafc8cd734fc164b7211433c7276b752",
+          "manifest": "proofs/batches/us-gallup-mip-2026-12__20261130T172552281299Z__s3695.json",
+          "manifest_sha256": "6122fba09f5ac5bfea914e87c2c3d38cdc3d6cd4377731090a27beb0f778e465",
+          "ots_proof": "proofs/batches/us-gallup-mip-2026-12__20261130T172552281299Z__s3695.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "us-gallup-mip-2026-12__blend__20261130T172559532426Z__s3707",
+          "locked_at": "2026-11-30T17:25:59Z",
+          "entries": 12,
+          "merkle_root": "d7f159b0901942a1318b1440ddc60b69bb1808b5bc4823c393ce6d9a23d6ed24",
+          "manifest": "proofs/batches/us-gallup-mip-2026-12__blend__20261130T172559532426Z__s3707.json",
+          "manifest_sha256": "b706f146a5d83832bdca0c84c823f18bf6fc4729ebe7dc869109d2c169f26370",
+          "ots_proof": "proofs/batches/us-gallup-mip-2026-12__blend__20261130T172559532426Z__s3707.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "us-gallup-satisfaction-2026-12",
+      "survey": "Gallup Poll Social Series, monthly: satisfaction with the way things are going in the U.S.",
+      "publisher": "Gallup",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/gallup.png",
+          "alt": "Gallup",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Political Approval",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Politics",
+        "source": "Gallup",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": null,
+      "wave": "First Gallup monthly wave with fieldwork starting in December 2026 (expected to start on the first weekday of the month)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-11-30T23:00:00Z",
+      "first_lock_utc": "2026-11-30T17:26:34Z",
+      "released_at": null,
+      "publication_url": "https://news.gallup.com/poll/1669/general-mood-country.aspx",
+      "forecasts_count": 3,
+      "variants": [
+        "research-1",
+        "mosaic",
+        "research-3"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/us-gallup-satisfaction-2026-12/research-1.json",
+        "mosaic": "forecasts/us-gallup-satisfaction-2026-12/mosaic.json",
+        "research-3": "forecasts/us-gallup-satisfaction-2026-12/research-3.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-gallup-satisfaction-2026-12__anchored3__20261130T172634286760Z__s3719",
+          "locked_at": "2026-11-30T17:26:34Z",
+          "entries": 1,
+          "merkle_root": "3ec6aedd10bc089f90d49f2adc399e07c102425fc38b71800ef19897b02d0a29",
+          "manifest": "proofs/batches/us-gallup-satisfaction-2026-12__anchored3__20261130T172634286760Z__s3719.json",
+          "manifest_sha256": "1855c6e8470f5f327f1797573da2151d4b400eb09f8db229cdda88ed90b5415f",
+          "ots_proof": "proofs/batches/us-gallup-satisfaction-2026-12__anchored3__20261130T172634286760Z__s3719.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "us-gallup-satisfaction-2026-12__20261130T172653061811Z__s3720",
+          "locked_at": "2026-11-30T17:26:53Z",
+          "entries": 1,
+          "merkle_root": "8c8fa9af3890d2e38d8e58d2d6a356b00fad80b3709002c0e5181571cf52406a",
+          "manifest": "proofs/batches/us-gallup-satisfaction-2026-12__20261130T172653061811Z__s3720.json",
+          "manifest_sha256": "014e338f79b7bd8d39cbbfe44dc08057a49d0a846ad0ab5907d68efc1ae94913",
+          "ots_proof": "proofs/batches/us-gallup-satisfaction-2026-12__20261130T172653061811Z__s3720.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "us-gallup-satisfaction-2026-12__blend__20261130T172659293524Z__s3721",
+          "locked_at": "2026-11-30T17:26:59Z",
+          "entries": 1,
+          "merkle_root": "679d91a23ef9d90e445ad2fd2139ed64697d44fc5562e4a40bed7d98739f7aae",
+          "manifest": "proofs/batches/us-gallup-satisfaction-2026-12__blend__20261130T172659293524Z__s3721.json",
+          "manifest_sha256": "9cee44de2ce3e3aa6fae530fdc6baea2b26744f4b4802277c4f35dfc28bfe304",
+          "ots_proof": "proofs/batches/us-gallup-satisfaction-2026-12__blend__20261130T172659293524Z__s3721.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
