@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-11-30T18:26:50Z",
+  "as_of": "2026-11-30T19:27:46Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-11-30T18:26:32Z",
-  "chain_head_sha256": "74192d2f08ba066251b38c41b12571b80599fa2d745c38f6cf9337a4d06765ee",
+  "latest_event_at": "2026-11-30T19:27:25Z",
+  "chain_head_sha256": "aebce80d6b99c8eff1b90b4cd8c77c784c5e20d6393f15389cf068418ea7c6ae",
   "proof_only_entries": 6,
   "counts": {
-    "targets": 247,
+    "targets": 250,
     "targets_scored": 59,
-    "targets_pending": 185,
+    "targets_pending": 188,
     "targets_not_scoreable": 3,
-    "entries": 3906,
-    "batches": 496,
+    "entries": 4716,
+    "batches": 503,
     "entries_scored": 1332,
-    "entries_pending": 2337,
+    "entries_pending": 3147,
     "entries_not_scoreable": 237,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 1383,
+    "forecasts_locked": 1983,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 1026,
+        "forecasts_locked": 1131,
         "scored": {
           "surveys": 42,
           "questions": 158,
@@ -176,7 +176,7 @@
       },
       "research-3": {
         "label": "Additional research forecast 3",
-        "forecasts_locked": 240,
+        "forecasts_locked": 345,
         "scored": {
           "surveys": 6,
           "questions": 46,
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 2756,
+    "attitude": 3566,
     "stated_intent": 602,
     "behaviour": 548
   },
@@ -25078,6 +25078,190 @@
       ]
     },
     {
+      "target_id": "gb-ons-opn-issues-2026-12-02",
+      "survey": "ONS Opinions and Lifestyle Survey (OPN): Public opinions and social trends, Great Britain, important issues facing the UK",
+      "publisher": "Office for National Statistics (ONS), OPN Analysis team",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/ons.png",
+          "alt": "Office for National Statistics",
+          "width": 596,
+          "height": 117
+        }
+      ],
+      "display": {
+        "label": "Daily Life",
+        "country": "United Kingdom",
+        "country_code": "gb",
+        "topic": "Society",
+        "source": "ONS",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": null,
+      "wave": "OPN data collection period 2 December 2026 to 3 January 2027 (expected)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-01T00:00:00Z",
+      "first_lock_utc": "2026-11-30T18:47:30Z",
+      "released_at": null,
+      "publication_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/datasets/publicopinionsandsocialtrendsgreatbritainpersonalwellbeingandloneliness",
+      "forecasts_count": 252,
+      "variants": [
+        "research-1",
+        "mosaic",
+        "research-3"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/gb-ons-opn-issues-2026-12-02/research-1.json",
+        "mosaic": "forecasts/gb-ons-opn-issues-2026-12-02/mosaic.json",
+        "research-3": "forecasts/gb-ons-opn-issues-2026-12-02/research-3.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "gb-ons-opn-issues-2026-12-02__anchored3__20261130T184730987686Z__s4407",
+          "locked_at": "2026-11-30T18:47:30Z",
+          "entries": 84,
+          "merkle_root": "292654f150bb4d415365ef76eef2511e086f885d014601c8d4376995d546d481",
+          "manifest": "proofs/batches/gb-ons-opn-issues-2026-12-02__anchored3__20261130T184730987686Z__s4407.json",
+          "manifest_sha256": "76f6deaf0f3092f7a4e1e25bfd4727af7c2db014de858303f9f6860bc080267b",
+          "ots_proof": "proofs/batches/gb-ons-opn-issues-2026-12-02__anchored3__20261130T184730987686Z__s4407.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "gb-ons-opn-issues-2026-12-02__20261130T191031426797Z__s4491",
+          "locked_at": "2026-11-30T19:10:31Z",
+          "entries": 84,
+          "merkle_root": "7d686e423b7a3ad95d8d7fb99c425e23ba2490d6cbd97081e3ba1d0b4c9c797b",
+          "manifest": "proofs/batches/gb-ons-opn-issues-2026-12-02__20261130T191031426797Z__s4491.json",
+          "manifest_sha256": "eaf9e36a391f6b9c5cdc07b40358be58427ada3c4f0c568d9ea14ce535f0d468",
+          "ots_proof": "proofs/batches/gb-ons-opn-issues-2026-12-02__20261130T191031426797Z__s4491.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "gb-ons-opn-issues-2026-12-02__blend__20261130T191039469508Z__s4575",
+          "locked_at": "2026-11-30T19:10:39Z",
+          "entries": 84,
+          "merkle_root": "22d7fd6e939f68ce8f02ca3d87c8e42ee150c70782dc9df1a5ff7fb29e993ef8",
+          "manifest": "proofs/batches/gb-ons-opn-issues-2026-12-02__blend__20261130T191039469508Z__s4575.json",
+          "manifest_sha256": "697aae8e234b0fb06ecd4c011e2c32ea236161acdbceb76a715cd77c547334eb",
+          "ots_proof": "proofs/batches/gb-ons-opn-issues-2026-12-02__blend__20261130T191039469508Z__s4575.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "gb-ons-opn-wellbeing-2026-12-02",
+      "survey": "ONS Opinions and Lifestyle Survey (OPN): Public opinions and social trends, Great Britain, personal well-being and loneliness",
+      "publisher": "Office for National Statistics (ONS), OPN Analysis team",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/ons.png",
+          "alt": "Office for National Statistics",
+          "width": 596,
+          "height": 117
+        }
+      ],
+      "display": {
+        "label": "Wellbeing",
+        "country": "United Kingdom",
+        "country_code": "gb",
+        "topic": "Health",
+        "source": "ONS",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": null,
+      "wave": "OPN data collection period 2 December 2026 to 3 January 2027 (expected)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-01T00:00:00Z",
+      "first_lock_utc": "2026-11-30T19:23:25Z",
+      "released_at": null,
+      "publication_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/datasets/publicopinionsandsocialtrendsgreatbritainpersonalwellbeingandloneliness",
+      "forecasts_count": 63,
+      "variants": [
+        "research-1",
+        "mosaic",
+        "research-3"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/gb-ons-opn-wellbeing-2026-12-02/research-1.json",
+        "mosaic": "forecasts/gb-ons-opn-wellbeing-2026-12-02/mosaic.json",
+        "research-3": "forecasts/gb-ons-opn-wellbeing-2026-12-02/research-3.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "gb-ons-opn-wellbeing-2026-12-02__anchored3__20261130T192325291138Z__s4659",
+          "locked_at": "2026-11-30T19:23:25Z",
+          "entries": 21,
+          "merkle_root": "19f63ea9f3bb37585d2b398c68d658363414f155aac347e04f0c3d83fb347d25",
+          "manifest": "proofs/batches/gb-ons-opn-wellbeing-2026-12-02__anchored3__20261130T192325291138Z__s4659.json",
+          "manifest_sha256": "021d0fe0f715e6c9a39d87398ce16496d2501d4f14eb600f0183d6e8b136169f",
+          "ots_proof": "proofs/batches/gb-ons-opn-wellbeing-2026-12-02__anchored3__20261130T192325291138Z__s4659.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "gb-ons-opn-wellbeing-2026-12-02__20261130T192717250066Z__s4680",
+          "locked_at": "2026-11-30T19:27:17Z",
+          "entries": 21,
+          "merkle_root": "20ce38a32ef1da23bd651b03355b6aa126acbbd67129028cb4329fbb5ccf136f",
+          "manifest": "proofs/batches/gb-ons-opn-wellbeing-2026-12-02__20261130T192717250066Z__s4680.json",
+          "manifest_sha256": "88f70f3f2cc4dd29d7d57d0e5207a4eb395494aed5f7d2e61264bfdad0faa0ef",
+          "ots_proof": "proofs/batches/gb-ons-opn-wellbeing-2026-12-02__20261130T192717250066Z__s4680.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "gb-ons-opn-wellbeing-2026-12-02__blend__20261130T192725495172Z__s4701",
+          "locked_at": "2026-11-30T19:27:25Z",
+          "entries": 21,
+          "merkle_root": "7da0e223cad440139887ec95807951a8b858470ccc7e584c0f0332d87b1e0e5e",
+          "manifest": "proofs/batches/gb-ons-opn-wellbeing-2026-12-02__blend__20261130T192725495172Z__s4701.json",
+          "manifest_sha256": "bcf276e600c8a38d616565478b961c081732bbaf38483c85486cff932110c1e5",
+          "ots_proof": "proofs/batches/gb-ons-opn-wellbeing-2026-12-02__blend__20261130T192725495172Z__s4701.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "global-bluesky-followers-cnn-com-2026-12-01",
       "survey": "Bluesky followers: CNN (@cnn.com), net change in the week from 1 December 2026",
       "publisher": "Bluesky (public follower count)",
@@ -25538,6 +25722,150 @@
           "manifest": "proofs/batches/readerpoll-gamefaqs-10483__20261130T050718140689Z__s3416.json",
           "manifest_sha256": "9925133ff01d7006cea1bac3805f2c3623ba7b45232cdcf86ec9076bfef2b3d1",
           "ots_proof": "proofs/batches/readerpoll-gamefaqs-10483__20261130T050718140689Z__s3416.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "de-ard-deutschlandtrend-2026-12-themen",
+      "survey": "ARD-DeutschlandTrend (infratest dimap for ARD tagesthemen), topical questions",
+      "publisher": "infratest dimap for ARD",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/ard.png",
+          "alt": "ARD",
+          "width": 152,
+          "height": 152
+        },
+        {
+          "src": "/assets/source-logos/infratest-dimap.png",
+          "alt": "infratest dimap",
+          "width": 600,
+          "height": 170
+        }
+      ],
+      "display": {
+        "label": "Political Opinions",
+        "country": "Germany",
+        "country_code": "de",
+        "topic": "Politics",
+        "source": "ARD / infratest dimap",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "infratest dimap for ARD tagesthemen: random-sample telephone and online survey of eligible voters (German citizens 18+) in Germany, about 60% telephone and 40% online (Nov 2026: 775 telephone, 522 online); early December 2026, with a CDU/CSU-SPD federal government under Chancellor Friedrich Merz; in November 2026 11% were satisfied with the government and 12% with the Chancellor",
+        "n": 1300,
+        "field_period": "Mon 30 Nov to Wed 2 Dec 2026; regular release Thu 3 Dec 2026 18:00 Berlin",
+        "composition": [
+          {
+            "label": "Sex (eligible voters, Bundestag election 2025; men include 'divers' and no entry)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.4856
+              },
+              {
+                "label": "Female",
+                "share": 0.5144
+              }
+            ]
+          },
+          {
+            "label": "Age in late 2026 (eligible-voter structure of Feb 2025 by birth-year group; newly eligible 2007/08 cohorts not included)",
+            "values": [
+              {
+                "label": "About 18-30 (born 1996-2007)",
+                "share": 0.1297
+              },
+              {
+                "label": "About 31-50 (born 1976-1995)",
+                "share": 0.2797
+              },
+              {
+                "label": "About 51-60 (born 1966-1975)",
+                "share": 0.1646
+              },
+              {
+                "label": "About 61-70 (born 1956-1965)",
+                "share": 0.1907
+              },
+              {
+                "label": "About 71 and older (born 1955 or earlier)",
+                "share": 0.2352
+              }
+            ]
+          },
+          {
+            "label": "Region (eligible voters 2025 by Land)",
+            "values": [
+              {
+                "label": "West Germany (excl. Berlin)",
+                "share": 0.796
+              },
+              {
+                "label": "Berlin",
+                "share": 0.0404
+              },
+              {
+                "label": "East Germany (5 eastern Laender)",
+                "share": 0.1636
+              }
+            ]
+          }
+        ],
+        "subgroups": [
+          "West Germany (10 western Laender, excl. Berlin)",
+          "East Germany (5 eastern Laender and Berlin)",
+          "Age 18-34",
+          "Age 35-49",
+          "Age 50-64",
+          "Age 65 and older",
+          "Education low (Hauptschulabschluss or no school qualification)",
+          "Education medium (Realschulabschluss or POS)",
+          "Education high (Fachhochschul- or Hochschulreife)",
+          "2025 CDU/CSU voters (second vote)",
+          "2025 SPD voters (second vote)",
+          "2025 AfD voters (second vote)",
+          "2025 Gruene voters (second vote)",
+          "2025 Die Linke voters (second vote)"
+        ],
+        "label": "German voters"
+      },
+      "wave": "December 2026 (fieldwork 30 Nov to 2 Dec 2026), topical questions of the final questionnaire",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-01T12:00:00Z",
+      "first_lock_utc": "2026-11-30T18:45:05Z",
+      "released_at": null,
+      "publication_url": "https://www.infratest-dimap.de/umfragen-analysen/bundesweit/ard-deutschlandtrend/",
+      "forecasts_count": 495,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/de-ard-deutschlandtrend-2026-12-themen/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "de-ard-deutschlandtrend-2026-12-themen__anchored3__20261130T184505877451Z__s3912",
+          "locked_at": "2026-11-30T18:45:05Z",
+          "entries": 495,
+          "merkle_root": "dc2c2a4c219717ec59cb87cd3421ded2d1e79b04a0a97463d3adc92d82a46574",
+          "manifest": "proofs/batches/de-ard-deutschlandtrend-2026-12-themen__anchored3__20261130T184505877451Z__s3912.json",
+          "manifest_sha256": "a08488ad9bab8ee3041de0566cf83e1aa07f1e18647c5c9a798f815a4cc0f158",
+          "ots_proof": "proofs/batches/de-ard-deutschlandtrend-2026-12-themen__anchored3__20261130T184505877451Z__s3912.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
@@ -31554,7 +31882,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-11-30T08:16:24+00:00",
-    "checked_at": "2026-11-30T18:05:48.912042+00:00",
+    "checked_at": "2026-11-30T19:05:57.162606+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
