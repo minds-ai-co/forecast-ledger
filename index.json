@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-11-30T00:50:58Z",
+  "as_of": "2026-11-30T01:08:35Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-11-30T00:50:49Z",
-  "chain_head_sha256": "81506c3751804cb5c42dca4697b0d47c82a4315a4a751eeaf3cd9dfdda19dcfc",
+  "latest_event_at": "2026-11-30T01:08:26Z",
+  "chain_head_sha256": "13163746132f2ccd50222983d6e5692fb4b90670f7e54de75c05713ff7a8e5f8",
   "proof_only_entries": 6,
   "counts": {
-    "targets": 197,
+    "targets": 203,
     "targets_scored": 59,
-    "targets_pending": 135,
+    "targets_pending": 141,
     "targets_not_scoreable": 3,
-    "entries": 3395,
-    "batches": 429,
+    "entries": 3401,
+    "batches": 435,
     "entries_scored": 1332,
-    "entries_pending": 1826,
+    "entries_pending": 1832,
     "entries_not_scoreable": 237,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 1151,
+    "forecasts_locked": 1157,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -270,9 +270,9 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 2591,
+    "attitude": 2595,
     "stated_intent": 602,
-    "behaviour": 202
+    "behaviour": 204
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -24404,6 +24404,140 @@
       ]
     },
     {
+      "target_id": "global-bluesky-followers-theguardian-com-2026-12-01",
+      "survey": "Bluesky followers: The Guardian (@theguardian.com), net change in the week from 1 December 2026",
+      "publisher": "Bluesky (public follower count)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "The Guardian Bluesky Followers, week of 1 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who follow or unfollow the account (worldwide)",
+        "n": null,
+        "field_period": "01 Dec 2026 00:00 UTC to 08 Dec 2026 00:00 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-01 to 2026-12-08",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-01T00:00:00Z",
+      "first_lock_utc": "2026-11-30T00:51:03Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:vovinwhtulbsx4mwfw26r5ni",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-followers-theguardian-com-2026-12-01/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-followers-theguardian-com-2026-12-01__20261130T005103675475Z__s3401",
+          "locked_at": "2026-11-30T00:51:03Z",
+          "entries": 1,
+          "merkle_root": "7f6684e9870df0ae2d26d0be67a6b3b45386ddaa3a5e235e1be497aac431d053",
+          "manifest": "proofs/batches/global-bluesky-followers-theguardian-com-2026-12-01__20261130T005103675475Z__s3401.json",
+          "manifest_sha256": "792a401a0532723b1b89a6e9826aa636eed37c1145230d397d01f037a1c60f55",
+          "ots_proof": "proofs/batches/global-bluesky-followers-theguardian-com-2026-12-01__20261130T005103675475Z__s3401.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-followers-washingtonpost-com-2026-12-01",
+      "survey": "Bluesky followers: The Washington Post (@washingtonpost.com), net change in the week from 1 December 2026",
+      "publisher": "Bluesky (public follower count)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "The Washington Post Bluesky Followers, week of 1 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who follow or unfollow the account (worldwide)",
+        "n": null,
+        "field_period": "01 Dec 2026 00:00 UTC to 08 Dec 2026 00:00 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-01 to 2026-12-08",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-01T00:00:00Z",
+      "first_lock_utc": "2026-11-30T00:51:17Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:k5nskatzhyxersjilvtnz4lh",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-followers-washingtonpost-com-2026-12-01/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-followers-washingtonpost-com-2026-12-01__20261130T005117995529Z__s3402",
+          "locked_at": "2026-11-30T00:51:17Z",
+          "entries": 1,
+          "merkle_root": "e7cd8a8d0df1d3f0fc68fbc26ef637a0df41dbd9fcd6bc76ce265983d21504cf",
+          "manifest": "proofs/batches/global-bluesky-followers-washingtonpost-com-2026-12-01__20261130T005117995529Z__s3402.json",
+          "manifest_sha256": "cf01532e816f1e0424fd9bcf29ccf23912397e652854ad1474eca6ce56c027de",
+          "ots_proof": "proofs/batches/global-bluesky-followers-washingtonpost-com-2026-12-01__20261130T005117995529Z__s3402.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-yahoo-jp-77527",
       "survey": "Yahoo! News Japan poll",
       "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
@@ -25787,6 +25921,207 @@
       ]
     },
     {
+      "target_id": "readerpoll-yahoo-jp-77794",
+      "survey": "Yahoo! News Japan poll",
+      "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yahoo-news-japan.png",
+          "alt": "Yahoo! News Japan",
+          "width": 412,
+          "height": 68
+        }
+      ],
+      "display": {
+        "label": "Yahoo! News Japan Poll",
+        "country": "Japan",
+        "country_code": "jp",
+        "topic": "Society",
+        "source": "Yahoo! News Japan",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-11-30",
+        "composition": [],
+        "subgroups": [],
+        "label": "Yahoo! News Japan readers"
+      },
+      "wave": "Poll 77794, opened 2026-11-30",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-06T15:00:00Z",
+      "first_lock_utc": "2026-11-30T01:07:38Z",
+      "released_at": null,
+      "publication_url": "https://news.yahoo.co.jp/polls/77794",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-yahoo-jp-77794/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-yahoo-jp-77794__20261130T010738448786Z__s3403",
+          "locked_at": "2026-11-30T01:07:38Z",
+          "entries": 1,
+          "merkle_root": "72f46e7d42850eb4295ecc31e4b3416bef636ddf918f15f457e1411d29e57a4b",
+          "manifest": "proofs/batches/readerpoll-yahoo-jp-77794__20261130T010738448786Z__s3403.json",
+          "manifest_sha256": "12e09d4fceb48efc84da19898b8ba9b88a73d59d33eefb2b9b79a2bfa250d4d0",
+          "ots_proof": "proofs/batches/readerpoll-yahoo-jp-77794__20261130T010738448786Z__s3403.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "readerpoll-yahoo-jp-77797",
+      "survey": "Yahoo! News Japan poll",
+      "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yahoo-news-japan.png",
+          "alt": "Yahoo! News Japan",
+          "width": 412,
+          "height": 68
+        }
+      ],
+      "display": {
+        "label": "Yahoo! News Japan Poll",
+        "country": "Japan",
+        "country_code": "jp",
+        "topic": "Society",
+        "source": "Yahoo! News Japan",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-11-30",
+        "composition": [],
+        "subgroups": [],
+        "label": "Yahoo! News Japan readers"
+      },
+      "wave": "Poll 77797, opened 2026-11-30",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-06T15:00:00Z",
+      "first_lock_utc": "2026-11-30T01:07:54Z",
+      "released_at": null,
+      "publication_url": "https://news.yahoo.co.jp/polls/77797",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-yahoo-jp-77797/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-yahoo-jp-77797__20261130T010754957261Z__s3404",
+          "locked_at": "2026-11-30T01:07:54Z",
+          "entries": 1,
+          "merkle_root": "60eb7cac69755b1c5c416ee06e42ee624cd3725cc286484b28369c40a3617b8c",
+          "manifest": "proofs/batches/readerpoll-yahoo-jp-77797__20261130T010754957261Z__s3404.json",
+          "manifest_sha256": "2da5a34cd4c85f105b732887ddac9fcb10cedaad408c569b6eed23e9290385ad",
+          "ots_proof": "proofs/batches/readerpoll-yahoo-jp-77797__20261130T010754957261Z__s3404.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "readerpoll-yahoo-jp-77803",
+      "survey": "Yahoo! News Japan poll",
+      "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yahoo-news-japan.png",
+          "alt": "Yahoo! News Japan",
+          "width": 412,
+          "height": 68
+        }
+      ],
+      "display": {
+        "label": "Yahoo! News Japan Poll",
+        "country": "Japan",
+        "country_code": "jp",
+        "topic": "Society",
+        "source": "Yahoo! News Japan",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-11-30",
+        "composition": [],
+        "subgroups": [],
+        "label": "Yahoo! News Japan readers"
+      },
+      "wave": "Poll 77803, opened 2026-11-30",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-06T15:00:00Z",
+      "first_lock_utc": "2026-11-30T01:08:10Z",
+      "released_at": null,
+      "publication_url": "https://news.yahoo.co.jp/polls/77803",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-yahoo-jp-77803/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-yahoo-jp-77803__20261130T010810521278Z__s3405",
+          "locked_at": "2026-11-30T01:08:10Z",
+          "entries": 1,
+          "merkle_root": "449cc5eed22412ad91139accbd23f3177e09f369abdecabbcc49d69890876be6",
+          "manifest": "proofs/batches/readerpoll-yahoo-jp-77803__20261130T010810521278Z__s3405.json",
+          "manifest_sha256": "72033d2cd2d33295d631e9befc954c2ee5cc9d07635dc6565ee3d4718cdaac75",
+          "ots_proof": "proofs/batches/readerpoll-yahoo-jp-77803__20261130T010810521278Z__s3405.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "global-wikipedia-pageviews-game-awards-goty-2026-12-13",
       "survey": "English Wikipedia article views of The Game Awards 2026 Game of the Year nominees, week 07 Dec to 13 Dec 2026",
       "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
@@ -26371,6 +26706,73 @@
           "manifest": "proofs/batches/spotify-us-weekly-2026-12-17-rolling-v3__20261127T075008531844Z__s2983.json",
           "manifest_sha256": "6c069f674e3068cf6dd51ad7096cc55f9a095a815e7fb16fa4a1d16ff6e4aeb6",
           "ots_proof": "proofs/batches/spotify-us-weekly-2026-12-17-rolling-v3__20261127T075008531844Z__s2983.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "readerpoll-yahoo-jp-77806",
+      "survey": "Yahoo! News Japan poll",
+      "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yahoo-news-japan.png",
+          "alt": "Yahoo! News Japan",
+          "width": 412,
+          "height": 68
+        }
+      ],
+      "display": {
+        "label": "Yahoo! News Japan Poll",
+        "country": "Japan",
+        "country_code": "jp",
+        "topic": "Society",
+        "source": "Yahoo! News Japan",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-11-30",
+        "composition": [],
+        "subgroups": [],
+        "label": "Yahoo! News Japan readers"
+      },
+      "wave": "Poll 77806, opened 2026-11-30",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-13T15:00:00Z",
+      "first_lock_utc": "2026-11-30T01:08:26Z",
+      "released_at": null,
+      "publication_url": "https://news.yahoo.co.jp/polls/77806",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-yahoo-jp-77806/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-yahoo-jp-77806__20261130T010826275302Z__s3406",
+          "locked_at": "2026-11-30T01:08:26Z",
+          "entries": 1,
+          "merkle_root": "e02067bd5dc9d5a97e35767a360c935cbf3a32e7a5e52ca403bf5dd7fe9829bc",
+          "manifest": "proofs/batches/readerpoll-yahoo-jp-77806__20261130T010826275302Z__s3406.json",
+          "manifest_sha256": "a4d9e397fe60f656d2cfc7f8a44799a26123f46f68966fbebfe0ee1a084ba714",
+          "ots_proof": "proofs/batches/readerpoll-yahoo-jp-77806__20261130T010826275302Z__s3406.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
@@ -27485,25 +27887,13 @@
       "survey": "YouTube views of a US Christmas 2026 ad: Macy's \"Macy's 100th Thanksgiving Day Parade 2026 Commercial | “What If\"\", count at the end of 6 January 2027 (UTC)",
       "cutoff_utc": "2026-11-28T17:16:19Z",
       "what": "not locked before the cutoff"
-    },
-    {
-      "target_id": "global-bluesky-followers-theguardian-com-2026-12-01",
-      "survey": "Bluesky followers: The Guardian (@theguardian.com), net change in the week from 1 December 2026",
-      "cutoff_utc": "2026-11-30T00:50:01Z",
-      "what": "not locked before the cutoff"
-    },
-    {
-      "target_id": "global-bluesky-followers-washingtonpost-com-2026-12-01",
-      "survey": "Bluesky followers: The Washington Post (@washingtonpost.com), net change in the week from 1 December 2026",
-      "cutoff_utc": "2026-11-30T00:50:01Z",
-      "what": "not locked before the cutoff"
     }
   ],
   "arena": {
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-11-29T20:35:11+00:00",
-    "checked_at": "2026-11-30T00:05:33.903959+00:00",
+    "checked_at": "2026-11-30T01:05:01.122576+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
