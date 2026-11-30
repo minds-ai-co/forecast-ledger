@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-11-30T05:07:53Z",
+  "as_of": "2026-11-30T14:04:35Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-11-30T05:07:18Z",
-  "chain_head_sha256": "1895c5d9bd7b14ba12a5c080d8d89186c89bbdb223af69f933e51babda0cbf15",
+  "latest_event_at": "2026-11-30T13:07:45Z",
+  "chain_head_sha256": "b43ebce873b6920bb103ec2456a114e158127c5be7e19a31141eda48edeec739",
   "proof_only_entries": 6,
   "counts": {
-    "targets": 211,
+    "targets": 237,
     "targets_scored": 59,
-    "targets_pending": 149,
+    "targets_pending": 175,
     "targets_not_scoreable": 3,
-    "entries": 3411,
-    "batches": 443,
+    "entries": 3487,
+    "batches": 470,
     "entries_scored": 1332,
-    "entries_pending": 1842,
+    "entries_pending": 1918,
     "entries_not_scoreable": 237,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 1167,
+    "forecasts_locked": 1242,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 886,
+        "forecasts_locked": 887,
         "scored": {
           "surveys": 42,
           "questions": 158,
@@ -270,9 +270,9 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 2597,
+    "attitude": 2601,
     "stated_intent": 602,
-    "behaviour": 212
+    "behaviour": 284
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -23805,6 +23805,210 @@
       ]
     },
     {
+      "target_id": "us-youtube-trailer-views-2026-11-30-netflix",
+      "survey": "YouTube trailer views: Netflix, upload of 30 November 2026, count 7 days after upload",
+      "publisher": "YouTube (public view count)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/youtube.png",
+          "alt": "YouTube",
+          "width": 144,
+          "height": 144
+        }
+      ],
+      "display": {
+        "label": "Netflix Trailer Views, 30 Nov",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Film & TV",
+        "source": "YouTube",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "YouTube views of the video, by the people who watch YouTube in the US",
+        "n": null,
+        "field_period": "30 Nov 2026 09:00 UTC (upload) to 07 Dec 2026 09:00 UTC",
+        "composition": [
+          {
+            "label": "Age",
+            "values": [
+              {
+                "label": "18-29",
+                "share": 0.231
+              },
+              {
+                "label": "30-49",
+                "share": 0.356
+              },
+              {
+                "label": "50-64",
+                "share": 0.228
+              },
+              {
+                "label": "65+",
+                "share": 0.185
+              }
+            ]
+          },
+          {
+            "label": "Gender",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.491
+              },
+              {
+                "label": "Female",
+                "share": 0.509
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "US YouTube viewers"
+      },
+      "wave": "2026-11-30",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-11-30T15:00:00Z",
+      "first_lock_utc": "2026-11-30T09:20:22Z",
+      "released_at": null,
+      "publication_url": "https://www.youtube.com/watch?v=xBtNEDsRp_U",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/us-youtube-trailer-views-2026-11-30-netflix/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-youtube-trailer-views-2026-11-30-netflix__20261130T092022455154Z__s3487",
+          "locked_at": "2026-11-30T09:20:22Z",
+          "entries": 1,
+          "merkle_root": "e8d63e8f2e341e0d1579d10754fb63b71b0cf584e6bd6481e63cd2de9db47288",
+          "manifest": "proofs/batches/us-youtube-trailer-views-2026-11-30-netflix__20261130T092022455154Z__s3487.json",
+          "manifest_sha256": "044795ce1067d9630086d36a31e767b82979096bdae91ad68224ac62b7c044f1",
+          "ots_proof": "proofs/batches/us-youtube-trailer-views-2026-11-30-netflix__20261130T092022455154Z__s3487.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "us-youtube-creator-views-2026-11-30-good-mythical-morning",
+      "survey": "YouTube creator views: Good Mythical Morning, upload of 30 November 2026, count 7 days after upload",
+      "publisher": "YouTube (public view count)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/youtube.png",
+          "alt": "YouTube",
+          "width": 144,
+          "height": 144
+        }
+      ],
+      "display": {
+        "label": "Creator Video Views, 30 Nov",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Online Video",
+        "source": "YouTube",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "YouTube views of the video, by the people who watch YouTube in the US",
+        "n": null,
+        "field_period": "30 Nov 2026 11:00 UTC (upload) to 07 Dec 2026 11:00 UTC",
+        "composition": [
+          {
+            "label": "Age",
+            "values": [
+              {
+                "label": "18-29",
+                "share": 0.231
+              },
+              {
+                "label": "30-49",
+                "share": 0.356
+              },
+              {
+                "label": "50-64",
+                "share": 0.228
+              },
+              {
+                "label": "65+",
+                "share": 0.185
+              }
+            ]
+          },
+          {
+            "label": "Gender",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.491
+              },
+              {
+                "label": "Female",
+                "share": 0.509
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "US YouTube viewers"
+      },
+      "wave": "2026-11-30",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-11-30T17:00:02Z",
+      "first_lock_utc": "2026-11-30T11:20:20Z",
+      "released_at": null,
+      "publication_url": "https://www.youtube.com/watch?v=Akci1AgSHPk",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/us-youtube-creator-views-2026-11-30-good-mythical-morning/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-youtube-creator-views-2026-11-30-good-mythical-morning__20261130T112020763622Z__s3491",
+          "locked_at": "2026-11-30T11:20:20Z",
+          "entries": 1,
+          "merkle_root": "73c85fb3deb8c9262f34c1e906eff09e021c976c1265382281381d7036a60c39",
+          "manifest": "proofs/batches/us-youtube-creator-views-2026-11-30-good-mythical-morning__20261130T112020763622Z__s3491.json",
+          "manifest_sha256": "10a328bf97851959c7d28209f127482ee53574a8cd645f10f8111a77f95d348c",
+          "ots_proof": "proofs/batches/us-youtube-creator-views-2026-11-30-good-mythical-morning__20261130T112020763622Z__s3491.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "us-system1-xmas-2026-macys",
       "survey": "System1 Test Your Ad Star Rating, US Christmas 2026 ad: Macy's \"Macy's 100th Thanksgiving Day Parade 2026 Commercial | “What If\"\"",
       "publisher": "System1 Group (Test Your Ad)",
@@ -24596,6 +24800,217 @@
           "manifest": "proofs/batches/readerpoll-gamefaqs-10483__20261130T050718140689Z__s3416.json",
           "manifest_sha256": "9925133ff01d7006cea1bac3805f2c3623ba7b45232cdcf86ec9076bfef2b3d1",
           "ots_proof": "proofs/batches/readerpoll-gamefaqs-10483__20261130T050718140689Z__s3416.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "gb-system1-xmas-2026-waitrose",
+      "survey": "System1 Test Your Ad Star Rating, UK Christmas 2026 ad: Waitrose \"3 for 2 on Party Food | Waitrose\"",
+      "publisher": "System1 Group (Test Your Ad)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/system1.png",
+          "alt": "System1",
+          "width": 152,
+          "height": 152
+        }
+      ],
+      "display": {
+        "label": "Waitrose Ad Rating",
+        "country": "United Kingdom",
+        "country_code": "gb",
+        "topic": "Advertising",
+        "source": "System1",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Panel of UK advertising effectiveness researchers, brand strategists and media planners, each asked for their best single estimate of the published figure",
+        "n": 300,
+        "field_period": "System1 test of the UK ad after its release on 30 Nov 2026",
+        "composition": [
+          {
+            "label": "Panel role (design)",
+            "values": [
+              {
+                "label": "Advertising effectiveness researchers",
+                "share": 0.4
+              },
+              {
+                "label": "Brand strategists",
+                "share": 0.35
+              },
+              {
+                "label": "Media planners",
+                "share": 0.25
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "UK ad experts"
+      },
+      "wave": "Christmas 2026 (Waitrose, released 2026-11-30 08:21Z)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-02T08:21:48Z",
+      "first_lock_utc": "2026-11-30T10:20:52Z",
+      "released_at": null,
+      "publication_url": "https://system1group.com/christmas",
+      "forecasts_count": 2,
+      "variants": [
+        "research-1",
+        "mosaic"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/gb-system1-xmas-2026-waitrose/research-1.json",
+        "mosaic": "forecasts/gb-system1-xmas-2026-waitrose/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "gb-system1-xmas-2026-waitrose__20261130T102052655646Z__s3488",
+          "locked_at": "2026-11-30T10:20:52Z",
+          "entries": 1,
+          "merkle_root": "94823ec7c9f9424e0f019ffe91ee8d8d2be767117e7e090ffbc803dda2890651",
+          "manifest": "proofs/batches/gb-system1-xmas-2026-waitrose__20261130T102052655646Z__s3488.json",
+          "manifest_sha256": "6331d44399ab00a64dbff0003d9e2b45bc072d9c9894b7495e43ebdf497f903d",
+          "ots_proof": "proofs/batches/gb-system1-xmas-2026-waitrose__20261130T102052655646Z__s3488.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "gb-system1-xmas-2026-waitrose__anchored3__20261130T102115115843Z__s3489",
+          "locked_at": "2026-11-30T10:21:15Z",
+          "entries": 1,
+          "merkle_root": "53ba2bc4ca59f2031075c0c54c05081ad7678174cdfdafb34f4cc69780298b82",
+          "manifest": "proofs/batches/gb-system1-xmas-2026-waitrose__anchored3__20261130T102115115843Z__s3489.json",
+          "manifest_sha256": "e3cb37371891d5cb8df8ef87d2dc03346bedf3756e686552a80be7461f2e3c85",
+          "ots_proof": "proofs/batches/gb-system1-xmas-2026-waitrose__anchored3__20261130T102115115843Z__s3489.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "gb-system1-xmas-2026-waitrose-consumer",
+      "survey": "System1 Test Your Ad Star Rating, UK Christmas 2026 ad: Waitrose \"3 for 2 on Party Food | Waitrose\" (consumer arm)",
+      "publisher": "System1 Group (Test Your Ad)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/system1.png",
+          "alt": "System1",
+          "width": 152,
+          "height": 152
+        }
+      ],
+      "display": {
+        "label": "Waitrose Ad Rating",
+        "country": "United Kingdom",
+        "country_code": "gb",
+        "topic": "Advertising",
+        "source": "System1",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "UK adults 18+ taking part in System1's nationally representative online ad test (150 per ad); composition: ONS mid-2025 population estimates, UK, ages 18+",
+        "n": 150,
+        "field_period": "System1 test of the UK ad after its release on 30 Nov 2026",
+        "composition": [
+          {
+            "label": "Age",
+            "values": [
+              {
+                "label": "18-24",
+                "share": 0.104
+              },
+              {
+                "label": "25-34",
+                "share": 0.1673
+              },
+              {
+                "label": "35-44",
+                "share": 0.1698
+              },
+              {
+                "label": "45-54",
+                "share": 0.1539
+              },
+              {
+                "label": "55-64",
+                "share": 0.1624
+              },
+              {
+                "label": "65+",
+                "share": 0.2426
+              }
+            ]
+          },
+          {
+            "label": "Sex",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.4841
+              },
+              {
+                "label": "Female",
+                "share": 0.5159
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "UK adults"
+      },
+      "wave": "Christmas 2026 (Waitrose, released 2026-11-30 08:21Z)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-02T08:21:48Z",
+      "first_lock_utc": "2026-11-30T10:21:30Z",
+      "released_at": null,
+      "publication_url": "https://system1group.com/christmas",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/gb-system1-xmas-2026-waitrose-consumer/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "gb-system1-xmas-2026-waitrose-consumer__20261130T102130293969Z__s3490",
+          "locked_at": "2026-11-30T10:21:30Z",
+          "entries": 1,
+          "merkle_root": "3dd8f34fedf81bfb38616c6662f08a00eb52b721f45142ddeeb0a7f9f9380896",
+          "manifest": "proofs/batches/gb-system1-xmas-2026-waitrose-consumer__20261130T102130293969Z__s3490.json",
+          "manifest_sha256": "bbab70758bce93356d2ba386550bcc936437392f3a9db91d4a40c1e35c773a3f",
+          "ots_proof": "proofs/batches/gb-system1-xmas-2026-waitrose-consumer__20261130T102130293969Z__s3490.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
@@ -26259,7 +26674,14 @@
       "target_id": "global-wikipedia-pageviews-game-awards-goty-2026-12-13",
       "survey": "English Wikipedia article views of The Game Awards 2026 Game of the Year nominees, week 07 Dec to 13 Dec 2026",
       "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
-      "source_logos": [],
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
       "display": {
         "label": "Game Awards Nominees on Wikipedia, week to 13 Dec",
         "country": "Global",
@@ -26289,7 +26711,7 @@
       "cutoff_utc": "2026-12-07T00:00:00Z",
       "first_lock_utc": "2026-11-30T00:29:14Z",
       "released_at": null,
-      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=007_First_Light|Control_Resonant|Grand_Theft_Auto_VI|The_Legend_of_Zelda:_Ocarina_of_Time_",
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=007_First_Light|Control_Resonant|Grand_Theft_Auto_VI|The_Legend_of_Zelda:_Ocarina_of_Time_(2026_video_game)|Phantom_Blade_Zero|Resident_Evil_Requiem",
       "forecasts_count": 1,
       "variants": [
         "mosaic"
@@ -26316,10 +26738,84 @@
       ]
     },
     {
+      "target_id": "global-wikipedia-pageviews-hanukkah-2026-12-13",
+      "survey": "English Wikipedia views of the article \"Hanukkah\", week 07 Dec to 13 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Hanukkah on Wikipedia, week to 13 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Society",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose views of this article are counted",
+        "n": null,
+        "field_period": "07 Dec to 13 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-07 to 2026-12-13 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-07T00:00:00Z",
+      "first_lock_utc": "2026-11-30T06:46:31Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=Hanukkah",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-pageviews-hanukkah-2026-12-13/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-pageviews-hanukkah-2026-12-13__20261130T064631958474Z__s3417",
+          "locked_at": "2026-11-30T06:46:31Z",
+          "entries": 1,
+          "merkle_root": "922064f74c245c4d5d9db567431df51a92bf49ef783d45ac9e52f3de9212ec10",
+          "manifest": "proofs/batches/global-wikipedia-pageviews-hanukkah-2026-12-13__20261130T064631958474Z__s3417.json",
+          "manifest_sha256": "2fbe92408bf749d51fe48cff58eb11b363d905457ad49ac52f7e01c36bcc5075",
+          "ots_proof": "proofs/batches/global-wikipedia-pageviews-hanukkah-2026-12-13__20261130T064631958474Z__s3417.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "global-wikipedia-pageviews-the-game-awards-2026-2026-12-13",
       "survey": "English Wikipedia views of the article \"The Game Awards 2026\", week 07 Dec to 13 Dec 2026",
       "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
-      "source_logos": [],
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
       "display": {
         "label": "The Game Awards 2026 on Wikipedia, week to 13 Dec",
         "country": "Global",
@@ -26379,7 +26875,14 @@
       "target_id": "global-wikipedia-pageviews-xmas-films-2026-12-13",
       "survey": "English Wikipedia article views of the December 2026 films, week 07 Dec to 13 Dec 2026",
       "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
-      "source_logos": [],
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
       "display": {
         "label": "Christmas Films on Wikipedia, week to 13 Dec",
         "country": "Global",
@@ -26409,7 +26912,7 @@
       "cutoff_utc": "2026-12-07T00:00:00Z",
       "first_lock_utc": "2026-11-30T00:30:28Z",
       "released_at": null,
-      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=Avengers:_Doomsday|Dune:_Part_Three|The_Angry_Birds_Movie_3|Jumanji:_Open_World|Werwulf|Mr._Irrelevant_",
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=Avengers:_Doomsday|Dune:_Part_Three|The_Angry_Birds_Movie_3|Jumanji:_Open_World|Werwulf|Mr._Irrelevant_(film)|Artificial_(2026_film)",
       "forecasts_count": 1,
       "variants": [
         "mosaic"
@@ -26436,10 +26939,821 @@
       ]
     },
     {
+      "target_id": "global-wikipedia-share-ai-assistants-2026-12-13",
+      "survey": "English Wikipedia article views of seven AI assistant articles, week 07 Dec to 13 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "AI Assistants, week to 13 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Technology",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
+        "n": null,
+        "field_period": "07 Dec to 13 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-07 to 2026-12-13 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-07T00:00:00Z",
+      "first_lock_utc": "2026-11-30T06:47:10Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=ChatGPT|Google_Gemini|Claude_(language_model)|Microsoft_Copilot|Grok_(chatbot)|DeepSeek|Perplexity_AI",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-share-ai-assistants-2026-12-13/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-share-ai-assistants-2026-12-13__20261130T064710461943Z__s3418",
+          "locked_at": "2026-11-30T06:47:10Z",
+          "entries": 2,
+          "merkle_root": "c5c21331cda3097594e5a7be375485e161bdf20ca602dedb44a094f533b40762",
+          "manifest": "proofs/batches/global-wikipedia-share-ai-assistants-2026-12-13__20261130T064710461943Z__s3418.json",
+          "manifest_sha256": "9a35700a852ab029d3194e095d3558ebf5cb9d848e7da8db07effce018e39687",
+          "ots_proof": "proofs/batches/global-wikipedia-share-ai-assistants-2026-12-13__20261130T064710461943Z__s3418.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-wikipedia-share-airlines-2026-12-13",
+      "survey": "English Wikipedia article views of seven airline articles, week 07 Dec to 13 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Airlines, week to 13 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Travel",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
+        "n": null,
+        "field_period": "07 Dec to 13 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-07 to 2026-12-13 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-07T00:00:00Z",
+      "first_lock_utc": "2026-11-30T06:48:28Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=Delta_Air_Lines|United_Airlines|American_Airlines|Southwest_Airlines|Ryanair|Emirates_(airline)|Lufthansa",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-share-airlines-2026-12-13/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-share-airlines-2026-12-13__20261130T064828516635Z__s3420",
+          "locked_at": "2026-11-30T06:48:28Z",
+          "entries": 2,
+          "merkle_root": "dbfd8bd7715451dc83bd2bfff59102c07759794591d474b48ba82832f893a8a1",
+          "manifest": "proofs/batches/global-wikipedia-share-airlines-2026-12-13__20261130T064828516635Z__s3420.json",
+          "manifest_sha256": "6aaa33ead59d5dd412b5e43231e87e7c8fe0db61596a9b7963b8d70952ecf4b4",
+          "ots_proof": "proofs/batches/global-wikipedia-share-airlines-2026-12-13__20261130T064828516635Z__s3420.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-wikipedia-share-car-brands-2026-12-13",
+      "survey": "English Wikipedia article views of seven car maker articles, week 07 Dec to 13 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Car Makers, week to 13 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Cars",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
+        "n": null,
+        "field_period": "07 Dec to 13 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-07 to 2026-12-13 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-07T00:00:00Z",
+      "first_lock_utc": "2026-11-30T06:49:13Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=Tesla",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-share-car-brands-2026-12-13/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-share-car-brands-2026-12-13__20261130T064913864432Z__s3422",
+          "locked_at": "2026-11-30T06:49:13Z",
+          "entries": 2,
+          "merkle_root": "f9ca7b5b909bc000a9422ef494c96441a746544a2cbaf27b99e83eb048994c09",
+          "manifest": "proofs/batches/global-wikipedia-share-car-brands-2026-12-13__20261130T064913864432Z__s3422.json",
+          "manifest_sha256": "d5a89fa86990512339eca5c1c70aeec580cb20059cef6558ea1a5a3f00c0a769",
+          "ots_proof": "proofs/batches/global-wikipedia-share-car-brands-2026-12-13__20261130T064913864432Z__s3422.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-wikipedia-share-diet-and-weight-2026-12-13",
+      "survey": "English Wikipedia article views of seven diet and weight-loss articles, week 07 Dec to 13 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Diets and Weight Loss, week to 13 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Health",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
+        "n": null,
+        "field_period": "07 Dec to 13 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-07 to 2026-12-13 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-07T00:00:00Z",
+      "first_lock_utc": "2026-11-30T06:50:08Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=Semaglutide|Tirzepatide|Intermittent_fasting|Ketogenic_diet|Mediterranean_diet|Dry_January|Veganuary",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-share-diet-and-weight-2026-12-13/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-share-diet-and-weight-2026-12-13__20261130T065008703942Z__s3424",
+          "locked_at": "2026-11-30T06:50:08Z",
+          "entries": 2,
+          "merkle_root": "8b662d03aa373c2d9a01efa11c1823c6e367147c19a626bc76f65fa74e51aa2b",
+          "manifest": "proofs/batches/global-wikipedia-share-diet-and-weight-2026-12-13__20261130T065008703942Z__s3424.json",
+          "manifest_sha256": "b810132b35f2c4fb12301bc59ddcc2b06aadd4ea698293c5c4c3c40cf4a7185e",
+          "ots_proof": "proofs/batches/global-wikipedia-share-diet-and-weight-2026-12-13__20261130T065008703942Z__s3424.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-wikipedia-share-game-consoles-2026-12-13",
+      "survey": "English Wikipedia article views of four games console articles, week 07 Dec to 13 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Games Consoles, week to 13 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Gaming",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
+        "n": null,
+        "field_period": "07 Dec to 13 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-07 to 2026-12-13 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-07T00:00:00Z",
+      "first_lock_utc": "2026-11-30T06:50:48Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=Nintendo_Switch_2|PlayStation_5|Xbox_Series_X_and_Series_S|Steam_Deck",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-share-game-consoles-2026-12-13/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-share-game-consoles-2026-12-13__20261130T065048476035Z__s3426",
+          "locked_at": "2026-11-30T06:50:48Z",
+          "entries": 2,
+          "merkle_root": "46796b07ee4da4b24edd7c9803736566f781eb3f88863751e9cdf857c32320f6",
+          "manifest": "proofs/batches/global-wikipedia-share-game-consoles-2026-12-13__20261130T065048476035Z__s3426.json",
+          "manifest_sha256": "20af2bd516dbd025af437c592b5866c0a9581c517557bbde91308c4384d6b741",
+          "ots_proof": "proofs/batches/global-wikipedia-share-game-consoles-2026-12-13__20261130T065048476035Z__s3426.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-wikipedia-share-mental-health-2026-12-13",
+      "survey": "English Wikipedia article views of five mental health condition articles, week 07 Dec to 13 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Mental Health, week to 13 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Health",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
+        "n": null,
+        "field_period": "07 Dec to 13 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-07 to 2026-12-13 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-07T00:00:00Z",
+      "first_lock_utc": "2026-11-30T06:51:27Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=Major_depressive_disorder|Anxiety_disorder|Seasonal_affective_disorder|Insomnia|Attention_deficit_hyperactivity_disorder",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-share-mental-health-2026-12-13/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-share-mental-health-2026-12-13__20261130T065127525571Z__s3428",
+          "locked_at": "2026-11-30T06:51:27Z",
+          "entries": 2,
+          "merkle_root": "6a9f37716f57afa496f21b5c4faf597eaa857282982c9ca6c66c6a05fa7a4fce",
+          "manifest": "proofs/batches/global-wikipedia-share-mental-health-2026-12-13__20261130T065127525571Z__s3428.json",
+          "manifest_sha256": "5c8509d8f71bbc2c71d2da13eb44598ed7e8f4c314124479319d905fc526c307",
+          "ots_proof": "proofs/batches/global-wikipedia-share-mental-health-2026-12-13__20261130T065127525571Z__s3428.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-wikipedia-share-music-streaming-2026-12-13",
+      "survey": "English Wikipedia article views of seven music streaming service articles, week 07 Dec to 13 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Music Streaming, week to 13 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Music",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
+        "n": null,
+        "field_period": "07 Dec to 13 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-07 to 2026-12-13 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-07T00:00:00Z",
+      "first_lock_utc": "2026-11-30T06:52:20Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=Spotify|Apple_Music|YouTube_Music|Amazon_Music|SoundCloud|Tidal_(service)|Deezer",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-share-music-streaming-2026-12-13/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-share-music-streaming-2026-12-13__20261130T065220925176Z__s3430",
+          "locked_at": "2026-11-30T06:52:20Z",
+          "entries": 2,
+          "merkle_root": "8f949ac641c4dd4e47a7610addd3d33e64f833a88058abc7aaf0c55166824eeb",
+          "manifest": "proofs/batches/global-wikipedia-share-music-streaming-2026-12-13__20261130T065220925176Z__s3430.json",
+          "manifest_sha256": "15efc0909a0b1620fc3abe00d49dc601fde2727cf27b7ad4a7cdc2473a4b2547",
+          "ots_proof": "proofs/batches/global-wikipedia-share-music-streaming-2026-12-13__20261130T065220925176Z__s3430.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-wikipedia-share-respiratory-illness-2026-12-13",
+      "survey": "English Wikipedia article views of seven illness articles, week 07 Dec to 13 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Winter Illnesses, week to 13 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Health",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
+        "n": null,
+        "field_period": "07 Dec to 13 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-07 to 2026-12-13 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-07T00:00:00Z",
+      "first_lock_utc": "2026-11-30T06:53:08Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=Influenza|COVID-19|Common_cold|Respiratory_syncytial_virus|Norovirus|Pneumonia|Measles",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-share-respiratory-illness-2026-12-13/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-share-respiratory-illness-2026-12-13__20261130T065308073652Z__s3432",
+          "locked_at": "2026-11-30T06:53:08Z",
+          "entries": 2,
+          "merkle_root": "7e72a110a849d8f5178378cd52814905088f602f1a4bc952a621cdc4c87840f0",
+          "manifest": "proofs/batches/global-wikipedia-share-respiratory-illness-2026-12-13__20261130T065308073652Z__s3432.json",
+          "manifest_sha256": "6ac86b59114c5d32925da6b247cedd43342be8b5f172e6985968e1ccc41d0b5c",
+          "ots_proof": "proofs/batches/global-wikipedia-share-respiratory-illness-2026-12-13__20261130T065308073652Z__s3432.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-wikipedia-share-restaurant-chains-2026-12-13",
+      "survey": "English Wikipedia article views of eight restaurant chain articles, week 07 Dec to 13 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Restaurant Chains, week to 13 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Shopping",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
+        "n": null,
+        "field_period": "07 Dec to 13 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-07 to 2026-12-13 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-07T00:00:00Z",
+      "first_lock_utc": "2026-11-30T06:53:55Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=McDonald",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-share-restaurant-chains-2026-12-13/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-share-restaurant-chains-2026-12-13__20261130T065355768843Z__s3434",
+          "locked_at": "2026-11-30T06:53:55Z",
+          "entries": 2,
+          "merkle_root": "353ba536075dd6df7622372a9474d95927514aea123866fc0a7033859d6d995c",
+          "manifest": "proofs/batches/global-wikipedia-share-restaurant-chains-2026-12-13__20261130T065355768843Z__s3434.json",
+          "manifest_sha256": "42d73e83b8a0db1edde0bbccc2cf0ddf0101a5d8c5965697ee346680bd421771",
+          "ots_proof": "proofs/batches/global-wikipedia-share-restaurant-chains-2026-12-13__20261130T065355768843Z__s3434.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-wikipedia-share-retailers-2026-12-13",
+      "survey": "English Wikipedia article views of eight retailer articles, week 07 Dec to 13 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Retailers, week to 13 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Shopping",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
+        "n": null,
+        "field_period": "07 Dec to 13 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-07 to 2026-12-13 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-07T00:00:00Z",
+      "first_lock_utc": "2026-11-30T06:55:37Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=Amazon_(company)|Walmart|Costco|Target_Corporation|Temu|Shein|IKEA|Aldi",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-share-retailers-2026-12-13/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-share-retailers-2026-12-13__20261130T065537420590Z__s3436",
+          "locked_at": "2026-11-30T06:55:37Z",
+          "entries": 2,
+          "merkle_root": "d9b28f8a59793f6815235d281b81da7f37af2ead2a07da56dfe84d73c18eb7d0",
+          "manifest": "proofs/batches/global-wikipedia-share-retailers-2026-12-13__20261130T065537420590Z__s3436.json",
+          "manifest_sha256": "e63c7c3317243583a0e8b213672e01608fd8f9384e4b7d8b62f0a75aaaecb5cb",
+          "ots_proof": "proofs/batches/global-wikipedia-share-retailers-2026-12-13__20261130T065537420590Z__s3436.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-wikipedia-share-social-platforms-2026-12-13",
+      "survey": "English Wikipedia article views of eight social media platform articles, week 07 Dec to 13 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Social Platforms, week to 13 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
+        "n": null,
+        "field_period": "07 Dec to 13 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-07 to 2026-12-13 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-07T00:00:00Z",
+      "first_lock_utc": "2026-11-30T06:56:18Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=Instagram|Facebook|Reddit|X_(social_network)|TikTok|Snapchat|Bluesky|Threads_(social_network)",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-share-social-platforms-2026-12-13/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-share-social-platforms-2026-12-13__20261130T065618335017Z__s3438",
+          "locked_at": "2026-11-30T06:56:18Z",
+          "entries": 2,
+          "merkle_root": "d821b50e0aaf3dae538d69a1883d1cd0e577440e59659aac55d89f0e34877596",
+          "manifest": "proofs/batches/global-wikipedia-share-social-platforms-2026-12-13__20261130T065618335017Z__s3438.json",
+          "manifest_sha256": "16c2b14e201a46d4c13b0e5b077908c433652717a75b4b14cdcf5664bd2b8fe0",
+          "ots_proof": "proofs/batches/global-wikipedia-share-social-platforms-2026-12-13__20261130T065618335017Z__s3438.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-wikipedia-share-streaming-services-2026-12-13",
+      "survey": "English Wikipedia article views of seven video streaming service articles, week 07 Dec to 13 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Streaming Services, week to 13 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Film & TV",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
+        "n": null,
+        "field_period": "07 Dec to 13 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-07 to 2026-12-13 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-07T00:00:00Z",
+      "first_lock_utc": "2026-11-30T06:57:52Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=Netflix|Disney+|Amazon_Prime_Video|HBO_Max|Paramount+|Peacock_(streaming_service)|Apple_TV_(streaming_service)",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-share-streaming-services-2026-12-13/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-share-streaming-services-2026-12-13__20261130T065752639515Z__s3440",
+          "locked_at": "2026-11-30T06:57:52Z",
+          "entries": 2,
+          "merkle_root": "e92f42777dddce05679162c803de9c8417b0ad4c7095c4505d723c73d2991b61",
+          "manifest": "proofs/batches/global-wikipedia-share-streaming-services-2026-12-13__20261130T065752639515Z__s3440.json",
+          "manifest_sha256": "fe083cfb79e511fa3d66677327be581e55ac0275d3d68744ded1f863ac2849f4",
+          "ots_proof": "proofs/batches/global-wikipedia-share-streaming-services-2026-12-13__20261130T065752639515Z__s3440.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "us-tsa-checkpoint-travelers-week-2026-12-13",
       "survey": "US air travel: TSA checkpoint travelers, week 07 Dec to 13 Dec 2026",
       "publisher": "US Transportation Security Administration (TSA checkpoint travel numbers)",
-      "source_logos": [],
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/tsa.png",
+          "alt": "Transportation Security Administration",
+          "width": 48,
+          "height": 48
+        }
+      ],
       "display": {
         "label": "US Air Travelers, week to 13 Dec",
         "country": "United States",
@@ -26487,6 +27801,175 @@
           "manifest": "proofs/batches/us-tsa-checkpoint-travelers-week-2026-12-13__20261130T042814812306Z__s3415.json",
           "manifest_sha256": "dac63dc4f6fadd84141b099fa59ba74343521420a10f9d68091eff7550f70e23",
           "ots_proof": "proofs/batches/us-tsa-checkpoint-travelers-week-2026-12-13__20261130T042814812306Z__s3415.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "readerpoll-minutos20-7992",
+      "survey": "20minutos reader poll",
+      "publisher": "20minutos",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/20minutos.png",
+          "alt": "20minutos",
+          "width": 192,
+          "height": 192
+        }
+      ],
+      "display": {
+        "label": "20minutos Reader Poll",
+        "country": "Spain",
+        "country_code": "es",
+        "topic": "Society",
+        "source": "20minutos",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "20minutos readers voting in its online polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-11-30",
+        "composition": [],
+        "subgroups": [],
+        "label": "20minutos readers"
+      },
+      "wave": "Poll 7992, opened 2026-11-30",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-07T12:01:00Z",
+      "first_lock_utc": "2026-11-30T13:07:45Z",
+      "released_at": null,
+      "publication_url": "https://www.20minutos.es/nacional/esta-acuerdo-con-dimision-pedro-sanchez_7992_7.html",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-minutos20-7992/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-minutos20-7992__20261130T130745980300Z__s3492",
+          "locked_at": "2026-11-30T13:07:45Z",
+          "entries": 1,
+          "merkle_root": "0990bc9d2dc26bc24c0d804b368831cd2719bd65ab32ec74bdd7740716d10c2c",
+          "manifest": "proofs/batches/readerpoll-minutos20-7992__20261130T130745980300Z__s3492.json",
+          "manifest_sha256": "d5996b886f55965982cd0a01463697e5ceda93d938da1446a21702bf4a578fcf",
+          "ots_proof": "proofs/batches/readerpoll-minutos20-7992__20261130T130745980300Z__s3492.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "us-census-retail-kind-2026-11",
+      "survey": "US retail sales by kind of business (Census advance estimate), November 2026",
+      "publisher": "US Census Bureau (Advance Monthly Retail Trade Survey)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/census.png",
+          "alt": "US Census Bureau",
+          "width": 256,
+          "height": 256
+        }
+      ],
+      "display": {
+        "label": "US Retail Sales by Store Type, Nov 2026",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Shopping",
+        "source": "US Census Bureau",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "US consumers: the households and people whose purchases at retailers and restaurants the Census Bureau's monthly retail sales aggregate",
+        "n": null,
+        "field_period": "November 2026 (calendar month)",
+        "composition": [
+          {
+            "label": "Age",
+            "values": [
+              {
+                "label": "18-29",
+                "share": 0.205
+              },
+              {
+                "label": "30-49",
+                "share": 0.33
+              },
+              {
+                "label": "50-64",
+                "share": 0.226
+              },
+              {
+                "label": "65+",
+                "share": 0.24
+              }
+            ]
+          },
+          {
+            "label": "Gender",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.485
+              },
+              {
+                "label": "Female",
+                "share": 0.515
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "US consumers"
+      },
+      "wave": "November 2026",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-09T13:30:00Z",
+      "first_lock_utc": "2026-11-30T06:59:21Z",
+      "released_at": null,
+      "publication_url": "https://www.census.gov/retail/sales.html",
+      "forecasts_count": 8,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/us-census-retail-kind-2026-11/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-census-retail-kind-2026-11__20261130T065921087529Z__s3442",
+          "locked_at": "2026-11-30T06:59:21Z",
+          "entries": 8,
+          "merkle_root": "98b7188f740f928480e84cb5673a1c6c3b20e0d68cfd90060c5a59ace30c0860",
+          "manifest": "proofs/batches/us-census-retail-kind-2026-11__20261130T065921087529Z__s3442.json",
+          "manifest_sha256": "5ace0859ef252a106fcc6093daf9537c0b31fdafb6385bc2170db58cdd0be1ff",
+          "ots_proof": "proofs/batches/us-census-retail-kind-2026-11__20261130T065921087529Z__s3442.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
@@ -26909,6 +28392,73 @@
       ]
     },
     {
+      "target_id": "netflix-global-english-films-2026-12-20-rolling-v3",
+      "survey": "Netflix global English films (volume shares; measurement v2)",
+      "publisher": "Netflix Tudum",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/netflix.png",
+          "alt": "Netflix",
+          "width": 64,
+          "height": 64
+        }
+      ],
+      "display": {
+        "label": "Streaming Rankings",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Film & TV",
+        "source": "Netflix",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Netflix global English-language film views",
+        "n": null,
+        "field_period": "2026-12-14 to 2026-12-20",
+        "composition": [],
+        "subgroups": [],
+        "label": "Global Netflix viewers"
+      },
+      "wave": "2026-12-20",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-13T09:00:00Z",
+      "first_lock_utc": "2026-11-30T07:47:50Z",
+      "released_at": null,
+      "publication_url": "https://www.netflix.com/tudum/top10",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/netflix-global-english-films-2026-12-20-rolling-v3/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "netflix-global-english-films-2026-12-20-rolling-v3__20261130T074750974164Z__s3486",
+          "locked_at": "2026-11-30T07:47:50Z",
+          "entries": 1,
+          "merkle_root": "fd96e45d3113c64455289751a65e306b66650c4cec009cc149f4da652cb588ea",
+          "manifest": "proofs/batches/netflix-global-english-films-2026-12-20-rolling-v3__20261130T074750974164Z__s3486.json",
+          "manifest_sha256": "b271e3ff71b5c620a98416f812cd27617a00d9196e5b8ce741d2f7bad9fd70f5",
+          "ots_proof": "proofs/batches/netflix-global-english-films-2026-12-20-rolling-v3__20261130T074750974164Z__s3486.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-yahoo-jp-77806",
       "survey": "Yahoo! News Japan poll",
       "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
@@ -26979,7 +28529,14 @@
       "target_id": "global-worldwide-gross-wikipedia-avengers-doomsday-2027-01-11",
       "survey": "Worldwide box office of Avengers: Doomsday as stated on English Wikipedia on 11 Jan 2027",
       "publisher": "English Wikipedia (worldwide box office as stated in the film article)",
-      "source_logos": [],
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikipedia.png",
+          "alt": "Wikipedia",
+          "width": 160,
+          "height": 160
+        }
+      ],
       "display": {
         "label": "Avengers: Doomsday Worldwide Box Office",
         "country": "Global",
@@ -27039,7 +28596,14 @@
       "target_id": "global-worldwide-gross-wikipedia-dune-part-three-2027-01-11",
       "survey": "Worldwide box office of Dune: Part Three as stated on English Wikipedia on 11 Jan 2027",
       "publisher": "English Wikipedia (worldwide box office as stated in the film article)",
-      "source_logos": [],
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikipedia.png",
+          "alt": "Wikipedia",
+          "width": 160,
+          "height": 160
+        }
+      ],
       "display": {
         "label": "Dune: Part Three Worldwide Box Office",
         "country": "Global",
@@ -27166,7 +28730,14 @@
       "target_id": "global-worldwide-gross-wikipedia-the-angry-birds-movie-3-2027-01-11",
       "survey": "Worldwide box office of The Angry Birds Movie 3 as stated on English Wikipedia on 11 Jan 2027",
       "publisher": "English Wikipedia (worldwide box office as stated in the film article)",
-      "source_logos": [],
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikipedia.png",
+          "alt": "Wikipedia",
+          "width": 160,
+          "height": 160
+        }
+      ],
       "display": {
         "label": "The Angry Birds Movie 3 Worldwide Box Office",
         "country": "Global",
@@ -27226,7 +28797,14 @@
       "target_id": "global-worldwide-gross-wikipedia-artificial-2027-01-11",
       "survey": "Worldwide box office of Artificial as stated on English Wikipedia on 11 Jan 2027",
       "publisher": "English Wikipedia (worldwide box office as stated in the film article)",
-      "source_logos": [],
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikipedia.png",
+          "alt": "Wikipedia",
+          "width": 160,
+          "height": 160
+        }
+      ],
       "display": {
         "label": "Artificial Worldwide Box Office",
         "country": "Global",
@@ -27256,7 +28834,7 @@
       "cutoff_utc": "2026-12-22T00:00:00Z",
       "first_lock_utc": "2026-11-30T00:31:37Z",
       "released_at": null,
-      "publication_url": "https://en.wikipedia.org/wiki/Artificial_",
+      "publication_url": "https://en.wikipedia.org/wiki/Artificial_(2026_film)",
       "forecasts_count": 1,
       "variants": [
         "mosaic"
@@ -27286,7 +28864,14 @@
       "target_id": "global-worldwide-gross-wikipedia-jumanji-open-world-2027-01-11",
       "survey": "Worldwide box office of Jumanji: Open World as stated on English Wikipedia on 11 Jan 2027",
       "publisher": "English Wikipedia (worldwide box office as stated in the film article)",
-      "source_logos": [],
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikipedia.png",
+          "alt": "Wikipedia",
+          "width": 160,
+          "height": 160
+        }
+      ],
       "display": {
         "label": "Jumanji: Open World Worldwide Box Office",
         "country": "Global",
@@ -27346,7 +28931,14 @@
       "target_id": "global-worldwide-gross-wikipedia-mr-irrelevant-2027-01-11",
       "survey": "Worldwide box office of Mr. Irrelevant as stated on English Wikipedia on 11 Jan 2027",
       "publisher": "English Wikipedia (worldwide box office as stated in the film article)",
-      "source_logos": [],
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikipedia.png",
+          "alt": "Wikipedia",
+          "width": 160,
+          "height": 160
+        }
+      ],
       "display": {
         "label": "Mr. Irrelevant Worldwide Box Office",
         "country": "Global",
@@ -27376,7 +28968,7 @@
       "cutoff_utc": "2026-12-22T00:00:00Z",
       "first_lock_utc": "2026-11-30T01:28:25Z",
       "released_at": null,
-      "publication_url": "https://en.wikipedia.org/wiki/Mr._Irrelevant_",
+      "publication_url": "https://en.wikipedia.org/wiki/Mr._Irrelevant_(film)",
       "forecasts_count": 1,
       "variants": [
         "mosaic"
@@ -27406,7 +28998,14 @@
       "target_id": "global-worldwide-gross-wikipedia-werwulf-2027-01-11",
       "survey": "Worldwide box office of Werwulf as stated on English Wikipedia on 11 Jan 2027",
       "publisher": "English Wikipedia (worldwide box office as stated in the film article)",
-      "source_logos": [],
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikipedia.png",
+          "alt": "Wikipedia",
+          "width": 160,
+          "height": 160
+        }
+      ],
       "display": {
         "label": "Werwulf Worldwide Box Office",
         "country": "Global",
@@ -27454,6 +29053,108 @@
           "manifest": "proofs/batches/global-worldwide-gross-wikipedia-werwulf-2027-01-11__20261130T012840315802Z__s3409.json",
           "manifest_sha256": "888679910ca417d38f9f0402c40818fb2651323a5b77ba5844cb2a44a0fb031b",
           "ots_proof": "proofs/batches/global-worldwide-gross-wikipedia-werwulf-2027-01-11__20261130T012840315802Z__s3409.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "us-census-retail-kind-2026-12",
+      "survey": "US retail sales by kind of business (Census advance estimate), December 2026",
+      "publisher": "US Census Bureau (Advance Monthly Retail Trade Survey)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/census.png",
+          "alt": "US Census Bureau",
+          "width": 256,
+          "height": 256
+        }
+      ],
+      "display": {
+        "label": "US Retail Sales by Store Type, Dec 2026",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Shopping",
+        "source": "US Census Bureau",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "US consumers: the households and people whose purchases at retailers and restaurants the Census Bureau's monthly retail sales aggregate",
+        "n": null,
+        "field_period": "December 2026 (calendar month)",
+        "composition": [
+          {
+            "label": "Age",
+            "values": [
+              {
+                "label": "18-29",
+                "share": 0.205
+              },
+              {
+                "label": "30-49",
+                "share": 0.33
+              },
+              {
+                "label": "50-64",
+                "share": 0.226
+              },
+              {
+                "label": "65+",
+                "share": 0.24
+              }
+            ]
+          },
+          {
+            "label": "Gender",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.485
+              },
+              {
+                "label": "Female",
+                "share": 0.515
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "US consumers"
+      },
+      "wave": "December 2026",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2027-01-08T13:30:00Z",
+      "first_lock_utc": "2026-11-30T07:00:47Z",
+      "released_at": null,
+      "publication_url": "https://www.census.gov/retail/sales.html",
+      "forecasts_count": 8,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/us-census-retail-kind-2026-12/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-census-retail-kind-2026-12__20261130T070047556594Z__s3450",
+          "locked_at": "2026-11-30T07:00:47Z",
+          "entries": 8,
+          "merkle_root": "a55093ae41c72d77e2d932e71096ebd2c703c3e6ff6fffb2b8dcf4b93f5d9a12",
+          "manifest": "proofs/batches/us-census-retail-kind-2026-12__20261130T070047556594Z__s3450.json",
+          "manifest_sha256": "b4d492748e8c1a5f7c84256bff192c72248b91b659d22d091dd51b75c8c8e0e5",
+          "ots_proof": "proofs/batches/us-census-retail-kind-2026-12__20261130T070047556594Z__s3450.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
@@ -27565,6 +29266,108 @@
       ]
     },
     {
+      "target_id": "us-census-retail-kind-2027-01",
+      "survey": "US retail sales by kind of business (Census advance estimate), January 2027",
+      "publisher": "US Census Bureau (Advance Monthly Retail Trade Survey)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/census.png",
+          "alt": "US Census Bureau",
+          "width": 256,
+          "height": 256
+        }
+      ],
+      "display": {
+        "label": "US Retail Sales by Store Type, Jan 2027",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Shopping",
+        "source": "US Census Bureau",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "US consumers: the households and people whose purchases at retailers and restaurants the Census Bureau's monthly retail sales aggregate",
+        "n": null,
+        "field_period": "January 2027 (calendar month)",
+        "composition": [
+          {
+            "label": "Age",
+            "values": [
+              {
+                "label": "18-29",
+                "share": 0.205
+              },
+              {
+                "label": "30-49",
+                "share": 0.33
+              },
+              {
+                "label": "50-64",
+                "share": 0.226
+              },
+              {
+                "label": "65+",
+                "share": 0.24
+              }
+            ]
+          },
+          {
+            "label": "Gender",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.485
+              },
+              {
+                "label": "Female",
+                "share": 0.515
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "US consumers"
+      },
+      "wave": "January 2027",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2027-02-10T13:30:00Z",
+      "first_lock_utc": "2026-11-30T07:02:17Z",
+      "released_at": null,
+      "publication_url": "https://www.census.gov/retail/sales.html",
+      "forecasts_count": 8,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/us-census-retail-kind-2027-01/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-census-retail-kind-2027-01__20261130T070217528989Z__s3458",
+          "locked_at": "2026-11-30T07:02:17Z",
+          "entries": 8,
+          "merkle_root": "03f74b995f28e4ff96e2c7d5fa2f18731b36d649f5c26638245999bcfce6f38a",
+          "manifest": "proofs/batches/us-census-retail-kind-2027-01__20261130T070217528989Z__s3458.json",
+          "manifest_sha256": "6e243b2e20adb644d9b909992fbefd281b00f9e564146f3d4851873cca4c5c61",
+          "ots_proof": "proofs/batches/us-census-retail-kind-2027-01__20261130T070217528989Z__s3458.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "us-census-retail-sales-2027-01",
       "survey": "US retail sales (Census advance estimate), January 2027",
       "publisher": "US Census Bureau (Advance Monthly Retail Trade Survey)",
@@ -27658,6 +29461,414 @@
           "manifest": "proofs/batches/us-census-retail-sales-2027-01__20261130T012918237350Z__s3412.json",
           "manifest_sha256": "ac2109ce2e321856c4adab9c5ace4cd66527f9211decf1b264e0f810e06dbfa4",
           "ots_proof": "proofs/batches/us-census-retail-sales-2027-01__20261130T012918237350Z__s3412.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "us-census-retail-kind-2027-02",
+      "survey": "US retail sales by kind of business (Census advance estimate), February 2027",
+      "publisher": "US Census Bureau (Advance Monthly Retail Trade Survey)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/census.png",
+          "alt": "US Census Bureau",
+          "width": 256,
+          "height": 256
+        }
+      ],
+      "display": {
+        "label": "US Retail Sales by Store Type, Feb 2027",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Shopping",
+        "source": "US Census Bureau",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "US consumers: the households and people whose purchases at retailers and restaurants the Census Bureau's monthly retail sales aggregate",
+        "n": null,
+        "field_period": "February 2027 (calendar month)",
+        "composition": [
+          {
+            "label": "Age",
+            "values": [
+              {
+                "label": "18-29",
+                "share": 0.205
+              },
+              {
+                "label": "30-49",
+                "share": 0.33
+              },
+              {
+                "label": "50-64",
+                "share": 0.226
+              },
+              {
+                "label": "65+",
+                "share": 0.24
+              }
+            ]
+          },
+          {
+            "label": "Gender",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.485
+              },
+              {
+                "label": "Female",
+                "share": 0.515
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "US consumers"
+      },
+      "wave": "February 2027",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2027-03-09T12:30:00Z",
+      "first_lock_utc": "2026-11-30T07:04:25Z",
+      "released_at": null,
+      "publication_url": "https://www.census.gov/retail/sales.html",
+      "forecasts_count": 8,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/us-census-retail-kind-2027-02/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-census-retail-kind-2027-02__20261130T070425723433Z__s3466",
+          "locked_at": "2026-11-30T07:04:25Z",
+          "entries": 8,
+          "merkle_root": "e5abd0d0b738f409a93f233abd4decb8ef0a5c228aed9cae4e89a631d01fbc45",
+          "manifest": "proofs/batches/us-census-retail-kind-2027-02__20261130T070425723433Z__s3466.json",
+          "manifest_sha256": "b51ffe34629ee221ea10ac9efe8a8d1f8e00ed67640a84961bf6b1bef772d34f",
+          "ots_proof": "proofs/batches/us-census-retail-kind-2027-02__20261130T070425723433Z__s3466.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "us-census-retail-sales-2027-02",
+      "survey": "US retail sales (Census advance estimate), February 2027",
+      "publisher": "US Census Bureau (Advance Monthly Retail Trade Survey)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/census.png",
+          "alt": "US Census Bureau",
+          "width": 256,
+          "height": 256
+        }
+      ],
+      "display": {
+        "label": "US Retail Sales, Feb 2027",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Shopping",
+        "source": "US Census Bureau",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "US consumers: the households and people whose purchases at retailers and restaurants the Census Bureau's monthly retail sales aggregate",
+        "n": null,
+        "field_period": "February 2027 (calendar month)",
+        "composition": [
+          {
+            "label": "Age",
+            "values": [
+              {
+                "label": "18-29",
+                "share": 0.205
+              },
+              {
+                "label": "30-49",
+                "share": 0.33
+              },
+              {
+                "label": "50-64",
+                "share": 0.226
+              },
+              {
+                "label": "65+",
+                "share": 0.24
+              }
+            ]
+          },
+          {
+            "label": "Gender",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.485
+              },
+              {
+                "label": "Female",
+                "share": 0.515
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "US consumers"
+      },
+      "wave": "February 2027",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2027-03-09T12:30:00Z",
+      "first_lock_utc": "2026-11-30T07:04:50Z",
+      "released_at": null,
+      "publication_url": "https://www.census.gov/retail/sales.html",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/us-census-retail-sales-2027-02/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-census-retail-sales-2027-02__20261130T070450315517Z__s3474",
+          "locked_at": "2026-11-30T07:04:50Z",
+          "entries": 2,
+          "merkle_root": "a701b4be11127dfb3796b5403a5d7316149066eb7c8e58cf576dfa1e95dd6df3",
+          "manifest": "proofs/batches/us-census-retail-sales-2027-02__20261130T070450315517Z__s3474.json",
+          "manifest_sha256": "368f01b75336b738367d88407d83be3eb4cbf11e71b4ece37d67d9301f02be4d",
+          "ots_proof": "proofs/batches/us-census-retail-sales-2027-02__20261130T070450315517Z__s3474.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "us-census-retail-kind-2027-03",
+      "survey": "US retail sales by kind of business (Census advance estimate), March 2027",
+      "publisher": "US Census Bureau (Advance Monthly Retail Trade Survey)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/census.png",
+          "alt": "US Census Bureau",
+          "width": 256,
+          "height": 256
+        }
+      ],
+      "display": {
+        "label": "US Retail Sales by Store Type, Mar 2027",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Shopping",
+        "source": "US Census Bureau",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "US consumers: the households and people whose purchases at retailers and restaurants the Census Bureau's monthly retail sales aggregate",
+        "n": null,
+        "field_period": "March 2027 (calendar month)",
+        "composition": [
+          {
+            "label": "Age",
+            "values": [
+              {
+                "label": "18-29",
+                "share": 0.205
+              },
+              {
+                "label": "30-49",
+                "share": 0.33
+              },
+              {
+                "label": "50-64",
+                "share": 0.226
+              },
+              {
+                "label": "65+",
+                "share": 0.24
+              }
+            ]
+          },
+          {
+            "label": "Gender",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.485
+              },
+              {
+                "label": "Female",
+                "share": 0.515
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "US consumers"
+      },
+      "wave": "March 2027",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2027-04-09T12:30:00Z",
+      "first_lock_utc": "2026-11-30T07:05:56Z",
+      "released_at": null,
+      "publication_url": "https://www.census.gov/retail/sales.html",
+      "forecasts_count": 8,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/us-census-retail-kind-2027-03/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-census-retail-kind-2027-03__20261130T070556099527Z__s3476",
+          "locked_at": "2026-11-30T07:05:56Z",
+          "entries": 8,
+          "merkle_root": "bb3d4b4b9c976df81dfbcf8ff2b488c54b919bcee3639652691c904e002053ef",
+          "manifest": "proofs/batches/us-census-retail-kind-2027-03__20261130T070556099527Z__s3476.json",
+          "manifest_sha256": "dbaed4b81c74ddf57dd012cdb75a17cf15a3d63b4d91a6ac9c3df3994176f0e1",
+          "ots_proof": "proofs/batches/us-census-retail-kind-2027-03__20261130T070556099527Z__s3476.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "us-census-retail-sales-2027-03",
+      "survey": "US retail sales (Census advance estimate), March 2027",
+      "publisher": "US Census Bureau (Advance Monthly Retail Trade Survey)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/census.png",
+          "alt": "US Census Bureau",
+          "width": 256,
+          "height": 256
+        }
+      ],
+      "display": {
+        "label": "US Retail Sales, Mar 2027",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Shopping",
+        "source": "US Census Bureau",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "US consumers: the households and people whose purchases at retailers and restaurants the Census Bureau's monthly retail sales aggregate",
+        "n": null,
+        "field_period": "March 2027 (calendar month)",
+        "composition": [
+          {
+            "label": "Age",
+            "values": [
+              {
+                "label": "18-29",
+                "share": 0.205
+              },
+              {
+                "label": "30-49",
+                "share": 0.33
+              },
+              {
+                "label": "50-64",
+                "share": 0.226
+              },
+              {
+                "label": "65+",
+                "share": 0.24
+              }
+            ]
+          },
+          {
+            "label": "Gender",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.485
+              },
+              {
+                "label": "Female",
+                "share": 0.515
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "US consumers"
+      },
+      "wave": "March 2027",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2027-04-09T12:30:00Z",
+      "first_lock_utc": "2026-11-30T07:06:19Z",
+      "released_at": null,
+      "publication_url": "https://www.census.gov/retail/sales.html",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/us-census-retail-sales-2027-03/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-census-retail-sales-2027-03__20261130T070619751729Z__s3484",
+          "locked_at": "2026-11-30T07:06:19Z",
+          "entries": 2,
+          "merkle_root": "50c59bb85250dcd105eba9a6ddf0bdf774841a7fd7132c8d885a742e6637cc9b",
+          "manifest": "proofs/batches/us-census-retail-sales-2027-03__20261130T070619751729Z__s3484.json",
+          "manifest_sha256": "3474b4e6b83d198295edab8724788145fe94cb52e554363e539689ec2a24d110",
+          "ots_proof": "proofs/batches/us-census-retail-sales-2027-03__20261130T070619751729Z__s3484.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
@@ -28470,8 +30681,8 @@
   "arena": {
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
-    "source_generated_at": "2026-11-29T20:35:11+00:00",
-    "checked_at": "2026-11-30T05:05:45.152640+00:00",
+    "source_generated_at": "2026-11-30T08:16:24+00:00",
+    "checked_at": "2026-11-30T13:05:20.903895+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
