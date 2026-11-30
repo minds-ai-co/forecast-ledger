@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-11-30T19:27:46Z",
+  "as_of": "2026-11-30T19:38:40Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-11-30T19:27:25Z",
-  "chain_head_sha256": "aebce80d6b99c8eff1b90b4cd8c77c784c5e20d6393f15389cf068418ea7c6ae",
+  "latest_event_at": "2026-11-30T19:37:47Z",
+  "chain_head_sha256": "f4a2f6c28ebc3dbfb3ca0b451eb87660f6329cc04f8f4588fb280a7c2e3ceac7",
   "proof_only_entries": 6,
   "counts": {
     "targets": 250,
     "targets_scored": 59,
     "targets_pending": 188,
     "targets_not_scoreable": 3,
-    "entries": 4716,
-    "batches": 503,
+    "entries": 5211,
+    "batches": 504,
     "entries_scored": 1332,
-    "entries_pending": 3147,
+    "entries_pending": 3642,
     "entries_not_scoreable": 237,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -228,7 +228,7 @@
       },
       "research-8": {
         "label": "Additional research forecast 8",
-        "forecasts_locked": 45,
+        "forecasts_locked": 540,
         "scored": null
       },
       "research-6": {
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 3566,
+    "attitude": 4061,
     "stated_intent": 602,
     "behaviour": 548
   },
@@ -25849,12 +25849,14 @@
       "first_lock_utc": "2026-11-30T18:45:05Z",
       "released_at": null,
       "publication_url": "https://www.infratest-dimap.de/umfragen-analysen/bundesweit/ard-deutschlandtrend/",
-      "forecasts_count": 495,
+      "forecasts_count": 990,
       "variants": [
-        "mosaic"
+        "mosaic",
+        "research-8"
       ],
       "forecasts": {
-        "mosaic": "forecasts/de-ard-deutschlandtrend-2026-12-themen/mosaic.json"
+        "mosaic": "forecasts/de-ard-deutschlandtrend-2026-12-themen/mosaic.json",
+        "research-8": "forecasts/de-ard-deutschlandtrend-2026-12-themen/research-8.json"
       },
       "results": null,
       "batches": [
@@ -25866,6 +25868,20 @@
           "manifest": "proofs/batches/de-ard-deutschlandtrend-2026-12-themen__anchored3__20261130T184505877451Z__s3912.json",
           "manifest_sha256": "a08488ad9bab8ee3041de0566cf83e1aa07f1e18647c5c9a798f815a4cc0f158",
           "ots_proof": "proofs/batches/de-ard-deutschlandtrend-2026-12-themen__anchored3__20261130T184505877451Z__s3912.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "de-ard-deutschlandtrend-2026-12-themen__partner6__20261130T193747238550Z__s4722",
+          "locked_at": "2026-11-30T19:37:47Z",
+          "entries": 495,
+          "merkle_root": "6162362f5cb35d5a2ef82218492aa19432d944e482969af51037c0f081a7c843",
+          "manifest": "proofs/batches/de-ard-deutschlandtrend-2026-12-themen__partner6__20261130T193747238550Z__s4722.json",
+          "manifest_sha256": "f9f4abce82f9c3fc2b9140be61d52824eca0706b770fa93c5b3b20eacf07e749",
+          "ots_proof": "proofs/batches/de-ard-deutschlandtrend-2026-12-themen__partner6__20261130T193747238550Z__s4722.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
