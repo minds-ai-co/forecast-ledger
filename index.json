@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-11-30T16:26:27Z",
+  "as_of": "2026-11-30T17:10:08Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-11-30T16:26:11Z",
-  "chain_head_sha256": "47e64d023cc35301640b99772be598e1cdb67f65ba19337afcc830470439eac3",
+  "latest_event_at": "2026-11-30T17:10:04Z",
+  "chain_head_sha256": "b9cefff99bf998bef24453e3101a06dd0009f34e352fa00f82b517b6d5b2d1f2",
   "proof_only_entries": 6,
   "counts": {
-    "targets": 240,
+    "targets": 241,
     "targets_scored": 59,
-    "targets_pending": 178,
+    "targets_pending": 179,
     "targets_not_scoreable": 3,
-    "entries": 3622,
-    "batches": 479,
+    "entries": 3637,
+    "batches": 480,
     "entries_scored": 1332,
-    "entries_pending": 2053,
+    "entries_pending": 2068,
     "entries_not_scoreable": 237,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 1287,
+    "forecasts_locked": 1302,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 2601,
     "stated_intent": 602,
-    "behaviour": 419
+    "behaviour": 434
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -24616,6 +24616,66 @@
       ]
     },
     {
+      "target_id": "gb-yougov-advertisers-2026-12",
+      "survey": "YouGov Advertisers of the Month, the UK, December 2026 (Top 10 by Ad Awareness increase)",
+      "publisher": "YouGov (public monthly Advertisers of the Month article, BrandIndex based)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yougov.png",
+          "alt": "YouGov",
+          "width": 128,
+          "height": 128
+        }
+      ],
+      "display": {
+        "label": "Political Opinions",
+        "country": "United Kingdom",
+        "country_code": "gb",
+        "topic": "Politics",
+        "source": "YouGov",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": null,
+      "wave": "2026-12",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-11-30T23:00:00Z",
+      "first_lock_utc": "2026-11-30T17:10:04Z",
+      "released_at": null,
+      "publication_url": "https://yougov.com/en-gb/articles/53980-uk-advertisers-of-the-month",
+      "forecasts_count": 15,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/gb-yougov-advertisers-2026-12/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "gb-yougov-advertisers-2026-12__anchored3__20261130T171004010957Z__s3628",
+          "locked_at": "2026-11-30T17:10:04Z",
+          "entries": 15,
+          "merkle_root": "74168ed44b57334f2bd37559f11ac1fbff3503600e8a03f2a1a15bf57196104f",
+          "manifest": "proofs/batches/gb-yougov-advertisers-2026-12__anchored3__20261130T171004010957Z__s3628.json",
+          "manifest_sha256": "3e2a5ffde1a5f7be390f73dd7765abc1a5441d7637bf40eb0a531ecfcf6cb1a8",
+          "ots_proof": "proofs/batches/gb-yougov-advertisers-2026-12__anchored3__20261130T171004010957Z__s3628.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "global-bluesky-followers-cnn-com-2026-12-01",
       "survey": "Bluesky followers: CNN (@cnn.com), net change in the week from 1 December 2026",
       "publisher": "Bluesky (public follower count)",
@@ -30958,7 +31018,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-11-30T08:16:24+00:00",
-    "checked_at": "2026-11-30T16:05:29.401888+00:00",
+    "checked_at": "2026-11-30T17:05:17.183309+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {

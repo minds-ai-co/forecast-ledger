@@ -2,7 +2,7 @@
 
 We forecast the answers to real public surveys with Minds Mosaic before the survey is in the field or before its result is released. Every forecast is hashed into an append-only ledger and timestamped in the Bitcoin blockchain with OpenTimestamps, so anyone can check that it existed before the deadline. While a survey is pending only the hashes are public. Once the publisher releases its result, every locked forecast is scored, misses included.
 
-Page refreshed **2026-11-30T16:26:27Z**. Latest recorded forecast or score: **2026-11-30T16:26:11Z**. 59 surveys scored; 178 awaiting a verified result. A page refresh does not add survey results.
+Page refreshed **2026-11-30T17:10:08Z**. Latest recorded forecast or score: **2026-11-30T17:10:04Z**. 59 surveys scored; 179 awaiting a verified result. A page refresh does not add survey results.
 
 <section id="forecast-timeline" class="not-prose" aria-label="Forecast timeline">
 <p>Loading the latest forecasts…</p>
@@ -38,7 +38,7 @@ Attitude: opinions and ratings. Stated intent: what people say they will do. Beh
 
 ## Social Simulation Arena
 
-Arena data published 30 Nov 2026, 08:16 UTC; checked 30 Nov 2026, 16:05 UTC.
+Arena data published 30 Nov 2026, 08:16 UTC; checked 30 Nov 2026, 17:05 UTC.
 
 Minds Mosaic ranks **25 of 29** on the official overall board, with **18 of 165** resolved questions answered. The overall ranking counts missing answers against each entrant, including questions before it joined.
 
@@ -72,7 +72,7 @@ python3 verify.py --online   # also checks each proof against the Bitcoin block 
 
 A forecast counts only if its Bitcoin timestamp is before the deadline (`cutoff_utc` in `index.json`). The official OpenTimestamps client works too: `ots info proofs/batches/<batch>.json.ots`.
 
-Ledger chain head `47e64d023cc35301640b99772be598e1cdb67f65ba19337afcc830470439eac3`.
+Ledger chain head `b9cefff99bf998bef24453e3101a06dd0009f34e352fa00f82b517b6d5b2d1f2`.
 
 ## Methodology
 
