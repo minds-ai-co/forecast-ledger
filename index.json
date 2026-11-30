@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-11-29T20:15:00Z",
+  "as_of": "2026-11-30T00:20:25Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-11-29T17:50:20Z",
-  "chain_head_sha256": "100fc4fb76665641370d6ef6e3bbf2cc5f06c6f40bd7a0ed9bae160f404a83f7",
+  "latest_event_at": "2026-11-30T00:20:20Z",
+  "chain_head_sha256": "6bc58a58f7836d35bf43acacd2d8da8f0304feeba3ab1acf2088b7a42c48e7be",
   "proof_only_entries": 6,
   "counts": {
-    "targets": 184,
+    "targets": 185,
     "targets_scored": 59,
-    "targets_pending": 122,
+    "targets_pending": 123,
     "targets_not_scoreable": 3,
-    "entries": 3381,
-    "batches": 416,
+    "entries": 3382,
+    "batches": 417,
     "entries_scored": 1332,
-    "entries_pending": 1812,
+    "entries_pending": 1813,
     "entries_not_scoreable": 237,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 1137,
+    "forecasts_locked": 1138,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 2591,
     "stated_intent": 602,
-    "behaviour": 188
+    "behaviour": 189
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -23703,6 +23703,108 @@
       ]
     },
     {
+      "target_id": "us-youtube-creator-views-2026-11-29-sidemen",
+      "survey": "YouTube creator views: Sidemen, upload of 29 November 2026, count 7 days after upload",
+      "publisher": "YouTube (public view count)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/youtube.png",
+          "alt": "YouTube",
+          "width": 144,
+          "height": 144
+        }
+      ],
+      "display": {
+        "label": "Creator Video Views, 29 Nov",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Online Video",
+        "source": "YouTube",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "YouTube views of the video, by the people who watch YouTube in the US",
+        "n": null,
+        "field_period": "29 Nov 2026 19:00 UTC (upload) to 06 Dec 2026 19:00 UTC",
+        "composition": [
+          {
+            "label": "Age",
+            "values": [
+              {
+                "label": "18-29",
+                "share": 0.231
+              },
+              {
+                "label": "30-49",
+                "share": 0.356
+              },
+              {
+                "label": "50-64",
+                "share": 0.228
+              },
+              {
+                "label": "65+",
+                "share": 0.185
+              }
+            ]
+          },
+          {
+            "label": "Gender",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.491
+              },
+              {
+                "label": "Female",
+                "share": 0.509
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "US YouTube viewers"
+      },
+      "wave": "2026-11-29",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-11-30T01:00:33Z",
+      "first_lock_utc": "2026-11-30T00:20:20Z",
+      "released_at": null,
+      "publication_url": "https://www.youtube.com/watch?v=qNB8DUw03v0",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/us-youtube-creator-views-2026-11-29-sidemen/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-youtube-creator-views-2026-11-29-sidemen__20261130T002020502857Z__s3387",
+          "locked_at": "2026-11-30T00:20:20Z",
+          "entries": 1,
+          "merkle_root": "2a9daec823a4c0355597d1f9d4a318e066830556c6575f9720af2ab82b8d85b7",
+          "manifest": "proofs/batches/us-youtube-creator-views-2026-11-29-sidemen__20261130T002020502857Z__s3387.json",
+          "manifest_sha256": "5d1b6c22f7b9d3c7f457fef375df039433e6e4f8a4c9b73c8fe8d081695f528e",
+          "ots_proof": "proofs/batches/us-youtube-creator-views-2026-11-29-sidemen__20261130T002020502857Z__s3387.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "us-system1-xmas-2026-macys",
       "survey": "System1 Test Your Ad Star Rating, US Christmas 2026 ad: Macy's \"Macy's 100th Thanksgiving Day Parade 2026 Commercial | “What If\"\"",
       "publisher": "System1 Group (Test Your Ad)",
@@ -25869,6 +25971,12 @@
       "what": "not locked before the cutoff"
     },
     {
+      "target_id": "us-census-retail-sales-2026-11",
+      "survey": "US retail sales (Census advance estimate), November 2026",
+      "cutoff_utc": "2026-11-01T05:00:00Z",
+      "what": "not locked before the cutoff"
+    },
+    {
       "target_id": "gb-youtube-views-2026-sainsburys-dec25",
       "survey": "YouTube views of a UK Christmas 2026 ad: Sainsbury's \"Sainsbury’s big delivery.\", count at the end of 25 December 2026 (UTC)",
       "cutoff_utc": "2026-11-01T08:00:11Z",
@@ -26598,8 +26706,8 @@
   "arena": {
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
-    "source_generated_at": "2026-11-29T07:23:25+00:00",
-    "checked_at": "2026-11-29T20:05:47.664233+00:00",
+    "source_generated_at": "2026-11-29T20:35:11+00:00",
+    "checked_at": "2026-11-30T00:05:33.903959+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
