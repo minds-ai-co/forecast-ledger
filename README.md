@@ -2,7 +2,7 @@
 
 We forecast the answers to real public surveys with Minds Mosaic before the survey is in the field or before its result is released. Every forecast is hashed into an append-only ledger and timestamped in the Bitcoin blockchain with OpenTimestamps, so anyone can check that it existed before the deadline. While a survey is pending only the hashes are public. Once the publisher releases its result, every locked forecast is scored, misses included.
 
-Page refreshed **2026-11-30T18:11:35Z**. Latest recorded forecast or score: **2026-11-30T18:11:18Z**. 59 surveys scored; 185 awaiting a verified result. A page refresh does not add survey results.
+Page refreshed **2026-11-30T18:26:50Z**. Latest recorded forecast or score: **2026-11-30T18:26:32Z**. 59 surveys scored; 185 awaiting a verified result. A page refresh does not add survey results.
 
 <section id="forecast-timeline" class="not-prose" aria-label="Forecast timeline">
 <p>Loading the latest forecasts…</p>
@@ -72,7 +72,7 @@ python3 verify.py --online   # also checks each proof against the Bitcoin block 
 
 A forecast counts only if its Bitcoin timestamp is before the deadline (`cutoff_utc` in `index.json`). The official OpenTimestamps client works too: `ots info proofs/batches/<batch>.json.ots`.
 
-Ledger chain head `52d27d4fafbb27af0c21caed87be95e263fedfb93d7803c6d1b77965a7177c81`.
+Ledger chain head `74192d2f08ba066251b38c41b12571b80599fa2d745c38f6cf9337a4d06765ee`.
 
 ## Methodology
 

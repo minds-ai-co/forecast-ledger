@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-11-30T18:11:35Z",
+  "as_of": "2026-11-30T18:26:50Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-11-30T18:11:18Z",
-  "chain_head_sha256": "52d27d4fafbb27af0c21caed87be95e263fedfb93d7803c6d1b77965a7177c81",
+  "latest_event_at": "2026-11-30T18:26:32Z",
+  "chain_head_sha256": "74192d2f08ba066251b38c41b12571b80599fa2d745c38f6cf9337a4d06765ee",
   "proof_only_entries": 6,
   "counts": {
     "targets": 247,
     "targets_scored": 59,
     "targets_pending": 185,
     "targets_not_scoreable": 3,
-    "entries": 3780,
-    "batches": 494,
+    "entries": 3906,
+    "batches": 496,
     "entries_scored": 1332,
-    "entries_pending": 2211,
+    "entries_pending": 2337,
     "entries_not_scoreable": 237,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 963,
+        "forecasts_locked": 1026,
         "scored": {
           "surveys": 42,
           "questions": 158,
@@ -176,7 +176,7 @@
       },
       "research-3": {
         "label": "Additional research forecast 3",
-        "forecasts_locked": 177,
+        "forecasts_locked": 240,
         "scored": {
           "surveys": 6,
           "questions": 46,
@@ -270,9 +270,9 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 2686,
+    "attitude": 2756,
     "stated_intent": 602,
-    "behaviour": 492
+    "behaviour": 548
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -25020,12 +25020,16 @@
       "first_lock_utc": "2026-11-30T18:10:45Z",
       "released_at": null,
       "publication_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/datasets/publicopinionsandsocialtrendsgreatbritainhouseholdfinances",
-      "forecasts_count": 63,
+      "forecasts_count": 189,
       "variants": [
-        "mosaic"
+        "research-1",
+        "mosaic",
+        "research-3"
       ],
       "forecasts": {
-        "mosaic": "forecasts/gb-ons-opn-finances-2026-12-02/mosaic.json"
+        "research-1": "forecasts/gb-ons-opn-finances-2026-12-02/research-1.json",
+        "mosaic": "forecasts/gb-ons-opn-finances-2026-12-02/mosaic.json",
+        "research-3": "forecasts/gb-ons-opn-finances-2026-12-02/research-3.json"
       },
       "results": null,
       "batches": [
@@ -25037,6 +25041,34 @@
           "manifest": "proofs/batches/gb-ons-opn-finances-2026-12-02__anchored3__20261130T181045573198Z__s3722.json",
           "manifest_sha256": "1a94c03de101432178eaed3f56065d3c51c1a6111003fc53a34b87b9b006705f",
           "ots_proof": "proofs/batches/gb-ons-opn-finances-2026-12-02__anchored3__20261130T181045573198Z__s3722.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "gb-ons-opn-finances-2026-12-02__20261130T182625547876Z__s3786",
+          "locked_at": "2026-11-30T18:26:25Z",
+          "entries": 63,
+          "merkle_root": "43b35287e3df9a97d9fbdf01b4c656bb4648dc92c4884fd31661ac4c9f96d4fb",
+          "manifest": "proofs/batches/gb-ons-opn-finances-2026-12-02__20261130T182625547876Z__s3786.json",
+          "manifest_sha256": "23fb645bcfd0601662b588e739699a3eb55cb5e9519bddacbac4f085ee29f3b5",
+          "ots_proof": "proofs/batches/gb-ons-opn-finances-2026-12-02__20261130T182625547876Z__s3786.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "gb-ons-opn-finances-2026-12-02__blend__20261130T182632759247Z__s3849",
+          "locked_at": "2026-11-30T18:26:32Z",
+          "entries": 63,
+          "merkle_root": "8c8db0f3d59ef50b7ce0fbcdaeb4a9de9ef9688ef5bbec37543da51309d6d250",
+          "manifest": "proofs/batches/gb-ons-opn-finances-2026-12-02__blend__20261130T182632759247Z__s3849.json",
+          "manifest_sha256": "91bd553c02ec79b2be9a4449c42a67f8a0f2b007ffaf317f1882fc6349981f29",
+          "ots_proof": "proofs/batches/gb-ons-opn-finances-2026-12-02__blend__20261130T182632759247Z__s3849.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
