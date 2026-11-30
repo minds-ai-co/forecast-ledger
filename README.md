@@ -2,7 +2,7 @@
 
 We forecast the answers to real public surveys with Minds Mosaic before the survey is in the field or before its result is released. Every forecast is hashed into an append-only ledger and timestamped in the Bitcoin blockchain with OpenTimestamps, so anyone can check that it existed before the deadline. While a survey is pending only the hashes are public; countable public series (YouTube view counts, Wikipedia view shares) show their locked forecast live until the count is final. Once the publisher releases its result, every locked forecast is scored, misses included.
 
-Page refreshed **2026-11-30T20:15:02Z**. Latest recorded forecast or score: **2026-11-30T19:37:47Z**. 59 surveys scored; 188 awaiting a verified result. A page refresh does not add survey results.
+Page refreshed **2026-11-30T20:34:00Z**. Latest recorded forecast or score: **2026-11-30T19:37:47Z**. 59 surveys scored; 188 awaiting a verified result. A page refresh does not add survey results.
 
 <section id="forecast-timeline" class="not-prose" aria-label="Forecast timeline">
 <p>Loading the latest forecasts…</p>
