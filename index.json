@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-11-30T01:29:23Z",
+  "as_of": "2026-11-30T02:07:47Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-11-30T01:29:18Z",
-  "chain_head_sha256": "05fb91d66473e8b877e04bf2f612330c9ed000046f8d1b3f36c8937e9a818ea2",
+  "latest_event_at": "2026-11-30T02:07:36Z",
+  "chain_head_sha256": "c8830baf10fe8ddd5752c87623642a0721a30a8a214f878c19914651d9e3ede4",
   "proof_only_entries": 6,
   "counts": {
-    "targets": 208,
+    "targets": 209,
     "targets_scored": 59,
-    "targets_pending": 146,
+    "targets_pending": 147,
     "targets_not_scoreable": 3,
-    "entries": 3408,
-    "batches": 440,
+    "entries": 3409,
+    "batches": 441,
     "entries_scored": 1332,
-    "entries_pending": 1839,
+    "entries_pending": 1840,
     "entries_not_scoreable": 237,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 1164,
+    "forecasts_locked": 1165,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 2595,
+    "attitude": 2596,
     "stated_intent": 602,
     "behaviour": 211
   },
@@ -26122,6 +26122,73 @@
       ]
     },
     {
+      "target_id": "readerpoll-yahoo-jp-77809",
+      "survey": "Yahoo! News Japan poll",
+      "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yahoo-news-japan.png",
+          "alt": "Yahoo! News Japan",
+          "width": 412,
+          "height": 68
+        }
+      ],
+      "display": {
+        "label": "Yahoo! News Japan Poll",
+        "country": "Japan",
+        "country_code": "jp",
+        "topic": "Society",
+        "source": "Yahoo! News Japan",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-11-30",
+        "composition": [],
+        "subgroups": [],
+        "label": "Yahoo! News Japan readers"
+      },
+      "wave": "Poll 77809, opened 2026-11-30",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-06T15:00:00Z",
+      "first_lock_utc": "2026-11-30T02:07:36Z",
+      "released_at": null,
+      "publication_url": "https://news.yahoo.co.jp/polls/77809",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-yahoo-jp-77809/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-yahoo-jp-77809__20261130T020736164248Z__s3414",
+          "locked_at": "2026-11-30T02:07:36Z",
+          "entries": 1,
+          "merkle_root": "59803811fff02cb63c6901cdae9115d506ea83a4c01d0b92351cf15f467c8558",
+          "manifest": "proofs/batches/readerpoll-yahoo-jp-77809__20261130T020736164248Z__s3414.json",
+          "manifest_sha256": "00fe79aa00f5ef7e782c269a3bf5465043daa658d9e2d324e1c72f4a34fab928",
+          "ots_proof": "proofs/batches/readerpoll-yahoo-jp-77809__20261130T020736164248Z__s3414.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "global-wikipedia-pageviews-game-awards-goty-2026-12-13",
       "survey": "English Wikipedia article views of The Game Awards 2026 Game of the Year nominees, week 07 Dec to 13 Dec 2026",
       "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
@@ -28277,7 +28344,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-11-29T20:35:11+00:00",
-    "checked_at": "2026-11-30T01:05:01.122576+00:00",
+    "checked_at": "2026-11-30T02:05:03.407809+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
