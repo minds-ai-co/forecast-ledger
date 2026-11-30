@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-11-30T17:10:08Z",
+  "as_of": "2026-11-30T17:11:57Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-11-30T17:10:04Z",
-  "chain_head_sha256": "b9cefff99bf998bef24453e3101a06dd0009f34e352fa00f82b517b6d5b2d1f2",
+  "latest_event_at": "2026-11-30T17:11:51Z",
+  "chain_head_sha256": "83eeabec1d26122713b5c30250164f2e42a58979ba5128ace904f4e017a05c03",
   "proof_only_entries": 6,
   "counts": {
-    "targets": 241,
+    "targets": 242,
     "targets_scored": 59,
-    "targets_pending": 179,
+    "targets_pending": 180,
     "targets_not_scoreable": 3,
-    "entries": 3637,
-    "batches": 480,
+    "entries": 3638,
+    "batches": 481,
     "entries_scored": 1332,
-    "entries_pending": 2068,
+    "entries_pending": 2069,
     "entries_not_scoreable": 237,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 1302,
+    "forecasts_locked": 1303,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 2601,
+    "attitude": 2602,
     "stated_intent": 602,
     "behaviour": 434
   },
@@ -29121,6 +29121,73 @@
           "manifest": "proofs/batches/global-worldwide-gross-wikipedia-the-angry-birds-movie-3-2027-01-11__20261130T003124486343Z__s3395.json",
           "manifest_sha256": "6fe5ec2490b9686b7e40ee10201ab409611e49a8e8ebc1e9e8cfc00aaa178ee6",
           "ots_proof": "proofs/batches/global-worldwide-gross-wikipedia-the-angry-birds-movie-3-2027-01-11__20261130T003124486343Z__s3395.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "readerpoll-androidauthority-3741350",
+      "survey": "Android Authority reader poll",
+      "publisher": "Android Authority",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/android-authority.png",
+          "alt": "Android Authority",
+          "width": 48,
+          "height": 48
+        }
+      ],
+      "display": {
+        "label": "Android Authority Reader Poll",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Technology",
+        "source": "Android Authority",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Android Authority readers voting in its reader polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-11-30",
+        "composition": [],
+        "subgroups": [],
+        "label": "Android Authority readers"
+      },
+      "wave": "Poll 3741350, opened 2026-11-30",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-21T16:30:15Z",
+      "first_lock_utc": "2026-11-30T17:11:51Z",
+      "released_at": null,
+      "publication_url": "https://www.androidauthority.com/google-pixel-gmail-notifications-missing-3741328/",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-androidauthority-3741350/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-androidauthority-3741350__20261130T171151218714Z__s3643",
+          "locked_at": "2026-11-30T17:11:51Z",
+          "entries": 1,
+          "merkle_root": "2922c52bc3637b2ea8b9a44c4f19e9c0ca39d5ae5c78d32d9659ccbb8c7c484b",
+          "manifest": "proofs/batches/readerpoll-androidauthority-3741350__20261130T171151218714Z__s3643.json",
+          "manifest_sha256": "b4437d123d90fc1ff4518c2f656f835414c19e6e554d051b366b32ea86fea4cc",
+          "ots_proof": "proofs/batches/readerpoll-androidauthority-3741350__20261130T171151218714Z__s3643.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
