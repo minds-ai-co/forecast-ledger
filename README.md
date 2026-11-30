@@ -1,8 +1,8 @@
 # Minds Mosaic forecast ledger
 
-We forecast the answers to real public surveys with Minds Mosaic before the survey is in the field or before its result is released. Every forecast is hashed into an append-only ledger and timestamped in the Bitcoin blockchain with OpenTimestamps, so anyone can check that it existed before the deadline. While a survey is pending only the hashes are public; countable public series (YouTube view counts, Wikipedia view shares) show their locked forecast live until the count is final. Once the publisher releases its result, every locked forecast is scored, misses included.
+We forecast the answers to real public surveys with Minds Mosaic before the survey is in the field or before its result is released. Every forecast is hashed into an append-only ledger and timestamped in the Bitcoin blockchain with OpenTimestamps, so anyone can check that it existed before the deadline. While a survey is pending only the hashes are public; Wikipedia choice-share forecasts show their locked forecast live until the week is counted. The YouTube view-count series was discontinued on 30 November 2026 before any of its forecasts resolved, so its forecasts are excluded from the timeline and all headline scores (decided before results, not after); their hashes stay in the proof chain. Once the publisher releases its result, every locked forecast is scored, misses included.
 
-Page refreshed **2026-11-30T20:34:00Z**. Latest recorded forecast or score: **2026-11-30T19:37:47Z**. 59 surveys scored; 188 awaiting a verified result. A page refresh does not add survey results.
+Page refreshed **2026-11-30T20:51:24Z**. Latest recorded forecast or score: **2026-11-30T19:37:47Z**. 59 surveys scored; 185 awaiting a verified result. A page refresh does not add survey results.
 
 <section id="forecast-timeline" class="not-prose" aria-label="Forecast timeline">
 <p>Loading the latest forecasts…</p>
