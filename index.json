@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-11-30T14:04:35Z",
+  "as_of": "2026-11-30T16:21:00Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-11-30T13:07:45Z",
-  "chain_head_sha256": "b43ebce873b6920bb103ec2456a114e158127c5be7e19a31141eda48edeec739",
+  "latest_event_at": "2026-11-30T16:20:53Z",
+  "chain_head_sha256": "27ccfb0aa8d4b395dc63799e3936e491b23d3daa7fc242a8f2783ce636938b1e",
   "proof_only_entries": 6,
   "counts": {
-    "targets": 237,
+    "targets": 239,
     "targets_scored": 59,
-    "targets_pending": 175,
+    "targets_pending": 177,
     "targets_not_scoreable": 3,
-    "entries": 3487,
-    "batches": 470,
+    "entries": 3577,
+    "batches": 476,
     "entries_scored": 1332,
-    "entries_pending": 1918,
+    "entries_pending": 2008,
     "entries_not_scoreable": 237,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 1242,
+    "forecasts_locked": 1272,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 887,
+        "forecasts_locked": 917,
         "scored": {
           "surveys": 42,
           "questions": 158,
@@ -176,7 +176,7 @@
       },
       "research-3": {
         "label": "Additional research forecast 3",
-        "forecasts_locked": 101,
+        "forecasts_locked": 131,
         "scored": {
           "surveys": 6,
           "questions": 46,
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 2601,
     "stated_intent": 602,
-    "behaviour": 284
+    "behaviour": 374
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -24220,6 +24220,98 @@
       ]
     },
     {
+      "target_id": "de-yougov-advertisers-2026-12",
+      "survey": "YouGov Advertisers of the Month, Germany, December 2026 (Top 10 by Ad Awareness increase)",
+      "publisher": "YouGov (public monthly Advertisers of the Month article, BrandIndex based)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yougov.png",
+          "alt": "YouGov",
+          "width": 128,
+          "height": 128
+        }
+      ],
+      "display": {
+        "label": "Political Opinions",
+        "country": "Germany",
+        "country_code": "de",
+        "topic": "Politics",
+        "source": "YouGov",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": null,
+      "wave": "2026-12",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-11-30T22:00:00Z",
+      "first_lock_utc": "2026-11-30T16:08:09Z",
+      "released_at": null,
+      "publication_url": "https://yougov.com/de-de/artikel/53993-yougov-deutschland-advertiser-of-the-month",
+      "forecasts_count": 45,
+      "variants": [
+        "research-1",
+        "mosaic",
+        "research-3"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/de-yougov-advertisers-2026-12/research-1.json",
+        "mosaic": "forecasts/de-yougov-advertisers-2026-12/mosaic.json",
+        "research-3": "forecasts/de-yougov-advertisers-2026-12/research-3.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "de-yougov-advertisers-2026-12__anchored3__20261130T160809849141Z__s3493",
+          "locked_at": "2026-11-30T16:08:09Z",
+          "entries": 15,
+          "merkle_root": "d0e60bbdc7b006baeddfefab5a862afd79402e927c5df62c5967d20995ab9cc4",
+          "manifest": "proofs/batches/de-yougov-advertisers-2026-12__anchored3__20261130T160809849141Z__s3493.json",
+          "manifest_sha256": "7bc44fce2d2f898e804c0920563f657d40175ec2d300b0f12e9668d9afa2c390",
+          "ots_proof": "proofs/batches/de-yougov-advertisers-2026-12__anchored3__20261130T160809849141Z__s3493.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "de-yougov-advertisers-2026-12__20261130T161503861395Z__s3508",
+          "locked_at": "2026-11-30T16:15:03Z",
+          "entries": 15,
+          "merkle_root": "c7408f0cead60b7c027aa3cd0948b5afc5354a91056d481c98039956b47d56c6",
+          "manifest": "proofs/batches/de-yougov-advertisers-2026-12__20261130T161503861395Z__s3508.json",
+          "manifest_sha256": "e47fea8d590ebc43487fe989dbddbc6d50616be90500c79100b63b3def368518",
+          "ots_proof": "proofs/batches/de-yougov-advertisers-2026-12__20261130T161503861395Z__s3508.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "de-yougov-advertisers-2026-12__blend__20261130T161510064844Z__s3523",
+          "locked_at": "2026-11-30T16:15:10Z",
+          "entries": 15,
+          "merkle_root": "c05863f8034b6257a36207e90ab709cea5322f35df9052c2599bb38b68b24484",
+          "manifest": "proofs/batches/de-yougov-advertisers-2026-12__blend__20261130T161510064844Z__s3523.json",
+          "manifest_sha256": "103d4b8e5a777b7dd40725489901421a784b89f14dd07e6b0d74c732af2f6bcc",
+          "ots_proof": "proofs/batches/de-yougov-advertisers-2026-12__blend__20261130T161510064844Z__s3523.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "ee-ec-consumer-survey-2026-12",
       "survey": "European Commission Joint Harmonised Consumer Survey, Estonia (fieldwork Statistics Estonia), monthly questions, December 2026",
       "publisher": "European Commission, DG ECFIN (Business and Consumer Surveys); Estonia partner institute Statistics Estonia",
@@ -24331,6 +24423,98 @@
           "manifest": "proofs/batches/ee-ec-consumer-survey-2026-12__20261127T101751171301Z__s2997.json",
           "manifest_sha256": "0f26ba0b557079bb09b17d25a6e203ee104737e6fd7f2489149331bb795d5fb5",
           "ots_proof": "proofs/batches/ee-ec-consumer-survey-2026-12__20261127T101751171301Z__s2997.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "es-yougov-advertisers-2026-12",
+      "survey": "YouGov Advertisers of the Month, Spain, December 2026 (Top 10 by Ad Awareness increase)",
+      "publisher": "YouGov (public monthly Advertisers of the Month article, BrandIndex based)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yougov.png",
+          "alt": "YouGov",
+          "width": 128,
+          "height": 128
+        }
+      ],
+      "display": {
+        "label": "Political Opinions",
+        "country": "Spain",
+        "country_code": "es",
+        "topic": "Politics",
+        "source": "YouGov",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": null,
+      "wave": "2026-12",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-11-30T22:00:00Z",
+      "first_lock_utc": "2026-11-30T16:16:13Z",
+      "released_at": null,
+      "publication_url": "https://yougov.com/es-es/articulos/53997-yougov-espana-anunciante-del-mes",
+      "forecasts_count": 45,
+      "variants": [
+        "research-1",
+        "mosaic",
+        "research-3"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/es-yougov-advertisers-2026-12/research-1.json",
+        "mosaic": "forecasts/es-yougov-advertisers-2026-12/mosaic.json",
+        "research-3": "forecasts/es-yougov-advertisers-2026-12/research-3.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "es-yougov-advertisers-2026-12__anchored3__20261130T161613063354Z__s3538",
+          "locked_at": "2026-11-30T16:16:13Z",
+          "entries": 15,
+          "merkle_root": "b83315191389dee5dd119958790e2d904566c81ca7822272803dda0bcf48db1d",
+          "manifest": "proofs/batches/es-yougov-advertisers-2026-12__anchored3__20261130T161613063354Z__s3538.json",
+          "manifest_sha256": "b8f62822ce363e9ae08dd5e95fb3860e021d110995bdb1ad9910883ed6e96a19",
+          "ots_proof": "proofs/batches/es-yougov-advertisers-2026-12__anchored3__20261130T161613063354Z__s3538.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "es-yougov-advertisers-2026-12__20261130T162047148930Z__s3553",
+          "locked_at": "2026-11-30T16:20:47Z",
+          "entries": 15,
+          "merkle_root": "ea9bbb60f5e0c435c29a660de00662b4fe3db5846772cbf2f5028f83d2f3bddb",
+          "manifest": "proofs/batches/es-yougov-advertisers-2026-12__20261130T162047148930Z__s3553.json",
+          "manifest_sha256": "3fb951ede3db1f61f3a02f79171daae767cd81a459fe97f034aa1cbf6f7e3fc3",
+          "ots_proof": "proofs/batches/es-yougov-advertisers-2026-12__20261130T162047148930Z__s3553.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "es-yougov-advertisers-2026-12__blend__20261130T162053202885Z__s3568",
+          "locked_at": "2026-11-30T16:20:53Z",
+          "entries": 15,
+          "merkle_root": "da414896f3332d50ff63010fcf073be66a93dfeeb9ee2c50750e60b93524ee7a",
+          "manifest": "proofs/batches/es-yougov-advertisers-2026-12__blend__20261130T162053202885Z__s3568.json",
+          "manifest_sha256": "0259baed6337166f5e8776a76085048c93248fdd95a3333578a354fc9520a52a",
+          "ots_proof": "proofs/batches/es-yougov-advertisers-2026-12__blend__20261130T162053202885Z__s3568.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
@@ -30682,7 +30866,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-11-30T08:16:24+00:00",
-    "checked_at": "2026-11-30T13:05:20.903895+00:00",
+    "checked_at": "2026-11-30T16:05:29.401888+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
