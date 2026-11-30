@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-11-30T16:21:00Z",
+  "as_of": "2026-11-30T16:26:27Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-11-30T16:20:53Z",
-  "chain_head_sha256": "27ccfb0aa8d4b395dc63799e3936e491b23d3daa7fc242a8f2783ce636938b1e",
+  "latest_event_at": "2026-11-30T16:26:11Z",
+  "chain_head_sha256": "47e64d023cc35301640b99772be598e1cdb67f65ba19337afcc830470439eac3",
   "proof_only_entries": 6,
   "counts": {
-    "targets": 239,
+    "targets": 240,
     "targets_scored": 59,
-    "targets_pending": 177,
+    "targets_pending": 178,
     "targets_not_scoreable": 3,
-    "entries": 3577,
-    "batches": 476,
+    "entries": 3622,
+    "batches": 479,
     "entries_scored": 1332,
-    "entries_pending": 2008,
+    "entries_pending": 2053,
     "entries_not_scoreable": 237,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 1272,
+    "forecasts_locked": 1287,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 917,
+        "forecasts_locked": 932,
         "scored": {
           "surveys": 42,
           "questions": 158,
@@ -176,7 +176,7 @@
       },
       "research-3": {
         "label": "Additional research forecast 3",
-        "forecasts_locked": 131,
+        "forecasts_locked": 146,
         "scored": {
           "surveys": 6,
           "questions": 46,
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 2601,
     "stated_intent": 602,
-    "behaviour": 374
+    "behaviour": 419
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -24515,6 +24515,98 @@
           "manifest": "proofs/batches/es-yougov-advertisers-2026-12__blend__20261130T162053202885Z__s3568.json",
           "manifest_sha256": "0259baed6337166f5e8776a76085048c93248fdd95a3333578a354fc9520a52a",
           "ots_proof": "proofs/batches/es-yougov-advertisers-2026-12__blend__20261130T162053202885Z__s3568.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "fr-yougov-advertisers-2026-12",
+      "survey": "YouGov Advertisers of the Month, France, December 2026 (Top 10 by Ad Awareness increase)",
+      "publisher": "YouGov (public monthly Advertisers of the Month article, BrandIndex based)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yougov.png",
+          "alt": "YouGov",
+          "width": 128,
+          "height": 128
+        }
+      ],
+      "display": {
+        "label": "Political Opinions",
+        "country": "France",
+        "country_code": "fr",
+        "topic": "Politics",
+        "source": "YouGov",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": null,
+      "wave": "2026-12",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-11-30T22:00:00Z",
+      "first_lock_utc": "2026-11-30T16:21:40Z",
+      "released_at": null,
+      "publication_url": "https://yougov.com/fr-fr/articles/53994-yougov-france-annonceur-du-mois",
+      "forecasts_count": 45,
+      "variants": [
+        "research-1",
+        "mosaic",
+        "research-3"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/fr-yougov-advertisers-2026-12/research-1.json",
+        "mosaic": "forecasts/fr-yougov-advertisers-2026-12/mosaic.json",
+        "research-3": "forecasts/fr-yougov-advertisers-2026-12/research-3.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "fr-yougov-advertisers-2026-12__anchored3__20261130T162140819310Z__s3583",
+          "locked_at": "2026-11-30T16:21:40Z",
+          "entries": 15,
+          "merkle_root": "3545006fc0f245d25480436466b31cf5ea9b5d7b4b2fd6ef8601ae017cef6cf7",
+          "manifest": "proofs/batches/fr-yougov-advertisers-2026-12__anchored3__20261130T162140819310Z__s3583.json",
+          "manifest_sha256": "4bc9686268a22b397934c3f3b2e39aa6f9a1c884e6bfef08bf51fc91195eef2d",
+          "ots_proof": "proofs/batches/fr-yougov-advertisers-2026-12__anchored3__20261130T162140819310Z__s3583.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "fr-yougov-advertisers-2026-12__20261130T162604870092Z__s3598",
+          "locked_at": "2026-11-30T16:26:04Z",
+          "entries": 15,
+          "merkle_root": "6894edf8c748b138a5b5faaf637ac91e0c96c134bbafc1f12a99cc504f916ed8",
+          "manifest": "proofs/batches/fr-yougov-advertisers-2026-12__20261130T162604870092Z__s3598.json",
+          "manifest_sha256": "fbf4c999693e02c1cf18c3724f346c6726a1c0fa2dee5a59bc1a518071506549",
+          "ots_proof": "proofs/batches/fr-yougov-advertisers-2026-12__20261130T162604870092Z__s3598.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "fr-yougov-advertisers-2026-12__blend__20261130T162611353414Z__s3613",
+          "locked_at": "2026-11-30T16:26:11Z",
+          "entries": 15,
+          "merkle_root": "c25b036158dd901c173210ceec1d68e0500dae42ac3572693fc5ba1b65fd3b41",
+          "manifest": "proofs/batches/fr-yougov-advertisers-2026-12__blend__20261130T162611353414Z__s3613.json",
+          "manifest_sha256": "4d36164aca045c7a0a9d514a0174dac9ae45c3709d0cfedf0966bbaf358593cf",
+          "ots_proof": "proofs/batches/fr-yougov-advertisers-2026-12__blend__20261130T162611353414Z__s3613.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
