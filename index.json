@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-11-30T00:20:25Z",
+  "as_of": "2026-11-30T00:31:42Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-11-30T00:20:20Z",
-  "chain_head_sha256": "6bc58a58f7836d35bf43acacd2d8da8f0304feeba3ab1acf2088b7a42c48e7be",
+  "latest_event_at": "2026-11-30T00:31:37Z",
+  "chain_head_sha256": "d41ec88c3879c754112c3b23ba3f5da33f19a42c1bbf3d2912948f03c50d3a5c",
   "proof_only_entries": 6,
   "counts": {
-    "targets": 185,
+    "targets": 193,
     "targets_scored": 59,
-    "targets_pending": 123,
+    "targets_pending": 131,
     "targets_not_scoreable": 3,
-    "entries": 3382,
-    "batches": 417,
+    "entries": 3391,
+    "batches": 425,
     "entries_scored": 1332,
-    "entries_pending": 1813,
+    "entries_pending": 1822,
     "entries_not_scoreable": 237,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 1138,
+    "forecasts_locked": 1147,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 2591,
     "stated_intent": 602,
-    "behaviour": 189
+    "behaviour": 198
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -25519,6 +25519,288 @@
       ]
     },
     {
+      "target_id": "global-wikipedia-pageviews-game-awards-goty-2026-12-13",
+      "survey": "English Wikipedia article views of The Game Awards 2026 Game of the Year nominees, week 07 Dec to 13 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [],
+      "display": {
+        "label": "Game Awards Nominees on Wikipedia, week to 13 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Gaming",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
+        "n": null,
+        "field_period": "07 Dec to 13 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-07 to 2026-12-13 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-07T00:00:00Z",
+      "first_lock_utc": "2026-11-30T00:29:14Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=007_First_Light|Control_Resonant|Grand_Theft_Auto_VI|The_Legend_of_Zelda:_Ocarina_of_Time_",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-pageviews-game-awards-goty-2026-12-13/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-pageviews-game-awards-goty-2026-12-13__20261130T002914397950Z__s3388",
+          "locked_at": "2026-11-30T00:29:14Z",
+          "entries": 1,
+          "merkle_root": "a3baca3c86ea395f4d8cd782db93f408a0523b03c63bbb9e7cc6c15be4e5a2b4",
+          "manifest": "proofs/batches/global-wikipedia-pageviews-game-awards-goty-2026-12-13__20261130T002914397950Z__s3388.json",
+          "manifest_sha256": "cf3d023de33c5d1e36ed993354832008ad748ac250b24b32cb8600f14775cc5e",
+          "ots_proof": "proofs/batches/global-wikipedia-pageviews-game-awards-goty-2026-12-13__20261130T002914397950Z__s3388.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-wikipedia-pageviews-the-game-awards-2026-2026-12-13",
+      "survey": "English Wikipedia views of the article \"The Game Awards 2026\", week 07 Dec to 13 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [],
+      "display": {
+        "label": "The Game Awards 2026 on Wikipedia, week to 13 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Society",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose views of this article are counted",
+        "n": null,
+        "field_period": "07 Dec to 13 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-07 to 2026-12-13 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-07T00:00:00Z",
+      "first_lock_utc": "2026-11-30T00:29:31Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=The_Game_Awards_2026",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-pageviews-the-game-awards-2026-2026-12-13/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-pageviews-the-game-awards-2026-2026-12-13__20261130T002931181843Z__s3389",
+          "locked_at": "2026-11-30T00:29:31Z",
+          "entries": 1,
+          "merkle_root": "58683b58aac07dce83caea3bbdea2aa2c49c19afde9a4e0a5074af1a60a0adff",
+          "manifest": "proofs/batches/global-wikipedia-pageviews-the-game-awards-2026-2026-12-13__20261130T002931181843Z__s3389.json",
+          "manifest_sha256": "d1c39b7fa8c630da32f24711a63316316c685daded00148eee6aa3cd4caf4615",
+          "ots_proof": "proofs/batches/global-wikipedia-pageviews-the-game-awards-2026-2026-12-13__20261130T002931181843Z__s3389.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-wikipedia-pageviews-xmas-films-2026-12-13",
+      "survey": "English Wikipedia article views of the December 2026 films, week 07 Dec to 13 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [],
+      "display": {
+        "label": "Christmas Films on Wikipedia, week to 13 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Film & TV",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
+        "n": null,
+        "field_period": "07 Dec to 13 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-07 to 2026-12-13 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-07T00:00:00Z",
+      "first_lock_utc": "2026-11-30T00:30:28Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=Avengers:_Doomsday|Dune:_Part_Three|The_Angry_Birds_Movie_3|Jumanji:_Open_World|Werwulf|Mr._Irrelevant_",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-pageviews-xmas-films-2026-12-13/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-pageviews-xmas-films-2026-12-13__20261130T003028142650Z__s3390",
+          "locked_at": "2026-11-30T00:30:28Z",
+          "entries": 1,
+          "merkle_root": "cfa552d3e2f1692c788b0955956d831e0639d76075b9f59856ca73221bdc6ca3",
+          "manifest": "proofs/batches/global-wikipedia-pageviews-xmas-films-2026-12-13__20261130T003028142650Z__s3390.json",
+          "manifest_sha256": "8aacc273c669657e126b6959737af029fbd56b933d9717027f0b2fc2152ccc53",
+          "ots_proof": "proofs/batches/global-wikipedia-pageviews-xmas-films-2026-12-13__20261130T003028142650Z__s3390.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "us-census-retail-sales-2026-11",
+      "survey": "US retail sales (Census advance estimate), November 2026",
+      "publisher": "US Census Bureau (Advance Monthly Retail Trade Survey)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/census.png",
+          "alt": "US Census Bureau",
+          "width": 256,
+          "height": 256
+        }
+      ],
+      "display": {
+        "label": "US Retail Sales, Nov 2026",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Shopping",
+        "source": "US Census Bureau",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "US consumers: the households and people whose purchases at retailers and restaurants the Census Bureau's monthly retail sales aggregate",
+        "n": null,
+        "field_period": "November 2026 (calendar month)",
+        "composition": [
+          {
+            "label": "Age",
+            "values": [
+              {
+                "label": "18-29",
+                "share": 0.205
+              },
+              {
+                "label": "30-49",
+                "share": 0.33
+              },
+              {
+                "label": "50-64",
+                "share": 0.226
+              },
+              {
+                "label": "65+",
+                "share": 0.24
+              }
+            ]
+          },
+          {
+            "label": "Gender",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.485
+              },
+              {
+                "label": "Female",
+                "share": 0.515
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "US consumers"
+      },
+      "wave": "November 2026",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-09T13:30:00Z",
+      "first_lock_utc": "2026-11-30T00:30:43Z",
+      "released_at": null,
+      "publication_url": "https://www.census.gov/retail/sales.html",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/us-census-retail-sales-2026-11/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-census-retail-sales-2026-11__20261130T003043777963Z__s3391",
+          "locked_at": "2026-11-30T00:30:43Z",
+          "entries": 2,
+          "merkle_root": "ee4ea8b1a4124844855a89267736a62594c2e6077cc330f22eccdf1e4bc40468",
+          "manifest": "proofs/batches/us-census-retail-sales-2026-11__20261130T003043777963Z__s3391.json",
+          "manifest_sha256": "a992cbd4c65017e0315926944a8bf03d6ef3e663a2c7570feee1acf5bd94088f",
+          "ots_proof": "proofs/batches/us-census-retail-sales-2026-11__20261130T003043777963Z__s3391.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-yahoo-jp-77563",
       "survey": "Yahoo! News Japan poll",
       "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
@@ -25830,6 +26112,126 @@
       ]
     },
     {
+      "target_id": "global-worldwide-gross-wikipedia-avengers-doomsday-2027-01-11",
+      "survey": "Worldwide box office of Avengers: Doomsday as stated on English Wikipedia on 11 Jan 2027",
+      "publisher": "English Wikipedia (worldwide box office as stated in the film article)",
+      "source_logos": [],
+      "display": {
+        "label": "Avengers: Doomsday Worldwide Box Office",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Film & TV",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Cinema-goers worldwide who buy tickets for the film",
+        "n": null,
+        "field_period": "15 Dec 2026 to 11 Jan 2027",
+        "composition": [],
+        "subgroups": [],
+        "label": "Cinema-goers worldwide"
+      },
+      "wave": "stated at 2027-01-11T00:00:00Z",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-15T00:00:00Z",
+      "first_lock_utc": "2026-11-30T00:30:59Z",
+      "released_at": null,
+      "publication_url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-worldwide-gross-wikipedia-avengers-doomsday-2027-01-11/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-worldwide-gross-wikipedia-avengers-doomsday-2027-01-11__20261130T003059204251Z__s3393",
+          "locked_at": "2026-11-30T00:30:59Z",
+          "entries": 1,
+          "merkle_root": "accb8cc291d87fdce719fdd3e29c6e63c74230f62072d7ed87237f0274fed3de",
+          "manifest": "proofs/batches/global-worldwide-gross-wikipedia-avengers-doomsday-2027-01-11__20261130T003059204251Z__s3393.json",
+          "manifest_sha256": "d0dc8261fed6d9607d4336c697bdc38b41912b15925f4540fdd26a75ca34efc5",
+          "ots_proof": "proofs/batches/global-worldwide-gross-wikipedia-avengers-doomsday-2027-01-11__20261130T003059204251Z__s3393.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-worldwide-gross-wikipedia-dune-part-three-2027-01-11",
+      "survey": "Worldwide box office of Dune: Part Three as stated on English Wikipedia on 11 Jan 2027",
+      "publisher": "English Wikipedia (worldwide box office as stated in the film article)",
+      "source_logos": [],
+      "display": {
+        "label": "Dune: Part Three Worldwide Box Office",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Film & TV",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Cinema-goers worldwide who buy tickets for the film",
+        "n": null,
+        "field_period": "15 Dec 2026 to 11 Jan 2027",
+        "composition": [],
+        "subgroups": [],
+        "label": "Cinema-goers worldwide"
+      },
+      "wave": "stated at 2027-01-11T00:00:00Z",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-15T00:00:00Z",
+      "first_lock_utc": "2026-11-30T00:31:09Z",
+      "released_at": null,
+      "publication_url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-worldwide-gross-wikipedia-dune-part-three-2027-01-11/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-worldwide-gross-wikipedia-dune-part-three-2027-01-11__20261130T003109791613Z__s3394",
+          "locked_at": "2026-11-30T00:31:09Z",
+          "entries": 1,
+          "merkle_root": "cef9ce5d6efefa479559e29191a6402928e23cf5363ac0843a6a50088a56ce99",
+          "manifest": "proofs/batches/global-worldwide-gross-wikipedia-dune-part-three-2027-01-11__20261130T003109791613Z__s3394.json",
+          "manifest_sha256": "ec88715b2dea404db416cd132a776165490b0bfa5f18ec6ceb7f8dd96bcc1595",
+          "ots_proof": "proofs/batches/global-worldwide-gross-wikipedia-dune-part-three-2027-01-11__20261130T003109791613Z__s3394.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-androidauthority-3739463",
       "survey": "Android Authority reader poll",
       "publisher": "Android Authority",
@@ -25888,6 +26290,126 @@
           "manifest": "proofs/batches/readerpoll-androidauthority-3739463__20261126T080933537978Z__s2971.json",
           "manifest_sha256": "36504b9a454d4a4dec75736311b15145f3907dd3cc514890f030b86fb1fe84af",
           "ots_proof": "proofs/batches/readerpoll-androidauthority-3739463__20261126T080933537978Z__s2971.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-worldwide-gross-wikipedia-the-angry-birds-movie-3-2027-01-11",
+      "survey": "Worldwide box office of The Angry Birds Movie 3 as stated on English Wikipedia on 11 Jan 2027",
+      "publisher": "English Wikipedia (worldwide box office as stated in the film article)",
+      "source_logos": [],
+      "display": {
+        "label": "The Angry Birds Movie 3 Worldwide Box Office",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Film & TV",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Cinema-goers worldwide who buy tickets for the film",
+        "n": null,
+        "field_period": "20 Dec 2026 to 11 Jan 2027",
+        "composition": [],
+        "subgroups": [],
+        "label": "Cinema-goers worldwide"
+      },
+      "wave": "stated at 2027-01-11T00:00:00Z",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-20T00:00:00Z",
+      "first_lock_utc": "2026-11-30T00:31:24Z",
+      "released_at": null,
+      "publication_url": "https://en.wikipedia.org/wiki/The_Angry_Birds_Movie_3",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-worldwide-gross-wikipedia-the-angry-birds-movie-3-2027-01-11/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-worldwide-gross-wikipedia-the-angry-birds-movie-3-2027-01-11__20261130T003124486343Z__s3395",
+          "locked_at": "2026-11-30T00:31:24Z",
+          "entries": 1,
+          "merkle_root": "3661b3b98d018773acda84bd97d6bb5b848ee520232e23eebf3b5d8bc4203479",
+          "manifest": "proofs/batches/global-worldwide-gross-wikipedia-the-angry-birds-movie-3-2027-01-11__20261130T003124486343Z__s3395.json",
+          "manifest_sha256": "6fe5ec2490b9686b7e40ee10201ab409611e49a8e8ebc1e9e8cfc00aaa178ee6",
+          "ots_proof": "proofs/batches/global-worldwide-gross-wikipedia-the-angry-birds-movie-3-2027-01-11__20261130T003124486343Z__s3395.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-worldwide-gross-wikipedia-artificial-2027-01-11",
+      "survey": "Worldwide box office of Artificial as stated on English Wikipedia on 11 Jan 2027",
+      "publisher": "English Wikipedia (worldwide box office as stated in the film article)",
+      "source_logos": [],
+      "display": {
+        "label": "Artificial Worldwide Box Office",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Film & TV",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Cinema-goers worldwide who buy tickets for the film",
+        "n": null,
+        "field_period": "22 Dec 2026 to 11 Jan 2027",
+        "composition": [],
+        "subgroups": [],
+        "label": "Cinema-goers worldwide"
+      },
+      "wave": "stated at 2027-01-11T00:00:00Z",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-22T00:00:00Z",
+      "first_lock_utc": "2026-11-30T00:31:37Z",
+      "released_at": null,
+      "publication_url": "https://en.wikipedia.org/wiki/Artificial_",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-worldwide-gross-wikipedia-artificial-2027-01-11/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-worldwide-gross-wikipedia-artificial-2027-01-11__20261130T003137324500Z__s3396",
+          "locked_at": "2026-11-30T00:31:37Z",
+          "entries": 1,
+          "merkle_root": "32e0dff445180c4352af1324592ca0f5db75b14b4e98a9d0b1f36ed2a4eeb065",
+          "manifest": "proofs/batches/global-worldwide-gross-wikipedia-artificial-2027-01-11__20261130T003137324500Z__s3396.json",
+          "manifest_sha256": "364fc58b063838cf036e0567bab99c3c090754455c82c0e168bdf47c90f3d540",
+          "ots_proof": "proofs/batches/global-worldwide-gross-wikipedia-artificial-2027-01-11__20261130T003137324500Z__s3396.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
@@ -25968,12 +26490,6 @@
       "target_id": "gb-youtube-views-2026-tesco-jan06",
       "survey": "YouTube views of a UK Christmas 2026 ad: Tesco \"The Wrong Address\", count at the end of 6 January 2027 (UTC)",
       "cutoff_utc": "2026-11-01T00:00:08Z",
-      "what": "not locked before the cutoff"
-    },
-    {
-      "target_id": "us-census-retail-sales-2026-11",
-      "survey": "US retail sales (Census advance estimate), November 2026",
-      "cutoff_utc": "2026-11-01T05:00:00Z",
       "what": "not locked before the cutoff"
     },
     {
