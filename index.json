@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-11-30T02:07:47Z",
+  "as_of": "2026-11-30T04:28:20Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-11-30T02:07:36Z",
-  "chain_head_sha256": "c8830baf10fe8ddd5752c87623642a0721a30a8a214f878c19914651d9e3ede4",
+  "latest_event_at": "2026-11-30T04:28:14Z",
+  "chain_head_sha256": "e11b5f29ce7141dbe001e9758177573ecddce08196dac07d2ca88136a32ec6af",
   "proof_only_entries": 6,
   "counts": {
-    "targets": 209,
+    "targets": 210,
     "targets_scored": 59,
-    "targets_pending": 147,
+    "targets_pending": 148,
     "targets_not_scoreable": 3,
-    "entries": 3409,
-    "batches": 441,
+    "entries": 3410,
+    "batches": 442,
     "entries_scored": 1332,
-    "entries_pending": 1840,
+    "entries_pending": 1841,
     "entries_not_scoreable": 237,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 1165,
+    "forecasts_locked": 1166,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 2596,
     "stated_intent": 602,
-    "behaviour": 211
+    "behaviour": 212
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -26369,6 +26369,66 @@
       ]
     },
     {
+      "target_id": "us-tsa-checkpoint-travelers-week-2026-12-13",
+      "survey": "US air travel: TSA checkpoint travelers, week 07 Dec to 13 Dec 2026",
+      "publisher": "US Transportation Security Administration (TSA checkpoint travel numbers)",
+      "source_logos": [],
+      "display": {
+        "label": "US Air Travelers, week to 13 Dec",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Travel",
+        "source": "TSA",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "People screened at TSA airport security checkpoints in the US",
+        "n": null,
+        "field_period": "2026-12-07 to 2026-12-13 (local days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "US air travelers"
+      },
+      "wave": "2026-12-07 to 2026-12-13",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-07T04:00:00Z",
+      "first_lock_utc": "2026-11-30T04:28:14Z",
+      "released_at": null,
+      "publication_url": "https://www.tsa.gov/travel/passenger-volumes",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/us-tsa-checkpoint-travelers-week-2026-12-13/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-tsa-checkpoint-travelers-week-2026-12-13__20261130T042814812306Z__s3415",
+          "locked_at": "2026-11-30T04:28:14Z",
+          "entries": 1,
+          "merkle_root": "7b3361199f569c97edd06bd614f0603615fbb62d9d0a0109c4a8025dcca46080",
+          "manifest": "proofs/batches/us-tsa-checkpoint-travelers-week-2026-12-13__20261130T042814812306Z__s3415.json",
+          "manifest_sha256": "dac63dc4f6fadd84141b099fa59ba74343521420a10f9d68091eff7550f70e23",
+          "ots_proof": "proofs/batches/us-tsa-checkpoint-travelers-week-2026-12-13__20261130T042814812306Z__s3415.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "us-census-retail-sales-2026-11",
       "survey": "US retail sales (Census advance estimate), November 2026",
       "publisher": "US Census Bureau (Advance Monthly Retail Trade Survey)",
@@ -28344,7 +28404,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-11-29T20:35:11+00:00",
-    "checked_at": "2026-11-30T02:05:03.407809+00:00",
+    "checked_at": "2026-11-30T04:05:29.410045+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
