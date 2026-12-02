@@ -1,0 +1,2259 @@
+{
+  "target_id": "gb-yougov-trackers-2026-11-29",
+  "survey": "YouGov GB weekly trackers (government approval, most important issues, Westminster voting intention)",
+  "status": "scored",
+  "released_at": "2026-12-02T10:20:04Z",
+  "source_url": "https://api-test.yougov.com/public-data/v5/uk/trackers/government-approval/download/ ; https://api-test.yougov.com/public-data/v5/uk/trackers/the-most-important-issues-facing-the-country/download/ ; https://api-test.yougov.com/public-data/v5/uk/trackers/voting-intention/download/",
+  "scored_at": "2026-12-02T12:20:36Z",
+  "results_sha256": "df865eb236d0dd4c0116f49afa1f145d143d8da2cc849612f8bc5abd6db02dc8",
+  "released_values_public": true,
+  "licence_note": "Recurring poll source (fc-wave1 reader). Owner decision 21 Nov 2026 covers every wave of this source; a release-specific record still overrides it.",
+  "publication": {
+    "status": "journalistic_publication",
+    "reviewed_on": "2026-11-21",
+    "source_url": "https://yougov.com/en-gb/trackers",
+    "terms": [
+      {
+        "label": "YouGov public data licence",
+        "url": "https://yougov.com/about/terms/public-data-license"
+      }
+    ],
+    "note": "Recurring poll source (fc-wave1 reader). Owner decision 21 Nov 2026 covers every wave of this source; a release-specific record still overrides it.",
+    "decision_basis": "Publication of selected released aggregate results for journalistic research comparison, expressly authorised by the site owner on 21 Nov 2026 for this recurring source. This is not a claim of a new publisher licence."
+  },
+  "summary": {
+    "mosaic": {
+      "items": 120,
+      "tvd": 0.028419,
+      "mae_pp": 2.069305
+    }
+  },
+  "summary_by_evidence_type": {
+    "attitude": {
+      "mosaic": {
+        "overall": {
+          "n": 5,
+          "n_distribution": 5,
+          "tvd": 0.010956,
+          "mae_pp": 0.973707
+        },
+        "subgroups": {
+          "n": 95,
+          "n_distribution": 95,
+          "tvd": 0.024916,
+          "mae_pp": 2.30249
+        },
+        "all": {
+          "n": 100,
+          "n_distribution": 100,
+          "tvd": 0.024218,
+          "mae_pp": 2.236051
+        }
+      }
+    },
+    "stated_intent": {
+      "mosaic": {
+        "overall": {
+          "n": 1,
+          "n_distribution": 1,
+          "tvd": 0.026,
+          "mae_pp": 0.65
+        },
+        "subgroups": {
+          "n": 19,
+          "n_distribution": 19,
+          "tvd": 0.050656,
+          "mae_pp": 1.266393
+        },
+        "all": {
+          "n": 20,
+          "n_distribution": 20,
+          "tvd": 0.049423,
+          "mae_pp": 1.235573
+        }
+      }
+    }
+  },
+  "items": [
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__government_approval__overall__r1",
+      "entry_sha256": "f2ba5d8a3587e23983393e1746224d4644d634b1f8c87025cd5df5e7280870a1",
+      "variant": "mosaic",
+      "question_id": "government_approval",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.018278,
+      "mae_pp": 1.218533,
+      "released": [
+        0.252525,
+        0.525253,
+        0.222222
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__government_approval__age_18_24__r1",
+      "entry_sha256": "7d77825866c4974e51f97fc97d55b11708595a87132ee5a5ef3296545bf65396",
+      "variant": "mosaic",
+      "question_id": "government_approval",
+      "group_id": "age_18_24",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.025,
+      "mae_pp": 1.666667,
+      "released": [
+        0.27,
+        0.32,
+        0.41
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__government_approval__age_25_49__r1",
+      "entry_sha256": "780f1b79ea005c875895d7ebfb7f7f7dd9e235fb0b0a726afd76ee690b207e67",
+      "variant": "mosaic",
+      "question_id": "government_approval",
+      "group_id": "age_25_49",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.028,
+      "mae_pp": 1.866667,
+      "released": [
+        0.24,
+        0.51,
+        0.25
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__government_approval__age_50_64__r1",
+      "entry_sha256": "f90dcd44e507e04eae45aaabdc931b3e57b99745c8658723045051d52c3e4ee4",
+      "variant": "mosaic",
+      "question_id": "government_approval",
+      "group_id": "age_50_64",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.025,
+      "mae_pp": 1.666667,
+      "released": [
+        0.28,
+        0.52,
+        0.2
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__government_approval__age_65_plus__r1",
+      "entry_sha256": "a2075363b4dacec3d44c36b3fc2c960f6be2316e351813cc60e6a1b44a1ed058",
+      "variant": "mosaic",
+      "question_id": "government_approval",
+      "group_id": "age_65_plus",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.0365,
+      "mae_pp": 2.433333,
+      "released": [
+        0.24,
+        0.64,
+        0.12
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__government_approval__sex_male__r1",
+      "entry_sha256": "cb99c6362365aa3e89695763b5587daca2be153fe53f3caeb94acd8ac0a3cbc7",
+      "variant": "mosaic",
+      "question_id": "government_approval",
+      "group_id": "sex_male",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.03,
+      "mae_pp": 2.0,
+      "released": [
+        0.3,
+        0.55,
+        0.15
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__government_approval__sex_female__r1",
+      "entry_sha256": "a13ff777312d68828995622459d1502483c9b60c89029e5f29113bc687504f48",
+      "variant": "mosaic",
+      "question_id": "government_approval",
+      "group_id": "sex_female",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.021,
+      "mae_pp": 1.4,
+      "released": [
+        0.21,
+        0.5,
+        0.29
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__government_approval__region_london__r1",
+      "entry_sha256": "60b234f72bb80c3f56f602261073ef6c7181989cd62ffe27c98121ede3516f9e",
+      "variant": "mosaic",
+      "question_id": "government_approval",
+      "group_id": "region_london",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.057,
+      "mae_pp": 3.8,
+      "released": [
+        0.36,
+        0.41,
+        0.23
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__government_approval__region_south__r1",
+      "entry_sha256": "8e3e3cedc185ab8fe6bb07e5bb1902e4d6f512c8ab653dcec9b4d4c76eac4783",
+      "variant": "mosaic",
+      "question_id": "government_approval",
+      "group_id": "region_south",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.024356,
+      "mae_pp": 1.623733,
+      "released": [
+        0.217822,
+        0.564356,
+        0.217822
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__government_approval__region_midlands__r1",
+      "entry_sha256": "6c4c23caa51680b39bd72a211c8dfde71648da439266c65a3937a44af5a215e8",
+      "variant": "mosaic",
+      "question_id": "government_approval",
+      "group_id": "region_midlands",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.029,
+      "mae_pp": 1.933333,
+      "released": [
+        0.26,
+        0.5,
+        0.24
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__government_approval__region_north__r1",
+      "entry_sha256": "fea97cabbd29ca3268016d325d456fd479496503d332e579a799cea71befe30f",
+      "variant": "mosaic",
+      "question_id": "government_approval",
+      "group_id": "region_north",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.016,
+      "mae_pp": 1.066667,
+      "released": [
+        0.28,
+        0.52,
+        0.2
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__government_approval__region_scotland__r1",
+      "entry_sha256": "0b0ef97a47ce01053f9648d5ef2b08b4635a13dcd4d7f9e7e7891545d39fff53",
+      "variant": "mosaic",
+      "question_id": "government_approval",
+      "group_id": "region_scotland",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.0395,
+      "mae_pp": 2.633333,
+      "released": [
+        0.2,
+        0.57,
+        0.23
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__government_approval__region_wales__r1",
+      "entry_sha256": "b287f231cbf471ea83a518499f07eb6120912c4df649914a45b056a09dfd7c54",
+      "variant": "mosaic",
+      "question_id": "government_approval",
+      "group_id": "region_wales",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.05,
+      "mae_pp": 3.333333,
+      "released": [
+        0.21,
+        0.52,
+        0.27
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__government_approval__ge2024_con__r1",
+      "entry_sha256": "7f7b6bf0bb75471e5dfd08710829c25b962ddc5f49126273e090808bbd6b0968",
+      "variant": "mosaic",
+      "question_id": "government_approval",
+      "group_id": "ge2024_con",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.028,
+      "mae_pp": 1.866667,
+      "released": [
+        0.1,
+        0.73,
+        0.17
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__government_approval__ge2024_lab__r1",
+      "entry_sha256": "6a806e231b5f1afaebab1474705c989b914f566f706bb23cfb1189d15fbcf849",
+      "variant": "mosaic",
+      "question_id": "government_approval",
+      "group_id": "ge2024_lab",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.022,
+      "mae_pp": 1.466667,
+      "released": [
+        0.5,
+        0.28,
+        0.22
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__government_approval__ge2024_ld__r1",
+      "entry_sha256": "baba544226626a4b7cb7101e90572af1d6429e2f6df08a5c1163415893e20d81",
+      "variant": "mosaic",
+      "question_id": "government_approval",
+      "group_id": "ge2024_ld",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.036842,
+      "mae_pp": 2.456106,
+      "released": [
+        0.3564356435643564,
+        0.4158415841584159,
+        0.22772277227722776
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__government_approval__euref_remain__r1",
+      "entry_sha256": "e337ebda1877ebc9a99c3fbc64ddca875d0a9ef742745ead5d64fe558016efd9",
+      "variant": "mosaic",
+      "question_id": "government_approval",
+      "group_id": "euref_remain",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.006,
+      "mae_pp": 0.4,
+      "released": [
+        0.42,
+        0.35,
+        0.23
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__government_approval__euref_leave__r1",
+      "entry_sha256": "0059df8581c25597c0a9d63845c4402b7cd1fc2a82325809f764623ae0f46da2",
+      "variant": "mosaic",
+      "question_id": "government_approval",
+      "group_id": "euref_leave",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.022574,
+      "mae_pp": 1.504933,
+      "released": [
+        0.108911,
+        0.742574,
+        0.148515
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__government_approval__grade_abc1__r1",
+      "entry_sha256": "874f3f83265463ffffc5a0413f56f3e6a011dcd2de93e7fe78e68bff2391c699",
+      "variant": "mosaic",
+      "question_id": "government_approval",
+      "group_id": "grade_abc1",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.02,
+      "mae_pp": 1.333333,
+      "released": [
+        0.29,
+        0.49,
+        0.22
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__government_approval__grade_c2de__r1",
+      "entry_sha256": "2957182a3fa63ca4dfbf57cf44fa7663166bc261afaf43e687e4065749758526",
+      "variant": "mosaic",
+      "question_id": "government_approval",
+      "group_id": "grade_c2de",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.022277,
+      "mae_pp": 1.485133,
+      "released": [
+        0.207921,
+        0.564356,
+        0.227723
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__westminster_vi__overall__r1",
+      "entry_sha256": "c40dbfb671e65550b288ce2c630988dcbc18bc65c767ea274b91899ddfe5c0ed",
+      "variant": "mosaic",
+      "question_id": "westminster_vi",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.026,
+      "mae_pp": 0.65,
+      "released": [
+        0.23,
+        0.25,
+        0.11,
+        0.03,
+        0.01,
+        0.22,
+        0.1,
+        0.05
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__westminster_vi__age_18_24__r1",
+      "entry_sha256": "269506721efa920b2947d1ec9677b31e53b27f7fc2d0b2ab52a2a1dd0f9ab3ed",
+      "variant": "mosaic",
+      "question_id": "westminster_vi",
+      "group_id": "age_18_24",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.105626,
+      "mae_pp": 2.640657,
+      "released": [
+        0.0808080808080808,
+        0.2727272727272727,
+        0.20202020202020202,
+        0.0303030303030303,
+        0.0303030303030303,
+        0.050505050505050504,
+        0.30303030303030304,
+        0.0303030303030303
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__westminster_vi__age_25_49__r1",
+      "entry_sha256": "db572a3c3bd691a225a2ec0473ef4a0a6babb5a4877964a5a49f08cd41e17d1f",
+      "variant": "mosaic",
+      "question_id": "westminster_vi",
+      "group_id": "age_25_49",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.047641,
+      "mae_pp": 1.191035,
+      "released": [
+        0.1616161616161616,
+        0.3232323232323232,
+        0.1111111111111111,
+        0.0202020202020202,
+        0.0202020202020202,
+        0.1717171717171717,
+        0.13131313131313133,
+        0.0606060606060606
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__westminster_vi__age_50_64__r1",
+      "entry_sha256": "35317a49ff8f61dc2dacb2ce219b4309c8d2d7abfc0b1299f18f6e383d39a58c",
+      "variant": "mosaic",
+      "question_id": "westminster_vi",
+      "group_id": "age_50_64",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.0355,
+      "mae_pp": 0.8875,
+      "released": [
+        0.22,
+        0.27,
+        0.12,
+        0.03,
+        0.01,
+        0.22,
+        0.08,
+        0.05
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__westminster_vi__age_65_plus__r1",
+      "entry_sha256": "b3f693d75afe3d1e7812e5bbf3add95417185f9446b099bf8f8b030cba6c4d91",
+      "variant": "mosaic",
+      "question_id": "westminster_vi",
+      "group_id": "age_65_plus",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.054,
+      "mae_pp": 1.35,
+      "released": [
+        0.32,
+        0.18,
+        0.09,
+        0.03,
+        0.0,
+        0.3,
+        0.04,
+        0.04
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__westminster_vi__sex_male__r1",
+      "entry_sha256": "b6c2093ea8c8ffef0af5196ba4b89a061ceec7a68304a2ae76b36f69fc56ff8a",
+      "variant": "mosaic",
+      "question_id": "westminster_vi",
+      "group_id": "sex_male",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.017163,
+      "mae_pp": 0.429084,
+      "released": [
+        0.20792079207920794,
+        0.26732673267326734,
+        0.09900990099009901,
+        0.029702970297029705,
+        0.009900990099009901,
+        0.25742574257425743,
+        0.06930693069306931,
+        0.05940594059405941
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__westminster_vi__sex_female__r1",
+      "entry_sha256": "cd488628a804febd9c4daab9648c6bb52611867f63c513eb07eb9e0c216ffff0",
+      "variant": "mosaic",
+      "question_id": "westminster_vi",
+      "group_id": "sex_female",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.0465,
+      "mae_pp": 1.1625,
+      "released": [
+        0.24,
+        0.24,
+        0.13,
+        0.02,
+        0.01,
+        0.19,
+        0.12,
+        0.05
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__westminster_vi__region_london__r1",
+      "entry_sha256": "079d6b9a8e8408fa0d58031e7e484827d05c035794e668635012807b31e429de",
+      "variant": "mosaic",
+      "question_id": "westminster_vi",
+      "group_id": "region_london",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.055566,
+      "mae_pp": 1.389141,
+      "released": [
+        0.22222222222222224,
+        0.37373737373737376,
+        0.11111111111111112,
+        0.0,
+        0.0,
+        0.10101010101010102,
+        0.17171717171717174,
+        0.020202020202020204
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__westminster_vi__region_south__r1",
+      "entry_sha256": "ef50e339ef419cfbcec3e3c1cee46a7a5be72471bf95dce425effc5d5adb62d2",
+      "variant": "mosaic",
+      "question_id": "westminster_vi",
+      "group_id": "region_south",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.029,
+      "mae_pp": 0.725,
+      "released": [
+        0.28,
+        0.19,
+        0.17,
+        0.0,
+        0.0,
+        0.22,
+        0.09,
+        0.05
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__westminster_vi__region_midlands__r1",
+      "entry_sha256": "119bc6e269751b94c9f382f1731b1b3187b54528e41ccfd38664b021673bd772",
+      "variant": "mosaic",
+      "question_id": "westminster_vi",
+      "group_id": "region_midlands",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.046,
+      "mae_pp": 1.15,
+      "released": [
+        0.25,
+        0.23,
+        0.08,
+        0.0,
+        0.0,
+        0.28,
+        0.1,
+        0.06
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__westminster_vi__region_north__r1",
+      "entry_sha256": "e282efbfac6beac28c1f067e009f28069129fb8a343fc95e8fa3afebfa993932",
+      "variant": "mosaic",
+      "question_id": "westminster_vi",
+      "group_id": "region_north",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.03,
+      "mae_pp": 0.75,
+      "released": [
+        0.18,
+        0.35,
+        0.08,
+        0.0,
+        0.0,
+        0.25,
+        0.09,
+        0.05
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__westminster_vi__region_scotland__r1",
+      "entry_sha256": "a82bf615bbd8362438fc4f2a52446583e2778799840f42e64ab13de92643bfd8",
+      "variant": "mosaic",
+      "question_id": "westminster_vi",
+      "group_id": "region_scotland",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.103144,
+      "mae_pp": 2.578589,
+      "released": [
+        0.09900990099009901,
+        0.1782178217821782,
+        0.07920792079207921,
+        0.28712871287128716,
+        0.0,
+        0.20792079207920794,
+        0.07920792079207921,
+        0.06930693069306931
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__westminster_vi__region_wales__r1",
+      "entry_sha256": "4b4f22bb7563af09debfa357419c3de502d5e671024e8825ebb1ad8b985a1d0f",
+      "variant": "mosaic",
+      "question_id": "westminster_vi",
+      "group_id": "region_wales",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.095,
+      "mae_pp": 2.375,
+      "released": [
+        0.2,
+        0.21,
+        0.02,
+        0.0,
+        0.22,
+        0.23,
+        0.05,
+        0.07
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__westminster_vi__ge2024_con__r1",
+      "entry_sha256": "916edfeab0f61dc850f1d520ea565a41f05b9573d556795646c798382bf1dacc",
+      "variant": "mosaic",
+      "question_id": "westminster_vi",
+      "group_id": "ge2024_con",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.0225,
+      "mae_pp": 0.5625,
+      "released": [
+        0.67,
+        0.04,
+        0.03,
+        0.0,
+        0.0,
+        0.22,
+        0.01,
+        0.03
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__westminster_vi__ge2024_lab__r1",
+      "entry_sha256": "fb2a7b7592ff16161a4fccba3b9cc5fe63cf03f14eecdc4fbea02a6a12b13aeb",
+      "variant": "mosaic",
+      "question_id": "westminster_vi",
+      "group_id": "ge2024_lab",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.041,
+      "mae_pp": 1.025,
+      "released": [
+        0.06,
+        0.65,
+        0.06,
+        0.01,
+        0.0,
+        0.09,
+        0.1,
+        0.03
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__westminster_vi__ge2024_ld__r1",
+      "entry_sha256": "1cf82257582427175e6c5535100dc9d806065ae7697360807ce8b79cb0b7ebd8",
+      "variant": "mosaic",
+      "question_id": "westminster_vi",
+      "group_id": "ge2024_ld",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.06,
+      "mae_pp": 1.5,
+      "released": [
+        0.07,
+        0.16,
+        0.59,
+        0.01,
+        0.01,
+        0.07,
+        0.07,
+        0.02
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__westminster_vi__euref_remain__r1",
+      "entry_sha256": "7079fdbf60826214f91453b99b5d02210a43ed848054124d7670973728dbbae3",
+      "variant": "mosaic",
+      "question_id": "westminster_vi",
+      "group_id": "euref_remain",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.0555,
+      "mae_pp": 1.3875,
+      "released": [
+        0.18,
+        0.4,
+        0.16,
+        0.03,
+        0.01,
+        0.04,
+        0.14,
+        0.04
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__westminster_vi__euref_leave__r1",
+      "entry_sha256": "0a9ed7197fbc50d2e0ca4e0f7ff41983d19622b89c0d390cf2d909e75e0f6233",
+      "variant": "mosaic",
+      "question_id": "westminster_vi",
+      "group_id": "euref_leave",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.040677,
+      "mae_pp": 1.016919,
+      "released": [
+        0.3232323232323232,
+        0.10101010101010101,
+        0.050505050505050504,
+        0.0202020202020202,
+        0.0,
+        0.4242424242424242,
+        0.0202020202020202,
+        0.0606060606060606
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__westminster_vi__grade_abc1__r1",
+      "entry_sha256": "a084f6a536bbd0d1452afc5c133bcb1b36ee90bfde4f6ef01ed19bbc591ef843",
+      "variant": "mosaic",
+      "question_id": "westminster_vi",
+      "group_id": "grade_abc1",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.037141,
+      "mae_pp": 0.928535,
+      "released": [
+        0.23232323232323232,
+        0.29292929292929293,
+        0.13131313131313133,
+        0.020202020202020204,
+        0.010101010101010102,
+        0.17171717171717174,
+        0.11111111111111112,
+        0.030303030303030304
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__westminster_vi__grade_c2de__r1",
+      "entry_sha256": "46aae80eeede591b50be79d68f7f1d33670dd73aa4141d7a4dd8ede6bb49a200",
+      "variant": "mosaic",
+      "question_id": "westminster_vi",
+      "group_id": "grade_c2de",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.0405,
+      "mae_pp": 1.0125,
+      "released": [
+        0.21,
+        0.2,
+        0.08,
+        0.03,
+        0.01,
+        0.31,
+        0.08,
+        0.08
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_economy__overall__r1",
+      "entry_sha256": "a716c7eb765e777f6d4f29274a9c145c45bf5d8bba22c0112472dd23a29e51d4",
+      "variant": "mosaic",
+      "question_id": "mii_economy",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.005,
+      "mae_pp": 0.5,
+      "released": [
+        0.53,
+        0.47
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_economy__age_18_24__r1",
+      "entry_sha256": "717fe0619ebc1a010506e25274fca3adcbdac356bd47791cd273c6af25f45ced",
+      "variant": "mosaic",
+      "question_id": "mii_economy",
+      "group_id": "age_18_24",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.125,
+      "mae_pp": 12.5,
+      "released": [
+        0.45,
+        0.55
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_economy__age_25_49__r1",
+      "entry_sha256": "f7335c6cab92030ff762c389550931b77bc519bd486266eddb3aef751cb9b23f",
+      "variant": "mosaic",
+      "question_id": "mii_economy",
+      "group_id": "age_25_49",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.005,
+      "mae_pp": 0.5,
+      "released": [
+        0.55,
+        0.45
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_economy__age_50_64__r1",
+      "entry_sha256": "7c0b800f3878419b9ab91df8a1bb669daecaafc51a0da432a9def6139096ce90",
+      "variant": "mosaic",
+      "question_id": "mii_economy",
+      "group_id": "age_50_64",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.015,
+      "mae_pp": 1.5,
+      "released": [
+        0.51,
+        0.49
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_economy__age_65_plus__r1",
+      "entry_sha256": "ef7c320b7380ef0c646c897f0b210e55851d2870af31edcd1884f3672b9002cd",
+      "variant": "mosaic",
+      "question_id": "mii_economy",
+      "group_id": "age_65_plus",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.058,
+      "mae_pp": 5.8,
+      "released": [
+        0.53,
+        0.47
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_economy__sex_male__r1",
+      "entry_sha256": "3b6db2e8b9b93a40ee16996c0393ba46c93c5bb287b33d3243fc43f2ba3f25fe",
+      "variant": "mosaic",
+      "question_id": "mii_economy",
+      "group_id": "sex_male",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.0,
+      "mae_pp": 0.0,
+      "released": [
+        0.53,
+        0.47
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_economy__sex_female__r1",
+      "entry_sha256": "769caf77e93b7fedcca2cdc04979563d9e40982bed83b04b599e4b0e7c50b132",
+      "variant": "mosaic",
+      "question_id": "mii_economy",
+      "group_id": "sex_female",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.0,
+      "mae_pp": 0.0,
+      "released": [
+        0.52,
+        0.48
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_economy__region_london__r1",
+      "entry_sha256": "75bdb4ea15db20062154df445e772942a4efc495bc8dfb77c952a8135acd94ac",
+      "variant": "mosaic",
+      "question_id": "mii_economy",
+      "group_id": "region_london",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.0165,
+      "mae_pp": 1.65,
+      "released": [
+        0.53,
+        0.47
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_economy__region_south__r1",
+      "entry_sha256": "ff629760ecc60bdeabc85e56b38f2bb32d10174855b8a1b78939573f95358df7",
+      "variant": "mosaic",
+      "question_id": "mii_economy",
+      "group_id": "region_south",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.03,
+      "mae_pp": 3.0,
+      "released": [
+        0.55,
+        0.45
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_economy__region_midlands__r1",
+      "entry_sha256": "f258ab9ad596d224bf03a506d9f2e36198053920490f66f8e83e7c29481b0a01",
+      "variant": "mosaic",
+      "question_id": "mii_economy",
+      "group_id": "region_midlands",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.065,
+      "mae_pp": 6.5,
+      "released": [
+        0.46,
+        0.54
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_economy__region_north__r1",
+      "entry_sha256": "32005406cbeb6b6291ef73a73168fb6ace5b0b8341c022243351af74d82626dd",
+      "variant": "mosaic",
+      "question_id": "mii_economy",
+      "group_id": "region_north",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.007,
+      "mae_pp": 0.7,
+      "released": [
+        0.53,
+        0.47
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_economy__region_scotland__r1",
+      "entry_sha256": "5aa6acdbd0279480b5c015c3f22f839b0f1e3f286c442ab586f5c1107688f443",
+      "variant": "mosaic",
+      "question_id": "mii_economy",
+      "group_id": "region_scotland",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.045,
+      "mae_pp": 4.5,
+      "released": [
+        0.55,
+        0.45
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_economy__region_wales__r1",
+      "entry_sha256": "2beddc86cb025153a0bba12243e09cd9b74d8fe414c9c5a51395c73e27f94977",
+      "variant": "mosaic",
+      "question_id": "mii_economy",
+      "group_id": "region_wales",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.01,
+      "mae_pp": 1.0,
+      "released": [
+        0.51,
+        0.49
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_economy__ge2024_con__r1",
+      "entry_sha256": "a73845cf6fdcc9748eeec60944dd5a1ee68349e978c784a19a801cba7ba3603f",
+      "variant": "mosaic",
+      "question_id": "mii_economy",
+      "group_id": "ge2024_con",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.0045,
+      "mae_pp": 0.45,
+      "released": [
+        0.51,
+        0.49
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_economy__ge2024_lab__r1",
+      "entry_sha256": "f9d469135288d44e185c3e036a4d934f37a23d3e8ecfa4efa724b080068e5041",
+      "variant": "mosaic",
+      "question_id": "mii_economy",
+      "group_id": "ge2024_lab",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.015,
+      "mae_pp": 1.5,
+      "released": [
+        0.59,
+        0.41
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_economy__ge2024_ld__r1",
+      "entry_sha256": "2286c05cdc5ea8bc21f45d08890bd646d98b44f6c6b110b3f5b6793ebfc72824",
+      "variant": "mosaic",
+      "question_id": "mii_economy",
+      "group_id": "ge2024_ld",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.0085,
+      "mae_pp": 0.85,
+      "released": [
+        0.59,
+        0.41
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_economy__euref_remain__r1",
+      "entry_sha256": "ac1e1dfc4d491d3b4bf87e5eda8160864e8002e8b20b610b323fa1108cc3063a",
+      "variant": "mosaic",
+      "question_id": "mii_economy",
+      "group_id": "euref_remain",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.01,
+      "mae_pp": 1.0,
+      "released": [
+        0.6,
+        0.4
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_economy__euref_leave__r1",
+      "entry_sha256": "554830944c9666d2be14c16c5c47bc575961892ff443a64a1d9253a51f4cc8ae",
+      "variant": "mosaic",
+      "question_id": "mii_economy",
+      "group_id": "euref_leave",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.027,
+      "mae_pp": 2.7,
+      "released": [
+        0.48,
+        0.52
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_economy__grade_abc1__r1",
+      "entry_sha256": "524797b97b5a693008783a5dd1d71ce4716117388ed599803550c882342ffe54",
+      "variant": "mosaic",
+      "question_id": "mii_economy",
+      "group_id": "grade_abc1",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.002,
+      "mae_pp": 0.2,
+      "released": [
+        0.57,
+        0.43
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_economy__grade_c2de__r1",
+      "entry_sha256": "50e32723b12c049704f4238267da5a2cd07598f9a6000bf2505eb98382f742ab",
+      "variant": "mosaic",
+      "question_id": "mii_economy",
+      "group_id": "grade_c2de",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.02,
+      "mae_pp": 2.0,
+      "released": [
+        0.46,
+        0.54
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_immigration__overall__r1",
+      "entry_sha256": "7861f8bbd29c996189813bfa0667a7c9e2a640241f278bcdf6003e196aea3501",
+      "variant": "mosaic",
+      "question_id": "mii_immigration",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.015,
+      "mae_pp": 1.5,
+      "released": [
+        0.47,
+        0.53
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_immigration__age_18_24__r1",
+      "entry_sha256": "ad858d641dce172e559bb4fdd2f9512b787cef6697406556b912c516c6b73e02",
+      "variant": "mosaic",
+      "question_id": "mii_immigration",
+      "group_id": "age_18_24",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.0575,
+      "mae_pp": 5.75,
+      "released": [
+        0.27,
+        0.73
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_immigration__age_25_49__r1",
+      "entry_sha256": "ea21c4bd1ed5481b4edee50d68ae738e51045a509dcce139a8483e5f1cc8c087",
+      "variant": "mosaic",
+      "question_id": "mii_immigration",
+      "group_id": "age_25_49",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.018,
+      "mae_pp": 1.8,
+      "released": [
+        0.4,
+        0.6
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_immigration__age_50_64__r1",
+      "entry_sha256": "05878d52ca8192af9dbe3934ed2ed3c487cc9be30785a852d054174a4d72bc48",
+      "variant": "mosaic",
+      "question_id": "mii_immigration",
+      "group_id": "age_50_64",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.037,
+      "mae_pp": 3.7,
+      "released": [
+        0.53,
+        0.47
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_immigration__age_65_plus__r1",
+      "entry_sha256": "7c6653dd3678ff607ecf7ef99ac707bfa482355f3ac52105d28940f9cecb33bd",
+      "variant": "mosaic",
+      "question_id": "mii_immigration",
+      "group_id": "age_65_plus",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.005,
+      "mae_pp": 0.5,
+      "released": [
+        0.63,
+        0.37
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_immigration__sex_male__r1",
+      "entry_sha256": "b70c303defa00669297f5f43002b252aa480eda20ef7bc7a2ad55d05546a1b84",
+      "variant": "mosaic",
+      "question_id": "mii_immigration",
+      "group_id": "sex_male",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.02,
+      "mae_pp": 2.0,
+      "released": [
+        0.47,
+        0.53
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_immigration__sex_female__r1",
+      "entry_sha256": "096b297d41c0f1f32dd613b513cd9f9ab6f9c7fe42b1b3992d50df68efb01300",
+      "variant": "mosaic",
+      "question_id": "mii_immigration",
+      "group_id": "sex_female",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.0015,
+      "mae_pp": 0.15,
+      "released": [
+        0.47,
+        0.53
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_immigration__region_london__r1",
+      "entry_sha256": "7f9d8d850a4ccaee6c9d15fafff41e08374d059884b74d8155c8c454a0105ebd",
+      "variant": "mosaic",
+      "question_id": "mii_immigration",
+      "group_id": "region_london",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.01,
+      "mae_pp": 1.0,
+      "released": [
+        0.35,
+        0.65
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_immigration__region_south__r1",
+      "entry_sha256": "64bd20bf927cc646829d40920c65e9f70a8e0aa10470dfb1a2c0e1024a129837",
+      "variant": "mosaic",
+      "question_id": "mii_immigration",
+      "group_id": "region_south",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.005,
+      "mae_pp": 0.5,
+      "released": [
+        0.5,
+        0.5
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_immigration__region_midlands__r1",
+      "entry_sha256": "2cf4d609295ff6d2000e3f5fb0013080d1a6105a8be32a58541c9f93a8dbce47",
+      "variant": "mosaic",
+      "question_id": "mii_immigration",
+      "group_id": "region_midlands",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.072,
+      "mae_pp": 7.2,
+      "released": [
+        0.45,
+        0.55
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_immigration__region_north__r1",
+      "entry_sha256": "ea806d8a74fa7d6b5c67042e7ff12b81bac0be502b0ee4e7c8f0eefd09d5b227",
+      "variant": "mosaic",
+      "question_id": "mii_immigration",
+      "group_id": "region_north",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.02,
+      "mae_pp": 2.0,
+      "released": [
+        0.52,
+        0.48
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_immigration__region_scotland__r1",
+      "entry_sha256": "bfb132d95e0ddf5fe7ac47247ccc77e91f5640fa02d3df9c93105279a0d222eb",
+      "variant": "mosaic",
+      "question_id": "mii_immigration",
+      "group_id": "region_scotland",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.004,
+      "mae_pp": 0.4,
+      "released": [
+        0.45,
+        0.55
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_immigration__region_wales__r1",
+      "entry_sha256": "0ed412b0b8f137e740b098285b301e1910b8a03edfa28b016d5b893ec5d2f50a",
+      "variant": "mosaic",
+      "question_id": "mii_immigration",
+      "group_id": "region_wales",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.04,
+      "mae_pp": 4.0,
+      "released": [
+        0.52,
+        0.48
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_immigration__ge2024_con__r1",
+      "entry_sha256": "d9cdfc5b360d173611ca7acf04c50afa36a6ddc63d4671b9514c829e90084536",
+      "variant": "mosaic",
+      "question_id": "mii_immigration",
+      "group_id": "ge2024_con",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.05,
+      "mae_pp": 5.0,
+      "released": [
+        0.66,
+        0.34
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_immigration__ge2024_lab__r1",
+      "entry_sha256": "aa8840247cdeb754f8bc8cc0c11645f93fb40919bfededbec66f815b5738751c",
+      "variant": "mosaic",
+      "question_id": "mii_immigration",
+      "group_id": "ge2024_lab",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.0175,
+      "mae_pp": 1.75,
+      "released": [
+        0.29,
+        0.71
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_immigration__ge2024_ld__r1",
+      "entry_sha256": "d56a6c458af05ff80b8cce21c5231c58685df3d6e59d08479eaab867d7dd548a",
+      "variant": "mosaic",
+      "question_id": "mii_immigration",
+      "group_id": "ge2024_ld",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.05,
+      "mae_pp": 5.0,
+      "released": [
+        0.36,
+        0.64
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_immigration__euref_remain__r1",
+      "entry_sha256": "91d475d5d2444b5d8c100a4a34b709169a8efa1f05fbb5f1c9ffcc66bad5b894",
+      "variant": "mosaic",
+      "question_id": "mii_immigration",
+      "group_id": "euref_remain",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.01,
+      "mae_pp": 1.0,
+      "released": [
+        0.3,
+        0.7
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_immigration__euref_leave__r1",
+      "entry_sha256": "d2971fe27189094309bb68c710047d80f3c8de1498e6805caddc2d866efb662d",
+      "variant": "mosaic",
+      "question_id": "mii_immigration",
+      "group_id": "euref_leave",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.04,
+      "mae_pp": 4.0,
+      "released": [
+        0.68,
+        0.32
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_immigration__grade_abc1__r1",
+      "entry_sha256": "d0f3696ebf03a3af893cc38970d7de82daa98a90f7443a9357b277d54bb47e5e",
+      "variant": "mosaic",
+      "question_id": "mii_immigration",
+      "group_id": "grade_abc1",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.008,
+      "mae_pp": 0.8,
+      "released": [
+        0.43,
+        0.57
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_immigration__grade_c2de__r1",
+      "entry_sha256": "958692f0271c122095bec3134e6d748d6b5bf3488002ecbd9de821abb6319f57",
+      "variant": "mosaic",
+      "question_id": "mii_immigration",
+      "group_id": "grade_c2de",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.028,
+      "mae_pp": 2.8,
+      "released": [
+        0.53,
+        0.47
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_health__overall__r1",
+      "entry_sha256": "4524f375fadad85884e240c548eadf3d3e79423a0b772b85917b238ac7d1c237",
+      "variant": "mosaic",
+      "question_id": "mii_health",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.01,
+      "mae_pp": 1.0,
+      "released": [
+        0.25,
+        0.75
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_health__age_18_24__r1",
+      "entry_sha256": "85cf4fb09b0ca56ff139f7af38c3a9b8db78ac2dbcd777349d00d2d2d217d5d6",
+      "variant": "mosaic",
+      "question_id": "mii_health",
+      "group_id": "age_18_24",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.0225,
+      "mae_pp": 2.25,
+      "released": [
+        0.23,
+        0.77
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_health__age_25_49__r1",
+      "entry_sha256": "bee4f6757a5b9a09f0fd84b626d4413ce57d65f3d922b69d1a13e1b4896cd549",
+      "variant": "mosaic",
+      "question_id": "mii_health",
+      "group_id": "age_25_49",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.0155,
+      "mae_pp": 1.55,
+      "released": [
+        0.26,
+        0.74
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_health__age_50_64__r1",
+      "entry_sha256": "72ff64ed89f309e5e2cfe6c46c39fc48a1311abf4a8ad27445c705e88c5e7368",
+      "variant": "mosaic",
+      "question_id": "mii_health",
+      "group_id": "age_50_64",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.025,
+      "mae_pp": 2.5,
+      "released": [
+        0.25,
+        0.75
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_health__age_65_plus__r1",
+      "entry_sha256": "7311f7cd183cce71fae4938a638f56badedfbb3cc5b51d68da26f9466bb5d63f",
+      "variant": "mosaic",
+      "question_id": "mii_health",
+      "group_id": "age_65_plus",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.012,
+      "mae_pp": 1.2,
+      "released": [
+        0.25,
+        0.75
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_health__sex_male__r1",
+      "entry_sha256": "c54997794550d2b0c00042214780f8122093b53c7db910d4399ccaeeaebe99c6",
+      "variant": "mosaic",
+      "question_id": "mii_health",
+      "group_id": "sex_male",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.01,
+      "mae_pp": 1.0,
+      "released": [
+        0.19,
+        0.81
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_health__sex_female__r1",
+      "entry_sha256": "3525d99fe847df1599e5f7d250a585cc860fa56d79d1df95d3d8b91c94735f0d",
+      "variant": "mosaic",
+      "question_id": "mii_health",
+      "group_id": "sex_female",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.005,
+      "mae_pp": 0.5,
+      "released": [
+        0.31,
+        0.69
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_health__region_london__r1",
+      "entry_sha256": "907d645612092e0adf80301cb8d63cde8ea5cde784f950b235db947855b3205f",
+      "variant": "mosaic",
+      "question_id": "mii_health",
+      "group_id": "region_london",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.047,
+      "mae_pp": 4.7,
+      "released": [
+        0.23,
+        0.77
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_health__region_south__r1",
+      "entry_sha256": "a1564eb855c3a6cea11000b3b3413337d6011d155f7a2625f7e4c9021952598e",
+      "variant": "mosaic",
+      "question_id": "mii_health",
+      "group_id": "region_south",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.015,
+      "mae_pp": 1.5,
+      "released": [
+        0.22,
+        0.78
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_health__region_midlands__r1",
+      "entry_sha256": "b1ad31e31aa61224017f1eb2eb6d31cd32ef011998ab6d39f0e893e101f2960b",
+      "variant": "mosaic",
+      "question_id": "mii_health",
+      "group_id": "region_midlands",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.002,
+      "mae_pp": 0.2,
+      "released": [
+        0.24,
+        0.76
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_health__region_north__r1",
+      "entry_sha256": "7b011d9398dac1c7fcb51821c9d24b2636050aa04fd31bbec080cefead1792ad",
+      "variant": "mosaic",
+      "question_id": "mii_health",
+      "group_id": "region_north",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.022,
+      "mae_pp": 2.2,
+      "released": [
+        0.27,
+        0.73
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_health__region_scotland__r1",
+      "entry_sha256": "2e67128a1346f77ab38ce07d5bc4f542ff31669a92180188c62d813058298738",
+      "variant": "mosaic",
+      "question_id": "mii_health",
+      "group_id": "region_scotland",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.025,
+      "mae_pp": 2.5,
+      "released": [
+        0.31,
+        0.69
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_health__region_wales__r1",
+      "entry_sha256": "bf0de746c690085c434d481ba7f4e3eb49cc6072b175fbd31717377ae063d3c1",
+      "variant": "mosaic",
+      "question_id": "mii_health",
+      "group_id": "region_wales",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.02,
+      "mae_pp": 2.0,
+      "released": [
+        0.36,
+        0.64
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_health__ge2024_con__r1",
+      "entry_sha256": "ccbe8f6b9e9996082b288cb143c38a2d6f2e57002097b8246ff7845cdbfb645d",
+      "variant": "mosaic",
+      "question_id": "mii_health",
+      "group_id": "ge2024_con",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.045,
+      "mae_pp": 4.5,
+      "released": [
+        0.21,
+        0.79
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_health__ge2024_lab__r1",
+      "entry_sha256": "7b9b216b5adbb44b53344e148e5c7b9d3fa1b908c4d1a6b60c478c3dc8416c4d",
+      "variant": "mosaic",
+      "question_id": "mii_health",
+      "group_id": "ge2024_lab",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.0035,
+      "mae_pp": 0.35,
+      "released": [
+        0.32,
+        0.68
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_health__ge2024_ld__r1",
+      "entry_sha256": "cf78ebbfa5a37a8935203f8dc7c432ee89d6fe0824f8a727df7768ac1efc8d20",
+      "variant": "mosaic",
+      "question_id": "mii_health",
+      "group_id": "ge2024_ld",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.02,
+      "mae_pp": 2.0,
+      "released": [
+        0.33,
+        0.67
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_health__euref_remain__r1",
+      "entry_sha256": "7dcbf7d43e17ad87692668f91362bd86bee252a162c06451a4f4d52c138add7a",
+      "variant": "mosaic",
+      "question_id": "mii_health",
+      "group_id": "euref_remain",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.01,
+      "mae_pp": 1.0,
+      "released": [
+        0.32,
+        0.68
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_health__euref_leave__r1",
+      "entry_sha256": "812aae72345920ed3b5894df954ae4f36321b38d56ec9b172363aa8c1a841644",
+      "variant": "mosaic",
+      "question_id": "mii_health",
+      "group_id": "euref_leave",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.025,
+      "mae_pp": 2.5,
+      "released": [
+        0.21,
+        0.79
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_health__grade_abc1__r1",
+      "entry_sha256": "018b0f25477693fafce1cce2dfbd3be8d6c7fd111df9964b5fc3d10a9a248c96",
+      "variant": "mosaic",
+      "question_id": "mii_health",
+      "group_id": "grade_abc1",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.0075,
+      "mae_pp": 0.75,
+      "released": [
+        0.26,
+        0.74
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_health__grade_c2de__r1",
+      "entry_sha256": "1204546494e44ef97c4f4c0c971562e34b1fb93d8ab3f88b2e25b9d7a1f29d13",
+      "variant": "mosaic",
+      "question_id": "mii_health",
+      "group_id": "grade_c2de",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.02,
+      "mae_pp": 2.0,
+      "released": [
+        0.25,
+        0.75
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_defence__overall__r1",
+      "entry_sha256": "ac12fe73428a15667367394167dd397b1c59c86d62340610f9b89f85a604a4a0",
+      "variant": "mosaic",
+      "question_id": "mii_defence",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.0065,
+      "mae_pp": 0.65,
+      "released": [
+        0.32,
+        0.68
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_defence__age_18_24__r1",
+      "entry_sha256": "0ec11022a9230d1264a9976f7a4477a2cf1b5a37c369c439c292a79d2068c9b2",
+      "variant": "mosaic",
+      "question_id": "mii_defence",
+      "group_id": "age_18_24",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.005,
+      "mae_pp": 0.5,
+      "released": [
+        0.09,
+        0.91
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_defence__age_25_49__r1",
+      "entry_sha256": "8e4bb2359970eceb617c9ac5eb12ab9a637491d12ba548dafdaaf98b38b73eca",
+      "variant": "mosaic",
+      "question_id": "mii_defence",
+      "group_id": "age_25_49",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.005,
+      "mae_pp": 0.5,
+      "released": [
+        0.23,
+        0.77
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_defence__age_50_64__r1",
+      "entry_sha256": "c79351f518f01ae62d012d15aa1336562c070a7f17f6ae70b9e0ef4b490e12a8",
+      "variant": "mosaic",
+      "question_id": "mii_defence",
+      "group_id": "age_50_64",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.015,
+      "mae_pp": 1.5,
+      "released": [
+        0.39,
+        0.61
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_defence__age_65_plus__r1",
+      "entry_sha256": "9895d2915d696ce8c7a48c4a8ba0cf04b07ba5baa53a884e550355f2deec8041",
+      "variant": "mosaic",
+      "question_id": "mii_defence",
+      "group_id": "age_65_plus",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.04,
+      "mae_pp": 4.0,
+      "released": [
+        0.52,
+        0.48
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_defence__sex_male__r1",
+      "entry_sha256": "321ffb19436400c34f3ae206205a4f23cac401014dbdb3a925f2635c77f1ae23",
+      "variant": "mosaic",
+      "question_id": "mii_defence",
+      "group_id": "sex_male",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.02,
+      "mae_pp": 2.0,
+      "released": [
+        0.35,
+        0.65
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_defence__sex_female__r1",
+      "entry_sha256": "ce4b4eaffada44647a727475e5bef72a070e7088b469ace6cf52abe2efea3fd6",
+      "variant": "mosaic",
+      "question_id": "mii_defence",
+      "group_id": "sex_female",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.0045,
+      "mae_pp": 0.45,
+      "released": [
+        0.29,
+        0.71
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_defence__region_london__r1",
+      "entry_sha256": "5d71db5f36682abdc92c2519eb0918b8af98800e11d5a0fbf068d5939d48f88e",
+      "variant": "mosaic",
+      "question_id": "mii_defence",
+      "group_id": "region_london",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.01,
+      "mae_pp": 1.0,
+      "released": [
+        0.25,
+        0.75
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_defence__region_south__r1",
+      "entry_sha256": "49b2a8f84c02b7144d0af89fa1890709e824e118450db43238970aa47cbaa7fd",
+      "variant": "mosaic",
+      "question_id": "mii_defence",
+      "group_id": "region_south",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.005,
+      "mae_pp": 0.5,
+      "released": [
+        0.35,
+        0.65
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_defence__region_midlands__r1",
+      "entry_sha256": "bca8e62e236273cf6fdbdd28b60d286456ea048fd3870d1c7e5209c0085e8198",
+      "variant": "mosaic",
+      "question_id": "mii_defence",
+      "group_id": "region_midlands",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.0875,
+      "mae_pp": 8.75,
+      "released": [
+        0.4,
+        0.6
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_defence__region_north__r1",
+      "entry_sha256": "a88f50317d963ca13fa835409ec35617a2c3063e48aedb10bd2b79c7bba30458",
+      "variant": "mosaic",
+      "question_id": "mii_defence",
+      "group_id": "region_north",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.012,
+      "mae_pp": 1.2,
+      "released": [
+        0.3,
+        0.7
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_defence__region_scotland__r1",
+      "entry_sha256": "f3ad801b1c43a7fbf21a4d60202a24e5b0b577bbd29c7cdaec4496e0c2d45cfc",
+      "variant": "mosaic",
+      "question_id": "mii_defence",
+      "group_id": "region_scotland",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.074,
+      "mae_pp": 7.4,
+      "released": [
+        0.18,
+        0.82
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_defence__region_wales__r1",
+      "entry_sha256": "4369b7955c330dab3dff3a1222a1aa887bbd0555556ac09e61b26455e2fc0fc3",
+      "variant": "mosaic",
+      "question_id": "mii_defence",
+      "group_id": "region_wales",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.09,
+      "mae_pp": 9.0,
+      "released": [
+        0.39,
+        0.61
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_defence__ge2024_con__r1",
+      "entry_sha256": "2ba8706d032857446906902aa90273738a223344a2bdc80290a88f3f7339ad4a",
+      "variant": "mosaic",
+      "question_id": "mii_defence",
+      "group_id": "ge2024_con",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.01,
+      "mae_pp": 1.0,
+      "released": [
+        0.48,
+        0.52
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_defence__ge2024_lab__r1",
+      "entry_sha256": "0368c5a6eb3decacb0d81f806e432f38a99985da40f12b0a4812ba1420ec1667",
+      "variant": "mosaic",
+      "question_id": "mii_defence",
+      "group_id": "ge2024_lab",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.009,
+      "mae_pp": 0.9,
+      "released": [
+        0.29,
+        0.71
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_defence__ge2024_ld__r1",
+      "entry_sha256": "39b13d265f8ffa6f671ad7321c9eabffe7cfad0aaa836e9bb0827393ba533446",
+      "variant": "mosaic",
+      "question_id": "mii_defence",
+      "group_id": "ge2024_ld",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.043,
+      "mae_pp": 4.3,
+      "released": [
+        0.38,
+        0.62
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_defence__euref_remain__r1",
+      "entry_sha256": "04cd36d63cdf4d92c84e584d10d1d03a957bba149fa5ccd436554875f9cc2918",
+      "variant": "mosaic",
+      "question_id": "mii_defence",
+      "group_id": "euref_remain",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.0285,
+      "mae_pp": 2.85,
+      "released": [
+        0.35,
+        0.65
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_defence__euref_leave__r1",
+      "entry_sha256": "99e35ebdc9766ca45e857de03afd3530f2c5cdc00aa2fcace8bd7d9ecdc673a6",
+      "variant": "mosaic",
+      "question_id": "mii_defence",
+      "group_id": "euref_leave",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.01,
+      "mae_pp": 1.0,
+      "released": [
+        0.39,
+        0.61
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_defence__grade_abc1__r1",
+      "entry_sha256": "c0e74b35546644cb7df8a365aebbe1ba75cb3749ddbe0c580fea0fb63532546a",
+      "variant": "mosaic",
+      "question_id": "mii_defence",
+      "group_id": "grade_abc1",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.0305,
+      "mae_pp": 3.05,
+      "released": [
+        0.36,
+        0.64
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "gb-yougov-trackers-2026-11-29__anchored3__mii_defence__grade_c2de__r1",
+      "entry_sha256": "9b0058bbbc9a4b40cc02e1cd8c08e9bb6810bd0bbda64563c2656262cf8c18f1",
+      "variant": "mosaic",
+      "question_id": "mii_defence",
+      "group_id": "grade_c2de",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "attitude",
+      "tvd": 0.02,
+      "mae_pp": 2.0,
+      "released": [
+        0.27,
+        0.73
+      ],
+      "released_values_public": true
+    }
+  ]
+}
