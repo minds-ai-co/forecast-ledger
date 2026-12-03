@@ -3,15 +3,45 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "entries": [
     {
       "entry_id": "readerpoll-gamefaqs-10485__poll__overall__r1",
       "entry_sha256": "0b3ac713e57b599160cd4feb74d00ccffaf74fed5d100986084618cbaf512672",
       "seq": 5889,
       "batch_id": "readerpoll-gamefaqs-10485__20261202T050717759338Z__s5889",
-      "locked_at": "2026-12-02T05:07:17Z"
+      "locked_at": "2026-12-02T05:07:17Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "How many brand new retail boxed games have you bought this year so far?",
+        "type": "categorical",
+        "options": [
+          "None - Everything I've bought in 2026 has been digital",
+          "Just one or two - I've only picked up a couple of new physical copies",
+          "Between 3 and 10 - I buy a new boxed game every month or two",
+          "Between 11 and 20 - I just love having game discs and cards on hand",
+          "More than 20 - There's nothing like a game collection that works offline"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.505,
+        0.245,
+        0.165,
+        0.05,
+        0.035
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
