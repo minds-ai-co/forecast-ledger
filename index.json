@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-03T17:39:08Z",
+  "as_of": "2026-12-03T19:08:00Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-03T17:35:17Z",
-  "chain_head_sha256": "5b925369b8c71ef48525cb9d23d9bdb2ce5c3a790229af578a3a8467965d9b3f",
+  "latest_event_at": "2026-12-03T19:07:39Z",
+  "chain_head_sha256": "25082bed0c200245adad9631a70dd06447668f498b9394c3b98020f606be59aa",
   "proof_only_entries": 9,
   "counts": {
-    "targets": 289,
+    "targets": 290,
     "targets_scored": 79,
-    "targets_pending": 203,
+    "targets_pending": 204,
     "targets_not_scoreable": 7,
-    "entries": 5890,
-    "batches": 549,
+    "entries": 5891,
+    "batches": 550,
     "entries_scored": 1629,
-    "entries_pending": 3984,
+    "entries_pending": 3985,
     "entries_not_scoreable": 277,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2085,
+    "forecasts_locked": 2086,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 4586,
+    "attitude": 4587,
     "stated_intent": 652,
     "behaviour": 652
   },
@@ -33121,6 +33121,74 @@
       ]
     },
     {
+      "target_id": "readerpoll-minutos20-7996",
+      "survey": "20minutos reader poll",
+      "publisher": "20minutos",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/20minutos.png",
+          "alt": "20minutos",
+          "width": 192,
+          "height": 192
+        }
+      ],
+      "display": {
+        "label": "20minutos Reader Poll",
+        "country": "Spain",
+        "country_code": "es",
+        "topic": "Society",
+        "source": "20minutos",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "20minutos readers voting in its online polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-12-03",
+        "composition": [],
+        "subgroups": [],
+        "label": "20minutos readers"
+      },
+      "wave": "Poll 7996, opened 2026-12-03",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-10T15:18:00Z",
+      "first_lock_utc": "2026-12-03T19:07:39Z",
+      "released_at": null,
+      "publication_url": "https://www.20minutos.es/nacional/encuesta-cree-que-congreso-psoe-para-elegir-nuevo-lider-debe-celebrarse-antes-despues_7996_7.html",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-minutos20-7996/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-minutos20-7996__20261203T190739529461Z__s5899",
+          "locked_at": "2026-12-03T19:07:39Z",
+          "entries": 1,
+          "merkle_root": "c050e67f2537e5aaebd83373e87380c7b061102d285e36d4e7eba4854a1ead9f",
+          "manifest": "proofs/batches/readerpoll-minutos20-7996__20261203T190739529461Z__s5899.json",
+          "manifest_sha256": "4b0a3d18ebfb2979be6855a4be1c3c481810996c1cec1d132da55e8e3100e8c6",
+          "ots_proof": "proofs/batches/readerpoll-minutos20-7996__20261203T190739529461Z__s5899.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "spotify-de-listeners-weekly-2026-12-17",
       "survey": "Spotify DE weekly top ten (volume shares), simulated with the listeners' published makeup",
       "publisher": "Spotify Charts via Kworb mirror",
@@ -35308,7 +35376,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-03T07:13:09+00:00",
-    "checked_at": "2026-12-03T17:05:23.148547+00:00",
+    "checked_at": "2026-12-03T19:05:25.655833+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
