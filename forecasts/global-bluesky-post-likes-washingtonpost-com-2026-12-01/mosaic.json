@@ -3,15 +3,51 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "entries": [
     {
       "entry_id": "global-bluesky-post-likes-washingtonpost-com-2026-12-01__likes__overall__r1",
       "entry_sha256": "0200743cd278b3d412d7300a8f4ca6ccfd1775e55e3cc17bdde729068939a5f0",
       "seq": 5771,
       "batch_id": "global-bluesky-post-likes-washingtonpost-com-2026-12-01__20261201T150519403505Z__s5771",
-      "locked_at": "2026-12-01T15:05:19Z"
+      "locked_at": "2026-12-01T15:05:19Z",
+      "state": "scored",
+      "question": {
+        "id": "likes",
+        "text": "Bluesky likes 48 hours after posting",
+        "type": "ordinal",
+        "options": [
+          "Under 10",
+          "10 to 29",
+          "30 to 99",
+          "100 to 299",
+          "300 to 999",
+          "1,000 to 2,999",
+          "3,000 to 9,999",
+          "10,000 or more"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.005,
+        0.015,
+        0.07,
+        0.195,
+        0.315,
+        0.255,
+        0.11,
+        0.035
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
