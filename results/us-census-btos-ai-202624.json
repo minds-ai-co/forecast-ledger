@@ -1,0 +1,1924 @@
+{
+  "target_id": "us-census-btos-ai-202624",
+  "survey": "US Census Bureau Business Trends and Outlook Survey (BTOS): business use of AI (Super Intelligence) items",
+  "status": "scored",
+  "released_at": "2026-12-03T05:00:00Z",
+  "source_url": "https://www.census.gov/hfp/btos/downloads/National.xlsx",
+  "scored_at": "2026-12-03T15:20:36Z",
+  "results_sha256": "f8a422b78abf6ffffc5dfebb75e0a0361e0458ed19cf99885844ff8c6dc58313",
+  "released_values_public": true,
+  "licence_note": "Recurring poll source (fc-wave2 reader). Owner decision 21 Nov 2026 covers every wave of this source; a release-specific record still overrides it.",
+  "publication": {
+    "status": "cleared",
+    "reviewed_on": "2026-11-21",
+    "source_url": "https://www.census.gov/programs-surveys/btos.html",
+    "terms": [
+      {
+        "label": "US Census Bureau: data products are US Government works (17 U.S.C. 105), not subject to copyright; cite the Census Bureau as the source",
+        "url": "https://www.census.gov/about/policies/citation.html"
+      }
+    ],
+    "note": "Recurring poll source (fc-wave2 reader). Owner decision 21 Nov 2026 covers every wave of this source; a release-specific record still overrides it.",
+    "decision_basis": "US Government work in the public domain, published with attribution to the US Census Bureau (Business Trends and Outlook Survey); shown by the site owner's decision of 21 Nov 2026 for this recurring source."
+  },
+  "summary": {
+    "research-1": {
+      "items": 50,
+      "tvd": 0.235642,
+      "mae_pp": 15.709442
+    },
+    "mosaic": {
+      "items": 50,
+      "tvd": 0.027362,
+      "mae_pp": 1.824136
+    }
+  },
+  "summary_by_evidence_type": {
+    "stated_intent": {
+      "research-1": {
+        "overall": {
+          "n": 1,
+          "n_distribution": 1,
+          "tvd": 0.199,
+          "mae_pp": 13.266667
+        },
+        "subgroups": {
+          "n": 24,
+          "n_distribution": 24,
+          "tvd": 0.252844,
+          "mae_pp": 16.856283
+        },
+        "all": {
+          "n": 25,
+          "n_distribution": 25,
+          "tvd": 0.250691,
+          "mae_pp": 16.712698
+        }
+      },
+      "mosaic": {
+        "overall": {
+          "n": 1,
+          "n_distribution": 1,
+          "tvd": 0.0065,
+          "mae_pp": 0.433333
+        },
+        "subgroups": {
+          "n": 24,
+          "n_distribution": 24,
+          "tvd": 0.032635,
+          "mae_pp": 2.17569
+        },
+        "all": {
+          "n": 25,
+          "n_distribution": 25,
+          "tvd": 0.03159,
+          "mae_pp": 2.105996
+        }
+      }
+    },
+    "behaviour": {
+      "research-1": {
+        "overall": {
+          "n": 1,
+          "n_distribution": 1,
+          "tvd": 0.215614,
+          "mae_pp": 14.374267
+        },
+        "subgroups": {
+          "n": 24,
+          "n_distribution": 24,
+          "tvd": 0.2208,
+          "mae_pp": 14.720017
+        },
+        "all": {
+          "n": 25,
+          "n_distribution": 25,
+          "tvd": 0.220593,
+          "mae_pp": 14.706187
+        }
+      },
+      "mosaic": {
+        "overall": {
+          "n": 1,
+          "n_distribution": 1,
+          "tvd": 0.008746,
+          "mae_pp": 0.583067
+        },
+        "subgroups": {
+          "n": 24,
+          "n_distribution": 24,
+          "tvd": 0.023734,
+          "mae_pp": 1.582244
+        },
+        "all": {
+          "n": 25,
+          "n_distribution": 25,
+          "tvd": 0.023134,
+          "mae_pp": 1.542277
+        }
+      }
+    }
+  },
+  "items": [
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_last_two_weeks__overall__r1",
+      "entry_sha256": "2fdb876c9ba470749db1b5b1dd7b1764f720721a8a1032907dd5b4f8ea76f8e6",
+      "variant": "mosaic",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.008746,
+      "mae_pp": 0.583067,
+      "released": [
+        0.245754,
+        0.614386,
+        0.13986
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_last_two_weeks__naics_21__r1",
+      "entry_sha256": "31e787c5a1699b954d2928ca895f511d04eb9177798e6639055080132640823e",
+      "variant": "mosaic",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_21",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.069063,
+      "mae_pp": 4.6042,
+      "released": [
+        0.151848,
+        0.785215,
+        0.062937
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_last_two_weeks__naics_23__r1",
+      "entry_sha256": "4e217cc5c66ae3164737555402c6189b63aa607a337ce651615bef9993c09046",
+      "variant": "mosaic",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_23",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.009,
+      "mae_pp": 0.6,
+      "released": [
+        0.165,
+        0.72,
+        0.115
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_last_two_weeks__naics_31__r1",
+      "entry_sha256": "c98daaaae0c5d0290b69a2759bf137ed19d5eb521ae39cc6cbcc0473ac479a71",
+      "variant": "mosaic",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_31",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.053277,
+      "mae_pp": 3.5518,
+      "released": [
+        0.277277,
+        0.621622,
+        0.101101
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_last_two_weeks__naics_42__r1",
+      "entry_sha256": "0a6776e538cd1929cc147274177c44d0fed4c2c13c67ac924d4880d2b3126c22",
+      "variant": "mosaic",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_42",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.024,
+      "mae_pp": 1.6,
+      "released": [
+        0.227,
+        0.653,
+        0.12
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_last_two_weeks__naics_44__r1",
+      "entry_sha256": "4a1f301a2fee640dd031f7890825236f6f3a9d5e03f1f0be141eaef6b55a8b23",
+      "variant": "mosaic",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_44",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0225,
+      "mae_pp": 1.5,
+      "released": [
+        0.19,
+        0.663,
+        0.147
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_last_two_weeks__naics_48__r1",
+      "entry_sha256": "5f740c29abc62d7dd6aae9dc28a9be8959e497b4e46b65434f29bd2ba1074aec",
+      "variant": "mosaic",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_48",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.015,
+      "mae_pp": 1.0,
+      "released": [
+        0.111,
+        0.718,
+        0.171
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_last_two_weeks__naics_51__r1",
+      "entry_sha256": "e01821a0a10194dc4237830812745420021158718cccb9f40cfc6fa36803da84",
+      "variant": "mosaic",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_51",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.021,
+      "mae_pp": 1.4,
+      "released": [
+        0.459,
+        0.389,
+        0.152
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_last_two_weeks__naics_52__r1",
+      "entry_sha256": "2487296806e7d93df674966863d6a67685382e749f882d98dfb22faa27645b55",
+      "variant": "mosaic",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_52",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0495,
+      "mae_pp": 3.3,
+      "released": [
+        0.375,
+        0.487,
+        0.138
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_last_two_weeks__naics_53__r1",
+      "entry_sha256": "63c83866015a0f11b9118767bd236ced6ffddf2d3e44d3fff24b251dbbad9344",
+      "variant": "mosaic",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_53",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.013,
+      "mae_pp": 0.866667,
+      "released": [
+        0.327,
+        0.515,
+        0.158
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_last_two_weeks__naics_54__r1",
+      "entry_sha256": "85cb3cc017f57a18c7364ce980e00fcd23855ff43b97bff964cb9695a8ed1ada",
+      "variant": "mosaic",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_54",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.007,
+      "mae_pp": 0.466667,
+      "released": [
+        0.414,
+        0.473,
+        0.113
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_last_two_weeks__naics_56__r1",
+      "entry_sha256": "9e5fed51ca8a3c104e99a8f3cf2140457fcb71393ffc98ef09a2c2e5a3a0298f",
+      "variant": "mosaic",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_56",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.034,
+      "mae_pp": 2.266667,
+      "released": [
+        0.211,
+        0.63,
+        0.159
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_last_two_weeks__naics_61__r1",
+      "entry_sha256": "483c9593e492280cc12cedfda1c190a4788339f8cefdeeb0c90bd448ff19408c",
+      "variant": "mosaic",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_61",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.022,
+      "mae_pp": 1.466667,
+      "released": [
+        0.444,
+        0.456,
+        0.1
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_last_two_weeks__naics_62__r1",
+      "entry_sha256": "e9f10e7a5d42bae2ad307763b62116a8056ee831451b8e47eeb04cda920da343",
+      "variant": "mosaic",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_62",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0065,
+      "mae_pp": 0.433333,
+      "released": [
+        0.255,
+        0.603,
+        0.142
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_last_two_weeks__naics_71__r1",
+      "entry_sha256": "94f82e707a547f7dd0449c9ac0a81805b9a781de60e28e71575aa9ab9fd23d83",
+      "variant": "mosaic",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_71",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.020195,
+      "mae_pp": 1.346333,
+      "released": [
+        0.194805,
+        0.614386,
+        0.190809
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_last_two_weeks__naics_72__r1",
+      "entry_sha256": "c8881d86320ee2c3ba36ba657fb4ec5f9375c583e62b9650bc088a5cd92bb86e",
+      "variant": "mosaic",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_72",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.022,
+      "mae_pp": 1.466667,
+      "released": [
+        0.137,
+        0.675,
+        0.188
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_last_two_weeks__naics_81__r1",
+      "entry_sha256": "4f8ac54e4cf6c433c8a1cc5aa7717da479d170826f0332380017b8dd690e9cf7",
+      "variant": "mosaic",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_81",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0135,
+      "mae_pp": 0.9,
+      "released": [
+        0.134,
+        0.728,
+        0.138
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_last_two_weeks__naics_XX__r1",
+      "entry_sha256": "618d0394ebbe1590bba199f943fb4644ea2719d0cbdcb6d7afd1f8bb8e486da1",
+      "variant": "mosaic",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_XX",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0405,
+      "mae_pp": 2.7,
+      "released": [
+        0.38,
+        0.44,
+        0.18
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_last_two_weeks__size_A__r1",
+      "entry_sha256": "9df670555fa3947e33047d646dd47ba556bb1ed0ab2330823ad051397ab3a2d4",
+      "variant": "mosaic",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "size_A",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.006635,
+      "mae_pp": 0.442333,
+      "released": [
+        0.232232,
+        0.632633,
+        0.135135
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_last_two_weeks__size_B__r1",
+      "entry_sha256": "9f01211d52ba54f25e3bf78e8fa72c2f02f464fc1bb49cbe35c3733ed190f3c0",
+      "variant": "mosaic",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "size_B",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.008,
+      "mae_pp": 0.533333,
+      "released": [
+        0.246,
+        0.624,
+        0.13
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_last_two_weeks__size_C__r1",
+      "entry_sha256": "c07067dc7fa251418d7c9cd8b9e9aa1c3de649dbf2829903bba27b60624dbc57",
+      "variant": "mosaic",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "size_C",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0175,
+      "mae_pp": 1.166667,
+      "released": [
+        0.255,
+        0.596,
+        0.149
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_last_two_weeks__size_D__r1",
+      "entry_sha256": "d1244993974bfa2e3b3cbf8ffa1bedf63865d80bbacc5071188ec6476871885b",
+      "variant": "mosaic",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "size_D",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.012438,
+      "mae_pp": 0.8292,
+      "released": [
+        0.286713,
+        0.562438,
+        0.150849
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_last_two_weeks__size_E__r1",
+      "entry_sha256": "56407a194971467726a92b8c82d833f3e605d5c35119b24c0f17585a97adcc42",
+      "variant": "mosaic",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "size_E",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.015,
+      "mae_pp": 1.0,
+      "released": [
+        0.319,
+        0.501,
+        0.18
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_last_two_weeks__size_F__r1",
+      "entry_sha256": "bcf0a74138bb89d246cb5dcd911d8a67ff7e2ee05551568f9931f0913bd501ff",
+      "variant": "mosaic",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "size_F",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.011,
+      "mae_pp": 0.733333,
+      "released": [
+        0.39,
+        0.416,
+        0.194
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_last_two_weeks__size_G__r1",
+      "entry_sha256": "cda62764e66460473e33522bb01d24c96167beb360f64e5af14c53a7f2077be4",
+      "variant": "mosaic",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "size_G",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.057,
+      "mae_pp": 3.8,
+      "released": [
+        0.387,
+        0.383,
+        0.23
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_next_six_months__overall__r1",
+      "entry_sha256": "c25a5117b7e151a632cac1eedd34a1c827a944f1a4e3e3669f87485628b3daec",
+      "variant": "mosaic",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.0065,
+      "mae_pp": 0.433333,
+      "released": [
+        0.283,
+        0.456,
+        0.261
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_next_six_months__naics_21__r1",
+      "entry_sha256": "c032ae530d912ff41dcae0ed999933da4e61b63f7c88b76e9757ca18cbb7cbb6",
+      "variant": "mosaic",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_21",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.1275,
+      "mae_pp": 8.5,
+      "released": [
+        0.185,
+        0.709,
+        0.106
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_next_six_months__naics_23__r1",
+      "entry_sha256": "793eb365d57aa4fcf9efd1b83f7c6425d1c03b9b4a2fbbedcb0896c70b8e26be",
+      "variant": "mosaic",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_23",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.016,
+      "mae_pp": 1.066667,
+      "released": [
+        0.202,
+        0.548,
+        0.25
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_next_six_months__naics_31__r1",
+      "entry_sha256": "489fbb0b8355f5d9bfd36a683af05f61bff1934f23ca2eabb34b65435fc3e0d1",
+      "variant": "mosaic",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_31",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.062,
+      "mae_pp": 4.133333,
+      "released": [
+        0.328,
+        0.446,
+        0.226
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_next_six_months__naics_42__r1",
+      "entry_sha256": "3129536841aa262374d64840747aa8ed153f02aac5b701a19fff0a3018c04f35",
+      "variant": "mosaic",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_42",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.025924,
+      "mae_pp": 1.728238,
+      "released": [
+        0.2927072927072927,
+        0.42357642357642356,
+        0.2837162837162837
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_next_six_months__naics_44__r1",
+      "entry_sha256": "f4af0699593b5c7912acb31aa06074592ecf6021d231bf5d63afc443e87769d0",
+      "variant": "mosaic",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_44",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.0165,
+      "mae_pp": 1.1,
+      "released": [
+        0.23,
+        0.504,
+        0.266
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_next_six_months__naics_48__r1",
+      "entry_sha256": "5736db9b2835d37a7959a9b754a6870b00896fcec9dfa52b82070c238bfabb6b",
+      "variant": "mosaic",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_48",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.013564,
+      "mae_pp": 0.904267,
+      "released": [
+        0.14985,
+        0.564436,
+        0.285714
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_next_six_months__naics_51__r1",
+      "entry_sha256": "ee2386e558593e8fdaca6334e614add2d419c382985b93fdb014b169d8058f75",
+      "variant": "mosaic",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_51",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.081791,
+      "mae_pp": 5.452753,
+      "released": [
+        0.4524524524524524,
+        0.2562562562562562,
+        0.2912912912912913
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_next_six_months__naics_52__r1",
+      "entry_sha256": "27bf4738b699f210236666c04cc83ae26f6b5f138cbf25dfd1f45089664cd09f",
+      "variant": "mosaic",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_52",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.0425,
+      "mae_pp": 2.833333,
+      "released": [
+        0.436,
+        0.324,
+        0.24
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_next_six_months__naics_53__r1",
+      "entry_sha256": "76b67e40a8c2ab2c85d713ad80a4152327b231a139ae6e95bd4967c17f52acab",
+      "variant": "mosaic",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_53",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.0265,
+      "mae_pp": 1.766667,
+      "released": [
+        0.363,
+        0.388,
+        0.249
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_next_six_months__naics_54__r1",
+      "entry_sha256": "805b4a1a24c16973d67d3474f7c56d0a810c082f31f0b601b4d4e770d72d0817",
+      "variant": "mosaic",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_54",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.0155,
+      "mae_pp": 1.033333,
+      "released": [
+        0.453,
+        0.307,
+        0.24
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_next_six_months__naics_56__r1",
+      "entry_sha256": "484e49753722d88991908c99fdc8c1fe30abac24b306a5d9283576916830c10a",
+      "variant": "mosaic",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_56",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.012,
+      "mae_pp": 0.8,
+      "released": [
+        0.271,
+        0.469,
+        0.26
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_next_six_months__naics_61__r1",
+      "entry_sha256": "7f005425e7782df6949c4363a07d4de9c1b4c4f78769e3775641dbe74d82becd",
+      "variant": "mosaic",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_61",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.0375,
+      "mae_pp": 2.5,
+      "released": [
+        0.485,
+        0.313,
+        0.202
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_next_six_months__naics_62__r1",
+      "entry_sha256": "768917ba334411e1490c65645998b6ebf28a2a9a6928483e944d780faa2d8416",
+      "variant": "mosaic",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_62",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.0165,
+      "mae_pp": 1.1,
+      "released": [
+        0.285,
+        0.438,
+        0.277
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_next_six_months__naics_71__r1",
+      "entry_sha256": "90b58882268a13596d51836029efde76bbd903d854accc5b8f664b2ee548d6eb",
+      "variant": "mosaic",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_71",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.030469,
+      "mae_pp": 2.031298,
+      "released": [
+        0.23823823823823823,
+        0.46946946946946944,
+        0.29229229229229226
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_next_six_months__naics_72__r1",
+      "entry_sha256": "e49a06dd5fcc525e4d7e91351bc2b276c0a852c83245cfaf50c6e0eea0355ed0",
+      "variant": "mosaic",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_72",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.021,
+      "mae_pp": 1.4,
+      "released": [
+        0.151,
+        0.557,
+        0.292
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_next_six_months__naics_81__r1",
+      "entry_sha256": "14596795a051d331a947ec59552720c3e1886216308cfd93a681cd6d92c00d08",
+      "variant": "mosaic",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_81",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.0245,
+      "mae_pp": 1.633333,
+      "released": [
+        0.155,
+        0.582,
+        0.263
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_next_six_months__naics_XX__r1",
+      "entry_sha256": "7a00aadfb9d06f729df26bf968ff4bf2287366c1b4a1710980fea1c13bfbbee9",
+      "variant": "mosaic",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_XX",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.079,
+      "mae_pp": 5.266667,
+      "released": [
+        0.51,
+        0.238,
+        0.252
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_next_six_months__size_A__r1",
+      "entry_sha256": "292e8665d48948716c65417dc0353c5d461ac755931ea950f7d4096df0372210",
+      "variant": "mosaic",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "size_A",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.0095,
+      "mae_pp": 0.633333,
+      "released": [
+        0.262,
+        0.49,
+        0.248
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_next_six_months__size_B__r1",
+      "entry_sha256": "58125e4596a4ed46f9896e63dca637083db86858514a6d69ec963851c98737be",
+      "variant": "mosaic",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "size_B",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.009,
+      "mae_pp": 0.6,
+      "released": [
+        0.287,
+        0.45,
+        0.263
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_next_six_months__size_C__r1",
+      "entry_sha256": "7eb50aa96fe843f190baa944dd3bed9c7b02c47c4c09fd5c46950966b839b150",
+      "variant": "mosaic",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "size_C",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.015,
+      "mae_pp": 1.0,
+      "released": [
+        0.298,
+        0.414,
+        0.288
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_next_six_months__size_D__r1",
+      "entry_sha256": "5cdf7f75e29c0bf1cb8a2585c5ee337923cad81c45ec15dbebf4ad0435f13a95",
+      "variant": "mosaic",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "size_D",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.0125,
+      "mae_pp": 0.833333,
+      "released": [
+        0.345,
+        0.363,
+        0.292
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_next_six_months__size_E__r1",
+      "entry_sha256": "b2d6f72f31084bcd56520aa6bc9ff3a85e932f0581078e5cb72704dc3ab3b065",
+      "variant": "mosaic",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "size_E",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.0335,
+      "mae_pp": 2.233333,
+      "released": [
+        0.399,
+        0.275,
+        0.326
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_next_six_months__size_F__r1",
+      "entry_sha256": "fbd7b153d1663f805864729a7e028c77e95471b4ed7ac6283e3fd7cbca8de383",
+      "variant": "mosaic",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "size_F",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.022,
+      "mae_pp": 1.466667,
+      "released": [
+        0.478,
+        0.209,
+        0.313
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__anchored3__ai_use_next_six_months__size_G__r1",
+      "entry_sha256": "bda5ea7c65a4a52ad69e5e36207eb478d5857e42d2b3d0ef883d2833bb2eb76e",
+      "variant": "mosaic",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "size_G",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.033,
+      "mae_pp": 2.2,
+      "released": [
+        0.539,
+        0.184,
+        0.277
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_last_two_weeks__overall__r1",
+      "entry_sha256": "d6299c870ceb1a1ec326076b7c5a2fd5adf3918ad68de902f9406c7de3b4ef9a",
+      "variant": "research-1",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.215614,
+      "mae_pp": 14.374267,
+      "released": [
+        0.245754,
+        0.614386,
+        0.13986
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_last_two_weeks__naics_21__r1",
+      "entry_sha256": "a5953bc6e3a2925cdbe9a34ad0de61561117c458f58e62563c95c0347f981169",
+      "variant": "research-1",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_21",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.098285,
+      "mae_pp": 6.552333,
+      "released": [
+        0.151848,
+        0.785215,
+        0.062937
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_last_two_weeks__naics_23__r1",
+      "entry_sha256": "22da044b9250f83c5c93fae1b5d6dfaf41368585688ff9a7efb71c28cc45c88e",
+      "variant": "research-1",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_23",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.163,
+      "mae_pp": 10.866667,
+      "released": [
+        0.165,
+        0.72,
+        0.115
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_last_two_weeks__naics_31__r1",
+      "entry_sha256": "5ae0b95e5dc77a19ca613b0876ba17e24c7b5892d7c2f27c934c0e76ca2c56a6",
+      "variant": "research-1",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_31",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.250378,
+      "mae_pp": 16.691867,
+      "released": [
+        0.277277,
+        0.621622,
+        0.101101
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_last_two_weeks__naics_42__r1",
+      "entry_sha256": "41fa228785436e89e3d2b9833c6626bfa4f35214f7b68dc371db4c64195bdb34",
+      "variant": "research-1",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_42",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.2065,
+      "mae_pp": 13.766667,
+      "released": [
+        0.227,
+        0.653,
+        0.12
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_last_two_weeks__naics_44__r1",
+      "entry_sha256": "5cc3306dbc91d21e4e3f9e088f0a83b537b07357ae7cf901ba38e10c51a565a3",
+      "variant": "research-1",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_44",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.193,
+      "mae_pp": 12.866667,
+      "released": [
+        0.19,
+        0.663,
+        0.147
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_last_two_weeks__naics_48__r1",
+      "entry_sha256": "bcda21a4fd3279482164edb9fa40d30316d0d5b73d17fdbf914f3d5afe98b246",
+      "variant": "research-1",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_48",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.152,
+      "mae_pp": 10.133333,
+      "released": [
+        0.111,
+        0.718,
+        0.171
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_last_two_weeks__naics_51__r1",
+      "entry_sha256": "2a7e698e01814008ab545ee5f2f8cb7b0dd2f2523a35d9fc80dadd4fc2e167c3",
+      "variant": "research-1",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_51",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.2035,
+      "mae_pp": 13.566667,
+      "released": [
+        0.459,
+        0.389,
+        0.152
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_last_two_weeks__naics_52__r1",
+      "entry_sha256": "0a9d0b320c68fcbd35a873de13ef9175875f4685a1564b19a5798d4996911b50",
+      "variant": "research-1",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_52",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.283,
+      "mae_pp": 18.866667,
+      "released": [
+        0.375,
+        0.487,
+        0.138
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_last_two_weeks__naics_53__r1",
+      "entry_sha256": "9d805de1984074d50b06129c8a64ec4a377bb9bc933678be73b9d5d692fb7bad",
+      "variant": "research-1",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_53",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.27,
+      "mae_pp": 18.0,
+      "released": [
+        0.327,
+        0.515,
+        0.158
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_last_two_weeks__naics_54__r1",
+      "entry_sha256": "9018c69bd59a5fc92c1a6de6779d472977314563097d3955bfb549bcb5ed5517",
+      "variant": "research-1",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_54",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.248,
+      "mae_pp": 16.533333,
+      "released": [
+        0.414,
+        0.473,
+        0.113
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_last_two_weeks__naics_56__r1",
+      "entry_sha256": "d82e8fc8f0e12c3712804505d0068c97ee934c49ef9374adc7bbd05c11698efe",
+      "variant": "research-1",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_56",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.2075,
+      "mae_pp": 13.833333,
+      "released": [
+        0.211,
+        0.63,
+        0.159
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_last_two_weeks__naics_61__r1",
+      "entry_sha256": "5e9448827f8035199d019358bd702674ecf0175355e46efba0ea1aa53704c511",
+      "variant": "research-1",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_61",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.279,
+      "mae_pp": 18.6,
+      "released": [
+        0.444,
+        0.456,
+        0.1
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_last_two_weeks__naics_62__r1",
+      "entry_sha256": "4701cdced874ba72b36bcfd25c24d28722656dbc689e69f97476af43dadb2eb7",
+      "variant": "research-1",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_62",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.232,
+      "mae_pp": 15.466667,
+      "released": [
+        0.255,
+        0.603,
+        0.142
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_last_two_weeks__naics_71__r1",
+      "entry_sha256": "03d09faf54ddfcc20d37837ea8ac61fdafd22a3408446b437b884967a8e24dc1",
+      "variant": "research-1",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_71",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.216614,
+      "mae_pp": 14.440933,
+      "released": [
+        0.194805,
+        0.614386,
+        0.190809
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_last_two_weeks__naics_72__r1",
+      "entry_sha256": "1a6dd9bbd9cf2aaa72f763a80b08c65188e10f01d8ac351e26f588edbdf3a4de",
+      "variant": "research-1",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_72",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.2095,
+      "mae_pp": 13.966667,
+      "released": [
+        0.137,
+        0.675,
+        0.188
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_last_two_weeks__naics_81__r1",
+      "entry_sha256": "0ce3fb069b261a729d5fd5d8c1ed8d538b619ba54906cd16624528d13d988e2b",
+      "variant": "research-1",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_81",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.1505,
+      "mae_pp": 10.033333,
+      "released": [
+        0.134,
+        0.728,
+        0.138
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_last_two_weeks__naics_XX__r1",
+      "entry_sha256": "a659ca932c21bdf30bc5149a133c58667dfbedbf36d56f80aabf0e1307412d72",
+      "variant": "research-1",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "naics_XX",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.27,
+      "mae_pp": 18.0,
+      "released": [
+        0.38,
+        0.44,
+        0.18
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_last_two_weeks__size_A__r1",
+      "entry_sha256": "2c44a6e90644a570d9ed41df1474e2d14b0d2a8db5f7f49cc1228b6f55cc8975",
+      "variant": "research-1",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "size_A",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.222367,
+      "mae_pp": 14.824467,
+      "released": [
+        0.232232,
+        0.632633,
+        0.135135
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_last_two_weeks__size_B__r1",
+      "entry_sha256": "e97ad829146eee500fb46d00d87a48d0b7ed142ccfc127c58a965bcb4057a6da",
+      "variant": "research-1",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "size_B",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.221,
+      "mae_pp": 14.733333,
+      "released": [
+        0.246,
+        0.624,
+        0.13
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_last_two_weeks__size_C__r1",
+      "entry_sha256": "8e5a73e9c7e96ab8e79894a57cfa43b3fdd8969dc323e30f708db96825375892",
+      "variant": "research-1",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "size_C",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.239,
+      "mae_pp": 15.933333,
+      "released": [
+        0.255,
+        0.596,
+        0.149
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_last_two_weeks__size_D__r1",
+      "entry_sha256": "cc62c047f376d74694b247cdfcff5d0678d030ac15a88f77ff6ba7b78182decc",
+      "variant": "research-1",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "size_D",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.234062,
+      "mae_pp": 15.604133,
+      "released": [
+        0.286713,
+        0.562438,
+        0.150849
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_last_two_weeks__size_E__r1",
+      "entry_sha256": "b0e3c1e8d2c5b62dd53acd8db041d0da487e9912a57e8f12010e42fdac3f97b6",
+      "variant": "research-1",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "size_E",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.2415,
+      "mae_pp": 16.1,
+      "released": [
+        0.319,
+        0.501,
+        0.18
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_last_two_weeks__size_F__r1",
+      "entry_sha256": "78e290f8eb2073da6e3730d305e8ed0aa3012d219aa6728ab76bd162ff0d5296",
+      "variant": "research-1",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "size_F",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.3065,
+      "mae_pp": 20.433333,
+      "released": [
+        0.39,
+        0.416,
+        0.194
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_last_two_weeks__size_G__r1",
+      "entry_sha256": "d8788fff8f442203de264e74876b8875afaa34cb4be56770ab3e6fe1b6250feb",
+      "variant": "research-1",
+      "question_id": "ai_use_last_two_weeks",
+      "group_id": "size_G",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.202,
+      "mae_pp": 13.466667,
+      "released": [
+        0.387,
+        0.383,
+        0.23
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_next_six_months__overall__r1",
+      "entry_sha256": "23fb61490b79b3c2cb952f6386ef8e75a18571b432985905fe24a5e759d90547",
+      "variant": "research-1",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.199,
+      "mae_pp": 13.266667,
+      "released": [
+        0.283,
+        0.456,
+        0.261
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_next_six_months__naics_21__r1",
+      "entry_sha256": "6c7b0ff6591f2b6df1c48f37719ac4f0f5fdf6889b19e5aed07d697c711b9ead",
+      "variant": "research-1",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_21",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.117,
+      "mae_pp": 7.8,
+      "released": [
+        0.185,
+        0.709,
+        0.106
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_next_six_months__naics_23__r1",
+      "entry_sha256": "638a8ff02d17e47ed7dc3971a8ef379fccd275cb04b3552f6ea7529fc6cf1013",
+      "variant": "research-1",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_23",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.217,
+      "mae_pp": 14.466667,
+      "released": [
+        0.202,
+        0.548,
+        0.25
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_next_six_months__naics_31__r1",
+      "entry_sha256": "341d4aca27ff6440185c5092b88706c66a2d1891d24b48b43ad70d9fe6a0dc7f",
+      "variant": "research-1",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_31",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.2505,
+      "mae_pp": 16.7,
+      "released": [
+        0.328,
+        0.446,
+        0.226
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_next_six_months__naics_42__r1",
+      "entry_sha256": "8545cd6fe6b86d86d062fa3d94a54f3ba81f9b4f84752870eecdb202299342db",
+      "variant": "research-1",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_42",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.273924,
+      "mae_pp": 18.261572,
+      "released": [
+        0.2927072927072927,
+        0.42357642357642356,
+        0.2837162837162837
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_next_six_months__naics_44__r1",
+      "entry_sha256": "0b19eb32562b8911546a66c546f050b317b3d06cbb7a78af3447b045babf3f8d",
+      "variant": "research-1",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_44",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.2225,
+      "mae_pp": 14.833333,
+      "released": [
+        0.23,
+        0.504,
+        0.266
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_next_six_months__naics_48__r1",
+      "entry_sha256": "42c8a2efb20dcd91c57a9d1d79770bf405c8d66d950c3a5ebac45594b8a5de3a",
+      "variant": "research-1",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_48",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.205564,
+      "mae_pp": 13.704267,
+      "released": [
+        0.14985,
+        0.564436,
+        0.285714
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_next_six_months__naics_51__r1",
+      "entry_sha256": "5ca67090856ee4aa31baa059ee5f1075ddaf239651c6327bba114bf0a9dc6746",
+      "variant": "research-1",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_51",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.183744,
+      "mae_pp": 12.249583,
+      "released": [
+        0.4524524524524524,
+        0.2562562562562562,
+        0.2912912912912913
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_next_six_months__naics_52__r1",
+      "entry_sha256": "15dc4b4f442b9c92d1fcfadd218888fa3878683d8b8c8868a10d4c9ef255e7ec",
+      "variant": "research-1",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_52",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.271,
+      "mae_pp": 18.066667,
+      "released": [
+        0.436,
+        0.324,
+        0.24
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_next_six_months__naics_53__r1",
+      "entry_sha256": "2fe5d672371a2d5153c79767177c23dd0d118cd5fbbb97f0624dba163c43c3bf",
+      "variant": "research-1",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_53",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.312,
+      "mae_pp": 20.8,
+      "released": [
+        0.363,
+        0.388,
+        0.249
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_next_six_months__naics_54__r1",
+      "entry_sha256": "a76053d8b517f6c01384dc3915cea9738c428be1ff4c7555ec50cc428a79f41e",
+      "variant": "research-1",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_54",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.2825,
+      "mae_pp": 18.833333,
+      "released": [
+        0.453,
+        0.307,
+        0.24
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_next_six_months__naics_56__r1",
+      "entry_sha256": "7874563229a87aa11d156c2612a30e38c02b80942945c0a1a2fecb6ff56f114e",
+      "variant": "research-1",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_56",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.2705,
+      "mae_pp": 18.033333,
+      "released": [
+        0.271,
+        0.469,
+        0.26
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_next_six_months__naics_61__r1",
+      "entry_sha256": "a15f5c3c4be660b16b7c595652eba0c358157008f67ebfe727e1b8b3cab6169e",
+      "variant": "research-1",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_61",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.282,
+      "mae_pp": 18.8,
+      "released": [
+        0.485,
+        0.313,
+        0.202
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_next_six_months__naics_62__r1",
+      "entry_sha256": "eb0589ea4d275dc55edc46b8c08b5f1c5050473d0c07daa6cfb8faa3336d02fb",
+      "variant": "research-1",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_62",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.2895,
+      "mae_pp": 19.3,
+      "released": [
+        0.285,
+        0.438,
+        0.277
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_next_six_months__naics_71__r1",
+      "entry_sha256": "b2de7d941bba58a452cf3158713b483cac54b768b741830ac1cffdff1be3e955",
+      "variant": "research-1",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_71",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.220531,
+      "mae_pp": 14.702035,
+      "released": [
+        0.23823823823823823,
+        0.46946946946946944,
+        0.29229229229229226
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_next_six_months__naics_72__r1",
+      "entry_sha256": "df5e19ee521651a7665cf931522c628505037eaad12c2fbee22cdc4dced390ab",
+      "variant": "research-1",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_72",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.228,
+      "mae_pp": 15.2,
+      "released": [
+        0.151,
+        0.557,
+        0.292
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_next_six_months__naics_81__r1",
+      "entry_sha256": "41db2099d98f69dba4c7959a72a14a812ba237fa8d3afb4fa44d10a60ba862fb",
+      "variant": "research-1",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_81",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.1245,
+      "mae_pp": 8.3,
+      "released": [
+        0.155,
+        0.582,
+        0.263
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_next_six_months__naics_XX__r1",
+      "entry_sha256": "fcf6edb7ed1c598fa7e7b358f64a453602a6e65a8bc028ba0f6a44b802c4b6e6",
+      "variant": "research-1",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "naics_XX",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.3555,
+      "mae_pp": 23.7,
+      "released": [
+        0.51,
+        0.238,
+        0.252
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_next_six_months__size_A__r1",
+      "entry_sha256": "1360363a4d5dfac00397fa49ed99a8ad5809a6099bc839af89fc9911d3d1ae0b",
+      "variant": "research-1",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "size_A",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.2275,
+      "mae_pp": 15.166667,
+      "released": [
+        0.262,
+        0.49,
+        0.248
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_next_six_months__size_B__r1",
+      "entry_sha256": "82f83ce87e83b90f2c16906eac2104b4d6a6aa5914d45d50b15436d000a19431",
+      "variant": "research-1",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "size_B",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.265,
+      "mae_pp": 17.666667,
+      "released": [
+        0.287,
+        0.45,
+        0.263
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_next_six_months__size_C__r1",
+      "entry_sha256": "81755132c360ab96beb8e83076730e0e9e91dffc4d029473520c29691dc5d5fb",
+      "variant": "research-1",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "size_C",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.251,
+      "mae_pp": 16.733333,
+      "released": [
+        0.298,
+        0.414,
+        0.288
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_next_six_months__size_D__r1",
+      "entry_sha256": "19f2d2e4d72afece845640e031f3121cd4c38c781c269a9bcfefe8f90ebd68eb",
+      "variant": "research-1",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "size_D",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.312,
+      "mae_pp": 20.8,
+      "released": [
+        0.345,
+        0.363,
+        0.292
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_next_six_months__size_E__r1",
+      "entry_sha256": "e27e8193d67e79815abb9dc5e581364244ed3e45834a5a47a796882786dfcfe1",
+      "variant": "research-1",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "size_E",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.3515,
+      "mae_pp": 23.433333,
+      "released": [
+        0.399,
+        0.275,
+        0.326
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_next_six_months__size_F__r1",
+      "entry_sha256": "7c87220b71319b832a1ef4ff9731d2d31b95ab0282845836349a74344228c2b9",
+      "variant": "research-1",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "size_F",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.356,
+      "mae_pp": 23.733333,
+      "released": [
+        0.478,
+        0.209,
+        0.313
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "us-census-btos-ai-202624__ai_use_next_six_months__size_G__r1",
+      "entry_sha256": "e6d7a34f3d6632815cc648bfbe02c3123c51e274cde7fcb887b8ea9f4fd6395d",
+      "variant": "research-1",
+      "question_id": "ai_use_next_six_months",
+      "group_id": "size_G",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "stated_intent",
+      "tvd": 0.199,
+      "mae_pp": 13.266667,
+      "released": [
+        0.539,
+        0.184,
+        0.277
+      ],
+      "released_values_public": true
+    }
+  ]
+}

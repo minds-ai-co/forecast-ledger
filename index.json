@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-03T15:09:11Z",
+  "as_of": "2026-12-03T15:21:02Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-03T15:05:31Z",
+  "latest_event_at": "2026-12-03T15:20:36Z",
   "chain_head_sha256": "5b925369b8c71ef48525cb9d23d9bdb2ce5c3a790229af578a3a8467965d9b3f",
   "proof_only_entries": 9,
   "counts": {
     "targets": 289,
-    "targets_scored": 69,
-    "targets_pending": 217,
+    "targets_scored": 70,
+    "targets_pending": 216,
     "targets_not_scoreable": 3,
     "entries": 5890,
     "batches": 549,
-    "entries_scored": 1520,
-    "entries_pending": 4097,
+    "entries_scored": 1620,
+    "entries_pending": 3997,
     "entries_not_scoreable": 273,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -62,11 +62,11 @@
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
-      "surveys": 57,
-      "questions": 185,
-      "tvd": 0.057088,
-      "mae_pp": 1.77397,
-      "pearson_r": 0.963658,
+      "surveys": 58,
+      "questions": 187,
+      "tvd": 0.056559,
+      "mae_pp": 1.760432,
+      "pearson_r": 0.963981,
       "ordinal_questions": 100,
       "wasserstein": 0.017814
     },
@@ -103,20 +103,20 @@
         "wasserstein": 0.017082
       },
       "stated_intent": {
-        "surveys": 25,
-        "questions": 36,
-        "tvd": 0.027635,
-        "mae_pp": 0.95527,
-        "pearson_r": 0.993838,
+        "surveys": 26,
+        "questions": 37,
+        "tvd": 0.027064,
+        "mae_pp": 0.941164,
+        "pearson_r": 0.993992,
         "ordinal_questions": 11,
         "wasserstein": 0.02374
       },
       "behaviour": {
-        "surveys": 13,
-        "questions": 19,
-        "tvd": 0.244677,
-        "mae_pp": 4.066218,
-        "pearson_r": 0.79813,
+        "surveys": 14,
+        "questions": 20,
+        "tvd": 0.23288,
+        "mae_pp": 3.89206,
+        "pearson_r": 0.810352,
         "ordinal_questions": 0,
         "wasserstein": null
       }
@@ -126,11 +126,11 @@
         "label": "Additional research forecast 1",
         "forecasts_locked": 1693,
         "scored": {
-          "surveys": 43,
-          "questions": 163,
-          "tvd": 0.101937,
-          "mae_pp": 3.930447,
-          "pearson_r": 0.941226,
+          "surveys": 44,
+          "questions": 165,
+          "tvd": 0.103214,
+          "mae_pp": 4.050326,
+          "pearson_r": 0.939339,
           "ordinal_questions": 101,
           "wasserstein": 0.047573
         }
@@ -246,17 +246,17 @@
       }
     },
     "approximation": {
-      "value": 0.88781,
-      "series": 56,
-      "surveys": 69,
-      "questions": 197,
+      "value": 0.889689,
+      "series": 57,
+      "surveys": 70,
+      "questions": 199,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
-      "value": 0.979387,
-      "series": 8,
-      "surveys": 12,
-      "questions": 337,
+      "value": 0.979589,
+      "series": 9,
+      "surveys": 13,
+      "questions": 385,
       "weighting": "each series weighted equally; questions averaged within a series"
     }
   },
@@ -475,42 +475,42 @@
     "stated_intent": {
       "research-1": {
         "overall": {
-          "n": 34,
-          "n_distribution": 34,
-          "tvd": 0.073212,
-          "mae_pp": 2.557553
+          "n": 35,
+          "n_distribution": 35,
+          "tvd": 0.076806,
+          "mae_pp": 2.863528
         },
         "subgroups": {
-          "n": 18,
-          "n_distribution": 18,
-          "tvd": 0.090029,
-          "mae_pp": 2.589591
-        },
-        "all": {
-          "n": 52,
-          "n_distribution": 52,
-          "tvd": 0.079033,
-          "mae_pp": 2.568643
-        }
-      },
-      "mosaic": {
-        "overall": {
-          "n": 36,
-          "n_distribution": 36,
-          "tvd": 0.027635,
-          "mae_pp": 0.95527
-        },
-        "subgroups": {
-          "n": 41,
-          "n_distribution": 41,
-          "tvd": 0.054949,
-          "mae_pp": 1.569618
+          "n": 42,
+          "n_distribution": 42,
+          "tvd": 0.183066,
+          "mae_pp": 10.741986
         },
         "all": {
           "n": 77,
           "n_distribution": 77,
-          "tvd": 0.042179,
-          "mae_pp": 1.282391
+          "tvd": 0.134766,
+          "mae_pp": 7.160869
+        }
+      },
+      "mosaic": {
+        "overall": {
+          "n": 37,
+          "n_distribution": 37,
+          "tvd": 0.027064,
+          "mae_pp": 0.941164
+        },
+        "subgroups": {
+          "n": 65,
+          "n_distribution": 65,
+          "tvd": 0.04671,
+          "mae_pp": 1.793399
+        },
+        "all": {
+          "n": 102,
+          "n_distribution": 102,
+          "tvd": 0.039584,
+          "mae_pp": 1.484255
         }
       },
       "research-4e71fe": {
@@ -652,22 +652,27 @@
     "behaviour": {
       "research-1": {
         "overall": {
-          "n": 19,
-          "n_distribution": 15,
-          "tvd": 0.347254,
-          "mae_pp": 5.388275,
+          "n": 20,
+          "n_distribution": 16,
+          "tvd": 0.339027,
+          "mae_pp": 5.9499,
           "numeric": {
             "n": 4,
             "abs_error": 718.300125,
             "pct_error": 2876.243624
           }
         },
-        "subgroups": null,
+        "subgroups": {
+          "n": 24,
+          "n_distribution": 24,
+          "tvd": 0.2208,
+          "mae_pp": 14.720017
+        },
         "all": {
-          "n": 19,
-          "n_distribution": 15,
-          "tvd": 0.347254,
-          "mae_pp": 5.388275,
+          "n": 44,
+          "n_distribution": 40,
+          "tvd": 0.268091,
+          "mae_pp": 11.21197,
           "numeric": {
             "n": 4,
             "abs_error": 718.300125,
@@ -677,22 +682,22 @@
       },
       "mosaic": {
         "overall": {
-          "n": 14,
-          "n_distribution": 14,
-          "tvd": 0.208011,
-          "mae_pp": 3.262974
+          "n": 15,
+          "n_distribution": 15,
+          "tvd": 0.194726,
+          "mae_pp": 3.084313
         },
         "subgroups": {
-          "n": 16,
-          "n_distribution": 16,
-          "tvd": 0.037547,
-          "mae_pp": 2.014318
+          "n": 40,
+          "n_distribution": 40,
+          "tvd": 0.029259,
+          "mae_pp": 1.755074
         },
         "all": {
-          "n": 30,
-          "n_distribution": 30,
-          "tvd": 0.117097,
-          "mae_pp": 2.597024
+          "n": 55,
+          "n_distribution": 55,
+          "tvd": 0.074386,
+          "mae_pp": 2.117594
         }
       },
       "research-4e71fe": {
@@ -27161,9 +27166,9 @@
       },
       "audience": null,
       "wave": "BTOS cycle 202624 (collection November 16 to November 29, 2026)",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -27172,7 +27177,7 @@
       ],
       "cutoff_utc": "2026-12-02T05:00:00Z",
       "first_lock_utc": "2026-12-01T23:11:16Z",
-      "released_at": null,
+      "released_at": "2026-12-03T05:00:00Z",
       "publication_url": "https://www.census.gov/hfp/btos/data_downloads",
       "forecasts_count": 100,
       "variants": [
@@ -27183,7 +27188,7 @@
         "research-1": "forecasts/us-census-btos-ai-202624/research-1.json",
         "mosaic": "forecasts/us-census-btos-ai-202624/mosaic.json"
       },
-      "results": null,
+      "results": "results/us-census-btos-ai-202624.json",
       "batches": [
         {
           "batch_id": "us-census-btos-ai-202624__anchored3__20261201T231116088075Z__s5784",
@@ -27213,7 +27218,102 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "2-3",
+          "questions": 1,
+          "accuracy_sum": 0.994169333,
+          "sums": {
+            "tvd": 0.008746
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 3,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.4571365,
+            "syy": 0.457426005,
+            "sxy": 0.457219935
+          }
+        },
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "stated_intent",
+          "scope": "overall",
+          "bucket": "2-3",
+          "questions": 1,
+          "accuracy_sum": 0.995666667,
+          "sums": {
+            "tvd": 0.0065
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 3,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.3537855,
+            "syy": 0.356146,
+            "sxy": 0.3549335
+          }
+        },
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "behaviour",
+          "scope": "subgroup",
+          "bucket": "2-3",
+          "questions": 24,
+          "accuracy_sum": 23.620261333,
+          "sums": {
+            "tvd": 0.569608
+          },
+          "counts": {
+            "tvd": 24
+          },
+          "pearson": {
+            "n": 72,
+            "sx": 24.0,
+            "sy": 24.0,
+            "sxx": 10.949183,
+            "syy": 10.939388506,
+            "sxy": 10.926703189
+          }
+        },
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "stated_intent",
+          "scope": "subgroup",
+          "bucket": "2-3",
+          "questions": 24,
+          "accuracy_sum": 23.477834442,
+          "sums": {
+            "tvd": 0.783248337
+          },
+          "counts": {
+            "tvd": 24
+          },
+          "pearson": {
+            "n": 72,
+            "sx": 24.0,
+            "sy": 24.0,
+            "sxx": 8.9403325,
+            "syy": 9.058239918,
+            "sxy": 8.962377504
+          }
+        }
+      ],
+      "series": "us-census-btos-ai-202624"
     },
     {
       "target_id": "gb-system1-xmas-2026-waitrose",
