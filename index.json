@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-03T16:08:12Z",
+  "as_of": "2026-12-03T17:35:19Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-03T16:08:08Z",
+  "latest_event_at": "2026-12-03T17:35:17Z",
   "chain_head_sha256": "5b925369b8c71ef48525cb9d23d9bdb2ce5c3a790229af578a3a8467965d9b3f",
   "proof_only_entries": 9,
   "counts": {
     "targets": 289,
-    "targets_scored": 77,
-    "targets_pending": 205,
+    "targets_scored": 79,
+    "targets_pending": 203,
     "targets_not_scoreable": 7,
     "entries": 5890,
     "batches": 549,
-    "entries_scored": 1627,
-    "entries_pending": 3986,
+    "entries_scored": 1629,
+    "entries_pending": 3984,
     "entries_not_scoreable": 277,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -246,10 +246,10 @@
       }
     },
     "approximation": {
-      "value": 0.807861,
-      "series": 64,
-      "surveys": 77,
-      "questions": 206,
+      "value": 0.78338,
+      "series": 66,
+      "surveys": 79,
+      "questions": 208,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
@@ -652,14 +652,14 @@
     "behaviour": {
       "research-1": {
         "overall": {
-          "n": 26,
+          "n": 28,
           "n_distribution": 16,
           "tvd": 0.339027,
           "mae_pp": 5.9499,
           "numeric": {
-            "n": 10,
-            "abs_error": 1025.32665,
-            "pct_error": 2035.188013
+            "n": 12,
+            "abs_error": 1000.033875,
+            "pct_error": 1744.906964
           }
         },
         "subgroups": {
@@ -669,14 +669,14 @@
           "mae_pp": 14.720017
         },
         "all": {
-          "n": 50,
+          "n": 52,
           "n_distribution": 40,
           "tvd": 0.268091,
           "mae_pp": 11.21197,
           "numeric": {
-            "n": 10,
-            "abs_error": 1025.32665,
-            "pct_error": 2035.188013
+            "n": 12,
+            "abs_error": 1000.033875,
+            "pct_error": 1744.906964
           }
         }
       },
@@ -27062,9 +27062,9 @@
         "label": "Bluesky users"
       },
       "wave": "2026-12-01",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -27072,7 +27072,7 @@
       ],
       "cutoff_utc": "2026-12-01T18:56:02Z",
       "first_lock_utc": "2026-12-01T17:35:21Z",
-      "released_at": null,
+      "released_at": "2026-12-03T17:35:00Z",
       "publication_url": "https://bsky.app/profile/did:plc:k4jt6heuiamymgi46yeuxtpt/post/3n3mrd264ns2e",
       "forecasts_count": 1,
       "variants": [
@@ -27081,7 +27081,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-bluesky-post-likes-propublica-org-2026-12-01/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-bluesky-post-likes-propublica-org-2026-12-01.json",
       "batches": [
         {
           "batch_id": "global-bluesky-post-likes-propublica-org-2026-12-01__20261201T173521870711Z__s5781",
@@ -27097,7 +27097,27 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.0,
+          "sums": {
+            "crps": 369.6751625,
+            "error": 1293.015
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        }
+      ],
+      "series": "global-bluesky-post-likes-propublica-org"
     },
     {
       "target_id": "global-bluesky-post-reposts-propublica-org-2026-12-01",
@@ -27130,9 +27150,9 @@
         "label": "Bluesky users"
       },
       "wave": "2026-12-01",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -27140,7 +27160,7 @@
       ],
       "cutoff_utc": "2026-12-01T18:56:02Z",
       "first_lock_utc": "2026-12-01T17:35:40Z",
-      "released_at": null,
+      "released_at": "2026-12-03T17:35:00Z",
       "publication_url": "https://bsky.app/profile/did:plc:k4jt6heuiamymgi46yeuxtpt/post/3n3mrd264ns2e",
       "forecasts_count": 1,
       "variants": [
@@ -27149,7 +27169,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-bluesky-post-reposts-propublica-org-2026-12-01/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-bluesky-post-reposts-propublica-org-2026-12-01.json",
       "batches": [
         {
           "batch_id": "global-bluesky-post-reposts-propublica-org-2026-12-01__20261201T173540403007Z__s5782",
@@ -27165,7 +27185,27 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.0,
+          "sums": {
+            "crps": 99.24745,
+            "error": 454.125
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        }
+      ],
+      "series": "global-bluesky-post-reposts-propublica-org"
     },
     {
       "target_id": "readerpoll-gamefaqs-10484",
@@ -35268,7 +35308,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-03T07:13:09+00:00",
-    "checked_at": "2026-12-03T16:05:35.153371+00:00",
+    "checked_at": "2026-12-03T17:05:23.148547+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
