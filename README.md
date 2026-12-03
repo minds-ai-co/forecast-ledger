@@ -2,7 +2,7 @@
 
 We forecast the answers to real public surveys with Minds Mosaic before the survey is in the field or before its result is released. Every forecast is hashed into an append-only ledger and timestamped in the Bitcoin blockchain with OpenTimestamps, so anyone can check that it existed before the deadline. While a survey is pending only the hashes are public; Wikipedia choice-share forecasts show their locked forecast live until the week is counted. The YouTube view-count series was discontinued on 30 November 2026 before any of its forecasts resolved, so its forecasts are excluded from the timeline and all headline scores (decided before results, not after); their hashes stay in the proof chain. Once the publisher releases its result, every locked forecast is scored, misses included.
 
-Page refreshed **2026-12-02T20:15:03Z**. Latest recorded forecast or score: **2026-12-02T13:08:58Z**. 63 surveys scored; 215 awaiting a verified result. A page refresh does not add survey results.
+Page refreshed **2026-12-03T01:09:35Z**. Latest recorded forecast or score: **2026-12-03T01:08:44Z**. 63 surveys scored; 219 awaiting a verified result. A page refresh does not add survey results.
 
 <section id="forecast-timeline" class="not-prose" aria-label="Forecast timeline">
 <p>Loading the latest forecasts…</p>
@@ -38,7 +38,7 @@ Attitude: opinions and ratings. Stated intent: what people say they will do. Beh
 
 ## Social Simulation Arena
 
-Arena data published 02 Dec 2026, 02:20 UTC; checked 02 Dec 2026, 20:05 UTC.
+Arena data published 02 Dec 2026, 02:20 UTC; checked 03 Dec 2026, 01:05 UTC. **This snapshot is overdue for refresh.**
 
 Minds Mosaic ranks **25 of 27** on the official overall board, with **19 of 167** resolved questions answered. The overall ranking counts missing answers against each entrant, including questions before it joined.
 
@@ -72,7 +72,7 @@ python3 verify.py --online   # also checks each proof against the Bitcoin block 
 
 A forecast counts only if its Bitcoin timestamp is before the deadline (`cutoff_utc` in `index.json`). The official OpenTimestamps client works too: `ots info proofs/batches/<batch>.json.ots`.
 
-Ledger chain head `057c6c5ed0cb2553ac0ff97143852f07de59613af796f58844fa52149f95542a`.
+Ledger chain head `d4ed28c2caf2da7570532312f7a074443b065fc75731540a205737c8b35ca2a9`.
 
 ## Methodology
 
