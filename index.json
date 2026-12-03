@@ -1,18 +1,18 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-03T08:15:00Z",
+  "as_of": "2026-12-03T11:08:14Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-03T06:08:02Z",
-  "chain_head_sha256": "50f15268db1c8426c03525b70c290f6933c7cb89c21427d33440282bc061879a",
+  "latest_event_at": "2026-12-03T11:08:09Z",
+  "chain_head_sha256": "5b925369b8c71ef48525cb9d23d9bdb2ce5c3a790229af578a3a8467965d9b3f",
   "proof_only_entries": 9,
   "counts": {
-    "targets": 288,
-    "targets_scored": 64,
+    "targets": 289,
+    "targets_scored": 65,
     "targets_pending": 221,
     "targets_not_scoreable": 3,
-    "entries": 5889,
-    "batches": 548,
-    "entries_scored": 1515,
+    "entries": 5890,
+    "batches": 549,
+    "entries_scored": 1516,
     "entries_pending": 4101,
     "entries_not_scoreable": 273,
     "entries_refused": 0,
@@ -58,15 +58,15 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2084,
+    "forecasts_locked": 2085,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
-      "surveys": 56,
-      "questions": 184,
-      "tvd": 0.056839,
-      "mae_pp": 1.746292,
-      "pearson_r": 0.963809,
+      "surveys": 57,
+      "questions": 185,
+      "tvd": 0.057088,
+      "mae_pp": 1.77397,
+      "pearson_r": 0.963658,
       "ordinal_questions": 100,
       "wasserstein": 0.017814
     },
@@ -94,11 +94,11 @@
     },
     "by_evidence_type": {
       "attitude": {
-        "surveys": 35,
-        "questions": 129,
-        "tvd": 0.037322,
-        "mae_pp": 1.625348,
-        "pearson_r": 0.991047,
+        "surveys": 36,
+        "questions": 130,
+        "tvd": 0.037828,
+        "mae_pp": 1.665666,
+        "pearson_r": 0.990676,
         "ordinal_questions": 89,
         "wasserstein": 0.017082
       },
@@ -246,10 +246,10 @@
       }
     },
     "approximation": {
-      "value": 0.956589,
-      "series": 51,
-      "surveys": 64,
-      "questions": 192,
+      "value": 0.956103,
+      "series": 52,
+      "surveys": 65,
+      "questions": 193,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 4585,
+    "attitude": 4586,
     "stated_intent": 652,
     "behaviour": 652
   },
@@ -278,10 +278,10 @@
     "attitude": {
       "research-1": {
         "overall": {
-          "n": 133,
-          "n_distribution": 133,
-          "tvd": 0.142497,
-          "mae_pp": 5.232934,
+          "n": 134,
+          "n_distribution": 134,
+          "tvd": 0.142203,
+          "mae_pp": 5.245126,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -295,10 +295,10 @@
           "mae_pp": 5.879759
         },
         "all": {
-          "n": 318,
-          "n_distribution": 318,
-          "tvd": 0.121243,
-          "mae_pp": 5.609232,
+          "n": 319,
+          "n_distribution": 319,
+          "tvd": 0.121186,
+          "mae_pp": 5.613173,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -28119,9 +28119,9 @@
         "label": "AAII members"
       },
       "wave": "Week ending 2026-12-02, opened 2026-11-26",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -28129,8 +28129,8 @@
       ],
       "cutoff_utc": "2026-12-03T04:59:00Z",
       "first_lock_utc": "2026-11-26T06:08:09Z",
-      "released_at": null,
-      "publication_url": "https://www.aaii.com/sentimentsurvey",
+      "released_at": "2026-12-03T04:59:00Z",
+      "publication_url": "https://www.aaii.com/sentimentsurvey/sent_results",
       "forecasts_count": 1,
       "variants": [
         "mosaic"
@@ -28138,7 +28138,7 @@
       "forecasts": {
         "mosaic": "forecasts/readerpoll-aaii-2026-12-02/mosaic.json"
       },
-      "results": null,
+      "results": "results/readerpoll-aaii-2026-12-02.json",
       "batches": [
         {
           "batch_id": "readerpoll-aaii-2026-12-02__20261126T060809236074Z__s2965",
@@ -28154,7 +28154,33 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "attitude",
+          "scope": "overall",
+          "bucket": "2-3",
+          "questions": 1,
+          "accuracy_sum": 0.931333333,
+          "sums": {
+            "tvd": 0.103
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 3,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.366872,
+            "syy": 0.353814,
+            "sxy": 0.352006
+          }
+        }
+      ],
+      "series": "readerpoll-aaii"
     },
     {
       "target_id": "readerpoll-gamefaqs-10485",
@@ -33710,6 +33736,74 @@
       ]
     },
     {
+      "target_id": "readerpoll-androidauthority-3741662",
+      "survey": "Android Authority reader poll",
+      "publisher": "Android Authority",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/android-authority.png",
+          "alt": "Android Authority",
+          "width": 48,
+          "height": 48
+        }
+      ],
+      "display": {
+        "label": "Android Authority Reader Poll",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Technology",
+        "source": "Android Authority",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Android Authority readers voting in its reader polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-12-03",
+        "composition": [],
+        "subgroups": [],
+        "label": "Android Authority readers"
+      },
+      "wave": "Poll 3741662, opened 2026-12-03",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-24T11:00:58Z",
+      "first_lock_utc": "2026-12-03T11:07:59Z",
+      "released_at": null,
+      "publication_url": "https://www.androidauthority.com/android-button-navigation-vs-gestures-2026-3741661/",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-androidauthority-3741662/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-androidauthority-3741662__20261203T110759622998Z__s5898",
+          "locked_at": "2026-12-03T11:07:59Z",
+          "entries": 1,
+          "merkle_root": "095102217faddd9b9730c367b9e49dae310a61e641c6117b52198874dc27733c",
+          "manifest": "proofs/batches/readerpoll-androidauthority-3741662__20261203T110759622998Z__s5898.json",
+          "manifest_sha256": "057e446bb2e13939b48ff57d5d760133c3a9858831ae092a6ba664f4c3046e33",
+          "ots_proof": "proofs/batches/readerpoll-androidauthority-3741662__20261203T110759622998Z__s5898.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "us-census-retail-kind-2026-12",
       "survey": "US retail sales by kind of business (Census advance estimate), December 2026",
       "publisher": "US Census Bureau (Advance Monthly Retail Trade Survey)",
@@ -34762,7 +34856,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-03T07:13:09+00:00",
-    "checked_at": "2026-12-03T08:05:56.664495+00:00",
+    "checked_at": "2026-12-03T11:05:00.908502+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
