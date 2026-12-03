@@ -3,15 +3,45 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "entries": [
     {
       "entry_id": "readerpoll-yahoo-jp-77530__poll__overall__r1",
       "entry_sha256": "f6301fd5554497ceea5f73e0402a214953a52c87cc1fc33ebaf0a828e26499db",
       "seq": 2967,
       "batch_id": "readerpoll-yahoo-jp-77530__20261126T071011189067Z__s2967",
-      "locked_at": "2026-11-26T07:10:11Z"
+      "locked_at": "2026-11-26T07:10:11Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "楽天・辰己涼介選手に、今後どのような活躍を最も期待しますか？",
+        "type": "categorical",
+        "options": [
+          "その他/分からない",
+          "攻守にわたる安定したプレー",
+          "チームを勝利へ導く活躍",
+          "ファンを魅了する個性的な姿勢",
+          "タイトル獲得などさらなる飛躍"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.35,
+        0.245,
+        0.15000000000000002,
+        0.15000000000000002,
+        0.10500000000000001
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

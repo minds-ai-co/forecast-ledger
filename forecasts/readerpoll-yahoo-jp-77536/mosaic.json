@@ -3,15 +3,45 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "entries": [
     {
       "entry_id": "readerpoll-yahoo-jp-77536__poll__overall__r1",
       "entry_sha256": "952a72abc5f05c09dc23575538c8118d025a90e70090cc7f4103e73f03d36edb",
       "seq": 2969,
       "batch_id": "readerpoll-yahoo-jp-77536__20261126T071051127170Z__s2969",
-      "locked_at": "2026-11-26T07:10:51Z"
+      "locked_at": "2026-11-26T07:10:51Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "人生観や考え方が変わるきっかけは何だと思いますか？",
+        "type": "categorical",
+        "options": [
+          "仕事や生活環境の大きな変化",
+          "年齢やライフステージの変化",
+          "自分の内面と向き合う時間",
+          "家族や周囲の人との出会い",
+          "その他/分からない"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.38,
+        0.24,
+        0.12000000000000001,
+        0.16,
+        0.1
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

@@ -3,15 +3,45 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "entries": [
     {
       "entry_id": "readerpoll-yahoo-jp-77542__poll__overall__r1",
       "entry_sha256": "aa5c437ff84847bd93858e67cb8d5f689ddbd3f6d08ec377661c260460ff6ebf",
       "seq": 2970,
       "batch_id": "readerpoll-yahoo-jp-77542__20261126T080906638640Z__s2970",
-      "locked_at": "2026-11-26T08:09:06Z"
+      "locked_at": "2026-11-26T08:09:06Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "ガソリン補助の継続、最も気になることは何ですか？",
+        "type": "categorical",
+        "options": [
+          "ガソリン代の負担軽減",
+          "補助がいつまで続くのか",
+          "その他/分からない",
+          "食料品や日用品の価格への影響",
+          "車での移動や外出のしやすさ"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.38,
+        0.325,
+        0.11000000000000001,
+        0.14,
+        0.045
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

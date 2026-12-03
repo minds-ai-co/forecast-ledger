@@ -3,15 +3,45 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "entries": [
     {
       "entry_id": "readerpoll-yahoo-jp-77527__poll__overall__r1",
       "entry_sha256": "5472c429cb7c8f6f5d1482a6848bfc88a9f854e5313b3807b220a3f2fb70770d",
       "seq": 2966,
       "batch_id": "readerpoll-yahoo-jp-77527__20261126T070948600372Z__s2966",
-      "locked_at": "2026-11-26T07:09:48Z"
+      "locked_at": "2026-11-26T07:09:48Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "織田翔希選手の今後の選択、何が最も大切だと思いますか？",
+        "type": "categorical",
+        "options": [
+          "自分が納得できる決断",
+          "成長につながる環境の重視",
+          "周囲の助言を参考にすること",
+          "その他/分からない",
+          "焦らずじっくり考える時間"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.5825,
+        0.2475,
+        0.08,
+        0.0475,
+        0.042499999999999996
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

@@ -1,20 +1,20 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-03T16:05:31Z",
+  "as_of": "2026-12-03T16:08:12Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-03T16:05:28Z",
+  "latest_event_at": "2026-12-03T16:08:08Z",
   "chain_head_sha256": "5b925369b8c71ef48525cb9d23d9bdb2ce5c3a790229af578a3a8467965d9b3f",
   "proof_only_entries": 9,
   "counts": {
     "targets": 289,
-    "targets_scored": 76,
-    "targets_pending": 210,
-    "targets_not_scoreable": 3,
+    "targets_scored": 77,
+    "targets_pending": 205,
+    "targets_not_scoreable": 7,
     "entries": 5890,
     "batches": 549,
-    "entries_scored": 1626,
-    "entries_pending": 3991,
-    "entries_not_scoreable": 273,
+    "entries_scored": 1627,
+    "entries_pending": 3986,
+    "entries_not_scoreable": 277,
     "entries_refused": 0,
     "entries_superseded": 0
   },
@@ -62,11 +62,11 @@
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
-      "surveys": 58,
-      "questions": 187,
-      "tvd": 0.056559,
-      "mae_pp": 1.760432,
-      "pearson_r": 0.963981,
+      "surveys": 59,
+      "questions": 188,
+      "tvd": 0.056381,
+      "mae_pp": 1.755962,
+      "pearson_r": 0.964195,
       "ordinal_questions": 100,
       "wasserstein": 0.017814
     },
@@ -94,11 +94,11 @@
     },
     "by_evidence_type": {
       "attitude": {
-        "surveys": 36,
-        "questions": 130,
-        "tvd": 0.037828,
-        "mae_pp": 1.665666,
-        "pearson_r": 0.990676,
+        "surveys": 37,
+        "questions": 131,
+        "tvd": 0.037714,
+        "mae_pp": 1.659974,
+        "pearson_r": 0.990753,
         "ordinal_questions": 89,
         "wasserstein": 0.017082
       },
@@ -246,10 +246,10 @@
       }
     },
     "approximation": {
-      "value": 0.804957,
-      "series": 63,
-      "surveys": 76,
-      "questions": 205,
+      "value": 0.807861,
+      "series": 64,
+      "surveys": 77,
+      "questions": 206,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
@@ -278,10 +278,10 @@
     "attitude": {
       "research-1": {
         "overall": {
-          "n": 134,
-          "n_distribution": 134,
-          "tvd": 0.142203,
-          "mae_pp": 5.245126,
+          "n": 135,
+          "n_distribution": 135,
+          "tvd": 0.14132,
+          "mae_pp": 5.213088,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -295,10 +295,10 @@
           "mae_pp": 5.879759
         },
         "all": {
-          "n": 319,
-          "n_distribution": 319,
-          "tvd": 0.121186,
-          "mae_pp": 5.613173,
+          "n": 320,
+          "n_distribution": 320,
+          "tvd": 0.120879,
+          "mae_pp": 5.598507,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -27679,9 +27679,9 @@
         "label": "Yahoo! News Japan readers"
       },
       "wave": "Poll 77527, opened 2026-11-26",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -27689,7 +27689,7 @@
       ],
       "cutoff_utc": "2026-12-02T15:00:00Z",
       "first_lock_utc": "2026-11-26T07:09:48Z",
-      "released_at": null,
+      "released_at": "2026-12-02T10:00:00Z",
       "publication_url": "https://news.yahoo.co.jp/polls/77527",
       "forecasts_count": 1,
       "variants": [
@@ -27698,7 +27698,7 @@
       "forecasts": {
         "mosaic": "forecasts/readerpoll-yahoo-jp-77527/mosaic.json"
       },
-      "results": null,
+      "results": "results/readerpoll-yahoo-jp-77527.json",
       "batches": [
         {
           "batch_id": "readerpoll-yahoo-jp-77527__20261126T070948600372Z__s2966",
@@ -27714,7 +27714,33 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "attitude",
+          "scope": "overall",
+          "bucket": "4-6",
+          "questions": 1,
+          "accuracy_sum": 0.9908,
+          "sums": {
+            "tvd": 0.023
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 5,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.411025,
+            "syy": 0.395774,
+            "sxy": 0.40312
+          }
+        }
+      ],
+      "series": "readerpoll-yahoo-jp"
     },
     {
       "target_id": "readerpoll-yahoo-jp-77530",
@@ -27747,9 +27773,9 @@
         "label": "Yahoo! News Japan readers"
       },
       "wave": "Poll 77530, opened 2026-11-26",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "not_scoreable",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -27757,7 +27783,7 @@
       ],
       "cutoff_utc": "2026-12-02T15:00:00Z",
       "first_lock_utc": "2026-11-26T07:10:11Z",
-      "released_at": null,
+      "released_at": "2026-12-02T10:00:00Z",
       "publication_url": "https://news.yahoo.co.jp/polls/77530",
       "forecasts_count": 1,
       "variants": [
@@ -27766,7 +27792,7 @@
       "forecasts": {
         "mosaic": "forecasts/readerpoll-yahoo-jp-77530/mosaic.json"
       },
-      "results": null,
+      "results": "results/readerpoll-yahoo-jp-77530.json",
       "batches": [
         {
           "batch_id": "readerpoll-yahoo-jp-77530__20261126T071011189067Z__s2967",
@@ -27782,7 +27808,8 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "series": "readerpoll-yahoo-jp"
     },
     {
       "target_id": "readerpoll-yahoo-jp-77533",
@@ -27815,9 +27842,9 @@
         "label": "Yahoo! News Japan readers"
       },
       "wave": "Poll 77533, opened 2026-11-26",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "not_scoreable",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -27825,7 +27852,7 @@
       ],
       "cutoff_utc": "2026-12-02T15:00:00Z",
       "first_lock_utc": "2026-11-26T07:10:29Z",
-      "released_at": null,
+      "released_at": "2026-12-02T10:00:00Z",
       "publication_url": "https://news.yahoo.co.jp/polls/77533",
       "forecasts_count": 1,
       "variants": [
@@ -27834,7 +27861,7 @@
       "forecasts": {
         "mosaic": "forecasts/readerpoll-yahoo-jp-77533/mosaic.json"
       },
-      "results": null,
+      "results": "results/readerpoll-yahoo-jp-77533.json",
       "batches": [
         {
           "batch_id": "readerpoll-yahoo-jp-77533__20261126T071029965624Z__s2968",
@@ -27850,7 +27877,8 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "series": "readerpoll-yahoo-jp"
     },
     {
       "target_id": "readerpoll-yahoo-jp-77536",
@@ -27883,9 +27911,9 @@
         "label": "Yahoo! News Japan readers"
       },
       "wave": "Poll 77536, opened 2026-11-26",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "not_scoreable",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -27893,7 +27921,7 @@
       ],
       "cutoff_utc": "2026-12-02T15:00:00Z",
       "first_lock_utc": "2026-11-26T07:10:51Z",
-      "released_at": null,
+      "released_at": "2026-12-02T10:00:00Z",
       "publication_url": "https://news.yahoo.co.jp/polls/77536",
       "forecasts_count": 1,
       "variants": [
@@ -27902,7 +27930,7 @@
       "forecasts": {
         "mosaic": "forecasts/readerpoll-yahoo-jp-77536/mosaic.json"
       },
-      "results": null,
+      "results": "results/readerpoll-yahoo-jp-77536.json",
       "batches": [
         {
           "batch_id": "readerpoll-yahoo-jp-77536__20261126T071051127170Z__s2969",
@@ -27918,7 +27946,8 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "series": "readerpoll-yahoo-jp"
     },
     {
       "target_id": "readerpoll-yahoo-jp-77542",
@@ -27951,9 +27980,9 @@
         "label": "Yahoo! News Japan readers"
       },
       "wave": "Poll 77542, opened 2026-11-26",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "not_scoreable",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -27961,7 +27990,7 @@
       ],
       "cutoff_utc": "2026-12-02T15:00:00Z",
       "first_lock_utc": "2026-11-26T08:09:06Z",
-      "released_at": null,
+      "released_at": "2026-12-02T10:00:00Z",
       "publication_url": "https://news.yahoo.co.jp/polls/77542",
       "forecasts_count": 1,
       "variants": [
@@ -27970,7 +27999,7 @@
       "forecasts": {
         "mosaic": "forecasts/readerpoll-yahoo-jp-77542/mosaic.json"
       },
-      "results": null,
+      "results": "results/readerpoll-yahoo-jp-77542.json",
       "batches": [
         {
           "batch_id": "readerpoll-yahoo-jp-77542__20261126T080906638640Z__s2970",
@@ -27986,7 +28015,8 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "series": "readerpoll-yahoo-jp"
     },
     {
       "target_id": "gb-system1-xmas-2026-coca-cola",

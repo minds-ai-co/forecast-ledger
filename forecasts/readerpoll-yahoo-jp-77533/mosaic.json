@@ -3,15 +3,45 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "entries": [
     {
       "entry_id": "readerpoll-yahoo-jp-77533__poll__overall__r1",
       "entry_sha256": "01ad2a4d1ae51905bf6547bd14599070d7897fc3556d58a603e2f47c816181ef",
       "seq": 2968,
       "batch_id": "readerpoll-yahoo-jp-77533__20261126T071029965624Z__s2968",
-      "locked_at": "2026-11-26T07:10:29Z"
+      "locked_at": "2026-11-26T07:10:29Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "企業によるデータ利用、何を最も重視しますか？",
+        "type": "categorical",
+        "options": [
+          "個人情報の保護や安全管理",
+          "利用者自身で選べる仕組み",
+          "その他/分からない",
+          "利用目的の分かりやすい説明",
+          "サービスの利便性や質の向上"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.585,
+        0.245,
+        0.0175,
+        0.1125,
+        0.04
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
