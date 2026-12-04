@@ -5,6 +5,78 @@
   "arm": "additional_research",
   "disclosure": "hashes_only",
   "model": null,
+  "audience": {
+    "sample": "US Census Bureau Household Trends and Outlook Pulse Survey (HTOPS): independent cross-sectional probability sample of US adults from the Census Bureau Master Address File, mailed invitations, internet self-response with telephone option; November 2026 HTOPS collection (Census planned deployment on or about October 28, 2026; exact dates not yet published)",
+    "n": 12700,
+    "field_period": "November 2026 HTOPS collection (Census planned deployment on or about October 28, 2026; exact dates not yet published)",
+    "composition": [
+      {
+        "label": "Age (TAGE; bottom-coded at 25 in the public-use file)",
+        "values": [
+          {
+            "label": "30-44",
+            "share": 0.2572
+          },
+          {
+            "label": "60-74",
+            "share": 0.2286
+          },
+          {
+            "label": "45-59",
+            "share": 0.2187
+          },
+          {
+            "label": "18-29",
+            "share": 0.1962
+          },
+          {
+            "label": "75+",
+            "share": 0.0994
+          }
+        ]
+      },
+      {
+        "label": "Sex",
+        "values": [
+          {
+            "label": "Female",
+            "share": 0.5175
+          },
+          {
+            "label": "Male",
+            "share": 0.4825
+          }
+        ]
+      },
+      {
+        "label": "Education",
+        "values": [
+          {
+            "label": "High school or less",
+            "share": 0.4049
+          },
+          {
+            "label": "Some college or associate degree",
+            "share": 0.2247
+          },
+          {
+            "label": "Bachelor's degree",
+            "share": 0.2015
+          },
+          {
+            "label": "Graduate degree",
+            "share": 0.1689
+          }
+        ]
+      }
+    ],
+    "subgroups": [
+      "Women",
+      "High school or less",
+      "Age 65 and over"
+    ],
+    "label": "US adults"
+  },
   "entries": [
     {
       "entry_id": "us-census-htops-2611-healthinfo__cellsS__HLTHTRUST_DR__overall__r1",

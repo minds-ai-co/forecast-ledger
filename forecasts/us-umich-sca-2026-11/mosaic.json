@@ -5,6 +5,90 @@
   "arm": "primary",
   "disclosure": "hashes_only",
   "model": null,
+  "audience": {
+    "sample": "University of Michigan Surveys of Consumers: self-administered web survey of US adults in households in the 48 contiguous states and DC, recruited by mail from an address-based sample (since 2024), with a rotating panel (fresh respondents plus re-interviews about six and twelve months later); interviews October 20 - November 16, 2026, straddling the November 3, 2026 midterm elections, amid elevated fuel prices after the Iran conflict, a September federal funds rate hike and sentiment near record lows (ICS 48.0 in October 2026)",
+    "n": 1000,
+    "field_period": "October 20 to November 16, 2026 (preliminary sample closes November 2), straddling the November 3, 2026 US midterm elections",
+    "composition": [
+      {
+        "label": "Age of householder (APPROXIMATION from US Census CPS ASEC 2025 HINC-01, all US households incl. AK/HI, https://www2.census.gov/programs-surveys/cps/tables/hinc-01/2025/hinc01_1.xlsx)",
+        "values": [
+          {
+            "label": "Under 35",
+            "share": 0.202
+          },
+          {
+            "label": "35-44",
+            "share": 0.175
+          },
+          {
+            "label": "45-54",
+            "share": 0.161
+          },
+          {
+            "label": "55-64",
+            "share": 0.17
+          },
+          {
+            "label": "65+",
+            "share": 0.291
+          }
+        ]
+      },
+      {
+        "label": "Household income 2024 (APPROXIMATION from CPS ASEC 2025 HINC-01, same URL; SCA reports income terciles)",
+        "values": [
+          {
+            "label": "Under $25,000",
+            "share": 0.135
+          },
+          {
+            "label": "$25,000-$49,999",
+            "share": 0.167
+          },
+          {
+            "label": "$50,000-$74,999",
+            "share": 0.151
+          },
+          {
+            "label": "$75,000-$99,999",
+            "share": 0.12
+          },
+          {
+            "label": "$100,000-$124,999",
+            "share": 0.096
+          },
+          {
+            "label": "$125,000 and over",
+            "share": 0.332
+          }
+        ]
+      },
+      {
+        "label": "Census region of household (APPROXIMATION from CPS ASEC 2025 HINC-01, same URL; West includes AK/HI, which SCA excludes)",
+        "values": [
+          {
+            "label": "Northeast",
+            "share": 0.172
+          },
+          {
+            "label": "Midwest",
+            "share": 0.211
+          },
+          {
+            "label": "South",
+            "share": 0.39
+          },
+          {
+            "label": "West",
+            "share": 0.227
+          }
+        ]
+      }
+    ],
+    "subgroups": [],
+    "label": "US adults"
+  },
   "entries": [
     {
       "entry_id": "us-umich-sca-2026-11__anchored3__pago__overall__r1",
