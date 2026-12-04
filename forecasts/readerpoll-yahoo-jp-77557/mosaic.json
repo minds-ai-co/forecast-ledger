@@ -3,15 +3,45 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "entries": [
     {
       "entry_id": "readerpoll-yahoo-jp-77557__poll__overall__r1",
       "entry_sha256": "bfa9d15ac6d032b3aa16993ee8e137d180a8ed79f936580013f01e6962b8494c",
       "seq": 2973,
       "batch_id": "readerpoll-yahoo-jp-77557__20261126T220742378659Z__s2973",
-      "locked_at": "2026-11-26T22:07:42Z"
+      "locked_at": "2026-11-26T22:07:42Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "線状降水帯が発生した際の避難行動を知っていますか？",
+        "type": "categorical",
+        "options": [
+          "具体的な避難行動まで知っている",
+          "おおむね知っている",
+          "聞いたことはあるが詳しく知らない",
+          "ほとんど知らない",
+          "その他／分からない"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.2,
+        0.42000000000000004,
+        0.26,
+        0.095,
+        0.025
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

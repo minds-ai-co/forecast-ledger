@@ -3,15 +3,47 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "entries": [
     {
       "entry_id": "readerpoll-yahoo-jp-77569__poll__overall__r1",
       "entry_sha256": "8193dbd8b2ab5fb8cd38a50dd15096c0aa35b84fbba8c6d898b289ad64bf00b6",
       "seq": 2977,
       "batch_id": "readerpoll-yahoo-jp-77569__20261127T010735732973Z__s2977",
-      "locked_at": "2026-11-27T01:07:35Z"
+      "locked_at": "2026-11-27T01:07:35Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "鎌田大地選手のプレーで何に最も魅力を感じますか？",
+        "type": "categorical",
+        "options": [
+          "落ち着いたボールさばき",
+          "決定的なパスを出す視野",
+          "ゴールを決める決定力",
+          "相手から球を奪う守備",
+          "複数の役割をこなす柔軟さ",
+          "その他/わからない"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.25,
+        0.24,
+        0.11000000000000001,
+        0.06,
+        0.275,
+        0.065
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

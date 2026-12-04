@@ -3,15 +3,45 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "entries": [
     {
       "entry_id": "readerpoll-yahoo-jp-77560__poll__overall__r1",
       "entry_sha256": "6a0d2be059b82852303b169e019de86abc51cfe0d5c6e739d96cb1335130e6cf",
       "seq": 2974,
       "batch_id": "readerpoll-yahoo-jp-77560__20261126T230736440490Z__s2974",
-      "locked_at": "2026-11-26T23:07:36Z"
+      "locked_at": "2026-11-26T23:07:36Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "ちいかわイベントのグッズ早期完売、どう思いましたか？",
+        "type": "categorical",
+        "options": [
+          "楽しみにしていた人が買えず残念だと思う",
+          "再販売や追加販売を期待したい",
+          "十分な数を用意してほしかった",
+          "その他／分からない",
+          "人気の高さを感じ、イベントに行ってみたい"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.285,
+        0.14,
+        0.39,
+        0.14500000000000002,
+        0.04
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

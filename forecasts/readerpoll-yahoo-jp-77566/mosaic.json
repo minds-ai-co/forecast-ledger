@@ -3,15 +3,45 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "entries": [
     {
       "entry_id": "readerpoll-yahoo-jp-77566__poll__overall__r1",
       "entry_sha256": "7613989e49f7273b7600cba1cdce4f5e4d77ec24159ccd833822f7105665889f",
       "seq": 2976,
       "batch_id": "readerpoll-yahoo-jp-77566__20261127T000739767998Z__s2976",
-      "locked_at": "2026-11-27T00:07:39Z"
+      "locked_at": "2026-11-27T00:07:39Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "ゴダイゴの楽曲といえば、どの曲を思い浮かべますか？",
+        "type": "categorical",
+        "options": [
+          "銀河鉄道999",
+          "ガンダーラ",
+          "モンキー・マジック",
+          "ビューティフル・ネーム",
+          "その他／分からない"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.585,
+        0.2,
+        0.125,
+        0.057499999999999996,
+        0.0325
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
