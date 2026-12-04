@@ -60,7 +60,8 @@ Audience profiles use the Arena’s energy score to measure error across the who
 - `forecasts/<survey>/<version>.json`: the locked forecasts (`mosaic.json` is Minds Mosaic; `research-<n>.json` are additional research forecasts). Pending surveys list hashes and lock times only.
 - `results/<survey>.json`: release date, source and scores. Published numbers include attribution and a release-specific publication basis.
 - `proofs/`: the hash chain (`index.jsonl`), batch manifests and their OpenTimestamps proofs.
-- [`verify.py`](verify.py): checks all of it with plain Python 3.
+- [`verify.py`](verify.py): checks all of it with plain Python 3, including the audience rule for new locks.
+- [`schema/forecast-lock.schema.json`](schema/forecast-lock.schema.json): the lock contract. A forecast locked on or after 4 Dec 2026 must name its population.
 
 ## How to verify
 
@@ -77,6 +78,8 @@ Ledger chain head `25082bed0c200245adad9631a70dd06447668f498b9394c3b98020f606be5
 ## Methodology
 
 Every forecast is locked and timestamped before the survey is in the field or before its result is released. When the publisher releases the result, the locked Minds Mosaic forecast is compared with it. Every locked forecast is scored, misses included. All figures use the primary forecast version and the full surveyed population.
+
+**Audience.** Every lock on or after 4 Dec 2026 UTC must name the population it is about. The locked forecast file and `index.json` both need `audience.label` and `audience.sample`, each a non-empty string. `label` is the short name on the card. `sample` is the population the source publishes. `verify.py` rejects a newer lock that omits either. Locks before that instant are grandfathered and their hashed files are not rewritten. Where a grandfathered forecast had no audience, the public page may add one later from the source's published methodology. Those labels are marked `added after lock from source methodology` and are not part of the hash. The program that writes the lock is outside this repository. It has to refuse a lock with an empty audience, and it has to put the audience on the record before that record is hashed.
 
 **Notation.** For a question with *K* answer options, *f<sub>k</sub>* is the forecast share and *a<sub>k</sub>* the released share of option *k* (shares between 0 and 1, each set summing to 1). For a single number, *x̂* is the point forecast (the expected value of the forecast distribution) and *x* the released value. Every question yields an accuracy *A* between 0 (completely wrong) and 1 (exact), shown as a percentage.
 

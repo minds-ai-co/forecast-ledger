@@ -14,6 +14,8 @@ Checks
 4. index.json and forecasts/: every listed batch, manifest hash and Merkle root matches, every forecast hash is the one
    in the chain, and every chained entry appears in exactly one forecasts file.
 5. entries/ (if present): every raw entry file hashes to its chain entry.
+6. Audience: a forecast locked at or after 2026-12-04T00:00:00Z must name its population (audience.label and
+   audience.sample, both non-empty) on the forecast file and in index.json. Earlier locks are grandfathered.
 Exit code 0 when everything passes.
 """
 import hashlib
@@ -24,6 +26,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 GENESIS = "0" * 64
+# Locks at or after this instant must carry a non-empty audience. Earlier locks are grandfathered.
+AUDIENCE_REQUIRED_FROM = "2026-12-04T00:00:00Z"
 OTS_MAGIC = b"\x00OpenTimestamps\x00\x00Proof\x00\xbf\x89\xe2\xe8\x84\xe8\x92\x94"
 BITCOIN_TAG = bytes.fromhex("0588960d73d71901")
 PENDING_TAG = bytes.fromhex("83dfe30d2ef90c8e")
@@ -131,6 +135,37 @@ def fetch_block(height):
         except Exception as err:  # try the next explorer
             last = err
     raise RuntimeError(f"no explorer reachable: {last}")
+
+
+def audience_text(audience):
+    """Return (label, sample) when both are non-empty strings, else None."""
+    if not isinstance(audience, dict):
+        return None
+    label = audience.get("label")
+    sample = audience.get("sample")
+    if isinstance(label, str) and label.strip() and isinstance(sample, str) and sample.strip():
+        return label.strip(), sample.strip()
+    return None
+
+
+def check_audience(root, index, problems):
+    """New locks must name a population. Existing locks are left as they were hashed."""
+    checked = 0
+    for target in index["targets"]:
+        first_lock = target.get("first_lock_utc") or ""
+        if first_lock >= AUDIENCE_REQUIRED_FROM and audience_text(target.get("audience")) is None:
+            problems.append(f"{target['target_id']}: new lock is missing a non-empty audience in index.json")
+            checked += 1
+        for rel in target.get("forecasts", {}).values():
+            path = root / rel
+            doc = json.loads(path.read_text(encoding="utf-8"))
+            locked = [e.get("locked_at") or "" for e in doc.get("entries") or []]
+            if not locked or max(locked) < AUDIENCE_REQUIRED_FROM:
+                continue
+            checked += 1
+            if audience_text(doc.get("audience")) is None:
+                problems.append(f"{rel}: lock at or after {AUDIENCE_REQUIRED_FROM} is missing a non-empty audience")
+    return checked
 
 
 # checks ------------------------------------------------------------------------------------------------
@@ -251,6 +286,9 @@ def main(argv):
         if not r or sha(path.read_bytes()) != r["entry_sha256"]:
             problems.append(f"entry hash mismatch: {path.name}")
     print(f"[5] raw entry files: {len(entries)} checked")
+
+    audience_checked = check_audience(root, index, problems)
+    print(f"[6] audience: new locks at or after {AUDIENCE_REQUIRED_FROM} checked ({audience_checked} required); earlier locks grandfathered")
 
     for n in notes:
         print("NOTE", n)
