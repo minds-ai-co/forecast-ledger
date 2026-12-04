@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-04T08:15:00Z",
+  "as_of": "2026-12-04T11:07:49Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-04T06:07:39Z",
+  "latest_event_at": "2026-12-04T11:07:45Z",
   "chain_head_sha256": "25082bed0c200245adad9631a70dd06447668f498b9394c3b98020f606be59aa",
   "proof_only_entries": 9,
   "counts": {
     "targets": 290,
-    "targets_scored": 80,
-    "targets_pending": 203,
+    "targets_scored": 81,
+    "targets_pending": 202,
     "targets_not_scoreable": 7,
     "entries": 5891,
     "batches": 550,
-    "entries_scored": 1630,
-    "entries_pending": 3984,
+    "entries_scored": 1631,
+    "entries_pending": 3983,
     "entries_not_scoreable": 277,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -62,11 +62,11 @@
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
-      "surveys": 60,
-      "questions": 189,
-      "tvd": 0.056468,
-      "mae_pp": 1.762121,
-      "pearson_r": 0.964263,
+      "surveys": 61,
+      "questions": 190,
+      "tvd": 0.056282,
+      "mae_pp": 1.76022,
+      "pearson_r": 0.964608,
       "ordinal_questions": 100,
       "wasserstein": 0.017814
     },
@@ -94,11 +94,11 @@
     },
     "by_evidence_type": {
       "attitude": {
-        "surveys": 38,
-        "questions": 132,
-        "tvd": 0.037982,
-        "mae_pp": 1.66952,
-        "pearson_r": 0.990667,
+        "surveys": 39,
+        "questions": 133,
+        "tvd": 0.037854,
+        "mae_pp": 1.6675,
+        "pearson_r": 0.990783,
         "ordinal_questions": 89,
         "wasserstein": 0.017082
       },
@@ -246,10 +246,10 @@
       }
     },
     "approximation": {
-      "value": 0.957487,
-      "series": 54,
-      "surveys": 68,
-      "questions": 197,
+      "value": 0.958005,
+      "series": 55,
+      "surveys": 69,
+      "questions": 198,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
@@ -278,10 +278,10 @@
     "attitude": {
       "research-1": {
         "overall": {
-          "n": 136,
-          "n_distribution": 136,
-          "tvd": 0.140817,
-          "mae_pp": 5.196227,
+          "n": 137,
+          "n_distribution": 137,
+          "tvd": 0.139943,
+          "mae_pp": 5.168524,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -295,10 +295,10 @@
           "mae_pp": 5.879759
         },
         "all": {
-          "n": 321,
-          "n_distribution": 321,
-          "tvd": 0.12073,
-          "mae_pp": 5.590163,
+          "n": 322,
+          "n_distribution": 322,
+          "tvd": 0.120421,
+          "mae_pp": 5.577153,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -29581,9 +29581,9 @@
         "label": "20minutos readers"
       },
       "wave": "Poll 7990, opened 2026-11-27",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -29591,8 +29591,8 @@
       ],
       "cutoff_utc": "2026-12-04T10:26:00Z",
       "first_lock_utc": "2026-11-27T11:07:30Z",
-      "released_at": null,
-      "publication_url": "https://www.20minutos.es/deportes/encuesta-hace-bien-marc-marquez-retirarse-tras-ganar-su-decimo-mundial_7990_7.html",
+      "released_at": "2026-12-04T11:07:42Z",
+      "publication_url": "https://www.20minutos.es/deportes/encuesta-hace-bien-marc-marquez-retirarse-tras-ganar-su-decimo-mundial_7990_7.html/resultados",
       "forecasts_count": 1,
       "variants": [
         "mosaic"
@@ -29600,7 +29600,7 @@
       "forecasts": {
         "mosaic": "forecasts/readerpoll-minutos20-7990/mosaic.json"
       },
-      "results": null,
+      "results": "results/readerpoll-minutos20-7990.json",
       "batches": [
         {
           "batch_id": "readerpoll-minutos20-7990__20261127T110730749124Z__s3008",
@@ -29616,7 +29616,33 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "attitude",
+          "scope": "overall",
+          "bucket": "2-3",
+          "questions": 1,
+          "accuracy_sum": 0.985991198,
+          "sums": {
+            "tvd": 0.021013203
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 3,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.60655,
+            "syy": 0.585410981,
+            "sxy": 0.595638128
+          }
+        }
+      ],
+      "series": "readerpoll-minutos20"
     },
     {
       "target_id": "readerpoll-yahoo-jp-77689",
@@ -35470,7 +35496,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-04T07:58:49+00:00",
-    "checked_at": "2026-12-04T08:05:03.905731+00:00",
+    "checked_at": "2026-12-04T11:05:56.900839+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,

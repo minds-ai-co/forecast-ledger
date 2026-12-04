@@ -3,15 +3,41 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "entries": [
     {
       "entry_id": "readerpoll-minutos20-7990__poll__overall__r1",
       "entry_sha256": "740a0efec3b15e7cc7c80542cdf7f0faad5d8bee42355ce741fc422a9e391a11",
       "seq": 3008,
       "batch_id": "readerpoll-minutos20-7990__20261127T110730749124Z__s3008",
-      "locked_at": "2026-11-27T11:07:30Z"
+      "locked_at": "2026-11-27T11:07:30Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "Encuesta | ¿Hace bien Marc Márquez en retirarse tras ganar su décimo Mundial?",
+        "type": "categorical",
+        "options": [
+          "Sí, es el momento adecuado.",
+          "No, debería seguir al menos un año más.",
+          "No tengo opinión."
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.75,
+        0.20500000000000002,
+        0.045
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
