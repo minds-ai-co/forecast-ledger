@@ -1,8 +1,8 @@
 # Minds Mosaic forecast ledger
 
-We forecast the answers to real public surveys with Minds Mosaic before the survey is in the field or before its result is released. Every forecast is hashed into an append-only ledger and timestamped in the Bitcoin blockchain with OpenTimestamps, so anyone can check that it existed before the deadline. While a survey is pending only the hashes are public; Wikipedia choice-share forecasts show their locked forecast live until the week is counted. The YouTube view-count series was discontinued on 30 November 2026 before any of its forecasts resolved, so its forecasts are excluded from the timeline and all headline scores (decided before results, not after); their hashes stay in the proof chain. Once the publisher releases its result, every locked forecast is scored, misses included.
+We forecast the answers to real public surveys with Minds Mosaic before the survey is in the field or before its result is released. Every forecast is hashed into an append-only ledger and timestamped in the Bitcoin blockchain with OpenTimestamps, so anyone can check that it existed before the deadline. While a survey is pending only the hashes are public; Wikipedia choice-share forecasts show their locked forecast live until the week is counted. The YouTube view-count series was discontinued on 30 November 2026 before any of its forecasts resolved, so its forecasts are excluded from the timeline and all headline scores (decided before results, not after); their hashes stay in the proof chain. Bluesky like, repost, and follower growth forecasts are not audience response forecasts, so they are left out of this page too. Their locked records and hashes stay in the ledger, and the follower forecasts stay sealed. Once the publisher releases its result, every locked forecast is scored, misses included.
 
-Page refreshed **2026-12-03T20:15:01Z**. Latest recorded forecast or score: **2026-12-03T19:07:39Z**. 79 surveys scored; 204 awaiting a verified result. A page refresh does not add survey results.
+Page refreshed **2026-12-03T20:15:01Z**. Latest recorded forecast or score: **2026-12-03T19:07:39Z**. 67 surveys scored; 198 awaiting a verified result. A page refresh does not add survey results.
 
 <section id="forecast-timeline" class="not-prose" aria-label="Forecast timeline">
 <p>Loading the latest forecasts…</p>
@@ -15,7 +15,7 @@ Across 59 scored surveys and 188 questions, Minds Mosaic has an average distribu
 
 Lower is better for TVD and miss. TVD is 0 for a perfect forecast and 1 for a completely wrong one. All figures are for the full surveyed population.
 
-Approximation, each of the 66 survey series weighted equally: 78.3%; audience subgroups, pooled separately: 98.0% (385 question x audience cells).
+Approximation, each of the 54 survey series weighted equally: 95.7%; audience subgroups, pooled separately: 98.0% (385 question x audience cells).
 
 Rating questions (8 published ratings, System1 stars) are scored as numbers and kept out of the share figures above: average accuracy 84.4% of the rating scale, CRPS 0.46, and 17 of 19 pairs ranked in the right order (pairs with the same published rating are not counted).
 
