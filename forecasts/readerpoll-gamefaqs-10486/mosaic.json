@@ -3,15 +3,45 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "entries": [
     {
       "entry_id": "readerpoll-gamefaqs-10486__poll__overall__r1",
       "entry_sha256": "ae88802c5c7bfe070e260203a20d8e312d64e8e7ddc2ff2fd7675336a7749c20",
       "seq": 5896,
       "batch_id": "readerpoll-gamefaqs-10486__20261203T050755467400Z__s5896",
-      "locked_at": "2026-12-03T05:07:55Z"
+      "locked_at": "2026-12-03T05:07:55Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "How long do you usually wait to buy new games once they've been released?",
+        "type": "categorical",
+        "options": [
+          "I pre-order most of my games, so I get them on launch day",
+          "I buy them the day they come out, I want to be there on day one",
+          "I wait a few days, so I can see the reviews",
+          "I wait a few weeks, so any big bugs can get patched",
+          "I wait even longer, until I can buy it at a fraction of the price"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.11,
+        0.09,
+        0.095,
+        0.15,
+        0.5549999999999999
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
