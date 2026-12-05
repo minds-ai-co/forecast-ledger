@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-05T05:10:34Z",
+  "as_of": "2026-12-05T08:10:51Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-05T05:07:24Z",
-  "chain_head_sha256": "eef0e50eb2691c4ab7d128913f9cf8ef9d12ea345b723a487ef667dd49110255",
+  "latest_event_at": "2026-12-05T08:08:33Z",
+  "chain_head_sha256": "4dee34c9ad4f498fc3d95c954e80ab23c680846839d0eadf0507395ffed8ba88",
   "proof_only_entries": 9,
   "counts": {
-    "targets": 297,
-    "targets_scored": 81,
-    "targets_pending": 205,
+    "targets": 299,
+    "targets_scored": 82,
+    "targets_pending": 206,
     "targets_not_scoreable": 11,
-    "entries": 5898,
-    "batches": 557,
-    "entries_scored": 1631,
-    "entries_pending": 3986,
+    "entries": 5900,
+    "batches": 559,
+    "entries_scored": 1632,
+    "entries_pending": 3987,
     "entries_not_scoreable": 281,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,15 +58,15 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2093,
+    "forecasts_locked": 2095,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
-      "surveys": 61,
-      "questions": 190,
-      "tvd": 0.056282,
-      "mae_pp": 1.76022,
-      "pearson_r": 0.964608,
+      "surveys": 62,
+      "questions": 191,
+      "tvd": 0.056875,
+      "mae_pp": 1.767139,
+      "pearson_r": 0.965043,
       "ordinal_questions": 100,
       "wasserstein": 0.017814
     },
@@ -84,11 +84,11 @@
       "pairs_total": 19
     },
     "locked_before_fieldwork": {
-      "surveys": 30,
-      "questions": 83,
-      "tvd": 0.054661,
-      "mae_pp": 1.703948,
-      "pearson_r": 0.953298,
+      "surveys": 31,
+      "questions": 84,
+      "tvd": 0.056028,
+      "mae_pp": 1.720351,
+      "pearson_r": 0.954778,
       "ordinal_questions": 24,
       "wasserstein": 0.021806
     },
@@ -112,11 +112,11 @@
         "wasserstein": 0.02374
       },
       "behaviour": {
-        "surveys": 14,
-        "questions": 20,
-        "tvd": 0.23288,
-        "mae_pp": 3.89206,
-        "pearson_r": 0.810352,
+        "surveys": 15,
+        "questions": 21,
+        "tvd": 0.229862,
+        "mae_pp": 3.853477,
+        "pearson_r": 0.834753,
         "ordinal_questions": 0,
         "wasserstein": null
       }
@@ -246,10 +246,10 @@
       }
     },
     "approximation": {
-      "value": 0.958005,
-      "series": 55,
-      "surveys": 69,
-      "questions": 198,
+      "value": 0.958204,
+      "series": 56,
+      "surveys": 70,
+      "questions": 199,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 4593,
     "stated_intent": 652,
-    "behaviour": 653
+    "behaviour": 655
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -652,10 +652,10 @@
     "behaviour": {
       "research-1": {
         "overall": {
-          "n": 28,
-          "n_distribution": 16,
-          "tvd": 0.339027,
-          "mae_pp": 5.9499,
+          "n": 29,
+          "n_distribution": 17,
+          "tvd": 0.329055,
+          "mae_pp": 5.781189,
           "numeric": {
             "n": 12,
             "abs_error": 1000.033875,
@@ -669,10 +669,10 @@
           "mae_pp": 14.720017
         },
         "all": {
-          "n": 52,
-          "n_distribution": 40,
-          "tvd": 0.268091,
-          "mae_pp": 11.21197,
+          "n": 53,
+          "n_distribution": 41,
+          "tvd": 0.265686,
+          "mae_pp": 11.013673,
           "numeric": {
             "n": 12,
             "abs_error": 1000.033875,
@@ -22436,9 +22436,9 @@
         "label": "US Spotify listeners"
       },
       "wave": "2026-12-03",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -22446,7 +22446,7 @@
       ],
       "cutoff_utc": "2026-11-26T23:00:00Z",
       "first_lock_utc": "2026-11-16T07:50:57Z",
-      "released_at": null,
+      "released_at": "2026-12-05T08:08:28Z",
       "publication_url": "https://kworb.net/spotify/country/us_weekly.html",
       "forecasts_count": 1,
       "variants": [
@@ -22455,7 +22455,7 @@
       "forecasts": {
         "mosaic": "forecasts/spotify-us-weekly-2026-12-03-rolling-v3/mosaic.json"
       },
-      "results": null,
+      "results": "results/spotify-us-weekly-2026-12-03-rolling-v3.json",
       "batches": [
         {
           "batch_id": "spotify-us-weekly-2026-12-03-rolling-v3__20261116T075057051404Z__s2490",
@@ -22471,7 +22471,33 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "7+",
+          "questions": 1,
+          "accuracy_sum": 0.969181818,
+          "sums": {
+            "tvd": 0.1695
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 11,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.6963875,
+            "syy": 1.0,
+            "sxy": 0.8305
+          }
+        }
+      ],
+      "series": "spotify-us-weekly-2026-12-03-rolling-v3"
     },
     {
       "target_id": "readerpoll-gamefaqs-10479",
@@ -30434,11 +30460,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-14T00:00:00Z",
       "live_score": {
-        "agreement": 0.8931,
+        "agreement": 0.895,
         "basis": "shares pre-window",
-        "as_of": "2026-12-04T06:30:00Z",
-        "window_from": "2026-11-27",
-        "window_to": "2026-12-03"
+        "as_of": "2026-12-05T06:30:00Z",
+        "window_from": "2026-11-28",
+        "window_to": "2026-12-04"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -30647,11 +30673,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-14T00:00:00Z",
       "live_score": {
-        "agreement": 0.9762,
+        "agreement": 0.9834,
         "basis": "shares pre-window",
-        "as_of": "2026-12-04T06:30:00Z",
-        "window_from": "2026-11-27",
-        "window_to": "2026-12-03"
+        "as_of": "2026-12-05T06:30:00Z",
+        "window_from": "2026-11-28",
+        "window_to": "2026-12-04"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -30724,11 +30750,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-14T00:00:00Z",
       "live_score": {
-        "agreement": 0.9051,
+        "agreement": 0.9063,
         "basis": "shares pre-window",
-        "as_of": "2026-12-04T06:30:00Z",
-        "window_from": "2026-11-27",
-        "window_to": "2026-12-03"
+        "as_of": "2026-12-05T06:30:00Z",
+        "window_from": "2026-11-28",
+        "window_to": "2026-12-04"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -30801,11 +30827,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-14T00:00:00Z",
       "live_score": {
-        "agreement": 0.9813,
+        "agreement": 0.981,
         "basis": "shares pre-window",
-        "as_of": "2026-12-04T06:30:00Z",
-        "window_from": "2026-11-27",
-        "window_to": "2026-12-03"
+        "as_of": "2026-12-05T06:30:00Z",
+        "window_from": "2026-11-28",
+        "window_to": "2026-12-04"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -30878,11 +30904,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-14T00:00:00Z",
       "live_score": {
-        "agreement": 0.9747,
+        "agreement": 0.9744,
         "basis": "shares pre-window",
-        "as_of": "2026-12-04T06:30:00Z",
-        "window_from": "2026-11-27",
-        "window_to": "2026-12-03"
+        "as_of": "2026-12-05T06:30:00Z",
+        "window_from": "2026-11-28",
+        "window_to": "2026-12-04"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -30955,11 +30981,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-14T00:00:00Z",
       "live_score": {
-        "agreement": 0.9525,
+        "agreement": 0.9544,
         "basis": "shares pre-window",
-        "as_of": "2026-12-04T06:30:00Z",
-        "window_from": "2026-11-27",
-        "window_to": "2026-12-03"
+        "as_of": "2026-12-05T06:30:00Z",
+        "window_from": "2026-11-28",
+        "window_to": "2026-12-04"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -31032,11 +31058,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-14T00:00:00Z",
       "live_score": {
-        "agreement": 0.8892,
+        "agreement": 0.8935,
         "basis": "shares pre-window",
-        "as_of": "2026-12-04T06:30:00Z",
-        "window_from": "2026-11-27",
-        "window_to": "2026-12-03"
+        "as_of": "2026-12-05T06:30:00Z",
+        "window_from": "2026-11-28",
+        "window_to": "2026-12-04"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -31109,11 +31135,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-14T00:00:00Z",
       "live_score": {
-        "agreement": 0.964,
+        "agreement": 0.9645,
         "basis": "shares pre-window",
-        "as_of": "2026-12-04T06:30:00Z",
-        "window_from": "2026-11-27",
-        "window_to": "2026-12-03"
+        "as_of": "2026-12-05T06:30:00Z",
+        "window_from": "2026-11-28",
+        "window_to": "2026-12-04"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -31186,11 +31212,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-14T00:00:00Z",
       "live_score": {
-        "agreement": 0.9515,
+        "agreement": 0.9545,
         "basis": "shares pre-window",
-        "as_of": "2026-12-04T06:30:00Z",
-        "window_from": "2026-11-27",
-        "window_to": "2026-12-03"
+        "as_of": "2026-12-05T06:30:00Z",
+        "window_from": "2026-11-28",
+        "window_to": "2026-12-04"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -31263,11 +31289,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-14T00:00:00Z",
       "live_score": {
-        "agreement": 0.9526,
+        "agreement": 0.9521,
         "basis": "shares pre-window",
-        "as_of": "2026-12-04T06:30:00Z",
-        "window_from": "2026-11-27",
-        "window_to": "2026-12-03"
+        "as_of": "2026-12-05T06:30:00Z",
+        "window_from": "2026-11-28",
+        "window_to": "2026-12-04"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -31340,11 +31366,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-14T00:00:00Z",
       "live_score": {
-        "agreement": 0.9808,
+        "agreement": 0.9804,
         "basis": "shares pre-window",
-        "as_of": "2026-12-04T06:30:00Z",
-        "window_from": "2026-11-27",
-        "window_to": "2026-12-03"
+        "as_of": "2026-12-05T06:30:00Z",
+        "window_from": "2026-11-28",
+        "window_to": "2026-12-04"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -31417,11 +31443,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-14T00:00:00Z",
       "live_score": {
-        "agreement": 0.9544,
+        "agreement": 0.9549,
         "basis": "shares pre-window",
-        "as_of": "2026-12-04T06:30:00Z",
-        "window_from": "2026-11-27",
-        "window_to": "2026-12-03"
+        "as_of": "2026-12-05T06:30:00Z",
+        "window_from": "2026-11-28",
+        "window_to": "2026-12-04"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -31494,11 +31520,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-14T00:00:00Z",
       "live_score": {
-        "agreement": 0.9635,
+        "agreement": 0.9639,
         "basis": "shares pre-window",
-        "as_of": "2026-12-04T06:30:00Z",
-        "window_from": "2026-11-27",
-        "window_to": "2026-12-03"
+        "as_of": "2026-12-05T06:30:00Z",
+        "window_from": "2026-11-28",
+        "window_to": "2026-12-04"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -31571,11 +31597,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-14T00:00:00Z",
       "live_score": {
-        "agreement": 0.9704,
+        "agreement": 0.9697,
         "basis": "shares pre-window",
-        "as_of": "2026-12-04T06:30:00Z",
-        "window_from": "2026-11-27",
-        "window_to": "2026-12-03"
+        "as_of": "2026-12-05T06:30:00Z",
+        "window_from": "2026-11-28",
+        "window_to": "2026-12-04"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -34419,6 +34445,142 @@
       ]
     },
     {
+      "target_id": "spotify-de-weekly-2026-12-24-rolling-v3",
+      "survey": "Spotify DE weekly top ten (volume shares; measurement v2)",
+      "publisher": "Spotify Charts via Kworb mirror",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/spotify.png",
+          "alt": "Spotify",
+          "width": 939,
+          "height": 940
+        }
+      ],
+      "display": {
+        "label": "Music Streams",
+        "country": "Germany",
+        "country_code": "de",
+        "topic": "Music",
+        "source": "Spotify",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Spotify chart-eligible streams in DE",
+        "n": null,
+        "field_period": "2026-12-18 to 2026-12-24",
+        "composition": [],
+        "subgroups": [],
+        "label": "German Spotify listeners"
+      },
+      "wave": "2026-12-24",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-17T23:00:00Z",
+      "first_lock_utc": "2026-12-05T07:47:50Z",
+      "released_at": null,
+      "publication_url": "https://kworb.net/spotify/country/de_weekly.html",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/spotify-de-weekly-2026-12-24-rolling-v3/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "spotify-de-weekly-2026-12-24-rolling-v3__20261205T074750772224Z__s5907",
+          "locked_at": "2026-12-05T07:47:50Z",
+          "entries": 1,
+          "merkle_root": "7a789e31a55cc3c5a959ff000fd123fbb95916e77c3de28781ac103812714e5c",
+          "manifest": "proofs/batches/spotify-de-weekly-2026-12-24-rolling-v3__20261205T074750772224Z__s5907.json",
+          "manifest_sha256": "1c7ba7e1313fb6740b6bc15cdc63b2de54f2add2369c261369ac31f1a30d123b",
+          "ots_proof": "proofs/batches/spotify-de-weekly-2026-12-24-rolling-v3__20261205T074750772224Z__s5907.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "spotify-us-weekly-2026-12-24-rolling-v3",
+      "survey": "Spotify US weekly top ten (volume shares; measurement v2)",
+      "publisher": "Spotify Charts via Kworb mirror",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/spotify.png",
+          "alt": "Spotify",
+          "width": 939,
+          "height": 940
+        }
+      ],
+      "display": {
+        "label": "Music Streams",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Music",
+        "source": "Spotify",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Spotify chart-eligible streams in US",
+        "n": null,
+        "field_period": "2026-12-18 to 2026-12-24",
+        "composition": [],
+        "subgroups": [],
+        "label": "US Spotify listeners"
+      },
+      "wave": "2026-12-24",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-17T23:00:00Z",
+      "first_lock_utc": "2026-12-05T07:53:15Z",
+      "released_at": null,
+      "publication_url": "https://kworb.net/spotify/country/us_weekly.html",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/spotify-us-weekly-2026-12-24-rolling-v3/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "spotify-us-weekly-2026-12-24-rolling-v3__20261205T075315459021Z__s5908",
+          "locked_at": "2026-12-05T07:53:15Z",
+          "entries": 1,
+          "merkle_root": "b05f03cacded8beffcef566ebac9f586bf5410ce7630429e12700d1fa4c45d41",
+          "manifest": "proofs/batches/spotify-us-weekly-2026-12-24-rolling-v3__20261205T075315459021Z__s5908.json",
+          "manifest_sha256": "f3f2be8c41b5291221eef009d1ccb138267f444c053b0420ce220e18839fa75c",
+          "ots_proof": "proofs/batches/spotify-us-weekly-2026-12-24-rolling-v3__20261205T075315459021Z__s5908.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "global-worldwide-gross-wikipedia-the-angry-birds-movie-3-2027-01-11",
       "survey": "Worldwide box office of The Angry Birds Movie 3 as stated on English Wikipedia on 11 Jan 2027",
       "publisher": "English Wikipedia (worldwide box office as stated in the film article)",
@@ -36096,8 +36258,8 @@
   "arena": {
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
-    "source_generated_at": "2026-12-04T20:53:33+00:00",
-    "checked_at": "2026-12-05T05:05:29.152002+00:00",
+    "source_generated_at": "2026-12-05T07:45:20+00:00",
+    "checked_at": "2026-12-05T08:05:11.906532+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,
