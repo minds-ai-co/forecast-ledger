@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-04T20:15:02Z",
+  "as_of": "2026-12-05T03:50:29Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-04T16:08:15Z",
-  "chain_head_sha256": "25082bed0c200245adad9631a70dd06447668f498b9394c3b98020f606be59aa",
+  "latest_event_at": "2026-12-05T03:50:21Z",
+  "chain_head_sha256": "eb3fa3c6c990ba4f8829b2ba6e8c00ba25191fbebf774651361788c4288a4d28",
   "proof_only_entries": 9,
   "counts": {
-    "targets": 290,
+    "targets": 291,
     "targets_scored": 81,
-    "targets_pending": 198,
+    "targets_pending": 199,
     "targets_not_scoreable": 11,
-    "entries": 5891,
-    "batches": 550,
+    "entries": 5892,
+    "batches": 551,
     "entries_scored": 1631,
-    "entries_pending": 3979,
+    "entries_pending": 3980,
     "entries_not_scoreable": 281,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2086,
+    "forecasts_locked": 2087,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 4587,
     "stated_intent": 652,
-    "behaviour": 652
+    "behaviour": 653
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -33900,6 +33900,117 @@
       ]
     },
     {
+      "target_id": "spotify-de-listeners-weekly-2026-12-24",
+      "survey": "Spotify DE weekly top ten (volume shares), simulated with the listeners' published makeup",
+      "publisher": "Spotify Charts via Kworb mirror",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/spotify.png",
+          "alt": "Spotify",
+          "width": 939,
+          "height": 940
+        }
+      ],
+      "display": {
+        "label": "Music Streams",
+        "country": "Germany",
+        "country_code": "de",
+        "topic": "Music",
+        "source": "Spotify",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Spotify chart-eligible streams in Germany, by the people who stream them",
+        "n": null,
+        "field_period": "2026-12-18 to 2026-12-24",
+        "composition": [
+          {
+            "label": "Age",
+            "values": [
+              {
+                "label": "10-19",
+                "share": 0.1584
+              },
+              {
+                "label": "20-29",
+                "share": 0.1683
+              },
+              {
+                "label": "30-39",
+                "share": 0.198
+              },
+              {
+                "label": "40-49",
+                "share": 0.1881
+              },
+              {
+                "label": "50-59",
+                "share": 0.1683
+              },
+              {
+                "label": "60+",
+                "share": 0.1188
+              }
+            ]
+          },
+          {
+            "label": "Gender",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.5
+              },
+              {
+                "label": "Female",
+                "share": 0.5
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "German Spotify listeners"
+      },
+      "wave": "2026-12-24",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-17T23:00:00Z",
+      "first_lock_utc": "2026-12-05T03:50:21Z",
+      "released_at": null,
+      "publication_url": "https://kworb.net/spotify/country/de_weekly.html",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/spotify-de-listeners-weekly-2026-12-24/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "spotify-de-listeners-weekly-2026-12-24__20261205T035021923311Z__s5900",
+          "locked_at": "2026-12-05T03:50:21Z",
+          "entries": 1,
+          "merkle_root": "4702c0cbfabd980ffc688417e99cad39b646efdd46196ce43202f820374a909e",
+          "manifest": "proofs/batches/spotify-de-listeners-weekly-2026-12-24__20261205T035021923311Z__s5900.json",
+          "manifest_sha256": "d1d317646b64aca5fe20f0c613f4e09184fb1ac95a7cf2b95f506f640913125b",
+          "ots_proof": "proofs/batches/spotify-de-listeners-weekly-2026-12-24__20261205T035021923311Z__s5900.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "global-worldwide-gross-wikipedia-the-angry-birds-movie-3-2027-01-11",
       "survey": "Worldwide box office of The Angry Birds Movie 3 as stated on English Wikipedia on 11 Jan 2027",
       "publisher": "English Wikipedia (worldwide box office as stated in the film article)",
@@ -35577,8 +35688,8 @@
   "arena": {
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
-    "source_generated_at": "2026-12-04T07:58:49+00:00",
-    "checked_at": "2026-12-04T20:05:09.206630+00:00",
+    "source_generated_at": "2026-12-04T20:53:33+00:00",
+    "checked_at": "2026-12-05T03:05:35.909996+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,
