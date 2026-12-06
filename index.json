@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-06T15:40:52Z",
+  "as_of": "2026-12-06T16:05:45Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-06T15:35:35Z",
-  "chain_head_sha256": "152f354ce4b726a266aebd26f4c7a5f5d84c51e087a7fad215b81959b9af2224",
+  "latest_event_at": "2026-12-06T16:05:36Z",
+  "chain_head_sha256": "8e9dbb512ad131d393064f562e6f581698f0c56a692b3f0f696f8f9173d3fc74",
   "proof_only_entries": 9,
   "counts": {
-    "targets": 335,
+    "targets": 337,
     "targets_scored": 83,
-    "targets_pending": 236,
+    "targets_pending": 238,
     "targets_not_scoreable": 16,
-    "entries": 6299,
-    "batches": 598,
+    "entries": 6301,
+    "batches": 600,
     "entries_scored": 1633,
-    "entries_pending": 4380,
+    "entries_pending": 4382,
     "entries_not_scoreable": 286,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2254,
+    "forecasts_locked": 2256,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 4912,
     "stated_intent": 712,
-    "behaviour": 675
+    "behaviour": 677
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -32457,6 +32457,142 @@
       ]
     },
     {
+      "target_id": "global-bluesky-post-likes-theonion-com-2026-12-06",
+      "survey": "Bluesky post likes: The Onion (@theonion.com), post of 6 December 2026, count 48 hours after posting",
+      "publisher": "Bluesky (public post counts)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "The Onion Bluesky Post Likes, 6 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who see the post (worldwide)",
+        "n": null,
+        "field_period": "06 Dec 2026 16:00 UTC (posted) to 08 Dec 2026 16:00 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-06",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-06T17:30:11Z",
+      "first_lock_utc": "2026-12-06T16:05:17Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:a4pqq234yw7fqbddawjo7y35/post/3n3z6u5tirw25",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-post-likes-theonion-com-2026-12-06/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-post-likes-theonion-com-2026-12-06__20261206T160517829025Z__s6308",
+          "locked_at": "2026-12-06T16:05:17Z",
+          "entries": 1,
+          "merkle_root": "b0f872656f52932428ca33bee48f31497edd0c56fd39375b1395286526bde99c",
+          "manifest": "proofs/batches/global-bluesky-post-likes-theonion-com-2026-12-06__20261206T160517829025Z__s6308.json",
+          "manifest_sha256": "90ee4ab2c4a28065dc69bff5cb1ead34cb1c58005cf53d0c5c45ca1b328a0ef3",
+          "ots_proof": "proofs/batches/global-bluesky-post-likes-theonion-com-2026-12-06__20261206T160517829025Z__s6308.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-post-reposts-theonion-com-2026-12-06",
+      "survey": "Bluesky post reposts: The Onion (@theonion.com), post of 6 December 2026, count 48 hours after posting",
+      "publisher": "Bluesky (public post counts)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "The Onion Bluesky Post Reposts, 6 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who see the post (worldwide)",
+        "n": null,
+        "field_period": "06 Dec 2026 16:00 UTC (posted) to 08 Dec 2026 16:00 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-06",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-06T17:30:11Z",
+      "first_lock_utc": "2026-12-06T16:05:36Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:a4pqq234yw7fqbddawjo7y35/post/3n3z6u5tirw25",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-post-reposts-theonion-com-2026-12-06/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-post-reposts-theonion-com-2026-12-06__20261206T160536770227Z__s6309",
+          "locked_at": "2026-12-06T16:05:36Z",
+          "entries": 1,
+          "merkle_root": "344bd2204b46e374e1097ff5be038f698db595499eaca24aee4a1f12fcd40e0e",
+          "manifest": "proofs/batches/global-bluesky-post-reposts-theonion-com-2026-12-06__20261206T160536770227Z__s6309.json",
+          "manifest_sha256": "4a7f669e18ca3a1d60621932c71f11c892b6b307f3ba3659f3c93d747f542f6c",
+          "ots_proof": "proofs/batches/global-bluesky-post-reposts-theonion-com-2026-12-06__20261206T160536770227Z__s6309.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "global-wikipedia-pageviews-game-awards-goty-2026-12-13",
       "survey": "English Wikipedia article views of The Game Awards 2026 Game of the Year nominees, week 07 Dec to 13 Dec 2026",
       "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
@@ -39264,7 +39400,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-06T07:31:53+00:00",
-    "checked_at": "2026-12-06T15:05:22.182775+00:00",
+    "checked_at": "2026-12-06T16:05:32.658532+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,
