@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-06T15:10:53Z",
+  "as_of": "2026-12-06T15:35:48Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-06T15:06:52Z",
-  "chain_head_sha256": "c5297c3218b9b498053e4582cd8c23ae382098b86122133a08af71ceeaa8e62f",
+  "latest_event_at": "2026-12-06T15:35:35Z",
+  "chain_head_sha256": "152f354ce4b726a266aebd26f4c7a5f5d84c51e087a7fad215b81959b9af2224",
   "proof_only_entries": 9,
   "counts": {
-    "targets": 333,
+    "targets": 335,
     "targets_scored": 83,
-    "targets_pending": 234,
+    "targets_pending": 236,
     "targets_not_scoreable": 16,
-    "entries": 6297,
-    "batches": 596,
+    "entries": 6299,
+    "batches": 598,
     "entries_scored": 1633,
-    "entries_pending": 4378,
+    "entries_pending": 4380,
     "entries_not_scoreable": 286,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2252,
+    "forecasts_locked": 2254,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 4912,
     "stated_intent": 712,
-    "behaviour": 673
+    "behaviour": 675
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -32312,6 +32312,142 @@
           "manifest": "proofs/batches/global-bluesky-post-reposts-npr-org-2026-12-06__20261206T150652432267Z__s6305.json",
           "manifest_sha256": "92687d5eecb223d31da9ff91b6cfbc5153d83322c687b36f68c005ed9e2b3c72",
           "ots_proof": "proofs/batches/global-bluesky-post-reposts-npr-org-2026-12-06__20261206T150652432267Z__s6305.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-post-likes-propublica-org-2026-12-06",
+      "survey": "Bluesky post likes: ProPublica (@propublica.org), post of 6 December 2026, count 48 hours after posting",
+      "publisher": "Bluesky (public post counts)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "ProPublica Bluesky Post Likes, 6 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who see the post (worldwide)",
+        "n": null,
+        "field_period": "06 Dec 2026 15:31 UTC (posted) to 08 Dec 2026 15:31 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-06",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-06T17:01:32Z",
+      "first_lock_utc": "2026-12-06T15:35:18Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:k4jt6heuiamymgi46yeuxtpt/post/3n3z5av7jls25",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-post-likes-propublica-org-2026-12-06/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-post-likes-propublica-org-2026-12-06__20261206T153518072524Z__s6306",
+          "locked_at": "2026-12-06T15:35:18Z",
+          "entries": 1,
+          "merkle_root": "2d2b7603002202a3defc10503ab1db25febae52fe8711a7a0554b14f40e51b96",
+          "manifest": "proofs/batches/global-bluesky-post-likes-propublica-org-2026-12-06__20261206T153518072524Z__s6306.json",
+          "manifest_sha256": "347f59aa6ed8fdcf7d21881253842e594566fc37cce3fbae3dd50c5e00594ba6",
+          "ots_proof": "proofs/batches/global-bluesky-post-likes-propublica-org-2026-12-06__20261206T153518072524Z__s6306.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-post-reposts-propublica-org-2026-12-06",
+      "survey": "Bluesky post reposts: ProPublica (@propublica.org), post of 6 December 2026, count 48 hours after posting",
+      "publisher": "Bluesky (public post counts)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "ProPublica Bluesky Post Reposts, 6 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who see the post (worldwide)",
+        "n": null,
+        "field_period": "06 Dec 2026 15:31 UTC (posted) to 08 Dec 2026 15:31 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-06",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-06T17:01:32Z",
+      "first_lock_utc": "2026-12-06T15:35:35Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:k4jt6heuiamymgi46yeuxtpt/post/3n3z5av7jls25",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-post-reposts-propublica-org-2026-12-06/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-post-reposts-propublica-org-2026-12-06__20261206T153535497765Z__s6307",
+          "locked_at": "2026-12-06T15:35:35Z",
+          "entries": 1,
+          "merkle_root": "598e9dfd309b4a0375a5d65398af016daa3c681d024ad45752b4a40ef4f93a71",
+          "manifest": "proofs/batches/global-bluesky-post-reposts-propublica-org-2026-12-06__20261206T153535497765Z__s6307.json",
+          "manifest_sha256": "698d61e59cc5f0ceb35169683a8b283e703b2d9e3b442299d2760833cbb97d08",
+          "ots_proof": "proofs/batches/global-bluesky-post-reposts-propublica-org-2026-12-06__20261206T153535497765Z__s6307.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
