@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "GameFAQs Poll of the Day voters (self-selected one-click online poll; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "5be6484b1a2302378322192be204714cb66e59092bdc161a2c3bdf79c51cd5cc",
       "seq": 5906,
       "batch_id": "readerpoll-gamefaqs-10488__20261205T050724846988Z__s5906",
-      "locked_at": "2026-12-05T05:07:24Z"
+      "locked_at": "2026-12-05T05:07:24Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "Do you currently pay a monthly fee to play any online games?",
+        "type": "categorical",
+        "options": [
+          "Yes, and for more than one game",
+          "Yes, I'm currently subscribed to an MMORPG",
+          "Yes, but it's not an MMORPG",
+          "No, I used to, but I don't play any monthly-fee games right now",
+          "No, and I never have"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.0275,
+        0.0925,
+        0.052500000000000005,
+        0.3575,
+        0.47
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
