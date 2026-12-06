@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "496bb37912bce65c4c52fdd8a475bf1885d50ccca685c5bcad80c92e60ea1bfd",
       "seq": 3019,
       "batch_id": "readerpoll-yahoo-jp-77701__20261128T030735501448Z__s3019",
-      "locked_at": "2026-11-28T03:07:35Z"
+      "locked_at": "2026-11-28T03:07:35Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "宇多田ヒカルさんのSixTONESへの楽曲提供で、どのような点に最も期待しますか？",
+        "type": "categorical",
+        "options": [
+          "その他／分からない",
+          "宇多田ヒカルならではの世界観やメロディー",
+          "両者の個性による新たな音楽的化学反応",
+          "SixTONESのボーカルや表現力の新たな引き出し",
+          "音楽チャートや海外展開など反響の広がり"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.35,
+        0.2,
+        0.25,
+        0.14,
+        0.06
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

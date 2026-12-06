@@ -6,9 +6,74 @@
   "disclosure": "full",
   "model": "Minds Mosaic",
   "audience": {
-    "label": "US adult citizens",
-    "sample": "US adult citizens",
-    "note": "added after lock from source methodology"
+    "sample": "YouGov online opt-in panel, matched sampling (stratified by gender, age, race, education, region and voter registration) and weighting to US adult citizens; Economist/YouGov Poll, November 2026",
+    "n": 1623,
+    "field_period": "First Economist/YouGov wave fielded after November 20-23, 2026 (dates not announced; Thanksgiving week may shift or skip it)",
+    "composition": [
+      {
+        "label": "Sex",
+        "values": [
+          {
+            "label": "Male",
+            "share": 0.49
+          },
+          {
+            "label": "Female",
+            "share": 0.51
+          }
+        ]
+      },
+      {
+        "label": "Age",
+        "values": [
+          {
+            "label": "Under 30",
+            "share": 0.2
+          },
+          {
+            "label": "30-44",
+            "share": 0.25
+          },
+          {
+            "label": "45-64",
+            "share": 0.31
+          },
+          {
+            "label": "65+",
+            "share": 0.24
+          }
+        ]
+      },
+      {
+        "label": "Race/ethnicity",
+        "values": [
+          {
+            "label": "White",
+            "share": 0.64
+          },
+          {
+            "label": "Black",
+            "share": 0.12
+          },
+          {
+            "label": "Hispanic",
+            "share": 0.14
+          },
+          {
+            "label": "Other",
+            "share": 0.1
+          }
+        ]
+      }
+    ],
+    "subgroups": [
+      "Democrats (Party ID crosstab column)",
+      "Independents (Party ID crosstab column)",
+      "Republicans (Party ID crosstab column)",
+      "Age 18-29",
+      "Age 65+"
+    ],
+    "label": "US adults"
   },
   "entries": [
     {

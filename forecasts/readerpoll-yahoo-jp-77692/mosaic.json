@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "d7abf95e35966a0dac662f304947547ebbdc007137aab776874cba7f52433cad",
       "seq": 3016,
       "batch_id": "readerpoll-yahoo-jp-77692__20261128T020806014969Z__s3016",
-      "locked_at": "2026-11-28T02:08:06Z"
+      "locked_at": "2026-11-28T02:08:06Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "映画「国宝」のテレビ初放送について、どのような点に期待しますか？",
+        "type": "categorical",
+        "options": [
+          "その他／分からない",
+          "お正月の落ち着いた時間にじっくりと鑑賞できること",
+          "豪華キャスト陣による迫真の演技や見ごたえのある映像",
+          "壮大なスケールで描かれる重厚な人間ドラマやストーリー",
+          "劇場で見逃した作品を自宅のテレビで気軽に楽しめる機会"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.19,
+        0.125,
+        0.25,
+        0.165,
+        0.27
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

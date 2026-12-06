@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "8cf9a1504cf624f891acda1c26f7618acb6bb345133590868888e9666d82981c",
       "seq": 3018,
       "batch_id": "readerpoll-yahoo-jp-77698__20261128T020841921196Z__s3018",
-      "locked_at": "2026-11-28T02:08:41Z"
+      "locked_at": "2026-11-28T02:08:41Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "Netflixの日本作品への投資拡大について、どう思いますか？",
+        "type": "categorical",
+        "options": [
+          "クリエイターや制作現場の待遇・制作環境の改善",
+          "その他／分からない",
+          "制作予算の増加による映像やストーリーのクオリティ向上",
+          "日本発のアニメやドラマの世界的なヒットや認知拡大",
+          "国内の既存メディアや映像産業の活性化・新たな挑戦"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.405,
+        0.04,
+        0.21000000000000002,
+        0.16,
+        0.185
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

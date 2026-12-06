@@ -1,20 +1,20 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-05T08:15:00Z",
+  "as_of": "2026-12-06T02:08:48Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-05T08:08:33Z",
-  "chain_head_sha256": "4dee34c9ad4f498fc3d95c954e80ab23c680846839d0eadf0507395ffed8ba88",
+  "latest_event_at": "2026-12-06T02:08:32Z",
+  "chain_head_sha256": "0528b625e6c769bbc9690e37c6b2c5591d4ea01e64e4234138372472a3b63906",
   "proof_only_entries": 9,
   "counts": {
-    "targets": 299,
+    "targets": 324,
     "targets_scored": 82,
-    "targets_pending": 206,
-    "targets_not_scoreable": 11,
-    "entries": 5900,
-    "batches": 559,
+    "targets_pending": 226,
+    "targets_not_scoreable": 16,
+    "entries": 6288,
+    "batches": 587,
     "entries_scored": 1632,
-    "entries_pending": 3987,
-    "entries_not_scoreable": 281,
+    "entries_pending": 4370,
+    "entries_not_scoreable": 286,
     "entries_refused": 0,
     "entries_superseded": 0
   },
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2095,
+    "forecasts_locked": 2243,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 1693,
+        "forecasts_locked": 1813,
         "scored": {
           "surveys": 44,
           "questions": 165,
@@ -176,7 +176,7 @@
       },
       "research-3": {
         "label": "Additional research forecast 3",
-        "forecasts_locked": 360,
+        "forecasts_locked": 480,
         "scored": {
           "surveys": 6,
           "questions": 46,
@@ -270,9 +270,9 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 4593,
-    "stated_intent": 652,
-    "behaviour": 655
+    "attitude": 4909,
+    "stated_intent": 712,
+    "behaviour": 667
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -22023,9 +22023,74 @@
         ]
       },
       "audience": {
-        "label": "US adult citizens",
-        "sample": "US adult citizens",
-        "note": "added after lock from source methodology"
+        "sample": "YouGov online opt-in panel, matched sampling (stratified by gender, age, race, education, region and voter registration) and weighting to US adult citizens; Economist/YouGov Poll, November 2026",
+        "n": 1623,
+        "field_period": "First Economist/YouGov wave fielded after November 20-23, 2026 (dates not announced; Thanksgiving week may shift or skip it)",
+        "composition": [
+          {
+            "label": "Sex",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.49
+              },
+              {
+                "label": "Female",
+                "share": 0.51
+              }
+            ]
+          },
+          {
+            "label": "Age",
+            "values": [
+              {
+                "label": "Under 30",
+                "share": 0.2
+              },
+              {
+                "label": "30-44",
+                "share": 0.25
+              },
+              {
+                "label": "45-64",
+                "share": 0.31
+              },
+              {
+                "label": "65+",
+                "share": 0.24
+              }
+            ]
+          },
+          {
+            "label": "Race/ethnicity",
+            "values": [
+              {
+                "label": "White",
+                "share": 0.64
+              },
+              {
+                "label": "Black",
+                "share": 0.12
+              },
+              {
+                "label": "Hispanic",
+                "share": 0.14
+              },
+              {
+                "label": "Other",
+                "share": 0.1
+              }
+            ]
+          }
+        ],
+        "subgroups": [
+          "Democrats (Party ID crosstab column)",
+          "Independents (Party ID crosstab column)",
+          "Republicans (Party ID crosstab column)",
+          "Age 18-29",
+          "Age 65+"
+        ],
+        "label": "US adults"
       },
       "wave": "First weekly wave whose fieldwork starts after November 23, 2026 (expected about Fri Nov 27 - Mon Nov 30, 2026, Thanksgiving weekend; dates not announced)",
       "status": "scored",
@@ -23155,9 +23220,37 @@
         ]
       },
       "audience": {
-        "label": "US employer businesses",
-        "sample": "US employer businesses",
-        "note": "added after lock from source methodology"
+        "sample": "US Census Bureau Business Trends and Outlook Survey: biweekly online survey of a sample of single-location and multi-location employer businesses from the Census Business Register, reported by business; breakdown: all businesses (national estimate). BTOS cycle 202625: collection November 30 to December 13, 2026 (Census schedule), reference period November 16 to November 29, 2026; questions answered for that reference period (\"In the last two weeks\").",
+        "n": null,
+        "field_period": "BTOS cycle 202625: collection November 30 to December 13, 2026 (Census schedule), reference period November 16 to November 29, 2026; questions answered for that reference period (\"In the last two weeks\")",
+        "composition": [],
+        "subgroups": [
+          "NAICS sector 21: Mining, Quarrying, and Oil and Gas Extraction",
+          "NAICS sector 23: Construction",
+          "NAICS sector 31: Manufacturing",
+          "NAICS sector 42: Wholesale Trade",
+          "NAICS sector 44: Retail Trade",
+          "NAICS sector 48: Transportation and Warehousing",
+          "NAICS sector 51: Information",
+          "NAICS sector 52: Finance and Insurance",
+          "NAICS sector 53: Real Estate and Rental and Leasing",
+          "NAICS sector 54: Professional, Scientific, and Technical Services",
+          "NAICS sector 56: Administrative and Support and Waste Management and Remediation Services",
+          "NAICS sector 61: Educational Services",
+          "NAICS sector 62: Health Care and Social Assistance",
+          "NAICS sector 71: Arts, Entertainment, and Recreation",
+          "NAICS sector 72: Accommodation and Food Services",
+          "NAICS sector 81: Other Services (except Public Administration)",
+          "NAICS sector XX: Multi-sector companies (multi-unit companies operating in multiple sectors)",
+          "Employment size class A: 1 to 4 employees",
+          "Employment size class B: 5 to 9 employees",
+          "Employment size class C: 10 to 19 employees",
+          "Employment size class D: 20 to 49 employees",
+          "Employment size class E: 50 to 99 employees",
+          "Employment size class F: 100 to 249 employees",
+          "Employment size class G: 250 or more employees"
+        ],
+        "label": "US businesses"
       },
       "wave": "BTOS cycle 202625 (collection November 30 to December 13, 2026)",
       "status": "pending",
@@ -23254,9 +23347,96 @@
         ]
       },
       "audience": {
-        "label": "GB adults",
-        "sample": "GB adults",
-        "note": "added after lock from source methodology"
+        "sample": "YouGov, an online opt-in panel of GB adults aged 18+, sampled and weighted to be representative of GB adults (age, sex, region, social grade, 2024 general election vote, EU referendum vote); YouGov weekly tracker survey, November 2026",
+        "n": 1754,
+        "field_period": "29-30 November 2026",
+        "composition": [
+          {
+            "label": "Age",
+            "values": [
+              {
+                "label": "18-24",
+                "share": 0.109
+              },
+              {
+                "label": "25-49",
+                "share": 0.417
+              },
+              {
+                "label": "50-64",
+                "share": 0.241
+              },
+              {
+                "label": "65+",
+                "share": 0.233
+              }
+            ]
+          },
+          {
+            "label": "Sex",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.486
+              },
+              {
+                "label": "Female",
+                "share": 0.514
+              }
+            ]
+          },
+          {
+            "label": "Region",
+            "values": [
+              {
+                "label": "London",
+                "share": 0.121
+              },
+              {
+                "label": "Rest of South",
+                "share": 0.343
+              },
+              {
+                "label": "Midlands",
+                "share": 0.164
+              },
+              {
+                "label": "North",
+                "share": 0.237
+              },
+              {
+                "label": "Scotland",
+                "share": 0.087
+              },
+              {
+                "label": "Wales",
+                "share": 0.048
+              }
+            ]
+          }
+        ],
+        "subgroups": [
+          "Age 18-24",
+          "Age 25-49",
+          "Age 50-64",
+          "Age 65+",
+          "Men",
+          "Women",
+          "London",
+          "Rest of South",
+          "Midlands",
+          "North",
+          "Scotland",
+          "Wales",
+          "2024 Conservative voters",
+          "2024 Labour voters",
+          "2024 Liberal Democrat voters",
+          "2016 Remain voters",
+          "2016 Leave voters",
+          "Social grade ABC1",
+          "Social grade C2DE"
+        ],
+        "label": "GB adults"
       },
       "wave": "Weekly wave expected 29-30 November 2026 (B0: 15-16 November 2026, the latest published wave at build time)",
       "status": "scored",
@@ -24395,9 +24575,30 @@
         ]
       },
       "audience": {
-        "label": "German residents 18+",
-        "sample": "German residents 18+",
-        "note": "added after lock from source methodology"
+        "sample": "Panel of Germany advertising, media-planning and brand-tracking analysts, each asked for their best single judgement of the published outcome",
+        "n": 300,
+        "field_period": "YouGov BrandIndex daily fieldwork 2026-12-01 to 2026-12-31 (Europe/Berlin); monthly average compared with the November 2026 average",
+        "composition": [
+          {
+            "label": "Panel role (design)",
+            "values": [
+              {
+                "label": "Media planners and buyers",
+                "share": 0.4
+              },
+              {
+                "label": "Brand-tracking researchers",
+                "share": 0.35
+              },
+              {
+                "label": "Brand strategists",
+                "share": 0.25
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": null
       },
       "wave": "2026-12",
       "status": "pending",
@@ -24613,9 +24814,30 @@
         ]
       },
       "audience": {
-        "label": "Spanish adults 18+",
-        "sample": "Spanish adults 18+",
-        "note": "added after lock from source methodology"
+        "sample": "Panel of Spain advertising, media-planning and brand-tracking analysts, each asked for their best single judgement of the published outcome",
+        "n": 300,
+        "field_period": "YouGov BrandIndex daily fieldwork 2026-12-01 to 2026-12-31 (Europe/Madrid); monthly average compared with the November 2026 average",
+        "composition": [
+          {
+            "label": "Panel role (design)",
+            "values": [
+              {
+                "label": "Media planners and buyers",
+                "share": 0.4
+              },
+              {
+                "label": "Brand-tracking researchers",
+                "share": 0.35
+              },
+              {
+                "label": "Brand strategists",
+                "share": 0.25
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": null
       },
       "wave": "2026-12",
       "status": "pending",
@@ -24710,9 +24932,30 @@
         ]
       },
       "audience": {
-        "label": "French adults 18+",
-        "sample": "French adults 18+",
-        "note": "added after lock from source methodology"
+        "sample": "Panel of France advertising, media-planning and brand-tracking analysts, each asked for their best single judgement of the published outcome",
+        "n": 300,
+        "field_period": "YouGov BrandIndex daily fieldwork 2026-12-01 to 2026-12-31 (Europe/Paris); monthly average compared with the November 2026 average",
+        "composition": [
+          {
+            "label": "Panel role (design)",
+            "values": [
+              {
+                "label": "Media planners and buyers",
+                "share": 0.4
+              },
+              {
+                "label": "Brand-tracking researchers",
+                "share": 0.35
+              },
+              {
+                "label": "Brand strategists",
+                "share": 0.25
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": null
       },
       "wave": "2026-12",
       "status": "pending",
@@ -24807,9 +25050,30 @@
         ]
       },
       "audience": {
-        "label": "British adults 18+",
-        "sample": "British adults 18+",
-        "note": "added after lock from source methodology"
+        "sample": "Panel of the UK advertising, media-planning and brand-tracking analysts, each asked for their best single judgement of the published outcome",
+        "n": 300,
+        "field_period": "YouGov BrandIndex daily fieldwork 2026-12-01 to 2026-12-31 (Europe/London); monthly average compared with the November 2026 average",
+        "composition": [
+          {
+            "label": "Panel role (design)",
+            "values": [
+              {
+                "label": "Media planners and buyers",
+                "share": 0.4
+              },
+              {
+                "label": "Brand-tracking researchers",
+                "share": 0.35
+              },
+              {
+                "label": "Brand strategists",
+                "share": 0.25
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": null
       },
       "wave": "2026-12",
       "status": "pending",
@@ -24904,9 +25168,12 @@
         ]
       },
       "audience": {
-        "label": "US adults 18+",
-        "sample": "US adults 18+",
-        "note": "added after lock from source methodology"
+        "sample": "Gallup Poll Social Series: random-digit-dial telephone survey of U.S. adults aged 18+ in all 50 states and DC (cell phones and landlines), weighted to U.S. adult population benchmarks",
+        "n": 1000,
+        "field_period": "December 2026, about the first two to three weeks",
+        "composition": [],
+        "subgroups": [],
+        "label": "US adults"
       },
       "wave": "First Gallup monthly wave with fieldwork starting in December 2026 (expected to start on the first weekday of the month)",
       "status": "pending",
@@ -25001,9 +25268,12 @@
         ]
       },
       "audience": {
-        "label": "US adults 18+",
-        "sample": "US adults 18+",
-        "note": "added after lock from source methodology"
+        "sample": "Gallup Poll Social Series: random-digit-dial telephone survey of U.S. adults aged 18+ in all 50 states and DC (cell phones and landlines), weighted to U.S. adult population benchmarks",
+        "n": 1000,
+        "field_period": "December 2026, about the first two to three weeks",
+        "composition": [],
+        "subgroups": [],
+        "label": "US adults"
       },
       "wave": "First Gallup monthly wave with fieldwork starting in December 2026 (expected to start on the first weekday of the month)",
       "status": "pending",
@@ -25098,9 +25368,12 @@
         ]
       },
       "audience": {
-        "label": "US adults 18+",
-        "sample": "US adults 18+",
-        "note": "added after lock from source methodology"
+        "sample": "Gallup Poll Social Series: random-digit-dial telephone survey of U.S. adults aged 18+ in all 50 states and DC (cell phones and landlines), weighted to U.S. adult population benchmarks",
+        "n": 1000,
+        "field_period": "December 2026, about the first two to three weeks",
+        "composition": [],
+        "subgroups": [],
+        "label": "US adults"
       },
       "wave": "First Gallup monthly wave with fieldwork starting in December 2026 (expected to start on the first weekday of the month)",
       "status": "pending",
@@ -25196,9 +25469,54 @@
         ]
       },
       "audience": {
-        "label": "GB adults 16+",
-        "sample": "GB adults 16+",
-        "note": "added after lock from source methodology"
+        "sample": "ONS Opinions and Lifestyle Survey (OPN), Great Britain, adults aged 16 and over living in private households (and student halls), probability sample drawn from previous Labour Force Survey and OPN respondents, one adult per household, online with a telephone option",
+        "n": 3520,
+        "field_period": "2 December 2026 to 3 January 2027",
+        "composition": [
+          {
+            "label": "Age band",
+            "values": [
+              {
+                "label": "Aged 16 to 29",
+                "share": 0.2103
+              },
+              {
+                "label": "Aged 30 to 49",
+                "share": 0.3226
+              },
+              {
+                "label": "Aged 50 to 69",
+                "share": 0.2906
+              },
+              {
+                "label": "Aged 70 and over",
+                "share": 0.1765
+              }
+            ]
+          },
+          {
+            "label": "Sex",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.4849
+              },
+              {
+                "label": "Female",
+                "share": 0.5151
+              }
+            ]
+          }
+        ],
+        "subgroups": [
+          "Aged 16 to 29",
+          "Aged 30 to 49",
+          "Aged 50 to 69",
+          "Aged 70 and over",
+          "Men",
+          "Women"
+        ],
+        "label": "GB adults 16+"
       },
       "wave": "OPN data collection period 2 December 2026 to 3 January 2027 (expected)",
       "status": "pending",
@@ -25294,9 +25612,54 @@
         ]
       },
       "audience": {
-        "label": "GB adults 16+",
-        "sample": "GB adults 16+",
-        "note": "added after lock from source methodology"
+        "sample": "ONS Opinions and Lifestyle Survey (OPN), Great Britain, adults aged 16 and over living in private households (and student halls), probability sample drawn from previous Labour Force Survey and OPN respondents, one adult per household, online with a telephone option",
+        "n": 3520,
+        "field_period": "2 December 2026 to 3 January 2027",
+        "composition": [
+          {
+            "label": "Age band",
+            "values": [
+              {
+                "label": "Aged 16 to 29",
+                "share": 0.2103
+              },
+              {
+                "label": "Aged 30 to 49",
+                "share": 0.3226
+              },
+              {
+                "label": "Aged 50 to 69",
+                "share": 0.2906
+              },
+              {
+                "label": "Aged 70 and over",
+                "share": 0.1765
+              }
+            ]
+          },
+          {
+            "label": "Sex",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.4849
+              },
+              {
+                "label": "Female",
+                "share": 0.5151
+              }
+            ]
+          }
+        ],
+        "subgroups": [
+          "Aged 16 to 29",
+          "Aged 30 to 49",
+          "Aged 50 to 69",
+          "Aged 70 and over",
+          "Men",
+          "Women"
+        ],
+        "label": "GB adults 16+"
       },
       "wave": "OPN data collection period 2 December 2026 to 3 January 2027 (expected)",
       "status": "pending",
@@ -25391,9 +25754,54 @@
         ]
       },
       "audience": {
-        "label": "GB adults 16+",
-        "sample": "GB adults 16+",
-        "note": "added after lock from source methodology"
+        "sample": "ONS Opinions and Lifestyle Survey (OPN), Great Britain, adults aged 16 and over living in private households (and student halls), probability sample drawn from previous Labour Force Survey and OPN respondents, one adult per household, online with a telephone option",
+        "n": 3520,
+        "field_period": "2 December 2026 to 3 January 2027",
+        "composition": [
+          {
+            "label": "Age band",
+            "values": [
+              {
+                "label": "Aged 16 to 29",
+                "share": 0.2103
+              },
+              {
+                "label": "Aged 30 to 49",
+                "share": 0.3226
+              },
+              {
+                "label": "Aged 50 to 69",
+                "share": 0.2906
+              },
+              {
+                "label": "Aged 70 and over",
+                "share": 0.1765
+              }
+            ]
+          },
+          {
+            "label": "Sex",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.4849
+              },
+              {
+                "label": "Female",
+                "share": 0.5151
+              }
+            ]
+          }
+        ],
+        "subgroups": [
+          "Aged 16 to 29",
+          "Aged 30 to 49",
+          "Aged 50 to 69",
+          "Aged 70 and over",
+          "Men",
+          "Women"
+        ],
+        "label": "GB adults 16+"
       },
       "wave": "OPN data collection period 2 December 2026 to 3 January 2027 (expected)",
       "status": "pending",
@@ -25896,9 +26304,30 @@
         ]
       },
       "audience": {
-        "label": "US adults 18+",
-        "sample": "US adults 18+",
-        "note": "added after lock from source methodology"
+        "sample": "Panel of the United States advertising, media-planning and brand-tracking analysts, each asked for their best single judgement of the published outcome",
+        "n": 300,
+        "field_period": "YouGov BrandIndex daily fieldwork 2026-12-01 to 2026-12-31 (America/New_York); monthly average compared with the November 2026 average",
+        "composition": [
+          {
+            "label": "Panel role (design)",
+            "values": [
+              {
+                "label": "Media planners and buyers",
+                "share": 0.4
+              },
+              {
+                "label": "Brand-tracking researchers",
+                "share": 0.35
+              },
+              {
+                "label": "Brand strategists",
+                "share": 0.25
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": null
       },
       "wave": "2026-12",
       "status": "pending",
@@ -27415,9 +27844,37 @@
         ]
       },
       "audience": {
-        "label": "US employer businesses",
-        "sample": "US employer businesses",
-        "note": "added after lock from source methodology"
+        "sample": "US Census Bureau Business Trends and Outlook Survey: biweekly online survey of a sample of single-location and multi-location employer businesses from the Census Business Register, reported by business; breakdown: all businesses (national estimate). BTOS cycle 202624: collection November 16 to November 29, 2026 (Census schedule), reference period November 2 to November 15, 2026; questions answered for that reference period (\"In the last two weeks\").",
+        "n": null,
+        "field_period": "BTOS cycle 202624: collection November 16 to November 29, 2026 (Census schedule), reference period November 2 to November 15, 2026; questions answered for that reference period (\"In the last two weeks\")",
+        "composition": [],
+        "subgroups": [
+          "NAICS sector 21: Mining, Quarrying, and Oil and Gas Extraction",
+          "NAICS sector 23: Construction",
+          "NAICS sector 31: Manufacturing",
+          "NAICS sector 42: Wholesale Trade",
+          "NAICS sector 44: Retail Trade",
+          "NAICS sector 48: Transportation and Warehousing",
+          "NAICS sector 51: Information",
+          "NAICS sector 52: Finance and Insurance",
+          "NAICS sector 53: Real Estate and Rental and Leasing",
+          "NAICS sector 54: Professional, Scientific, and Technical Services",
+          "NAICS sector 56: Administrative and Support and Waste Management and Remediation Services",
+          "NAICS sector 61: Educational Services",
+          "NAICS sector 62: Health Care and Social Assistance",
+          "NAICS sector 71: Arts, Entertainment, and Recreation",
+          "NAICS sector 72: Accommodation and Food Services",
+          "NAICS sector 81: Other Services (except Public Administration)",
+          "NAICS sector XX: Multi-sector companies (multi-unit companies operating in multiple sectors)",
+          "Employment size class A: 1 to 4 employees",
+          "Employment size class B: 5 to 9 employees",
+          "Employment size class C: 10 to 19 employees",
+          "Employment size class D: 20 to 49 employees",
+          "Employment size class E: 50 to 99 employees",
+          "Employment size class F: 100 to 249 employees",
+          "Employment size class G: 250 or more employees"
+        ],
+        "label": "US businesses"
       },
       "wave": "BTOS cycle 202624 (collection November 16 to November 29, 2026)",
       "status": "scored",
@@ -29705,9 +30162,9 @@
         "label": "Yahoo! News Japan readers"
       },
       "wave": "Poll 77689, opened 2026-11-28",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "not_scoreable",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -29715,7 +30172,7 @@
       ],
       "cutoff_utc": "2026-12-04T15:00:00Z",
       "first_lock_utc": "2026-11-28T02:07:42Z",
-      "released_at": null,
+      "released_at": "2026-12-04T10:00:00Z",
       "publication_url": "https://news.yahoo.co.jp/polls/77689",
       "forecasts_count": 1,
       "variants": [
@@ -29724,7 +30181,7 @@
       "forecasts": {
         "mosaic": "forecasts/readerpoll-yahoo-jp-77689/mosaic.json"
       },
-      "results": null,
+      "results": "results/readerpoll-yahoo-jp-77689.json",
       "batches": [
         {
           "batch_id": "readerpoll-yahoo-jp-77689__20261128T020742007259Z__s3015",
@@ -29740,7 +30197,8 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "series": "readerpoll-yahoo-jp"
     },
     {
       "target_id": "readerpoll-yahoo-jp-77692",
@@ -29773,9 +30231,9 @@
         "label": "Yahoo! News Japan readers"
       },
       "wave": "Poll 77692, opened 2026-11-28",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "not_scoreable",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -29783,7 +30241,7 @@
       ],
       "cutoff_utc": "2026-12-04T15:00:00Z",
       "first_lock_utc": "2026-11-28T02:08:06Z",
-      "released_at": null,
+      "released_at": "2026-12-04T10:00:00Z",
       "publication_url": "https://news.yahoo.co.jp/polls/77692",
       "forecasts_count": 1,
       "variants": [
@@ -29792,7 +30250,7 @@
       "forecasts": {
         "mosaic": "forecasts/readerpoll-yahoo-jp-77692/mosaic.json"
       },
-      "results": null,
+      "results": "results/readerpoll-yahoo-jp-77692.json",
       "batches": [
         {
           "batch_id": "readerpoll-yahoo-jp-77692__20261128T020806014969Z__s3016",
@@ -29808,7 +30266,8 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "series": "readerpoll-yahoo-jp"
     },
     {
       "target_id": "readerpoll-yahoo-jp-77695",
@@ -29841,9 +30300,9 @@
         "label": "Yahoo! News Japan readers"
       },
       "wave": "Poll 77695, opened 2026-11-28",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "not_scoreable",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -29851,7 +30310,7 @@
       ],
       "cutoff_utc": "2026-12-04T15:00:00Z",
       "first_lock_utc": "2026-11-28T02:08:27Z",
-      "released_at": null,
+      "released_at": "2026-12-04T10:00:00Z",
       "publication_url": "https://news.yahoo.co.jp/polls/77695",
       "forecasts_count": 1,
       "variants": [
@@ -29860,7 +30319,7 @@
       "forecasts": {
         "mosaic": "forecasts/readerpoll-yahoo-jp-77695/mosaic.json"
       },
-      "results": null,
+      "results": "results/readerpoll-yahoo-jp-77695.json",
       "batches": [
         {
           "batch_id": "readerpoll-yahoo-jp-77695__20261128T020827424595Z__s3017",
@@ -29876,7 +30335,8 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "series": "readerpoll-yahoo-jp"
     },
     {
       "target_id": "readerpoll-yahoo-jp-77698",
@@ -29909,9 +30369,9 @@
         "label": "Yahoo! News Japan readers"
       },
       "wave": "Poll 77698, opened 2026-11-28",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "not_scoreable",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -29919,7 +30379,7 @@
       ],
       "cutoff_utc": "2026-12-04T15:00:00Z",
       "first_lock_utc": "2026-11-28T02:08:41Z",
-      "released_at": null,
+      "released_at": "2026-12-04T10:00:00Z",
       "publication_url": "https://news.yahoo.co.jp/polls/77698",
       "forecasts_count": 1,
       "variants": [
@@ -29928,7 +30388,7 @@
       "forecasts": {
         "mosaic": "forecasts/readerpoll-yahoo-jp-77698/mosaic.json"
       },
-      "results": null,
+      "results": "results/readerpoll-yahoo-jp-77698.json",
       "batches": [
         {
           "batch_id": "readerpoll-yahoo-jp-77698__20261128T020841921196Z__s3018",
@@ -29944,7 +30404,8 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "series": "readerpoll-yahoo-jp"
     },
     {
       "target_id": "readerpoll-yahoo-jp-77701",
@@ -29977,9 +30438,9 @@
         "label": "Yahoo! News Japan readers"
       },
       "wave": "Poll 77701, opened 2026-11-28",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "not_scoreable",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -29987,7 +30448,7 @@
       ],
       "cutoff_utc": "2026-12-04T15:00:00Z",
       "first_lock_utc": "2026-11-28T03:07:35Z",
-      "released_at": null,
+      "released_at": "2026-12-04T10:00:00Z",
       "publication_url": "https://news.yahoo.co.jp/polls/77701",
       "forecasts_count": 1,
       "variants": [
@@ -29996,7 +30457,7 @@
       "forecasts": {
         "mosaic": "forecasts/readerpoll-yahoo-jp-77701/mosaic.json"
       },
-      "results": null,
+      "results": "results/readerpoll-yahoo-jp-77701.json",
       "batches": [
         {
           "batch_id": "readerpoll-yahoo-jp-77701__20261128T030735501448Z__s3019",
@@ -30006,6 +30467,1009 @@
           "manifest": "proofs/batches/readerpoll-yahoo-jp-77701__20261128T030735501448Z__s3019.json",
           "manifest_sha256": "e1a980e463ff7ef1aa9fdc500021521e4b79dd0c8c3de93d2fbf6e7ea6e908c2",
           "ots_proof": "proofs/batches/readerpoll-yahoo-jp-77701__20261128T030735501448Z__s3019.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ],
+      "series": "readerpoll-yahoo-jp"
+    },
+    {
+      "target_id": "global-bluesky-post-likes-washingtonpost-com-2026-12-05",
+      "survey": "Bluesky post likes: The Washington Post (@washingtonpost.com), post of 5 December 2026, count 48 hours after posting",
+      "publisher": "Bluesky (public post counts)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "The Washington Post Bluesky Post Likes, 5 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who see the post (worldwide)",
+        "n": null,
+        "field_period": "05 Dec 2026 15:00 UTC (posted) to 07 Dec 2026 15:00 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-05",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-05T16:30:18Z",
+      "first_lock_utc": "2026-12-05T15:05:22Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:k5nskatzhyxersjilvtnz4lh/post/3n3wl257vkb22",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-post-likes-washingtonpost-com-2026-12-05/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-post-likes-washingtonpost-com-2026-12-05__20261205T150522692406Z__s6282",
+          "locked_at": "2026-12-05T15:05:22Z",
+          "entries": 1,
+          "merkle_root": "554a181063d97a9a97ccaac445ea2a515919e2a8511bba2abd829db74e321b9b",
+          "manifest": "proofs/batches/global-bluesky-post-likes-washingtonpost-com-2026-12-05__20261205T150522692406Z__s6282.json",
+          "manifest_sha256": "d1c9eff41df808ecd6eb74d0a64b91ca0e0352bcb6cc8c137d960be0fe87a6d5",
+          "ots_proof": "proofs/batches/global-bluesky-post-likes-washingtonpost-com-2026-12-05__20261205T150522692406Z__s6282.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-post-reposts-washingtonpost-com-2026-12-05",
+      "survey": "Bluesky post reposts: The Washington Post (@washingtonpost.com), post of 5 December 2026, count 48 hours after posting",
+      "publisher": "Bluesky (public post counts)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "The Washington Post Bluesky Post Reposts, 5 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who see the post (worldwide)",
+        "n": null,
+        "field_period": "05 Dec 2026 15:00 UTC (posted) to 07 Dec 2026 15:00 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-05",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-05T16:30:18Z",
+      "first_lock_utc": "2026-12-05T15:05:39Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:k5nskatzhyxersjilvtnz4lh/post/3n3wl257vkb22",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-post-reposts-washingtonpost-com-2026-12-05/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-post-reposts-washingtonpost-com-2026-12-05__20261205T150539359177Z__s6283",
+          "locked_at": "2026-12-05T15:05:39Z",
+          "entries": 1,
+          "merkle_root": "1836a317d48a27b82958a1fe1874897295d14e6547cdcdcb23cddcf3ac29bb49",
+          "manifest": "proofs/batches/global-bluesky-post-reposts-washingtonpost-com-2026-12-05__20261205T150539359177Z__s6283.json",
+          "manifest_sha256": "d2ab6da4de4b56086617458438bce80bfeba26d98f6af56267077598825a5716",
+          "ots_proof": "proofs/batches/global-bluesky-post-reposts-washingtonpost-com-2026-12-05__20261205T150539359177Z__s6283.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-post-likes-theonion-com-2026-12-05",
+      "survey": "Bluesky post likes: The Onion (@theonion.com), post of 5 December 2026, count 48 hours after posting",
+      "publisher": "Bluesky (public post counts)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "The Onion Bluesky Post Likes, 5 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who see the post (worldwide)",
+        "n": null,
+        "field_period": "05 Dec 2026 15:00 UTC (posted) to 07 Dec 2026 15:00 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-05",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-05T16:30:20Z",
+      "first_lock_utc": "2026-12-05T15:05:56Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:a4pqq234yw7fqbddawjo7y35/post/3n3wl276i5a2d",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-post-likes-theonion-com-2026-12-05/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-post-likes-theonion-com-2026-12-05__20261205T150556680362Z__s6284",
+          "locked_at": "2026-12-05T15:05:56Z",
+          "entries": 1,
+          "merkle_root": "b065d761d2341b430725ef6292cd759d51c7e46943f3a78f6b25225942e0daf5",
+          "manifest": "proofs/batches/global-bluesky-post-likes-theonion-com-2026-12-05__20261205T150556680362Z__s6284.json",
+          "manifest_sha256": "1adb6393c895bb7f4a792da2ec9ba14222571ea8ee72ac46da77d6a0387fcb7a",
+          "ots_proof": "proofs/batches/global-bluesky-post-likes-theonion-com-2026-12-05__20261205T150556680362Z__s6284.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-post-reposts-theonion-com-2026-12-05",
+      "survey": "Bluesky post reposts: The Onion (@theonion.com), post of 5 December 2026, count 48 hours after posting",
+      "publisher": "Bluesky (public post counts)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "The Onion Bluesky Post Reposts, 5 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who see the post (worldwide)",
+        "n": null,
+        "field_period": "05 Dec 2026 15:00 UTC (posted) to 07 Dec 2026 15:00 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-05",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-05T16:30:20Z",
+      "first_lock_utc": "2026-12-05T15:06:19Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:a4pqq234yw7fqbddawjo7y35/post/3n3wl276i5a2d",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-post-reposts-theonion-com-2026-12-05/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-post-reposts-theonion-com-2026-12-05__20261205T150619216728Z__s6285",
+          "locked_at": "2026-12-05T15:06:19Z",
+          "entries": 1,
+          "merkle_root": "3f9685a931ed899cbc79597b6c09bbdda41e40e8dc577678ffd57ff57b6ea6ff",
+          "manifest": "proofs/batches/global-bluesky-post-reposts-theonion-com-2026-12-05__20261205T150619216728Z__s6285.json",
+          "manifest_sha256": "cd4c3e8fc1af4781a04b8e784b1691e98742728731a03f2a4f9ab1e5e9d4a121",
+          "ots_proof": "proofs/batches/global-bluesky-post-reposts-theonion-com-2026-12-05__20261205T150619216728Z__s6285.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-post-likes-cnn-com-2026-12-05",
+      "survey": "Bluesky post likes: CNN (@cnn.com), post of 5 December 2026, count 48 hours after posting",
+      "publisher": "Bluesky (public post counts)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "CNN Bluesky Post Likes, 5 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who see the post (worldwide)",
+        "n": null,
+        "field_period": "05 Dec 2026 15:00 UTC (posted) to 07 Dec 2026 15:00 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-05",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-05T16:30:23Z",
+      "first_lock_utc": "2026-12-05T15:06:34Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:dzezcmpb3fhcpns4n4xm4ur5/post/3n3wl2cc7vg23",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-post-likes-cnn-com-2026-12-05/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-post-likes-cnn-com-2026-12-05__20261205T150634923415Z__s6286",
+          "locked_at": "2026-12-05T15:06:34Z",
+          "entries": 1,
+          "merkle_root": "cf6187fc9639a98d060bc1612be2152ab62ef3c752b83b17821b9f405a70fc52",
+          "manifest": "proofs/batches/global-bluesky-post-likes-cnn-com-2026-12-05__20261205T150634923415Z__s6286.json",
+          "manifest_sha256": "d4e0f842902ad27c09d7058f1a01ea58f312f67d68d45ece94274e87f96f1abc",
+          "ots_proof": "proofs/batches/global-bluesky-post-likes-cnn-com-2026-12-05__20261205T150634923415Z__s6286.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-post-reposts-cnn-com-2026-12-05",
+      "survey": "Bluesky post reposts: CNN (@cnn.com), post of 5 December 2026, count 48 hours after posting",
+      "publisher": "Bluesky (public post counts)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "CNN Bluesky Post Reposts, 5 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who see the post (worldwide)",
+        "n": null,
+        "field_period": "05 Dec 2026 15:00 UTC (posted) to 07 Dec 2026 15:00 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-05",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-05T16:30:23Z",
+      "first_lock_utc": "2026-12-05T15:06:53Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:dzezcmpb3fhcpns4n4xm4ur5/post/3n3wl2cc7vg23",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-post-reposts-cnn-com-2026-12-05/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-post-reposts-cnn-com-2026-12-05__20261205T150653107351Z__s6287",
+          "locked_at": "2026-12-05T15:06:53Z",
+          "entries": 1,
+          "merkle_root": "9ba5d3f03f25fd124b713db5781000ebf59e56cd3901425b02625feb9a64deec",
+          "manifest": "proofs/batches/global-bluesky-post-reposts-cnn-com-2026-12-05__20261205T150653107351Z__s6287.json",
+          "manifest_sha256": "78ed85d609146e45629d5e4339bab731872112c634ec68379726f314903e0f2b",
+          "ots_proof": "proofs/batches/global-bluesky-post-reposts-cnn-com-2026-12-05__20261205T150653107351Z__s6287.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-post-likes-npr-org-2026-12-05",
+      "survey": "Bluesky post likes: NPR (@npr.org), post of 5 December 2026, count 48 hours after posting",
+      "publisher": "Bluesky (public post counts)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "NPR Bluesky Post Likes, 5 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who see the post (worldwide)",
+        "n": null,
+        "field_period": "05 Dec 2026 15:13 UTC (posted) to 07 Dec 2026 15:13 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-05",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-05T16:43:31Z",
+      "first_lock_utc": "2026-12-05T15:20:16Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:ln72v57ivz2g46uqf4xxqiuh/post/3n3wlrr4boo2r",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-post-likes-npr-org-2026-12-05/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-post-likes-npr-org-2026-12-05__20261205T152016166817Z__s6288",
+          "locked_at": "2026-12-05T15:20:16Z",
+          "entries": 1,
+          "merkle_root": "820294eda23c927bec2efe938fef8e4708c76c4d7b97ed2bdd74a3a99accd676",
+          "manifest": "proofs/batches/global-bluesky-post-likes-npr-org-2026-12-05__20261205T152016166817Z__s6288.json",
+          "manifest_sha256": "f8efbe359306da949478b92ebba9f7064ce0938e81c202aae5016f9ce556c3e0",
+          "ots_proof": "proofs/batches/global-bluesky-post-likes-npr-org-2026-12-05__20261205T152016166817Z__s6288.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-post-reposts-npr-org-2026-12-05",
+      "survey": "Bluesky post reposts: NPR (@npr.org), post of 5 December 2026, count 48 hours after posting",
+      "publisher": "Bluesky (public post counts)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "NPR Bluesky Post Reposts, 5 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who see the post (worldwide)",
+        "n": null,
+        "field_period": "05 Dec 2026 15:13 UTC (posted) to 07 Dec 2026 15:13 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-05",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-05T16:43:31Z",
+      "first_lock_utc": "2026-12-05T15:20:32Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:ln72v57ivz2g46uqf4xxqiuh/post/3n3wlrr4boo2r",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-post-reposts-npr-org-2026-12-05/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-post-reposts-npr-org-2026-12-05__20261205T152032310512Z__s6289",
+          "locked_at": "2026-12-05T15:20:32Z",
+          "entries": 1,
+          "merkle_root": "959d1da022c28d91338dc150b78dbd4cd9f39835b9a30401eb9b38da200fe06e",
+          "manifest": "proofs/batches/global-bluesky-post-reposts-npr-org-2026-12-05__20261205T152032310512Z__s6289.json",
+          "manifest_sha256": "e542cc8d5ca4609b8517d360e0fe9277a61a3a7911124df8b3570514d6acf788",
+          "ots_proof": "proofs/batches/global-bluesky-post-reposts-npr-org-2026-12-05__20261205T152032310512Z__s6289.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-post-likes-nytimes-com-2026-12-05",
+      "survey": "Bluesky post likes: The New York Times (@nytimes.com), post of 5 December 2026, count 48 hours after posting",
+      "publisher": "Bluesky (public post counts)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "The New York Times Bluesky Post Likes, 5 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who see the post (worldwide)",
+        "n": null,
+        "field_period": "05 Dec 2026 15:25 UTC (posted) to 07 Dec 2026 15:25 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-05",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-05T16:55:05Z",
+      "first_lock_utc": "2026-12-05T15:35:29Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:eclio37ymobqex2ncko63h4r/post/3n3wmgh3irq2g",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-post-likes-nytimes-com-2026-12-05/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-post-likes-nytimes-com-2026-12-05__20261205T153529124072Z__s6290",
+          "locked_at": "2026-12-05T15:35:29Z",
+          "entries": 1,
+          "merkle_root": "71ad8901acff22d4e388df05457ec38c47163b3c51b48d4d60e88adf26a303d4",
+          "manifest": "proofs/batches/global-bluesky-post-likes-nytimes-com-2026-12-05__20261205T153529124072Z__s6290.json",
+          "manifest_sha256": "a9d4c8b90ae6429c80b0c1cf79cb221a381744954c2ed0bc26e5cf28364371b8",
+          "ots_proof": "proofs/batches/global-bluesky-post-likes-nytimes-com-2026-12-05__20261205T153529124072Z__s6290.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-post-reposts-nytimes-com-2026-12-05",
+      "survey": "Bluesky post reposts: The New York Times (@nytimes.com), post of 5 December 2026, count 48 hours after posting",
+      "publisher": "Bluesky (public post counts)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "The New York Times Bluesky Post Reposts, 5 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who see the post (worldwide)",
+        "n": null,
+        "field_period": "05 Dec 2026 15:25 UTC (posted) to 07 Dec 2026 15:25 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-05",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-05T16:55:05Z",
+      "first_lock_utc": "2026-12-05T15:36:02Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:eclio37ymobqex2ncko63h4r/post/3n3wmgh3irq2g",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-post-reposts-nytimes-com-2026-12-05/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-post-reposts-nytimes-com-2026-12-05__20261205T153602043327Z__s6291",
+          "locked_at": "2026-12-05T15:36:02Z",
+          "entries": 1,
+          "merkle_root": "408ec5c6bab434ddf1aa7bebcf2fab0b3c642a2e18080a05a5e5ca2111238aef",
+          "manifest": "proofs/batches/global-bluesky-post-reposts-nytimes-com-2026-12-05__20261205T153602043327Z__s6291.json",
+          "manifest_sha256": "559f606c0335a06840f95bce925fa5d09afc5cad632090e2187b913cd2f2653b",
+          "ots_proof": "proofs/batches/global-bluesky-post-reposts-nytimes-com-2026-12-05__20261205T153602043327Z__s6291.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-post-likes-propublica-org-2026-12-05",
+      "survey": "Bluesky post likes: ProPublica (@propublica.org), post of 5 December 2026, count 48 hours after posting",
+      "publisher": "Bluesky (public post counts)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "ProPublica Bluesky Post Likes, 5 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who see the post (worldwide)",
+        "n": null,
+        "field_period": "05 Dec 2026 16:02 UTC (posted) to 07 Dec 2026 16:02 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-05",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-05T17:32:10Z",
+      "first_lock_utc": "2026-12-05T16:05:18Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:k4jt6heuiamymgi46yeuxtpt/post/3n3woipzkp225",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-post-likes-propublica-org-2026-12-05/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-post-likes-propublica-org-2026-12-05__20261205T160518685852Z__s6292",
+          "locked_at": "2026-12-05T16:05:18Z",
+          "entries": 1,
+          "merkle_root": "5ae0ca9fde37f0e8c60f68a57fef1e533ca1645b1d42658d77d47f495024c87d",
+          "manifest": "proofs/batches/global-bluesky-post-likes-propublica-org-2026-12-05__20261205T160518685852Z__s6292.json",
+          "manifest_sha256": "3cae79363b2655a3d222e3746592b3e8ce0ad20a810ef4c3340c70b0a7c31ad1",
+          "ots_proof": "proofs/batches/global-bluesky-post-likes-propublica-org-2026-12-05__20261205T160518685852Z__s6292.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-post-reposts-propublica-org-2026-12-05",
+      "survey": "Bluesky post reposts: ProPublica (@propublica.org), post of 5 December 2026, count 48 hours after posting",
+      "publisher": "Bluesky (public post counts)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "ProPublica Bluesky Post Reposts, 5 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who see the post (worldwide)",
+        "n": null,
+        "field_period": "05 Dec 2026 16:02 UTC (posted) to 07 Dec 2026 16:02 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-05",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-05T17:32:10Z",
+      "first_lock_utc": "2026-12-05T16:05:38Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:k4jt6heuiamymgi46yeuxtpt/post/3n3woipzkp225",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-post-reposts-propublica-org-2026-12-05/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-post-reposts-propublica-org-2026-12-05__20261205T160538830622Z__s6293",
+          "locked_at": "2026-12-05T16:05:38Z",
+          "entries": 1,
+          "merkle_root": "dadbca178d3a9c1f13e9b1e621928a4c4ac1ad4f7780b2eff1fa80542dd2d75b",
+          "manifest": "proofs/batches/global-bluesky-post-reposts-propublica-org-2026-12-05__20261205T160538830622Z__s6293.json",
+          "manifest_sha256": "a5ba396f2fb7eb5b0d6162080844eb45c635494dde16f1af9fcbf6f91542e864",
+          "ots_proof": "proofs/batches/global-bluesky-post-reposts-propublica-org-2026-12-05__20261205T160538830622Z__s6293.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "gb-yougov-trackers-2026-12-06",
+      "survey": "YouGov GB weekly trackers (government approval, most important issues, Westminster voting intention)",
+      "publisher": "YouGov (voting intention commissioned by The Times and Sky News)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yougov.png",
+          "alt": "YouGov",
+          "width": 128,
+          "height": 128
+        }
+      ],
+      "display": {
+        "label": "Political Opinions",
+        "country": "United Kingdom",
+        "country_code": "gb",
+        "topic": "Politics",
+        "source": "YouGov",
+        "categories": [
+          "Attitude",
+          "Stated intent"
+        ]
+      },
+      "audience": {
+        "sample": "YouGov, an online opt-in panel of GB adults aged 18+, sampled and weighted to be representative of GB adults (age, sex, region, social grade, 2024 general election vote, EU referendum vote); YouGov weekly tracker survey, December 2026",
+        "n": 1757,
+        "field_period": "6-7 December 2026",
+        "composition": [
+          {
+            "label": "Age",
+            "values": [
+              {
+                "label": "18-24",
+                "share": 0.109
+              },
+              {
+                "label": "25-49",
+                "share": 0.417
+              },
+              {
+                "label": "50-64",
+                "share": 0.241
+              },
+              {
+                "label": "65+",
+                "share": 0.233
+              }
+            ]
+          },
+          {
+            "label": "Sex",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.486
+              },
+              {
+                "label": "Female",
+                "share": 0.514
+              }
+            ]
+          },
+          {
+            "label": "Region",
+            "values": [
+              {
+                "label": "London",
+                "share": 0.121
+              },
+              {
+                "label": "Rest of South",
+                "share": 0.343
+              },
+              {
+                "label": "Midlands",
+                "share": 0.164
+              },
+              {
+                "label": "North",
+                "share": 0.237
+              },
+              {
+                "label": "Scotland",
+                "share": 0.087
+              },
+              {
+                "label": "Wales",
+                "share": 0.048
+              }
+            ]
+          }
+        ],
+        "subgroups": [
+          "Age 18-24",
+          "Age 25-49",
+          "Age 50-64",
+          "Age 65+",
+          "Men",
+          "Women",
+          "London",
+          "Rest of South",
+          "Midlands",
+          "North",
+          "Scotland",
+          "Wales",
+          "2024 Conservative voters",
+          "2024 Labour voters",
+          "2024 Liberal Democrat voters",
+          "2016 Remain voters",
+          "2016 Leave voters",
+          "Social grade ABC1",
+          "Social grade C2DE"
+        ],
+        "label": "GB adults"
+      },
+      "wave": "Weekly wave expected 6-7 December 2026 (B0: 29-30 November 2026, the latest published wave at build time)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude",
+        "stated_intent"
+      ],
+      "cutoff_utc": "2026-12-05T18:00:00Z",
+      "first_lock_utc": "2026-12-05T12:13:49Z",
+      "released_at": null,
+      "publication_url": "https://yougov.com/en-gb/trackers/government-approval",
+      "forecasts_count": 360,
+      "variants": [
+        "research-1",
+        "mosaic",
+        "research-3"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/gb-yougov-trackers-2026-12-06/research-1.json",
+        "mosaic": "forecasts/gb-yougov-trackers-2026-12-06/mosaic.json",
+        "research-3": "forecasts/gb-yougov-trackers-2026-12-06/research-3.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "gb-yougov-trackers-2026-12-06__anchored3__20261205T121349305565Z__s5922",
+          "locked_at": "2026-12-05T12:13:49Z",
+          "entries": 120,
+          "merkle_root": "844c5376da4d73edccb2ebc7899de715d19cc3c34af69f75929adb560c58c2d2",
+          "manifest": "proofs/batches/gb-yougov-trackers-2026-12-06__anchored3__20261205T121349305565Z__s5922.json",
+          "manifest_sha256": "cbd8960fdfb991f771800573cda8ecf1f7f9589cec885651e9e5692eeeddbe27",
+          "ots_proof": "proofs/batches/gb-yougov-trackers-2026-12-06__anchored3__20261205T121349305565Z__s5922.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "gb-yougov-trackers-2026-12-06__20261205T123226709839Z__s6042",
+          "locked_at": "2026-12-05T12:32:26Z",
+          "entries": 120,
+          "merkle_root": "48558dfbda76876d11067766e57a22f6fb22de6fab4febe29ea015c446aace47",
+          "manifest": "proofs/batches/gb-yougov-trackers-2026-12-06__20261205T123226709839Z__s6042.json",
+          "manifest_sha256": "11accb4b0c6e582bb60d80a16ce02cc18165b37c3abcc5d80f697c035f89e396",
+          "ots_proof": "proofs/batches/gb-yougov-trackers-2026-12-06__20261205T123226709839Z__s6042.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "gb-yougov-trackers-2026-12-06__blend__20261205T123236894505Z__s6162",
+          "locked_at": "2026-12-05T12:32:36Z",
+          "entries": 120,
+          "merkle_root": "85091339562c815e39faf63a0d08c0f562160e9452b488226ea9e0b6f008d609",
+          "manifest": "proofs/batches/gb-yougov-trackers-2026-12-06__blend__20261205T123236894505Z__s6162.json",
+          "manifest_sha256": "1060c145bbda257581cc97af911e95c0bd71c12d42b97705a5c1982a241f700e",
+          "ots_proof": "proofs/batches/gb-yougov-trackers-2026-12-06__blend__20261205T123236894505Z__s6162.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
@@ -33994,6 +35458,210 @@
       ]
     },
     {
+      "target_id": "readerpoll-yahoo-jp-78442",
+      "survey": "Yahoo! News Japan poll",
+      "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yahoo-news-japan.png",
+          "alt": "Yahoo! News Japan",
+          "width": 412,
+          "height": 68
+        }
+      ],
+      "display": {
+        "label": "Yahoo! News Japan Poll",
+        "country": "Japan",
+        "country_code": "jp",
+        "topic": "Society",
+        "source": "Yahoo! News Japan",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-12-06",
+        "composition": [],
+        "subgroups": [],
+        "label": "Yahoo! News Japan readers"
+      },
+      "wave": "Poll 78442, opened 2026-12-06",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-12T15:00:00Z",
+      "first_lock_utc": "2026-12-06T02:07:41Z",
+      "released_at": null,
+      "publication_url": "https://news.yahoo.co.jp/polls/78442",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-yahoo-jp-78442/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-yahoo-jp-78442__20261206T020741892298Z__s6294",
+          "locked_at": "2026-12-06T02:07:41Z",
+          "entries": 1,
+          "merkle_root": "35f4602997e8f8c361bbcc1545b72c76d79bac705f1537a533cb103a2873ebbd",
+          "manifest": "proofs/batches/readerpoll-yahoo-jp-78442__20261206T020741892298Z__s6294.json",
+          "manifest_sha256": "b7afb6a4b8346bc50de99e6eb0f894d37b6772f843b2f58bff1a93be6e32ac2f",
+          "ots_proof": "proofs/batches/readerpoll-yahoo-jp-78442__20261206T020741892298Z__s6294.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "readerpoll-yahoo-jp-78445",
+      "survey": "Yahoo! News Japan poll",
+      "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yahoo-news-japan.png",
+          "alt": "Yahoo! News Japan",
+          "width": 412,
+          "height": 68
+        }
+      ],
+      "display": {
+        "label": "Yahoo! News Japan Poll",
+        "country": "Japan",
+        "country_code": "jp",
+        "topic": "Society",
+        "source": "Yahoo! News Japan",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-12-06",
+        "composition": [],
+        "subgroups": [],
+        "label": "Yahoo! News Japan readers"
+      },
+      "wave": "Poll 78445, opened 2026-12-06",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-12T15:00:00Z",
+      "first_lock_utc": "2026-12-06T02:08:07Z",
+      "released_at": null,
+      "publication_url": "https://news.yahoo.co.jp/polls/78445",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-yahoo-jp-78445/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-yahoo-jp-78445__20261206T020807227769Z__s6295",
+          "locked_at": "2026-12-06T02:08:07Z",
+          "entries": 1,
+          "merkle_root": "1a18161c809951e1aefc142dff9367e68fb59376a80fd0933edec92f1c2d9b3e",
+          "manifest": "proofs/batches/readerpoll-yahoo-jp-78445__20261206T020807227769Z__s6295.json",
+          "manifest_sha256": "26606d383c66ddd829858cd42e27f0971b99d061730da1482a57f864262ecf2a",
+          "ots_proof": "proofs/batches/readerpoll-yahoo-jp-78445__20261206T020807227769Z__s6295.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "readerpoll-yahoo-jp-78451",
+      "survey": "Yahoo! News Japan poll",
+      "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yahoo-news-japan.png",
+          "alt": "Yahoo! News Japan",
+          "width": 412,
+          "height": 68
+        }
+      ],
+      "display": {
+        "label": "Yahoo! News Japan Poll",
+        "country": "Japan",
+        "country_code": "jp",
+        "topic": "Society",
+        "source": "Yahoo! News Japan",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-12-06",
+        "composition": [],
+        "subgroups": [],
+        "label": "Yahoo! News Japan readers"
+      },
+      "wave": "Poll 78451, opened 2026-12-06",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-12T15:00:00Z",
+      "first_lock_utc": "2026-12-06T02:08:32Z",
+      "released_at": null,
+      "publication_url": "https://news.yahoo.co.jp/polls/78451",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-yahoo-jp-78451/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-yahoo-jp-78451__20261206T020832624978Z__s6296",
+          "locked_at": "2026-12-06T02:08:32Z",
+          "entries": 1,
+          "merkle_root": "98a5ab37a2e74fed61e5e09ec46b80d437c5e7c4b6a15cd1d3e6011ffd93dedc",
+          "manifest": "proofs/batches/readerpoll-yahoo-jp-78451__20261206T020832624978Z__s6296.json",
+          "manifest_sha256": "5b1b75089636310d9a4a99524286f62ae860476c7d19b6b3db107574cbfee3e5",
+          "ots_proof": "proofs/batches/readerpoll-yahoo-jp-78451__20261206T020832624978Z__s6296.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "netflix-global-english-films-2026-12-20-rolling-v3",
       "survey": "Netflix global English films (volume shares; measurement v2)",
       "publisher": "Netflix Tudum",
@@ -34257,6 +35925,142 @@
           "manifest": "proofs/batches/global-worldwide-gross-wikipedia-dune-part-three-2027-01-11__20261130T003109791613Z__s3394.json",
           "manifest_sha256": "ec88715b2dea404db416cd132a776165490b0bfa5f18ec6ceb7f8dd96bcc1595",
           "ots_proof": "proofs/batches/global-worldwide-gross-wikipedia-dune-part-three-2027-01-11__20261130T003109791613Z__s3394.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "mkt-rt-scores-avengers-doomsday-2026-12-21",
+      "survey": "Rotten Tomatoes scores of \"Avengers: Doomsday\", market-open forecast",
+      "publisher": "Rotten Tomatoes",
+      "source_logos": [],
+      "display": {
+        "label": "Avengers: Doomsday on Rotten Tomatoes",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Film & TV",
+        "source": "Rotten Tomatoes",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Approved Tomatometer critics (Tomatometer) and verified ticket buyers (Popcornmeter) reviewing the film",
+        "n": null,
+        "field_period": "reviews and verified ratings published up to 2026-12-21T15:00:00Z",
+        "composition": [],
+        "subgroups": [],
+        "label": "Film critics and ticket buyers"
+      },
+      "wave": "2026-12-21",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-16T15:00:00Z",
+      "first_lock_utc": "2026-12-05T08:43:01Z",
+      "released_at": null,
+      "publication_url": "https://www.rottentomatoes.com/m/avengers_doomsday",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/mkt-rt-scores-avengers-doomsday-2026-12-21/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "mkt-rt-scores-avengers-doomsday-2026-12-21__20261205T084301760555Z__s5909",
+          "locked_at": "2026-12-05T08:43:01Z",
+          "entries": 2,
+          "merkle_root": "389ff62052f1e5f78e9a53dafe7e26ead279bc9ed6b23329841bfcd774f5428b",
+          "manifest": "proofs/batches/mkt-rt-scores-avengers-doomsday-2026-12-21__20261205T084301760555Z__s5909.json",
+          "manifest_sha256": "6ba8b044f499c498a7254f3c1ff9eae502a2e49776c436891c8fd0eac924e4ad",
+          "ots_proof": "proofs/batches/mkt-rt-scores-avengers-doomsday-2026-12-21__20261205T084301760555Z__s5909.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "mkt-rt-scores-dune-part-three-2026-12-21",
+      "survey": "Rotten Tomatoes scores of \"Dune: Part Three\", market-open forecast",
+      "publisher": "Rotten Tomatoes",
+      "source_logos": [],
+      "display": {
+        "label": "Dune: Part Three on Rotten Tomatoes",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Film & TV",
+        "source": "Rotten Tomatoes",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Approved Tomatometer critics (Tomatometer) and verified ticket buyers (Popcornmeter) reviewing the film",
+        "n": null,
+        "field_period": "reviews and verified ratings published up to 2026-12-21T15:00:00Z",
+        "composition": [],
+        "subgroups": [],
+        "label": "Film critics and ticket buyers"
+      },
+      "wave": "2026-12-21",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-16T15:00:00Z",
+      "first_lock_utc": "2026-12-05T08:48:34Z",
+      "released_at": null,
+      "publication_url": "https://www.rottentomatoes.com/m/dune_part_three",
+      "forecasts_count": 4,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/mkt-rt-scores-dune-part-three-2026-12-21/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "mkt-rt-scores-dune-part-three-2026-12-21__20261205T084834712113Z__s5911",
+          "locked_at": "2026-12-05T08:48:34Z",
+          "entries": 2,
+          "merkle_root": "c7a2b1a0cb69a826ebce1da255331eedb84e347e67f5abae89e882ae925a748a",
+          "manifest": "proofs/batches/mkt-rt-scores-dune-part-three-2026-12-21__20261205T084834712113Z__s5911.json",
+          "manifest_sha256": "dad52f55ebcf7852c3388b6e47e15b3b07e0fa4a17b17e22e33fe6511828ca1b",
+          "ots_proof": "proofs/batches/mkt-rt-scores-dune-part-three-2026-12-21__20261205T084834712113Z__s5911.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "mkt-rt-scores-dune-part-three-2026-12-21__20261205T085143274755Z__s5913",
+          "locked_at": "2026-12-05T08:51:43Z",
+          "entries": 2,
+          "merkle_root": "9905f52ae829dc2a90361aea971c834a96251f015da27785222d533ef06348f5",
+          "manifest": "proofs/batches/mkt-rt-scores-dune-part-three-2026-12-21__20261205T085143274755Z__s5913.json",
+          "manifest_sha256": "984836de39000925c4bb317762c87d07761931583712f03fdc17fa346b8dad9f",
+          "ots_proof": "proofs/batches/mkt-rt-scores-dune-part-three-2026-12-21__20261205T085143274755Z__s5913.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
@@ -34989,6 +36793,250 @@
       ]
     },
     {
+      "target_id": "mkt-rt-scores-jumanji-open-world-2026-12-28",
+      "survey": "Rotten Tomatoes scores of \"Jumanji: Open World\", market-open forecast",
+      "publisher": "Rotten Tomatoes",
+      "source_logos": [],
+      "display": {
+        "label": "Jumanji: Open World on Rotten Tomatoes",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Film & TV",
+        "source": "Rotten Tomatoes",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Approved Tomatometer critics (Tomatometer) and verified ticket buyers (Popcornmeter) reviewing the film",
+        "n": null,
+        "field_period": "reviews and verified ratings published up to 2026-12-28T15:00:00Z",
+        "composition": [],
+        "subgroups": [],
+        "label": "Film critics and ticket buyers"
+      },
+      "wave": "2026-12-28",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-23T15:00:00Z",
+      "first_lock_utc": "2026-12-05T08:53:27Z",
+      "released_at": null,
+      "publication_url": "https://www.rottentomatoes.com/m/jumanji_open_world",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/mkt-rt-scores-jumanji-open-world-2026-12-28/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "mkt-rt-scores-jumanji-open-world-2026-12-28__20261205T085327782404Z__s5915",
+          "locked_at": "2026-12-05T08:53:27Z",
+          "entries": 1,
+          "merkle_root": "17eb2b1dabc8e45d2cc56a94c26ab58d54c8f8cfa83d3e0d7fa117ecec2da102",
+          "manifest": "proofs/batches/mkt-rt-scores-jumanji-open-world-2026-12-28__20261205T085327782404Z__s5915.json",
+          "manifest_sha256": "22c0f6a50bec4dc3a1e0042c9b6dd834480d29fb08bcbfbd8c4d9cd0d122ae8c",
+          "ots_proof": "proofs/batches/mkt-rt-scores-jumanji-open-world-2026-12-28__20261205T085327782404Z__s5915.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "mkt-rt-scores-mr-irrelevant-2026-12-28",
+      "survey": "Rotten Tomatoes scores of \"\"Mr. Irrelevant\"\", market-open forecast",
+      "publisher": "Rotten Tomatoes",
+      "source_logos": [],
+      "display": {
+        "label": "Film on Rotten Tomatoes",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Film & TV",
+        "source": "Rotten Tomatoes",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Approved Tomatometer critics (Tomatometer) and verified ticket buyers (Popcornmeter) reviewing the film",
+        "n": null,
+        "field_period": "reviews and verified ratings published up to 2026-12-28T15:00:00Z",
+        "composition": [],
+        "subgroups": [],
+        "label": "Film critics and ticket buyers"
+      },
+      "wave": "2026-12-28",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-23T15:00:00Z",
+      "first_lock_utc": "2026-12-05T08:55:05Z",
+      "released_at": null,
+      "publication_url": "https://www.rottentomatoes.com/m/mr_irrelevant_2026",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/mkt-rt-scores-mr-irrelevant-2026-12-28/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "mkt-rt-scores-mr-irrelevant-2026-12-28__20261205T085505238644Z__s5916",
+          "locked_at": "2026-12-05T08:55:05Z",
+          "entries": 1,
+          "merkle_root": "2242f11cf12fe917a545f0bc1ff3b15bf35646dbd7fba1e5c66fd8ab6ae89b82",
+          "manifest": "proofs/batches/mkt-rt-scores-mr-irrelevant-2026-12-28__20261205T085505238644Z__s5916.json",
+          "manifest_sha256": "aeceacedac59dcdfe9d2f3a826cf12abe95fafc4ac091b7bd12ea2746909ed42",
+          "ots_proof": "proofs/batches/mkt-rt-scores-mr-irrelevant-2026-12-28__20261205T085505238644Z__s5916.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "mkt-rt-scores-the-angry-birds-movie-3-2026-12-28",
+      "survey": "Rotten Tomatoes scores of \"The Angry Birds Movie 3\", market-open forecast",
+      "publisher": "Rotten Tomatoes",
+      "source_logos": [],
+      "display": {
+        "label": "The Angry Birds Movie 3 on Rotten Tomatoes",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Film & TV",
+        "source": "Rotten Tomatoes",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Approved Tomatometer critics (Tomatometer) and verified ticket buyers (Popcornmeter) reviewing the film",
+        "n": null,
+        "field_period": "reviews and verified ratings published up to 2026-12-28T15:00:00Z",
+        "composition": [],
+        "subgroups": [],
+        "label": "Film critics and ticket buyers"
+      },
+      "wave": "2026-12-28",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-23T15:00:00Z",
+      "first_lock_utc": "2026-12-05T08:55:41Z",
+      "released_at": null,
+      "publication_url": "https://www.rottentomatoes.com/m/the_angry_birds_movie_3",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/mkt-rt-scores-the-angry-birds-movie-3-2026-12-28/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "mkt-rt-scores-the-angry-birds-movie-3-2026-12-28__20261205T085541375423Z__s5917",
+          "locked_at": "2026-12-05T08:55:41Z",
+          "entries": 1,
+          "merkle_root": "00a8783069a331ecf940b2fd659e13c09b92a44c37258884fcfb86d0627aefdb",
+          "manifest": "proofs/batches/mkt-rt-scores-the-angry-birds-movie-3-2026-12-28__20261205T085541375423Z__s5917.json",
+          "manifest_sha256": "56cc9ebe07012f449cc171f2aa062b332044f9a850eb3b3254d07a7a4f329524",
+          "ots_proof": "proofs/batches/mkt-rt-scores-the-angry-birds-movie-3-2026-12-28__20261205T085541375423Z__s5917.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "mkt-rt-scores-werwulf-2026-12-28",
+      "survey": "Rotten Tomatoes scores of \"Werwulf\", market-open forecast",
+      "publisher": "Rotten Tomatoes",
+      "source_logos": [],
+      "display": {
+        "label": "Werwulf on Rotten Tomatoes",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Film & TV",
+        "source": "Rotten Tomatoes",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Approved Tomatometer critics (Tomatometer) and verified ticket buyers (Popcornmeter) reviewing the film",
+        "n": null,
+        "field_period": "reviews and verified ratings published up to 2026-12-28T15:00:00Z",
+        "composition": [],
+        "subgroups": [],
+        "label": "Film critics and ticket buyers"
+      },
+      "wave": "2026-12-28",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-23T15:00:00Z",
+      "first_lock_utc": "2026-12-05T08:58:43Z",
+      "released_at": null,
+      "publication_url": "https://www.rottentomatoes.com/m/werwulf",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/mkt-rt-scores-werwulf-2026-12-28/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "mkt-rt-scores-werwulf-2026-12-28__20261205T085843526210Z__s5918",
+          "locked_at": "2026-12-05T08:58:43Z",
+          "entries": 1,
+          "merkle_root": "547ba379cc42c7d7b72476b0aa4e830dc06945dade1d79ed25bc8c040089c0c1",
+          "manifest": "proofs/batches/mkt-rt-scores-werwulf-2026-12-28__20261205T085843526210Z__s5918.json",
+          "manifest_sha256": "1490eeaa59128654c23ad670ba44af32c50fc24e41485e78ded2c5901b19f24e",
+          "ots_proof": "proofs/batches/mkt-rt-scores-werwulf-2026-12-28__20261205T085843526210Z__s5918.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-androidauthority-3741662",
       "survey": "Android Authority reader poll",
       "publisher": "Android Authority",
@@ -35048,6 +37096,67 @@
           "manifest": "proofs/batches/readerpoll-androidauthority-3741662__20261203T110759622998Z__s5898.json",
           "manifest_sha256": "057e446bb2e13939b48ff57d5d760133c3a9858831ae092a6ba664f4c3046e33",
           "ots_proof": "proofs/batches/readerpoll-androidauthority-3741662__20261203T110759622998Z__s5898.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "mkt-rt-scores-pendulum-2027-01-04",
+      "survey": "Rotten Tomatoes scores of \"Pendulum\", market-open forecast",
+      "publisher": "Rotten Tomatoes",
+      "source_logos": [],
+      "display": {
+        "label": "Pendulum on Rotten Tomatoes",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Film & TV",
+        "source": "Rotten Tomatoes",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Approved Tomatometer critics (Tomatometer) and verified ticket buyers (Popcornmeter) reviewing the film",
+        "n": null,
+        "field_period": "reviews and verified ratings published up to 2027-01-04T15:00:00Z",
+        "composition": [],
+        "subgroups": [],
+        "label": "Film critics and ticket buyers"
+      },
+      "wave": "2027-01-04",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-30T15:00:00Z",
+      "first_lock_utc": "2026-12-05T08:59:38Z",
+      "released_at": null,
+      "publication_url": "https://www.rottentomatoes.com/m/pendulum_2027",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/mkt-rt-scores-pendulum-2027-01-04/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "mkt-rt-scores-pendulum-2027-01-04__20261205T085938870613Z__s5919",
+          "locked_at": "2026-12-05T08:59:38Z",
+          "entries": 1,
+          "merkle_root": "455b1155d73cf64801be1c4390fdedaa4bef43c2e8acee1d53d700cbcc7c8c88",
+          "manifest": "proofs/batches/mkt-rt-scores-pendulum-2027-01-04__20261205T085938870613Z__s5919.json",
+          "manifest_sha256": "6939f0dca9d14ad6df7b4064a6566348b77e92825f4b08b8d45c9922dba14a44",
+          "ots_proof": "proofs/batches/mkt-rt-scores-pendulum-2027-01-04__20261205T085938870613Z__s5919.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
@@ -35254,6 +37363,128 @@
           "manifest": "proofs/batches/us-census-retail-sales-2026-12__20261130T012900151993Z__s3410.json",
           "manifest_sha256": "4a191791f672ce1fd582fa203f11bb6ed06b34588bb0c4c29e83b01c10580233",
           "ots_proof": "proofs/batches/us-census-retail-sales-2026-12__20261130T012900151993Z__s3410.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "mkt-rt-scores-children-of-blood-and-bone-2027-01-18",
+      "survey": "Rotten Tomatoes scores of \"Children of Blood and Bone\", market-open forecast",
+      "publisher": "Rotten Tomatoes",
+      "source_logos": [],
+      "display": {
+        "label": "Children of Blood and Bone on Rotten Tomatoes",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Film & TV",
+        "source": "Rotten Tomatoes",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Approved Tomatometer critics (Tomatometer) and verified ticket buyers (Popcornmeter) reviewing the film",
+        "n": null,
+        "field_period": "reviews and verified ratings published up to 2027-01-18T15:00:00Z",
+        "composition": [],
+        "subgroups": [],
+        "label": "Film critics and ticket buyers"
+      },
+      "wave": "2027-01-18",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2027-01-13T15:00:00Z",
+      "first_lock_utc": "2026-12-05T09:00:17Z",
+      "released_at": null,
+      "publication_url": "https://www.rottentomatoes.com/m/children_of_blood_and_bone",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/mkt-rt-scores-children-of-blood-and-bone-2027-01-18/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "mkt-rt-scores-children-of-blood-and-bone-2027-01-18__20261205T090017420453Z__s5920",
+          "locked_at": "2026-12-05T09:00:17Z",
+          "entries": 1,
+          "merkle_root": "4e901f0e8683bc9f4077d18353c4ecb64cf40f00892b450b466406236b4b9602",
+          "manifest": "proofs/batches/mkt-rt-scores-children-of-blood-and-bone-2027-01-18__20261205T090017420453Z__s5920.json",
+          "manifest_sha256": "39036baeb850b5b1469af2138faf713e233f1f5c1e0481085ab16500dba15f78",
+          "ots_proof": "proofs/batches/mkt-rt-scores-children-of-blood-and-bone-2027-01-18__20261205T090017420453Z__s5920.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "mkt-rt-scores-the-beekeeper-2-2027-01-18",
+      "survey": "Rotten Tomatoes scores of \"The Beekeeper 2\", market-open forecast",
+      "publisher": "Rotten Tomatoes",
+      "source_logos": [],
+      "display": {
+        "label": "The Beekeeper 2 on Rotten Tomatoes",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Film & TV",
+        "source": "Rotten Tomatoes",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Approved Tomatometer critics (Tomatometer) and verified ticket buyers (Popcornmeter) reviewing the film",
+        "n": null,
+        "field_period": "reviews and verified ratings published up to 2027-01-18T15:00:00Z",
+        "composition": [],
+        "subgroups": [],
+        "label": "Film critics and ticket buyers"
+      },
+      "wave": "2027-01-18",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2027-01-13T15:00:00Z",
+      "first_lock_utc": "2026-12-05T09:03:59Z",
+      "released_at": null,
+      "publication_url": "https://www.rottentomatoes.com/m/the_beekeeper_2",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/mkt-rt-scores-the-beekeeper-2-2027-01-18/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "mkt-rt-scores-the-beekeeper-2-2027-01-18__20261205T090359157514Z__s5921",
+          "locked_at": "2026-12-05T09:03:59Z",
+          "entries": 1,
+          "merkle_root": "3eea329db4f5f8725243bcf840604502d38cb5bed13e62d34e11fe6689876492",
+          "manifest": "proofs/batches/mkt-rt-scores-the-beekeeper-2-2027-01-18__20261205T090359157514Z__s5921.json",
+          "manifest_sha256": "339f1fc84349df68f6ae760bfea46b6b3ac77eca2be0b7be879fdc84e8e3f7a7",
+          "ots_proof": "proofs/batches/mkt-rt-scores-the-beekeeper-2-2027-01-18__20261205T090359157514Z__s5921.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
@@ -36258,8 +38489,8 @@
   "arena": {
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
-    "source_generated_at": "2026-12-05T07:45:20+00:00",
-    "checked_at": "2026-12-05T08:05:11.906532+00:00",
+    "source_generated_at": "2026-12-05T20:31:24+00:00",
+    "checked_at": "2026-12-06T02:05:41.150063+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,
