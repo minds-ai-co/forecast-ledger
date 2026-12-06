@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-06T20:15:00Z",
+  "as_of": "2026-12-06T21:07:44Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-06T19:20:17Z",
+  "latest_event_at": "2026-12-06T21:07:40Z",
   "chain_head_sha256": "4329168d84a9393ce59fbcbeb9da61510f4329b61ce8effc92be6e1f50448ed3",
   "proof_only_entries": 9,
   "counts": {
     "targets": 339,
-    "targets_scored": 83,
-    "targets_pending": 240,
+    "targets_scored": 84,
+    "targets_pending": 239,
     "targets_not_scoreable": 16,
     "entries": 6303,
     "batches": 602,
-    "entries_scored": 1633,
-    "entries_pending": 4384,
+    "entries_scored": 1634,
+    "entries_pending": 4383,
     "entries_not_scoreable": 286,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -62,11 +62,11 @@
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
-      "surveys": 63,
-      "questions": 192,
-      "tvd": 0.056848,
-      "mae_pp": 1.768727,
-      "pearson_r": 0.965184,
+      "surveys": 64,
+      "questions": 193,
+      "tvd": 0.057454,
+      "mae_pp": 1.789576,
+      "pearson_r": 0.964813,
       "ordinal_questions": 100,
       "wasserstein": 0.017814
     },
@@ -94,11 +94,11 @@
     },
     "by_evidence_type": {
       "attitude": {
-        "surveys": 40,
-        "questions": 134,
-        "tvd": 0.037958,
-        "mae_pp": 1.670518,
-        "pearson_r": 0.990793,
+        "surveys": 41,
+        "questions": 135,
+        "tvd": 0.038964,
+        "mae_pp": 1.701053,
+        "pearson_r": 0.990124,
         "ordinal_questions": 89,
         "wasserstein": 0.017082
       },
@@ -246,10 +246,10 @@
       }
     },
     "approximation": {
-      "value": 0.958239,
+      "value": 0.957847,
       "series": 56,
-      "surveys": 71,
-      "questions": 200,
+      "surveys": 72,
+      "questions": 201,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
@@ -278,10 +278,10 @@
     "attitude": {
       "research-1": {
         "overall": {
-          "n": 138,
-          "n_distribution": 138,
-          "tvd": 0.139304,
-          "mae_pp": 5.146085,
+          "n": 139,
+          "n_distribution": 139,
+          "tvd": 0.139552,
+          "mae_pp": 5.150736,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -295,10 +295,10 @@
           "mae_pp": 5.879759
         },
         "all": {
-          "n": 323,
-          "n_distribution": 323,
-          "tvd": 0.120208,
-          "mae_pp": 5.566301,
+          "n": 324,
+          "n_distribution": 324,
+          "tvd": 0.120374,
+          "mae_pp": 5.567,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -29451,9 +29451,9 @@
         "label": "20minutos readers"
       },
       "wave": "Poll 7989, opened 2026-11-26",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -29461,8 +29461,8 @@
       ],
       "cutoff_utc": "2026-12-03T14:09:00Z",
       "first_lock_utc": "2026-11-26T20:08:37Z",
-      "released_at": null,
-      "publication_url": "https://www.20minutos.es/nacional/encuesta-quien-crees-que-ha-ganado-debate-cuatro-elecciones-generales-29n_7989_7.html",
+      "released_at": "2026-12-06T21:07:36Z",
+      "publication_url": "https://www.20minutos.es/nacional/encuesta-quien-crees-que-ha-ganado-debate-cuatro-elecciones-generales-29n_7989_7.html/resultados",
       "forecasts_count": 1,
       "variants": [
         "mosaic"
@@ -29470,7 +29470,7 @@
       "forecasts": {
         "mosaic": "forecasts/readerpoll-minutos20-7989/mosaic.json"
       },
-      "results": null,
+      "results": "results/readerpoll-minutos20-7989.json",
       "batches": [
         {
           "batch_id": "readerpoll-minutos20-7989__20261126T200837560964Z__s2972",
@@ -29486,7 +29486,33 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "attitude",
+          "scope": "overall",
+          "bucket": "4-6",
+          "questions": 1,
+          "accuracy_sum": 0.942073622,
+          "sums": {
+            "tvd": 0.173779134
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 6,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.2894,
+            "syy": 0.239999888,
+            "sxy": 0.24909973
+          }
+        }
+      ],
+      "series": "readerpoll-minutos20"
     },
     {
       "target_id": "readerpoll-yahoo-jp-77557",
@@ -39535,8 +39561,8 @@
   "arena": {
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
-    "source_generated_at": "2026-12-06T07:31:53+00:00",
-    "checked_at": "2026-12-06T20:05:39.397644+00:00",
+    "source_generated_at": "2026-12-06T20:32:25+00:00",
+    "checked_at": "2026-12-06T21:05:39.396751+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,
