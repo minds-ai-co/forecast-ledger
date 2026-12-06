@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-06T16:10:46Z",
+  "as_of": "2026-12-06T16:20:27Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-06T16:05:36Z",
-  "chain_head_sha256": "8e9dbb512ad131d393064f562e6f581698f0c56a692b3f0f696f8f9173d3fc74",
+  "latest_event_at": "2026-12-06T16:20:20Z",
+  "chain_head_sha256": "c100a00c9c1c4dd3d63add5bd21e7377ab7c2cd097fca1b8c9f9840a601d65b4",
   "proof_only_entries": 9,
   "counts": {
-    "targets": 337,
+    "targets": 338,
     "targets_scored": 83,
-    "targets_pending": 238,
+    "targets_pending": 239,
     "targets_not_scoreable": 16,
-    "entries": 6301,
-    "batches": 600,
+    "entries": 6302,
+    "batches": 601,
     "entries_scored": 1633,
-    "entries_pending": 4382,
+    "entries_pending": 4383,
     "entries_not_scoreable": 286,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2256,
+    "forecasts_locked": 2257,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 4912,
     "stated_intent": 712,
-    "behaviour": 677
+    "behaviour": 678
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -32593,6 +32593,74 @@
       ]
     },
     {
+      "target_id": "global-bluesky-post-likes-nytimes-com-2026-12-06",
+      "survey": "Bluesky post likes: The New York Times (@nytimes.com), post of 6 December 2026, count 48 hours after posting",
+      "publisher": "Bluesky (public post counts)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "The New York Times Bluesky Post Likes, 6 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who see the post (worldwide)",
+        "n": null,
+        "field_period": "06 Dec 2026 16:10 UTC (posted) to 08 Dec 2026 16:10 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-06",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-06T17:40:04Z",
+      "first_lock_utc": "2026-12-06T16:20:20Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:eclio37ymobqex2ncko63h4r/post/3n3z7ft4qv32z",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-post-likes-nytimes-com-2026-12-06/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-post-likes-nytimes-com-2026-12-06__20261206T162020569558Z__s6310",
+          "locked_at": "2026-12-06T16:20:20Z",
+          "entries": 1,
+          "merkle_root": "3c7948f3ac9a5d5f199c9769e671c4482eeb685bb98efe7a6268204fb6a17e37",
+          "manifest": "proofs/batches/global-bluesky-post-likes-nytimes-com-2026-12-06__20261206T162020569558Z__s6310.json",
+          "manifest_sha256": "5d3f0e8e043d337112a1e5fd1dd740986b0478aebcdb59adffdfee8e1e9e9674",
+          "ots_proof": "proofs/batches/global-bluesky-post-likes-nytimes-com-2026-12-06__20261206T162020569558Z__s6310.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "global-wikipedia-pageviews-game-awards-goty-2026-12-13",
       "survey": "English Wikipedia article views of The Game Awards 2026 Game of the Year nominees, week 07 Dec to 13 Dec 2026",
       "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
@@ -39393,6 +39461,12 @@
       "target_id": "global-bluesky-post-reposts-propublica-org-2026-12-04",
       "survey": "Bluesky post reposts: ProPublica (@propublica.org), post of 4 December 2026, count 48 hours after posting",
       "cutoff_utc": "2026-12-04T17:00:26Z",
+      "what": "not locked before the cutoff"
+    },
+    {
+      "target_id": "global-bluesky-post-reposts-nytimes-com-2026-12-06",
+      "survey": "Bluesky post reposts: The New York Times (@nytimes.com), post of 6 December 2026, count 48 hours after posting",
+      "cutoff_utc": "2026-12-06T16:10:04Z",
       "what": "not locked before the cutoff"
     }
   ],
