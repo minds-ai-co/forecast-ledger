@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-07T01:11:15Z",
+  "as_of": "2026-12-07T01:55:19Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-07T01:09:41Z",
-  "chain_head_sha256": "70dfc9e0d41eaae3cef84fd94570740d377fdc3d91513679ece8cdab7908fcf2",
+  "latest_event_at": "2026-12-07T01:55:10Z",
+  "chain_head_sha256": "a222a0fb5ae1b825003e59caaf1bdadb138c1f08927980d6e20a9a93b09415f0",
   "proof_only_entries": 9,
   "counts": {
-    "targets": 379,
+    "targets": 394,
     "targets_scored": 84,
-    "targets_pending": 279,
+    "targets_pending": 294,
     "targets_not_scoreable": 16,
-    "entries": 6374,
-    "batches": 643,
+    "entries": 6389,
+    "batches": 658,
     "entries_scored": 1634,
-    "entries_pending": 4454,
+    "entries_pending": 4469,
     "entries_not_scoreable": 286,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2329,
+    "forecasts_locked": 2344,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 4917,
     "stated_intent": 712,
-    "behaviour": 745
+    "behaviour": 760
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -36023,6 +36023,1026 @@
       ]
     },
     {
+      "target_id": "global-bluesky-followers-politico-com-2026-12-08",
+      "survey": "Bluesky followers: Politico (@politico.com), net change in the week from 8 December 2026",
+      "publisher": "Bluesky (public follower count)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Politico Bluesky Followers, week of 8 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who follow or unfollow the account (worldwide)",
+        "n": null,
+        "field_period": "08 Dec 2026 00:00 UTC to 15 Dec 2026 00:00 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-08 to 2026-12-15",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-08T00:00:00Z",
+      "first_lock_utc": "2026-12-07T01:50:13Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:yf6hctt2ug3qyfty4in64yob",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-followers-politico-com-2026-12-08/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-followers-politico-com-2026-12-08__20261207T015013446266Z__s6383",
+          "locked_at": "2026-12-07T01:50:13Z",
+          "entries": 1,
+          "merkle_root": "660adfc14e2dbd982fc46e20974f6d01e37baf262b28638846e6d5305a1a98a0",
+          "manifest": "proofs/batches/global-bluesky-followers-politico-com-2026-12-08__20261207T015013446266Z__s6383.json",
+          "manifest_sha256": "95a4eee2510a588f9420e534176bebfe999d6069f5e11e7f19e1512f19b68bce",
+          "ots_proof": "proofs/batches/global-bluesky-followers-politico-com-2026-12-08__20261207T015013446266Z__s6383.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-followers-propublica-org-2026-12-08",
+      "survey": "Bluesky followers: ProPublica (@propublica.org), net change in the week from 8 December 2026",
+      "publisher": "Bluesky (public follower count)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "ProPublica Bluesky Followers, week of 8 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who follow or unfollow the account (worldwide)",
+        "n": null,
+        "field_period": "08 Dec 2026 00:00 UTC to 15 Dec 2026 00:00 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-08 to 2026-12-15",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-08T00:00:00Z",
+      "first_lock_utc": "2026-12-07T01:50:39Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:k4jt6heuiamymgi46yeuxtpt",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-followers-propublica-org-2026-12-08/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-followers-propublica-org-2026-12-08__20261207T015039536071Z__s6384",
+          "locked_at": "2026-12-07T01:50:39Z",
+          "entries": 1,
+          "merkle_root": "a866ed5fbd9b1ba157f63b335dd0db0e2a180dcc5e0c7a054779afda97db71aa",
+          "manifest": "proofs/batches/global-bluesky-followers-propublica-org-2026-12-08__20261207T015039536071Z__s6384.json",
+          "manifest_sha256": "9d69b8f1e0373e5884396dc707084239273043892a3719c0e8e7cc6dc1364a9c",
+          "ots_proof": "proofs/batches/global-bluesky-followers-propublica-org-2026-12-08__20261207T015039536071Z__s6384.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-followers-reuters-com-2026-12-08",
+      "survey": "Bluesky followers: Reuters (@reuters.com), net change in the week from 8 December 2026",
+      "publisher": "Bluesky (public follower count)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Reuters Bluesky Followers, week of 8 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who follow or unfollow the account (worldwide)",
+        "n": null,
+        "field_period": "08 Dec 2026 00:00 UTC to 15 Dec 2026 00:00 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-08 to 2026-12-15",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-08T00:00:00Z",
+      "first_lock_utc": "2026-12-07T01:50:59Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:jbvnehrrdqoulco4rf5gxg5r",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-followers-reuters-com-2026-12-08/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-followers-reuters-com-2026-12-08__20261207T015059623469Z__s6385",
+          "locked_at": "2026-12-07T01:50:59Z",
+          "entries": 1,
+          "merkle_root": "732e32f5ff94b03a50e563666f056cdffdd2aaf84b35ed063f8777348e062e20",
+          "manifest": "proofs/batches/global-bluesky-followers-reuters-com-2026-12-08__20261207T015059623469Z__s6385.json",
+          "manifest_sha256": "35be3982b7a7bfb7954ea505d096cf18083ef38cae03af37a11aa740e4aa32f2",
+          "ots_proof": "proofs/batches/global-bluesky-followers-reuters-com-2026-12-08__20261207T015059623469Z__s6385.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-followers-rollingstone-com-2026-12-08",
+      "survey": "Bluesky followers: Rolling Stone (@rollingstone.com), net change in the week from 8 December 2026",
+      "publisher": "Bluesky (public follower count)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Rolling Stone Bluesky Followers, week of 8 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who follow or unfollow the account (worldwide)",
+        "n": null,
+        "field_period": "08 Dec 2026 00:00 UTC to 15 Dec 2026 00:00 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-08 to 2026-12-15",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-08T00:00:00Z",
+      "first_lock_utc": "2026-12-07T01:51:17Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:vf32tdeunh3ra6nvclxhmeuo",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-followers-rollingstone-com-2026-12-08/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-followers-rollingstone-com-2026-12-08__20261207T015117099373Z__s6386",
+          "locked_at": "2026-12-07T01:51:17Z",
+          "entries": 1,
+          "merkle_root": "43686c5c554d71dc1aab5a263019ee5a937f8fc46e8127adce8dc4af440e111c",
+          "manifest": "proofs/batches/global-bluesky-followers-rollingstone-com-2026-12-08__20261207T015117099373Z__s6386.json",
+          "manifest_sha256": "6fd7286d30aa9f005551c223d84731d7455e7a6795b2bec38d10847abbe8481b",
+          "ots_proof": "proofs/batches/global-bluesky-followers-rollingstone-com-2026-12-08__20261207T015117099373Z__s6386.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-followers-science-org-2026-12-08",
+      "survey": "Bluesky followers: Science (@science.org), net change in the week from 8 December 2026",
+      "publisher": "Bluesky (public follower count)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Science Bluesky Followers, week of 8 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who follow or unfollow the account (worldwide)",
+        "n": null,
+        "field_period": "08 Dec 2026 00:00 UTC to 15 Dec 2026 00:00 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-08 to 2026-12-15",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-08T00:00:00Z",
+      "first_lock_utc": "2026-12-07T01:51:34Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:vqgovau5gkirnk3ss5qwjdmz",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-followers-science-org-2026-12-08/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-followers-science-org-2026-12-08__20261207T015134785102Z__s6387",
+          "locked_at": "2026-12-07T01:51:34Z",
+          "entries": 1,
+          "merkle_root": "7c30d39288e6905df24879c27db451155b154a89276884aff68f4ee501727b20",
+          "manifest": "proofs/batches/global-bluesky-followers-science-org-2026-12-08__20261207T015134785102Z__s6387.json",
+          "manifest_sha256": "4f0675264623232556823970bc32b50856d1239249ba5901e8bb83095fe4eb3d",
+          "ots_proof": "proofs/batches/global-bluesky-followers-science-org-2026-12-08__20261207T015134785102Z__s6387.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-followers-statnews-com-2026-12-08",
+      "survey": "Bluesky followers: STAT (@statnews.com), net change in the week from 8 December 2026",
+      "publisher": "Bluesky (public follower count)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "STAT Bluesky Followers, week of 8 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who follow or unfollow the account (worldwide)",
+        "n": null,
+        "field_period": "08 Dec 2026 00:00 UTC to 15 Dec 2026 00:00 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-08 to 2026-12-15",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-08T00:00:00Z",
+      "first_lock_utc": "2026-12-07T01:51:51Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:dawci6skpmelnlja3lygz3p7",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-followers-statnews-com-2026-12-08/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-followers-statnews-com-2026-12-08__20261207T015151376123Z__s6388",
+          "locked_at": "2026-12-07T01:51:51Z",
+          "entries": 1,
+          "merkle_root": "3ecb042d41cfceea90f8c556fc8f3a2d18558e5878f9567a50807d01182e553b",
+          "manifest": "proofs/batches/global-bluesky-followers-statnews-com-2026-12-08__20261207T015151376123Z__s6388.json",
+          "manifest_sha256": "07834d4c2928eb897424542a6921b33ad7153c16022fd4c967fccff83e442715",
+          "ots_proof": "proofs/batches/global-bluesky-followers-statnews-com-2026-12-08__20261207T015151376123Z__s6388.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-followers-techcrunch-com-2026-12-08",
+      "survey": "Bluesky followers: TechCrunch (@techcrunch.com), net change in the week from 8 December 2026",
+      "publisher": "Bluesky (public follower count)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "TechCrunch Bluesky Followers, week of 8 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who follow or unfollow the account (worldwide)",
+        "n": null,
+        "field_period": "08 Dec 2026 00:00 UTC to 15 Dec 2026 00:00 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-08 to 2026-12-15",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-08T00:00:00Z",
+      "first_lock_utc": "2026-12-07T01:52:11Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:vtpyqvwce4x6gpa5dcizqecy",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-followers-techcrunch-com-2026-12-08/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-followers-techcrunch-com-2026-12-08__20261207T015211651144Z__s6389",
+          "locked_at": "2026-12-07T01:52:11Z",
+          "entries": 1,
+          "merkle_root": "b67d8b2c25559d1f7d1990c8872b68af15a4e0a052a3c260bc9181cca5bf5288",
+          "manifest": "proofs/batches/global-bluesky-followers-techcrunch-com-2026-12-08__20261207T015211651144Z__s6389.json",
+          "manifest_sha256": "714cad4f8e3592470bd5485b06bd641af35a8257dc843f98a62d9ea217ae6d28",
+          "ots_proof": "proofs/batches/global-bluesky-followers-techcrunch-com-2026-12-08__20261207T015211651144Z__s6389.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-followers-theatlantic-com-2026-12-08",
+      "survey": "Bluesky followers: The Atlantic (@theatlantic.com), net change in the week from 8 December 2026",
+      "publisher": "Bluesky (public follower count)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "The Atlantic Bluesky Followers, week of 8 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who follow or unfollow the account (worldwide)",
+        "n": null,
+        "field_period": "08 Dec 2026 00:00 UTC to 15 Dec 2026 00:00 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-08 to 2026-12-15",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-08T00:00:00Z",
+      "first_lock_utc": "2026-12-07T01:52:29Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:nyxviptfyic2lvuorkr5yy3y",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-followers-theatlantic-com-2026-12-08/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-followers-theatlantic-com-2026-12-08__20261207T015229150037Z__s6390",
+          "locked_at": "2026-12-07T01:52:29Z",
+          "entries": 1,
+          "merkle_root": "39059b7545ba28597d674ce375690ce9f5c281e14ad7b8b210462f412deacb95",
+          "manifest": "proofs/batches/global-bluesky-followers-theatlantic-com-2026-12-08__20261207T015229150037Z__s6390.json",
+          "manifest_sha256": "44d51285530f3b643eb0da02907d2657ba906bea68e8c6d0e3f4dddfbc23bdf8",
+          "ots_proof": "proofs/batches/global-bluesky-followers-theatlantic-com-2026-12-08__20261207T015229150037Z__s6390.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-followers-theguardian-com-2026-12-08",
+      "survey": "Bluesky followers: The Guardian (@theguardian.com), net change in the week from 8 December 2026",
+      "publisher": "Bluesky (public follower count)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "The Guardian Bluesky Followers, week of 8 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who follow or unfollow the account (worldwide)",
+        "n": null,
+        "field_period": "08 Dec 2026 00:00 UTC to 15 Dec 2026 00:00 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-08 to 2026-12-15",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-08T00:00:00Z",
+      "first_lock_utc": "2026-12-07T01:52:43Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:vovinwhtulbsx4mwfw26r5ni",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-followers-theguardian-com-2026-12-08/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-followers-theguardian-com-2026-12-08__20261207T015243859349Z__s6391",
+          "locked_at": "2026-12-07T01:52:43Z",
+          "entries": 1,
+          "merkle_root": "276056ea4a0998210fb3f65baab20b71a7ce24f1b48dc8eb77ab8c6c55424cd5",
+          "manifest": "proofs/batches/global-bluesky-followers-theguardian-com-2026-12-08__20261207T015243859349Z__s6391.json",
+          "manifest_sha256": "41228c0f8a20c7a0cb8b382c4fad0eabec8959a8adf2f9c2cb83653f4ed9a00a",
+          "ots_proof": "proofs/batches/global-bluesky-followers-theguardian-com-2026-12-08__20261207T015243859349Z__s6391.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-followers-theonion-com-2026-12-08",
+      "survey": "Bluesky followers: The Onion (@theonion.com), net change in the week from 8 December 2026",
+      "publisher": "Bluesky (public follower count)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "The Onion Bluesky Followers, week of 8 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who follow or unfollow the account (worldwide)",
+        "n": null,
+        "field_period": "08 Dec 2026 00:00 UTC to 15 Dec 2026 00:00 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-08 to 2026-12-15",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-08T00:00:00Z",
+      "first_lock_utc": "2026-12-07T01:53:02Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:a4pqq234yw7fqbddawjo7y35",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-followers-theonion-com-2026-12-08/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-followers-theonion-com-2026-12-08__20261207T015302539409Z__s6392",
+          "locked_at": "2026-12-07T01:53:02Z",
+          "entries": 1,
+          "merkle_root": "3ba475b7bb428cfec0ed5335cc4099e69aa4ede8b5c05da65ac2ce5cc2f945a1",
+          "manifest": "proofs/batches/global-bluesky-followers-theonion-com-2026-12-08__20261207T015302539409Z__s6392.json",
+          "manifest_sha256": "b6e2fdd771b9830b4d24d380ec5af7b760c3bd8936da079f8872960298e3e850",
+          "ots_proof": "proofs/batches/global-bluesky-followers-theonion-com-2026-12-08__20261207T015302539409Z__s6392.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-followers-theverge-com-2026-12-08",
+      "survey": "Bluesky followers: The Verge (@theverge.com), net change in the week from 8 December 2026",
+      "publisher": "Bluesky (public follower count)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "The Verge Bluesky Followers, week of 8 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who follow or unfollow the account (worldwide)",
+        "n": null,
+        "field_period": "08 Dec 2026 00:00 UTC to 15 Dec 2026 00:00 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-08 to 2026-12-15",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-08T00:00:00Z",
+      "first_lock_utc": "2026-12-07T01:53:20Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:7exlcsle4mjfhu3wnhcgizz6",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-followers-theverge-com-2026-12-08/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-followers-theverge-com-2026-12-08__20261207T015320822331Z__s6393",
+          "locked_at": "2026-12-07T01:53:20Z",
+          "entries": 1,
+          "merkle_root": "ec6f1a5010ab6a08df318ea58ed0e32f8ded36623b9e8e8738ee56f857c3eb10",
+          "manifest": "proofs/batches/global-bluesky-followers-theverge-com-2026-12-08__20261207T015320822331Z__s6393.json",
+          "manifest_sha256": "8e355c657a65eabbf75be32cb53935673b22fa2aba86c453075351f7e05f45f4",
+          "ots_proof": "proofs/batches/global-bluesky-followers-theverge-com-2026-12-08__20261207T015320822331Z__s6393.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-followers-variety-com-2026-12-08",
+      "survey": "Bluesky followers: Variety (@variety.com), net change in the week from 8 December 2026",
+      "publisher": "Bluesky (public follower count)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Variety Bluesky Followers, week of 8 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who follow or unfollow the account (worldwide)",
+        "n": null,
+        "field_period": "08 Dec 2026 00:00 UTC to 15 Dec 2026 00:00 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-08 to 2026-12-15",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-08T00:00:00Z",
+      "first_lock_utc": "2026-12-07T01:53:42Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:azhp7skmdpph62i3zgy4jixy",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-followers-variety-com-2026-12-08/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-followers-variety-com-2026-12-08__20261207T015342009037Z__s6394",
+          "locked_at": "2026-12-07T01:53:42Z",
+          "entries": 1,
+          "merkle_root": "11f25e3d0fb0622146d6a42dcc22b2d448be261cf2ae0da54e850916f60bf3b8",
+          "manifest": "proofs/batches/global-bluesky-followers-variety-com-2026-12-08__20261207T015342009037Z__s6394.json",
+          "manifest_sha256": "fd1bf39c32af3372b147b524d9d47aa2dc08187e54fbd6d38e53ec9774670be8",
+          "ots_proof": "proofs/batches/global-bluesky-followers-variety-com-2026-12-08__20261207T015342009037Z__s6394.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-followers-washingtonpost-com-2026-12-08",
+      "survey": "Bluesky followers: The Washington Post (@washingtonpost.com), net change in the week from 8 December 2026",
+      "publisher": "Bluesky (public follower count)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "The Washington Post Bluesky Followers, week of 8 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who follow or unfollow the account (worldwide)",
+        "n": null,
+        "field_period": "08 Dec 2026 00:00 UTC to 15 Dec 2026 00:00 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-08 to 2026-12-15",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-08T00:00:00Z",
+      "first_lock_utc": "2026-12-07T01:54:27Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:k5nskatzhyxersjilvtnz4lh",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-followers-washingtonpost-com-2026-12-08/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-followers-washingtonpost-com-2026-12-08__20261207T015427815893Z__s6395",
+          "locked_at": "2026-12-07T01:54:27Z",
+          "entries": 1,
+          "merkle_root": "3f07ac663d8b4453cad1332e8fe4e101088d619eaf0ca098e7df238f28ee5889",
+          "manifest": "proofs/batches/global-bluesky-followers-washingtonpost-com-2026-12-08__20261207T015427815893Z__s6395.json",
+          "manifest_sha256": "d179c9e57bf2c3cf823b71204a50847c7bdc3d9be65bcfced2b19845b613107c",
+          "ots_proof": "proofs/batches/global-bluesky-followers-washingtonpost-com-2026-12-08__20261207T015427815893Z__s6395.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-followers-who-int-2026-12-08",
+      "survey": "Bluesky followers: World Health Organization (@who.int), net change in the week from 8 December 2026",
+      "publisher": "Bluesky (public follower count)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "World Health Organization Bluesky Followers, week of 8 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who follow or unfollow the account (worldwide)",
+        "n": null,
+        "field_period": "08 Dec 2026 00:00 UTC to 15 Dec 2026 00:00 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-08 to 2026-12-15",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-08T00:00:00Z",
+      "first_lock_utc": "2026-12-07T01:54:50Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:univ47kzorwxjih3lqzrnwmv",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-followers-who-int-2026-12-08/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-followers-who-int-2026-12-08__20261207T015450206983Z__s6396",
+          "locked_at": "2026-12-07T01:54:50Z",
+          "entries": 1,
+          "merkle_root": "e5765ebdbfef350fd35681d7ab9db8e890c6edce5abe59144f05f82206cde331",
+          "manifest": "proofs/batches/global-bluesky-followers-who-int-2026-12-08__20261207T015450206983Z__s6396.json",
+          "manifest_sha256": "217b2620aa1092dd6c39156c390130d5b16886c0ad0e8177342e0fb1d0b4e076",
+          "ots_proof": "proofs/batches/global-bluesky-followers-who-int-2026-12-08__20261207T015450206983Z__s6396.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-followers-wired-com-2026-12-08",
+      "survey": "Bluesky followers: WIRED (@wired.com), net change in the week from 8 December 2026",
+      "publisher": "Bluesky (public follower count)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "WIRED Bluesky Followers, week of 8 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who follow or unfollow the account (worldwide)",
+        "n": null,
+        "field_period": "08 Dec 2026 00:00 UTC to 15 Dec 2026 00:00 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-08 to 2026-12-15",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-08T00:00:00Z",
+      "first_lock_utc": "2026-12-07T01:55:10Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:inz4fkbbp7ms3ixufw6xuvdi",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-followers-wired-com-2026-12-08/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-followers-wired-com-2026-12-08__20261207T015510188184Z__s6397",
+          "locked_at": "2026-12-07T01:55:10Z",
+          "entries": 1,
+          "merkle_root": "a2732d24228983a7f5e8a9b5486f20de5bd531b5af5da321827786fd9167981f",
+          "manifest": "proofs/batches/global-bluesky-followers-wired-com-2026-12-08__20261207T015510188184Z__s6397.json",
+          "manifest_sha256": "56a6deab0db71125d566ee986b46aba0b4268c636918a734c466b5c64675a6d4",
+          "ots_proof": "proofs/batches/global-bluesky-followers-wired-com-2026-12-08__20261207T015510188184Z__s6397.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-yahoo-jp-77995",
       "survey": "Yahoo! News Japan poll",
       "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
@@ -42289,96 +43309,6 @@
       "target_id": "global-bluesky-post-reposts-propublica-org-2026-12-04",
       "survey": "Bluesky post reposts: ProPublica (@propublica.org), post of 4 December 2026, count 48 hours after posting",
       "cutoff_utc": "2026-12-04T17:00:26Z",
-      "what": "not locked before the cutoff"
-    },
-    {
-      "target_id": "global-bluesky-followers-politico-com-2026-12-08",
-      "survey": "Bluesky followers: Politico (@politico.com), net change in the week from 8 December 2026",
-      "cutoff_utc": "2026-12-07T00:50:03Z",
-      "what": "not locked before the cutoff"
-    },
-    {
-      "target_id": "global-bluesky-followers-propublica-org-2026-12-08",
-      "survey": "Bluesky followers: ProPublica (@propublica.org), net change in the week from 8 December 2026",
-      "cutoff_utc": "2026-12-07T00:50:03Z",
-      "what": "not locked before the cutoff"
-    },
-    {
-      "target_id": "global-bluesky-followers-reuters-com-2026-12-08",
-      "survey": "Bluesky followers: Reuters (@reuters.com), net change in the week from 8 December 2026",
-      "cutoff_utc": "2026-12-07T00:50:03Z",
-      "what": "not locked before the cutoff"
-    },
-    {
-      "target_id": "global-bluesky-followers-rollingstone-com-2026-12-08",
-      "survey": "Bluesky followers: Rolling Stone (@rollingstone.com), net change in the week from 8 December 2026",
-      "cutoff_utc": "2026-12-07T00:50:03Z",
-      "what": "not locked before the cutoff"
-    },
-    {
-      "target_id": "global-bluesky-followers-science-org-2026-12-08",
-      "survey": "Bluesky followers: Science (@science.org), net change in the week from 8 December 2026",
-      "cutoff_utc": "2026-12-07T00:50:03Z",
-      "what": "not locked before the cutoff"
-    },
-    {
-      "target_id": "global-bluesky-followers-statnews-com-2026-12-08",
-      "survey": "Bluesky followers: STAT (@statnews.com), net change in the week from 8 December 2026",
-      "cutoff_utc": "2026-12-07T00:50:03Z",
-      "what": "not locked before the cutoff"
-    },
-    {
-      "target_id": "global-bluesky-followers-techcrunch-com-2026-12-08",
-      "survey": "Bluesky followers: TechCrunch (@techcrunch.com), net change in the week from 8 December 2026",
-      "cutoff_utc": "2026-12-07T00:50:03Z",
-      "what": "not locked before the cutoff"
-    },
-    {
-      "target_id": "global-bluesky-followers-theatlantic-com-2026-12-08",
-      "survey": "Bluesky followers: The Atlantic (@theatlantic.com), net change in the week from 8 December 2026",
-      "cutoff_utc": "2026-12-07T00:50:03Z",
-      "what": "not locked before the cutoff"
-    },
-    {
-      "target_id": "global-bluesky-followers-theguardian-com-2026-12-08",
-      "survey": "Bluesky followers: The Guardian (@theguardian.com), net change in the week from 8 December 2026",
-      "cutoff_utc": "2026-12-07T00:50:03Z",
-      "what": "not locked before the cutoff"
-    },
-    {
-      "target_id": "global-bluesky-followers-theonion-com-2026-12-08",
-      "survey": "Bluesky followers: The Onion (@theonion.com), net change in the week from 8 December 2026",
-      "cutoff_utc": "2026-12-07T00:50:03Z",
-      "what": "not locked before the cutoff"
-    },
-    {
-      "target_id": "global-bluesky-followers-theverge-com-2026-12-08",
-      "survey": "Bluesky followers: The Verge (@theverge.com), net change in the week from 8 December 2026",
-      "cutoff_utc": "2026-12-07T00:50:03Z",
-      "what": "not locked before the cutoff"
-    },
-    {
-      "target_id": "global-bluesky-followers-variety-com-2026-12-08",
-      "survey": "Bluesky followers: Variety (@variety.com), net change in the week from 8 December 2026",
-      "cutoff_utc": "2026-12-07T00:50:03Z",
-      "what": "not locked before the cutoff"
-    },
-    {
-      "target_id": "global-bluesky-followers-washingtonpost-com-2026-12-08",
-      "survey": "Bluesky followers: The Washington Post (@washingtonpost.com), net change in the week from 8 December 2026",
-      "cutoff_utc": "2026-12-07T00:50:03Z",
-      "what": "not locked before the cutoff"
-    },
-    {
-      "target_id": "global-bluesky-followers-who-int-2026-12-08",
-      "survey": "Bluesky followers: World Health Organization (@who.int), net change in the week from 8 December 2026",
-      "cutoff_utc": "2026-12-07T00:50:03Z",
-      "what": "not locked before the cutoff"
-    },
-    {
-      "target_id": "global-bluesky-followers-wired-com-2026-12-08",
-      "survey": "Bluesky followers: WIRED (@wired.com), net change in the week from 8 December 2026",
-      "cutoff_utc": "2026-12-07T00:50:03Z",
       "what": "not locked before the cutoff"
     }
   ],
