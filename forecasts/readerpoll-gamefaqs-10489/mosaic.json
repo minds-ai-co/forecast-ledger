@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "GameFAQs Poll of the Day voters (self-selected one-click online poll; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "7d489aab5cb4bd89a8e5162dd957b5bc8b6aebad96c85238a24c2e85ae4b4512",
       "seq": 6299,
       "batch_id": "readerpoll-gamefaqs-10489__20261206T051149840904Z__s6299",
-      "locked_at": "2026-12-06T05:11:49Z"
+      "locked_at": "2026-12-06T05:11:49Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "Have you ever played a tabletop/pen-and-paper RPG, such as Dungeons & Dragons?",
+        "type": "categorical",
+        "options": [
+          "Yes, I have a group I play with regularly",
+          "Sure, every now and then, but it's not on a schedule",
+          "I used to, but haven't in some time",
+          "I tried it a few times, it wasn't really for me",
+          "No, I've never played a non-electronic RPG"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.079,
+        0.055999999999999994,
+        0.2025,
+        0.1225,
+        0.54
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
