@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-07T01:55:19Z",
+  "as_of": "2026-12-07T04:28:27Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-07T01:55:10Z",
-  "chain_head_sha256": "a222a0fb5ae1b825003e59caaf1bdadb138c1f08927980d6e20a9a93b09415f0",
+  "latest_event_at": "2026-12-07T04:28:16Z",
+  "chain_head_sha256": "0e4ae95bbb971acb8ddc13228118c9b5e51621d2d029fda5f04b393de2c73a73",
   "proof_only_entries": 9,
   "counts": {
-    "targets": 394,
+    "targets": 395,
     "targets_scored": 84,
-    "targets_pending": 294,
+    "targets_pending": 295,
     "targets_not_scoreable": 16,
-    "entries": 6389,
-    "batches": 658,
+    "entries": 6390,
+    "batches": 659,
     "entries_scored": 1634,
-    "entries_pending": 4469,
+    "entries_pending": 4470,
     "entries_not_scoreable": 286,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2344,
+    "forecasts_locked": 2345,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 4917,
     "stated_intent": 712,
-    "behaviour": 760
+    "behaviour": 761
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -40624,6 +40624,74 @@
       ]
     },
     {
+      "target_id": "us-tsa-checkpoint-travelers-week-2026-12-20",
+      "survey": "US air travel: TSA checkpoint travelers, week 14 Dec to 20 Dec 2026",
+      "publisher": "US Transportation Security Administration (TSA checkpoint travel numbers)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/tsa.png",
+          "alt": "Transportation Security Administration",
+          "width": 48,
+          "height": 48
+        }
+      ],
+      "display": {
+        "label": "US Air Travelers, week to 20 Dec",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Travel",
+        "source": "TSA",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "People screened at TSA airport security checkpoints in the US",
+        "n": null,
+        "field_period": "2026-12-14 to 2026-12-20 (local days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "US air travelers"
+      },
+      "wave": "2026-12-14 to 2026-12-20",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-14T04:00:00Z",
+      "first_lock_utc": "2026-12-07T04:28:16Z",
+      "released_at": null,
+      "publication_url": "https://www.tsa.gov/travel/passenger-volumes",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/us-tsa-checkpoint-travelers-week-2026-12-20/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-tsa-checkpoint-travelers-week-2026-12-20__20261207T042816264579Z__s6398",
+          "locked_at": "2026-12-07T04:28:16Z",
+          "entries": 1,
+          "merkle_root": "c480086f51af070847d5d3b704b6fa94e18d4deeea3382bf7495be40fd707603",
+          "manifest": "proofs/batches/us-tsa-checkpoint-travelers-week-2026-12-20__20261207T042816264579Z__s6398.json",
+          "manifest_sha256": "72a2a18064420f22c3af9752d7c9fb926920655cc1d8a272d853d4ecb220d4b2",
+          "ots_proof": "proofs/batches/us-tsa-checkpoint-travelers-week-2026-12-20__20261207T042816264579Z__s6398.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "global-worldwide-gross-wikipedia-avengers-doomsday-2027-01-11",
       "survey": "Worldwide box office of Avengers: Doomsday as stated on English Wikipedia on 11 Jan 2027",
       "publisher": "English Wikipedia (worldwide box office as stated in the film article)",
@@ -43316,7 +43384,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-06T20:32:25+00:00",
-    "checked_at": "2026-12-07T01:05:39.408204+00:00",
+    "checked_at": "2026-12-07T04:05:43.905165+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,
