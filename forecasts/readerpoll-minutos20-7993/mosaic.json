@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "20minutos readers voting in its online polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,51 @@
       "entry_sha256": "cb7b4c418b2e0fa2d8605fe22d518e54bd18bf56f94069377450c2b31f9ced80",
       "seq": 3785,
       "batch_id": "readerpoll-minutos20-7993__20261130T181118984462Z__s3785",
-      "locked_at": "2026-11-30T18:11:18Z"
+      "locked_at": "2026-11-30T18:11:18Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "¿Quién crees que debe sustituir a Pedro Sánchez como líder del PSOE?",
+        "type": "categorical",
+        "options": [
+          "Emiliano García-Page",
+          "Salvador Illa",
+          "Óscar Puente",
+          "Susana Díaz",
+          "Eduardo Madina",
+          "Carlos Cuerpo",
+          "Juan Lobato",
+          "Ignacio Urquizu",
+          "Jordi Sevilla",
+          "Carlos Martínez",
+          "Otro/a",
+          "No lo tengo claro"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.36,
+        0.14,
+        0.12,
+        0.03,
+        0.06,
+        0.08,
+        0.03,
+        0.0125,
+        0.02,
+        0.0125,
+        0.06,
+        0.07500000000000001
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
