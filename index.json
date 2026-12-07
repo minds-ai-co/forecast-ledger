@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-07T09:22:02Z",
+  "as_of": "2026-12-07T10:08:10Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-07T09:20:17Z",
-  "chain_head_sha256": "8582c4d987bdb63a4bff31bb1dfeb27a776ed9b45545faa5d9d93ae447e438f4",
+  "latest_event_at": "2026-12-07T10:08:00Z",
+  "chain_head_sha256": "56b2b9e84a22131682f92496e71d5eec7ec49afb8aa0f8b7fa0812f7822ef700",
   "proof_only_entries": 9,
   "counts": {
-    "targets": 397,
+    "targets": 398,
     "targets_scored": 85,
-    "targets_pending": 296,
+    "targets_pending": 297,
     "targets_not_scoreable": 16,
-    "entries": 6392,
-    "batches": 661,
+    "entries": 6393,
+    "batches": 662,
     "entries_scored": 1635,
-    "entries_pending": 4471,
+    "entries_pending": 4472,
     "entries_not_scoreable": 286,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2347,
+    "forecasts_locked": 2348,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 4918,
+    "attitude": 4919,
     "stated_intent": 712,
     "behaviour": 762
   },
@@ -42287,6 +42287,74 @@
       ]
     },
     {
+      "target_id": "readerpoll-androidauthority-3743447",
+      "survey": "Android Authority reader poll",
+      "publisher": "Android Authority",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/android-authority.png",
+          "alt": "Android Authority",
+          "width": 48,
+          "height": 48
+        }
+      ],
+      "display": {
+        "label": "Android Authority Reader Poll",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Technology",
+        "source": "Android Authority",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Android Authority readers voting in its reader polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-12-07",
+        "composition": [],
+        "subgroups": [],
+        "label": "Android Authority readers"
+      },
+      "wave": "Poll 3743447, opened 2026-12-07",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-28T08:19:30Z",
+      "first_lock_utc": "2026-12-07T10:08:00Z",
+      "released_at": null,
+      "publication_url": "https://www.androidauthority.com/oneplus-coloros-17-december-rollout-schedule-3743371/",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-androidauthority-3743447/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-androidauthority-3743447__20261207T100800599919Z__s6401",
+          "locked_at": "2026-12-07T10:08:00Z",
+          "entries": 1,
+          "merkle_root": "409a476e8543ee858c747553f147e13d5b637ac74c9c6b2ba34a8d7367ef5c4f",
+          "manifest": "proofs/batches/readerpoll-androidauthority-3743447__20261207T100800599919Z__s6401.json",
+          "manifest_sha256": "c2af06ed5c94165a0f121f2239b6d82a63128251962604ec40058f3264aa7b85",
+          "ots_proof": "proofs/batches/readerpoll-androidauthority-3743447__20261207T100800599919Z__s6401.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "mkt-rt-scores-pendulum-2027-01-04",
       "survey": "Rotten Tomatoes scores of \"Pendulum\", market-open forecast",
       "publisher": "Rotten Tomatoes",
@@ -43672,7 +43740,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-07T08:09:02+00:00",
-    "checked_at": "2026-12-07T09:05:12.401345+00:00",
+    "checked_at": "2026-12-07T10:05:38.160398+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,
