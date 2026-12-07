@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-07T11:20:18Z",
+  "as_of": "2026-12-07T12:21:24Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-07T11:20:18Z",
-  "chain_head_sha256": "56b2b9e84a22131682f92496e71d5eec7ec49afb8aa0f8b7fa0812f7822ef700",
+  "latest_event_at": "2026-12-07T12:21:15Z",
+  "chain_head_sha256": "ee19871e30e18075c7c603a7e5637b9569d05c3c2cd884fa4c18d814f21280ff",
   "proof_only_entries": 9,
   "counts": {
-    "targets": 398,
+    "targets": 400,
     "targets_scored": 85,
-    "targets_pending": 297,
+    "targets_pending": 299,
     "targets_not_scoreable": 16,
-    "entries": 6393,
-    "batches": 662,
+    "entries": 6395,
+    "batches": 664,
     "entries_scored": 1635,
-    "entries_pending": 4472,
+    "entries_pending": 4474,
     "entries_not_scoreable": 286,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2348,
+    "forecasts_locked": 2350,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 4919,
+    "attitude": 4921,
     "stated_intent": 712,
     "behaviour": 762
   },
@@ -37545,6 +37545,203 @@
       ]
     },
     {
+      "target_id": "gb-system1-xmas-2026-iceland",
+      "survey": "System1 Test Your Ad Star Rating, UK Christmas 2026 ad: Iceland \"Make Christmas Magical - Trafford Centre Activation\"",
+      "publisher": "System1 Group (Test Your Ad)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/system1.png",
+          "alt": "System1",
+          "width": 152,
+          "height": 152
+        }
+      ],
+      "display": {
+        "label": "Iceland Ad Rating",
+        "country": "United Kingdom",
+        "country_code": "gb",
+        "topic": "Advertising",
+        "source": "System1",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Panel of UK advertising effectiveness researchers, brand strategists and media planners, each asked for their best single estimate of the published figure",
+        "n": 300,
+        "field_period": "System1 test of the UK ad after its release on 07 Dec 2026",
+        "composition": [
+          {
+            "label": "Panel role (design)",
+            "values": [
+              {
+                "label": "Advertising effectiveness researchers",
+                "share": 0.4
+              },
+              {
+                "label": "Brand strategists",
+                "share": 0.35
+              },
+              {
+                "label": "Media planners",
+                "share": 0.25
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "UK ad experts"
+      },
+      "wave": "Christmas 2026 (Iceland, released 2026-12-07 10:54Z)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-09T10:54:57Z",
+      "first_lock_utc": "2026-12-07T12:20:56Z",
+      "released_at": null,
+      "publication_url": "https://system1group.com/christmas",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/gb-system1-xmas-2026-iceland/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "gb-system1-xmas-2026-iceland__20261207T122056763979Z__s6402",
+          "locked_at": "2026-12-07T12:20:56Z",
+          "entries": 1,
+          "merkle_root": "e1fa40efe7819d5b4b2a4b1a64838089249d402159bba6125695c4264a7420f5",
+          "manifest": "proofs/batches/gb-system1-xmas-2026-iceland__20261207T122056763979Z__s6402.json",
+          "manifest_sha256": "f1eff34e22c5bc083b857cdd59ef600ba1ee605eec6153e5e455c50110a05ce5",
+          "ots_proof": "proofs/batches/gb-system1-xmas-2026-iceland__20261207T122056763979Z__s6402.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "gb-system1-xmas-2026-iceland-consumer",
+      "survey": "System1 Test Your Ad Star Rating, UK Christmas 2026 ad: Iceland \"Make Christmas Magical - Trafford Centre Activation\" (consumer arm)",
+      "publisher": "System1 Group (Test Your Ad)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/system1.png",
+          "alt": "System1",
+          "width": 152,
+          "height": 152
+        }
+      ],
+      "display": {
+        "label": "Iceland Ad Rating",
+        "country": "United Kingdom",
+        "country_code": "gb",
+        "topic": "Advertising",
+        "source": "System1",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "UK adults 18+ taking part in System1's nationally representative online ad test (150 per ad); composition: ONS mid-2025 population estimates, UK, ages 18+",
+        "n": 150,
+        "field_period": "System1 test of the UK ad after its release on 07 Dec 2026",
+        "composition": [
+          {
+            "label": "Age",
+            "values": [
+              {
+                "label": "18-24",
+                "share": 0.104
+              },
+              {
+                "label": "25-34",
+                "share": 0.1673
+              },
+              {
+                "label": "35-44",
+                "share": 0.1698
+              },
+              {
+                "label": "45-54",
+                "share": 0.1539
+              },
+              {
+                "label": "55-64",
+                "share": 0.1624
+              },
+              {
+                "label": "65+",
+                "share": 0.2426
+              }
+            ]
+          },
+          {
+            "label": "Sex",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.4841
+              },
+              {
+                "label": "Female",
+                "share": 0.5159
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "UK adults"
+      },
+      "wave": "Christmas 2026 (Iceland, released 2026-12-07 10:54Z)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-09T10:54:57Z",
+      "first_lock_utc": "2026-12-07T12:21:15Z",
+      "released_at": null,
+      "publication_url": "https://system1group.com/christmas",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/gb-system1-xmas-2026-iceland-consumer/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "gb-system1-xmas-2026-iceland-consumer__20261207T122115129131Z__s6403",
+          "locked_at": "2026-12-07T12:21:15Z",
+          "entries": 1,
+          "merkle_root": "4ecd23ee14ccf21e779f01cd73c540dcbcdb501909e3dfdf4aad5b49978c74a9",
+          "manifest": "proofs/batches/gb-system1-xmas-2026-iceland-consumer__20261207T122115129131Z__s6403.json",
+          "manifest_sha256": "3c9c447d9ebb399c16a913e79f8f4eee670e9830c82eb39ccee98fbf8eb12cac",
+          "ots_proof": "proofs/batches/gb-system1-xmas-2026-iceland-consumer__20261207T122115129131Z__s6403.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-minutos20-7995",
       "survey": "20minutos reader poll",
       "publisher": "20minutos",
@@ -43740,7 +43937,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-07T08:09:02+00:00",
-    "checked_at": "2026-12-07T11:05:05.878465+00:00",
+    "checked_at": "2026-12-07T12:05:16.407406+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,
