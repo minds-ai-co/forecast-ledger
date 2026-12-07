@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-07T00:17:54Z",
+  "as_of": "2026-12-07T00:41:07Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-07T00:17:32Z",
-  "chain_head_sha256": "7311b90c04ab77623b8b98345d54a7c0c49ad4840d134cd7f1e581e35899e593",
+  "latest_event_at": "2026-12-07T00:40:34Z",
+  "chain_head_sha256": "af92e938fef1a6022841d646f70749770649c913698b84df07ed6f9c374c46cf",
   "proof_only_entries": 9,
   "counts": {
-    "targets": 340,
+    "targets": 349,
     "targets_scored": 84,
-    "targets_pending": 240,
+    "targets_pending": 249,
     "targets_not_scoreable": 16,
-    "entries": 6323,
-    "batches": 604,
+    "entries": 6339,
+    "batches": 613,
     "entries_scored": 1634,
-    "entries_pending": 4403,
+    "entries_pending": 4419,
     "entries_not_scoreable": 286,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2278,
+    "forecasts_locked": 2294,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 4912,
     "stated_intent": 712,
-    "behaviour": 699
+    "behaviour": 715
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -36943,6 +36943,618 @@
           "manifest": "proofs/batches/readerpoll-yahoo-jp-77806__20261130T010826275302Z__s3406.json",
           "manifest_sha256": "a4d9e397fe60f656d2cfc7f8a44799a26123f46f68966fbebfe0ee1a084ba714",
           "ots_proof": "proofs/batches/readerpoll-yahoo-jp-77806__20261130T010826275302Z__s3406.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-wikipedia-pageviews-game-awards-goty-2026-12-20",
+      "survey": "English Wikipedia article views of The Game Awards 2026 Game of the Year nominees, week 14 Dec to 20 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Which Game Awards nominee gets the most Wikipedia views?",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Gaming",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
+        "n": null,
+        "field_period": "14 Dec to 20 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-14 to 2026-12-20 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-14T00:00:00Z",
+      "first_lock_utc": "2026-12-07T00:30:01Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-14&end=2026-12-20&pages=007_First_Light|Control_Resonant|Grand_Theft_Auto_VI|The_Legend_of_Zelda:_Ocarina_of_Time_(2026_video_game)|Phantom_Blade_Zero|Resident_Evil_Requiem",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-pageviews-game-awards-goty-2026-12-20/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-pageviews-game-awards-goty-2026-12-20__20261207T003001949067Z__s6332",
+          "locked_at": "2026-12-07T00:30:01Z",
+          "entries": 1,
+          "merkle_root": "0bb34503af31b634210ccf3882f7b6cfd0cf3af2679c175c2ce9cde1de50e3f8",
+          "manifest": "proofs/batches/global-wikipedia-pageviews-game-awards-goty-2026-12-20__20261207T003001949067Z__s6332.json",
+          "manifest_sha256": "2a4141bb2820409a9f05593a95179464dcfb97c8e280d2d5703d035aac4a9726",
+          "ots_proof": "proofs/batches/global-wikipedia-pageviews-game-awards-goty-2026-12-20__20261207T003001949067Z__s6332.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-wikipedia-pageviews-xmas-films-2026-12-20",
+      "survey": "English Wikipedia article views of the December 2026 films, week 14 Dec to 20 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Which Christmas film gets the most Wikipedia views?",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Film & TV",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
+        "n": null,
+        "field_period": "14 Dec to 20 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-14 to 2026-12-20 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-14T00:00:00Z",
+      "first_lock_utc": "2026-12-07T00:31:45Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-14&end=2026-12-20&pages=Avengers:_Doomsday|Dune:_Part_Three|The_Angry_Birds_Movie_3|Jumanji:_Open_World|Werwulf|Mr._Irrelevant_(film)|Artificial_(2026_film)",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-pageviews-xmas-films-2026-12-20/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-pageviews-xmas-films-2026-12-20__20261207T003145855759Z__s6333",
+          "locked_at": "2026-12-07T00:31:45Z",
+          "entries": 1,
+          "merkle_root": "35242c2f931d8144ce71ed9ddfe11254181bf4861cf33554a2e4858e14bb1a91",
+          "manifest": "proofs/batches/global-wikipedia-pageviews-xmas-films-2026-12-20__20261207T003145855759Z__s6333.json",
+          "manifest_sha256": "e3167cbb86d52189b7cc04f777916e8eeba172deb0017502814f694fe436cff3",
+          "ots_proof": "proofs/batches/global-wikipedia-pageviews-xmas-films-2026-12-20__20261207T003145855759Z__s6333.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-wikipedia-share-ai-assistants-2026-12-20",
+      "survey": "English Wikipedia article views of seven AI assistant articles, week 14 Dec to 20 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Which AI assistant gets the most Wikipedia views?",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Technology",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
+        "n": null,
+        "field_period": "14 Dec to 20 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-14 to 2026-12-20 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-14T00:00:00Z",
+      "first_lock_utc": "2026-12-07T00:32:51Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-14&end=2026-12-20&pages=ChatGPT|Google_Gemini|Claude_(language_model)|Microsoft_Copilot|Grok_(chatbot)|DeepSeek|Perplexity_AI",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-share-ai-assistants-2026-12-20/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-share-ai-assistants-2026-12-20__20261207T003251788991Z__s6334",
+          "locked_at": "2026-12-07T00:32:51Z",
+          "entries": 2,
+          "merkle_root": "f32ad9821bf50b72e06c5a730983f5172301b499bc73617bf8246c9c3b17fc6d",
+          "manifest": "proofs/batches/global-wikipedia-share-ai-assistants-2026-12-20__20261207T003251788991Z__s6334.json",
+          "manifest_sha256": "b9dee55abdfe00d460af765cf0793630482fcfc053d3b987af0da79a02fa43d1",
+          "ots_proof": "proofs/batches/global-wikipedia-share-ai-assistants-2026-12-20__20261207T003251788991Z__s6334.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-wikipedia-share-airlines-2026-12-20",
+      "survey": "English Wikipedia article views of seven airline articles, week 14 Dec to 20 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Which airline gets the most Wikipedia views?",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Travel",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
+        "n": null,
+        "field_period": "14 Dec to 20 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-14 to 2026-12-20 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-14T00:00:00Z",
+      "first_lock_utc": "2026-12-07T00:34:35Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-14&end=2026-12-20&pages=Delta_Air_Lines|United_Airlines|American_Airlines|Southwest_Airlines|Ryanair|Emirates_(airline)|Lufthansa",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-share-airlines-2026-12-20/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-share-airlines-2026-12-20__20261207T003435323530Z__s6336",
+          "locked_at": "2026-12-07T00:34:35Z",
+          "entries": 2,
+          "merkle_root": "d9d16d85021f76fafd74dea496665e1e89d858d944296496c1450c06db365d31",
+          "manifest": "proofs/batches/global-wikipedia-share-airlines-2026-12-20__20261207T003435323530Z__s6336.json",
+          "manifest_sha256": "f4e7411b1efba7568e739d1b139a3796d185c0e8a4c40dce6ae54df10a415cbe",
+          "ots_proof": "proofs/batches/global-wikipedia-share-airlines-2026-12-20__20261207T003435323530Z__s6336.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-wikipedia-share-car-brands-2026-12-20",
+      "survey": "English Wikipedia article views of seven car maker articles, week 14 Dec to 20 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Which car maker gets the most Wikipedia views?",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Cars",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
+        "n": null,
+        "field_period": "14 Dec to 20 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-14 to 2026-12-20 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-14T00:00:00Z",
+      "first_lock_utc": "2026-12-07T00:35:51Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-14&end=2026-12-20&pages=Tesla",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-share-car-brands-2026-12-20/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-share-car-brands-2026-12-20__20261207T003551759774Z__s6338",
+          "locked_at": "2026-12-07T00:35:51Z",
+          "entries": 2,
+          "merkle_root": "f6d2e65cb8bfe435feaeac1e61ad16e732e8f57e98d002f917f2fc21e6e2eb23",
+          "manifest": "proofs/batches/global-wikipedia-share-car-brands-2026-12-20__20261207T003551759774Z__s6338.json",
+          "manifest_sha256": "390390e785999285e684ded6dc09cbad2ea46bca70025215c147ac8917694f5d",
+          "ots_proof": "proofs/batches/global-wikipedia-share-car-brands-2026-12-20__20261207T003551759774Z__s6338.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-wikipedia-share-diet-and-weight-2026-12-20",
+      "survey": "English Wikipedia article views of seven diet and weight-loss articles, week 14 Dec to 20 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Which diet topic gets the most Wikipedia views?",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Health",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
+        "n": null,
+        "field_period": "14 Dec to 20 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-14 to 2026-12-20 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-14T00:00:00Z",
+      "first_lock_utc": "2026-12-07T00:37:33Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-14&end=2026-12-20&pages=Semaglutide|Tirzepatide|Intermittent_fasting|Ketogenic_diet|Mediterranean_diet|Dry_January|Veganuary",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-share-diet-and-weight-2026-12-20/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-share-diet-and-weight-2026-12-20__20261207T003733102451Z__s6340",
+          "locked_at": "2026-12-07T00:37:33Z",
+          "entries": 2,
+          "merkle_root": "945be8aecb77fd1da631288f7590b5072249e0f63e154f3926017549ac394148",
+          "manifest": "proofs/batches/global-wikipedia-share-diet-and-weight-2026-12-20__20261207T003733102451Z__s6340.json",
+          "manifest_sha256": "50bd9b537f8a6618c5d78036f567688162079827221d89b35820a4ae3df98e0c",
+          "ots_proof": "proofs/batches/global-wikipedia-share-diet-and-weight-2026-12-20__20261207T003733102451Z__s6340.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-wikipedia-share-game-consoles-2026-12-20",
+      "survey": "English Wikipedia article views of four games console articles, week 14 Dec to 20 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Which games console gets the most Wikipedia views?",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Gaming",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
+        "n": null,
+        "field_period": "14 Dec to 20 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-14 to 2026-12-20 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-14T00:00:00Z",
+      "first_lock_utc": "2026-12-07T00:38:23Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-14&end=2026-12-20&pages=Nintendo_Switch_2|PlayStation_5|Xbox_Series_X_and_Series_S|Steam_Deck",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-share-game-consoles-2026-12-20/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-share-game-consoles-2026-12-20__20261207T003823385485Z__s6342",
+          "locked_at": "2026-12-07T00:38:23Z",
+          "entries": 2,
+          "merkle_root": "cffe58ce3ef21c88f3a523a6d6d22a73c421807525a0e26b0d9fbdd0515dd7f4",
+          "manifest": "proofs/batches/global-wikipedia-share-game-consoles-2026-12-20__20261207T003823385485Z__s6342.json",
+          "manifest_sha256": "7d979f5bb79c62f72488cb27362a8ae41419df5af051889ed1bf9b38d265a8b6",
+          "ots_proof": "proofs/batches/global-wikipedia-share-game-consoles-2026-12-20__20261207T003823385485Z__s6342.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-wikipedia-share-mental-health-2026-12-20",
+      "survey": "English Wikipedia article views of five mental health condition articles, week 14 Dec to 20 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Which mental health topic gets the most Wikipedia views?",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Health",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
+        "n": null,
+        "field_period": "14 Dec to 20 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-14 to 2026-12-20 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-14T00:00:00Z",
+      "first_lock_utc": "2026-12-07T00:39:30Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-14&end=2026-12-20&pages=Major_depressive_disorder|Anxiety_disorder|Seasonal_affective_disorder|Insomnia|Attention_deficit_hyperactivity_disorder",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-share-mental-health-2026-12-20/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-share-mental-health-2026-12-20__20261207T003930496649Z__s6344",
+          "locked_at": "2026-12-07T00:39:30Z",
+          "entries": 2,
+          "merkle_root": "19b6f068591e90f1024a576c651003f6ca9a1900bcee314e69c883740184f43b",
+          "manifest": "proofs/batches/global-wikipedia-share-mental-health-2026-12-20__20261207T003930496649Z__s6344.json",
+          "manifest_sha256": "13cfe4015aa481cc1254b406df6dbbb346013a1d5e2d6bd4de2fe3bd7a39e3f7",
+          "ots_proof": "proofs/batches/global-wikipedia-share-mental-health-2026-12-20__20261207T003930496649Z__s6344.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-wikipedia-share-music-streaming-2026-12-20",
+      "survey": "English Wikipedia article views of seven music streaming service articles, week 14 Dec to 20 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Which music service gets the most Wikipedia views?",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Music",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
+        "n": null,
+        "field_period": "14 Dec to 20 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-14 to 2026-12-20 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-14T00:00:00Z",
+      "first_lock_utc": "2026-12-07T00:40:34Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-14&end=2026-12-20&pages=Spotify|Apple_Music|YouTube_Music|Amazon_Music|SoundCloud|Tidal_(service)|Deezer",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-share-music-streaming-2026-12-20/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-share-music-streaming-2026-12-20__20261207T004034959503Z__s6346",
+          "locked_at": "2026-12-07T00:40:34Z",
+          "entries": 2,
+          "merkle_root": "4fd3d286064afb2f8e73a299d5527cbb15b97dcf0f792f601537b862138d13f9",
+          "manifest": "proofs/batches/global-wikipedia-share-music-streaming-2026-12-20__20261207T004034959503Z__s6346.json",
+          "manifest_sha256": "08cc6bcee2381a46544de585994a0e35e378270d2b2637cd65e1cc4449d1a2f6",
+          "ots_proof": "proofs/batches/global-wikipedia-share-music-streaming-2026-12-20__20261207T004034959503Z__s6346.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
