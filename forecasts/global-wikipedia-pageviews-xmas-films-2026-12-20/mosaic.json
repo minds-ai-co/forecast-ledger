@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
     "n": null,
@@ -19,7 +19,41 @@
       "entry_sha256": "88dff3ba5493b2376924f12b1ee569d0aac69754f03894e321b68878e539edcf",
       "seq": 6333,
       "batch_id": "global-wikipedia-pageviews-xmas-films-2026-12-20__20261207T003145855759Z__s6333",
-      "locked_at": "2026-12-07T00:31:45Z"
+      "locked_at": "2026-12-07T00:31:45Z",
+      "state": "pending",
+      "question": {
+        "id": "film_article_views",
+        "text": "Share of the seven Christmas films' Wikipedia article views in the week",
+        "type": "categorical",
+        "options": [
+          "Avengers: Doomsday",
+          "Dune: Part Three",
+          "The Angry Birds Movie 3",
+          "Jumanji: Open World",
+          "Werwulf",
+          "Mr. Irrelevant",
+          "Artificial"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.5700000000000001,
+        0.25,
+        0.025,
+        0.05,
+        0.05,
+        0.025,
+        0.03
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

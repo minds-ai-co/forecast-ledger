@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
     "n": null,
@@ -19,14 +19,88 @@
       "entry_sha256": "3076d44b4a9f11a4545570072b42b83981dfeb5268959f630c8bdce501fcd92d",
       "seq": 6352,
       "batch_id": "global-wikipedia-share-retailers-2026-12-20__20261207T004534530739Z__s6352",
-      "locked_at": "2026-12-07T00:45:34Z"
+      "locked_at": "2026-12-07T00:45:34Z",
+      "state": "pending",
+      "question": {
+        "id": "article_views",
+        "text": "Which of these eight retailer articles on English Wikipedia will a randomly chosen view from Monday 14 December 2026 to Sunday 20 December 2026 be for?",
+        "type": "categorical",
+        "options": [
+          "Amazon (company)",
+          "Walmart",
+          "Costco",
+          "Target Corporation",
+          "Temu",
+          "Shein",
+          "IKEA",
+          "Aldi"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.22999999999999998,
+        0.175,
+        0.13,
+        0.07500000000000001,
+        0.1,
+        0.08,
+        0.11,
+        0.1
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     },
     {
       "entry_id": "global-wikipedia-share-retailers-2026-12-20__combined_views__overall__r1",
       "entry_sha256": "d9b5ee4ef374bee53e820d29e95740a38c2dd0b78504d9051b876004ec50b58b",
       "seq": 6353,
       "batch_id": "global-wikipedia-share-retailers-2026-12-20__20261207T004534530739Z__s6352",
-      "locked_at": "2026-12-07T00:45:34Z"
+      "locked_at": "2026-12-07T00:45:34Z",
+      "state": "pending",
+      "question": {
+        "id": "combined_views",
+        "text": "How many times in total will people view these eight retailer articles on English Wikipedia from Monday 14 December 2026 to Sunday 20 December 2026?",
+        "type": "ordinal",
+        "options": [
+          "Under 10,000",
+          "10,000 to 19,999",
+          "20,000 to 49,999",
+          "50,000 to 99,999",
+          "100,000 to 199,999",
+          "200,000 to 499,999",
+          "500,000 to 999,999",
+          "1 million to 1.99 million",
+          "2 million or more"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.0015,
+        0.0045000000000000005,
+        0.024,
+        0.125,
+        0.405,
+        0.365,
+        0.06,
+        0.012,
+        0.003
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
