@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "7be6d4121bef5d1a1808301d8e368233071934abec8b800cc72a9bf740de4de2",
       "seq": 5757,
       "batch_id": "readerpoll-yahoo-jp-77914__20261201T010802080422Z__s5757",
-      "locked_at": "2026-12-01T01:08:02Z"
+      "locked_at": "2026-12-01T01:08:02Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "小池徹平さんの今後の活動で、何に最も期待しますか？",
+        "type": "categorical",
+        "options": [
+          "その他/分からない",
+          "テレビドラマや映画への出演",
+          "音楽活動やライブの開催",
+          "舞台やミュージカルでの演技",
+          "新たなジャンルへの挑戦"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.22999999999999998,
+        0.4,
+        0.07500000000000001,
+        0.20500000000000002,
+        0.09
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

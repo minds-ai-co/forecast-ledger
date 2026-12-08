@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "c0c18190cbfa24993f0d5e68a7fcfc364f4013e1087799274370a0f64e0d9367",
       "seq": 5759,
       "batch_id": "readerpoll-yahoo-jp-77920__20261201T010952992139Z__s5759",
-      "locked_at": "2026-12-01T01:09:52Z"
+      "locked_at": "2026-12-01T01:09:52Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "西田陸浮選手の今後の挑戦で、何に最も期待しますか？",
+        "type": "categorical",
+        "options": [
+          "日本球界への挑戦や移籍",
+          "新天地でのメジャー再昇格",
+          "その他/分からない",
+          "自慢の俊足を生かした活躍",
+          "持ち味の粘り強い打撃"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.35,
+        0.29500000000000004,
+        0.21000000000000002,
+        0.09,
+        0.05500000000000001
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

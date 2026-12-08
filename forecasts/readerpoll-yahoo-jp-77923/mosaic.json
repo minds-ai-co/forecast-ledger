@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "61294c1fe5de8482d5bcb7a2f4f2563da4868ecc61b5ee6c2039d8f4bbd5e959",
       "seq": 5760,
       "batch_id": "readerpoll-yahoo-jp-77923__20261201T011016990857Z__s5760",
-      "locked_at": "2026-12-01T01:10:16Z"
+      "locked_at": "2026-12-01T01:10:16Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "三倉茉奈さんと三倉佳奈さんのダブル主演ドラマで、何に最も注目しますか？",
+        "type": "categorical",
+        "options": [
+          "その他/分からない",
+          "久しぶりの主演としての話題性",
+          "それぞれの役どころ",
+          "どのようなストーリーか",
+          "二人を取り巻く共演者"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.35,
+        0.14,
+        0.22,
+        0.23,
+        0.06
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

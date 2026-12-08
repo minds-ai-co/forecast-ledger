@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "c2995253f4c32de7e2028cf96c13413749710edb5efc63699355014cd97fee42",
       "seq": 5758,
       "batch_id": "readerpoll-yahoo-jp-77917__20261201T010931094800Z__s5758",
-      "locked_at": "2026-12-01T01:09:31Z"
+      "locked_at": "2026-12-01T01:09:31Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "身近なAIや電子機器で、何が最も気になりますか？",
+        "type": "categorical",
+        "options": [
+          "製品の品不足や値上がり",
+          "パソコンやスマホの価格",
+          "便利になる生活家電の進化",
+          "新しいAIサービスの登場",
+          "その他/分からない"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.32,
+        0.395,
+        0.12000000000000001,
+        0.12,
+        0.045
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

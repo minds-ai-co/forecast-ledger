@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "c5907693208276ebf7711ebe7b633f17e62dcf7586db2d47d14ca94f96db6ba9",
       "seq": 5761,
       "batch_id": "readerpoll-yahoo-jp-77926__20261201T011115697215Z__s5761",
-      "locked_at": "2026-12-01T01:11:15Z"
+      "locked_at": "2026-12-01T01:11:15Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "高級ブランドの今後の展開で、何に最も期待しますか？",
+        "type": "categorical",
+        "options": [
+          "手が届きやすい商品の登場",
+          "その他/分からない",
+          "新しいデザイナーによる挑戦",
+          "店舗での特別な体験や接客",
+          "環境に配慮した素材の活用"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.405,
+        0.34,
+        0.115,
+        0.08,
+        0.060000000000000005
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
