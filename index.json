@@ -1,18 +1,18 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-08T05:11:19Z",
+  "as_of": "2026-12-08T06:08:11Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-08T05:07:19Z",
-  "chain_head_sha256": "1c82396a780461ab991f949529969f39c6eef1c515daa208d7016ea4a86be1b9",
+  "latest_event_at": "2026-12-08T06:08:06Z",
+  "chain_head_sha256": "16a6b4012f215867594c14e054bb0285bb17c761c1dc6249e91af6380e999452",
   "proof_only_entries": 9,
   "counts": {
-    "targets": 422,
-    "targets_scored": 104,
+    "targets": 423,
+    "targets_scored": 105,
     "targets_pending": 298,
     "targets_not_scoreable": 20,
-    "entries": 6419,
-    "batches": 688,
-    "entries_scored": 1654,
+    "entries": 6420,
+    "batches": 689,
+    "entries_scored": 1655,
     "entries_pending": 4475,
     "entries_not_scoreable": 290,
     "entries_refused": 0,
@@ -58,15 +58,15 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2372,
+    "forecasts_locked": 2373,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
-      "surveys": 66,
-      "questions": 195,
-      "tvd": 0.058331,
-      "mae_pp": 1.803158,
-      "pearson_r": 0.96457,
+      "surveys": 67,
+      "questions": 196,
+      "tvd": 0.058416,
+      "mae_pp": 1.806714,
+      "pearson_r": 0.964541,
       "ordinal_questions": 100,
       "wasserstein": 0.017814
     },
@@ -94,11 +94,11 @@
     },
     "by_evidence_type": {
       "attitude": {
-        "surveys": 43,
-        "questions": 137,
-        "tvd": 0.040482,
-        "mae_pp": 1.721677,
-        "pearson_r": 0.989422,
+        "surveys": 44,
+        "questions": 138,
+        "tvd": 0.040732,
+        "mae_pp": 1.727317,
+        "pearson_r": 0.989343,
         "ordinal_questions": 89,
         "wasserstein": 0.017082
       },
@@ -246,10 +246,10 @@
       }
     },
     "approximation": {
-      "value": 0.957859,
+      "value": 0.957874,
       "series": 56,
-      "surveys": 74,
-      "questions": 203,
+      "surveys": 75,
+      "questions": 204,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 4933,
+    "attitude": 4934,
     "stated_intent": 712,
     "behaviour": 774
   },
@@ -278,10 +278,10 @@
     "attitude": {
       "research-1": {
         "overall": {
-          "n": 141,
-          "n_distribution": 141,
-          "tvd": 0.1396,
-          "mae_pp": 5.121844,
+          "n": 142,
+          "n_distribution": 142,
+          "tvd": 0.139145,
+          "mae_pp": 5.10338,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -295,10 +295,10 @@
           "mae_pp": 5.879759
         },
         "all": {
-          "n": 326,
-          "n_distribution": 326,
-          "tvd": 0.120512,
-          "mae_pp": 5.551949,
+          "n": 327,
+          "n_distribution": 327,
+          "tvd": 0.120373,
+          "mae_pp": 5.542616,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -38286,9 +38286,9 @@
         "label": "GameFAQs voters"
       },
       "wave": "Poll 10490, opened 2026-12-07",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -38296,7 +38296,7 @@
       ],
       "cutoff_utc": "2026-12-08T05:00:00Z",
       "first_lock_utc": "2026-12-07T05:07:16Z",
-      "released_at": null,
+      "released_at": "2026-12-07T10:00:00Z",
       "publication_url": "https://gamefaqs.gamespot.com/poll/10490-x",
       "forecasts_count": 1,
       "variants": [
@@ -38305,7 +38305,7 @@
       "forecasts": {
         "mosaic": "forecasts/readerpoll-gamefaqs-10490/mosaic.json"
       },
-      "results": null,
+      "results": "results/readerpoll-gamefaqs-10490.json",
       "batches": [
         {
           "batch_id": "readerpoll-gamefaqs-10490__20261207T050716546757Z__s6399",
@@ -38321,7 +38321,33 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "attitude",
+          "scope": "overall",
+          "bucket": "4-6",
+          "questions": 1,
+          "accuracy_sum": 0.975,
+          "sums": {
+            "tvd": 0.075
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 6,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.1897045,
+            "syy": 0.20360844,
+            "sxy": 0.19447455
+          }
+        }
+      ],
+      "series": "readerpoll-gamefaqs"
     },
     {
       "target_id": "readerpoll-yahoo-jp-77995",
@@ -44573,6 +44599,74 @@
       ]
     },
     {
+      "target_id": "readerpoll-androidauthority-3743805",
+      "survey": "Android Authority reader poll",
+      "publisher": "Android Authority",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/android-authority.png",
+          "alt": "Android Authority",
+          "width": 48,
+          "height": 48
+        }
+      ],
+      "display": {
+        "label": "Android Authority Reader Poll",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Technology",
+        "source": "Android Authority",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Android Authority readers voting in its reader polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-12-08",
+        "composition": [],
+        "subgroups": [],
+        "label": "Android Authority readers"
+      },
+      "wave": "Poll 3743805, opened 2026-12-08",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-29T05:16:08Z",
+      "first_lock_utc": "2026-12-08T06:07:54Z",
+      "released_at": null,
+      "publication_url": "https://www.androidauthority.com/google-pixel-december-update-wi-fi-fix-3743788/",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-androidauthority-3743805/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-androidauthority-3743805__20261208T060754535103Z__s6428",
+          "locked_at": "2026-12-08T06:07:54Z",
+          "entries": 1,
+          "merkle_root": "37310c58f0723e373ff70ff68d2431ffb8d8ef12cfe9045336031d15a1cfd19e",
+          "manifest": "proofs/batches/readerpoll-androidauthority-3743805__20261208T060754535103Z__s6428.json",
+          "manifest_sha256": "3ace1a3e6c4625d6d1388c29fec44e973d877911542b2b68867eea806b0e1045",
+          "ots_proof": "proofs/batches/readerpoll-androidauthority-3743805__20261208T060754535103Z__s6428.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "mkt-rt-scores-pendulum-2027-01-04",
       "survey": "Rotten Tomatoes scores of \"Pendulum\", market-open forecast",
       "publisher": "Rotten Tomatoes",
@@ -45958,7 +46052,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-08T02:04:15+00:00",
-    "checked_at": "2026-12-08T05:05:05.901671+00:00",
+    "checked_at": "2026-12-08T06:05:45.901937+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,
