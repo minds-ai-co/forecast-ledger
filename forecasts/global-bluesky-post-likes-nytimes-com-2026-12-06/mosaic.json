@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Bluesky users who see the post (worldwide)",
     "n": null,
@@ -19,7 +19,43 @@
       "entry_sha256": "8010fbee1c74150ca8786f7f1ab515014e117e116e8a1eab9acc0d25002821a4",
       "seq": 6310,
       "batch_id": "global-bluesky-post-likes-nytimes-com-2026-12-06__20261206T162020569558Z__s6310",
-      "locked_at": "2026-12-06T16:20:20Z"
+      "locked_at": "2026-12-06T16:20:20Z",
+      "state": "scored",
+      "question": {
+        "id": "likes",
+        "text": "Bluesky likes 48 hours after posting",
+        "type": "ordinal",
+        "options": [
+          "Under 10",
+          "10 to 29",
+          "30 to 99",
+          "100 to 299",
+          "300 to 999",
+          "1,000 to 2,999",
+          "3,000 to 9,999",
+          "10,000 or more"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.005,
+        0.015,
+        0.065,
+        0.24000000000000002,
+        0.355,
+        0.22,
+        0.0775,
+        0.0225
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
