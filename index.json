@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-07T20:15:00Z",
+  "as_of": "2026-12-08T00:22:12Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-07T16:08:18Z",
-  "chain_head_sha256": "096ad4ab061380330ea705a360c6359d577d05c1c2fb4e720382acbe00fef4c3",
+  "latest_event_at": "2026-12-08T00:21:55Z",
+  "chain_head_sha256": "c9b6a26e47d62af749b81ef6d81b5e9824de1efb9282896eb478178f7564df26",
   "proof_only_entries": 9,
   "counts": {
-    "targets": 412,
+    "targets": 414,
     "targets_scored": 98,
-    "targets_pending": 294,
+    "targets_pending": 296,
     "targets_not_scoreable": 20,
-    "entries": 6407,
-    "batches": 676,
+    "entries": 6410,
+    "batches": 679,
     "entries_scored": 1648,
-    "entries_pending": 4469,
+    "entries_pending": 4472,
     "entries_not_scoreable": 290,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2362,
+    "forecasts_locked": 2364,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 1813,
+        "forecasts_locked": 1814,
         "scored": {
           "surveys": 44,
           "questions": 165,
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 4921,
+    "attitude": 4924,
     "stated_intent": 712,
     "behaviour": 774
   },
@@ -39423,6 +39423,219 @@
       ]
     },
     {
+      "target_id": "gb-system1-xmas-2026-disney-2",
+      "survey": "System1 Test Your Ad Star Rating, UK Christmas 2026 ad: Disney \"Military Family Reunion at Walt Disney World | The Wonderful World of Disney: Holiday Spectacular\"",
+      "publisher": "System1 Group (Test Your Ad)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/system1.png",
+          "alt": "System1",
+          "width": 152,
+          "height": 152
+        }
+      ],
+      "display": {
+        "label": "Disney Ad Rating",
+        "country": "United Kingdom",
+        "country_code": "gb",
+        "topic": "Advertising",
+        "source": "System1",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Panel of UK advertising effectiveness researchers, brand strategists and media planners, each asked for their best single estimate of the published figure",
+        "n": 300,
+        "field_period": "System1 test of the UK ad after its release on 08 Dec 2026",
+        "composition": [
+          {
+            "label": "Panel role (design)",
+            "values": [
+              {
+                "label": "Advertising effectiveness researchers",
+                "share": 0.4
+              },
+              {
+                "label": "Brand strategists",
+                "share": 0.35
+              },
+              {
+                "label": "Media planners",
+                "share": 0.25
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "UK ad experts"
+      },
+      "wave": "Christmas 2026 (Disney, released 2026-12-08 00:00Z)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-10T00:00:25Z",
+      "first_lock_utc": "2026-12-08T00:20:59Z",
+      "released_at": null,
+      "publication_url": "https://system1group.com/christmas",
+      "forecasts_count": 2,
+      "variants": [
+        "research-1",
+        "mosaic"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/gb-system1-xmas-2026-disney-2/research-1.json",
+        "mosaic": "forecasts/gb-system1-xmas-2026-disney-2/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "gb-system1-xmas-2026-disney-2__20261208T002059651013Z__s6416",
+          "locked_at": "2026-12-08T00:20:59Z",
+          "entries": 1,
+          "merkle_root": "b50a092c0e9922c8d587f29b7cfeda6e739d190c11d33e44e205419306260d7b",
+          "manifest": "proofs/batches/gb-system1-xmas-2026-disney-2__20261208T002059651013Z__s6416.json",
+          "manifest_sha256": "9b7801a7302f417a3edbd452e60675bad455d320d842bcc65940187f2bf4ba13",
+          "ots_proof": "proofs/batches/gb-system1-xmas-2026-disney-2__20261208T002059651013Z__s6416.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "gb-system1-xmas-2026-disney-2__anchored3__20261208T002134411780Z__s6417",
+          "locked_at": "2026-12-08T00:21:34Z",
+          "entries": 1,
+          "merkle_root": "8774bee9ee3849255d00371674d05bdfe1b872d9428c78a4105412588467391f",
+          "manifest": "proofs/batches/gb-system1-xmas-2026-disney-2__anchored3__20261208T002134411780Z__s6417.json",
+          "manifest_sha256": "6abf8d35301e076e053e167740847e1cd57cb2adcac56885a154398b292c004a",
+          "ots_proof": "proofs/batches/gb-system1-xmas-2026-disney-2__anchored3__20261208T002134411780Z__s6417.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "gb-system1-xmas-2026-disney-2-consumer",
+      "survey": "System1 Test Your Ad Star Rating, UK Christmas 2026 ad: Disney \"Military Family Reunion at Walt Disney World | The Wonderful World of Disney: Holiday Spectacular\" (consumer arm)",
+      "publisher": "System1 Group (Test Your Ad)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/system1.png",
+          "alt": "System1",
+          "width": 152,
+          "height": 152
+        }
+      ],
+      "display": {
+        "label": "Disney Ad Rating",
+        "country": "United Kingdom",
+        "country_code": "gb",
+        "topic": "Advertising",
+        "source": "System1",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "UK adults 18+ taking part in System1's nationally representative online ad test (150 per ad); composition: ONS mid-2025 population estimates, UK, ages 18+",
+        "n": 150,
+        "field_period": "System1 test of the UK ad after its release on 08 Dec 2026",
+        "composition": [
+          {
+            "label": "Age",
+            "values": [
+              {
+                "label": "18-24",
+                "share": 0.104
+              },
+              {
+                "label": "25-34",
+                "share": 0.1673
+              },
+              {
+                "label": "35-44",
+                "share": 0.1698
+              },
+              {
+                "label": "45-54",
+                "share": 0.1539
+              },
+              {
+                "label": "55-64",
+                "share": 0.1624
+              },
+              {
+                "label": "65+",
+                "share": 0.2426
+              }
+            ]
+          },
+          {
+            "label": "Sex",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.4841
+              },
+              {
+                "label": "Female",
+                "share": 0.5159
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "UK adults"
+      },
+      "wave": "Christmas 2026 (Disney, released 2026-12-08 00:00Z)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-10T00:00:25Z",
+      "first_lock_utc": "2026-12-08T00:21:55Z",
+      "released_at": null,
+      "publication_url": "https://system1group.com/christmas",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/gb-system1-xmas-2026-disney-2-consumer/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "gb-system1-xmas-2026-disney-2-consumer__20261208T002155214501Z__s6418",
+          "locked_at": "2026-12-08T00:21:55Z",
+          "entries": 1,
+          "merkle_root": "206d8a47c78fa2493a129dbd9c29b330156fdc924731d958103e113c89955267",
+          "manifest": "proofs/batches/gb-system1-xmas-2026-disney-2-consumer__20261208T002155214501Z__s6418.json",
+          "manifest_sha256": "2763fc948d7710e6d1cbf3bc86465868d20004cfde24a323f98c24957c3f4601",
+          "ots_proof": "proofs/batches/gb-system1-xmas-2026-disney-2-consumer__20261208T002155214501Z__s6418.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-aaii-2026-12-09",
       "survey": "AAII Sentiment Survey",
       "publisher": "American Association of Individual Investors (AAII)",
@@ -45004,7 +45217,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-07T08:09:02+00:00",
-    "checked_at": "2026-12-07T20:05:21.403892+00:00",
+    "checked_at": "2026-12-08T00:05:08.631310+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,
