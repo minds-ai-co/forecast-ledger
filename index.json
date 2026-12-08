@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-08T18:11:04Z",
+  "as_of": "2026-12-08T18:21:48Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-08T18:07:35Z",
-  "chain_head_sha256": "a1df525052f045fd2c1e3f9e5e372549477d28b186d45c7c9ed6acba05804850",
+  "latest_event_at": "2026-12-08T18:21:39Z",
+  "chain_head_sha256": "9d371666835f20c8665296e090b0ca04551cb690128d5705287ba0f264eedf02",
   "proof_only_entries": 9,
   "counts": {
-    "targets": 435,
-    "targets_scored": 117,
-    "targets_pending": 293,
+    "targets": 437,
+    "targets_scored": 118,
+    "targets_pending": 294,
     "targets_not_scoreable": 25,
-    "entries": 6432,
-    "batches": 701,
-    "entries_scored": 1667,
-    "entries_pending": 4470,
+    "entries": 6435,
+    "batches": 704,
+    "entries_scored": 2027,
+    "entries_pending": 4113,
     "entries_not_scoreable": 295,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,15 +58,15 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2385,
+    "forecasts_locked": 2387,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
-      "surveys": 68,
-      "questions": 197,
-      "tvd": 0.059046,
-      "mae_pp": 1.814388,
-      "pearson_r": 0.964437,
+      "surveys": 69,
+      "questions": 203,
+      "tvd": 0.057956,
+      "mae_pp": 1.809427,
+      "pearson_r": 0.965554,
       "ordinal_questions": 100,
       "wasserstein": 0.017814
     },
@@ -84,30 +84,30 @@
       "pairs_total": 19
     },
     "locked_before_fieldwork": {
-      "surveys": 31,
-      "questions": 84,
-      "tvd": 0.056028,
-      "mae_pp": 1.720351,
-      "pearson_r": 0.954778,
+      "surveys": 32,
+      "questions": 90,
+      "tvd": 0.053771,
+      "mae_pp": 1.71543,
+      "pearson_r": 0.957667,
       "ordinal_questions": 24,
       "wasserstein": 0.021806
     },
     "by_evidence_type": {
       "attitude": {
-        "surveys": 45,
-        "questions": 139,
-        "tvd": 0.041752,
-        "mae_pp": 1.738765,
-        "pearson_r": 0.989067,
+        "surveys": 46,
+        "questions": 144,
+        "tvd": 0.041014,
+        "mae_pp": 1.741702,
+        "pearson_r": 0.989399,
         "ordinal_questions": 89,
         "wasserstein": 0.017082
       },
       "stated_intent": {
-        "surveys": 26,
-        "questions": 37,
-        "tvd": 0.027064,
-        "mae_pp": 0.941164,
-        "pearson_r": 0.993992,
+        "surveys": 27,
+        "questions": 38,
+        "tvd": 0.027154,
+        "mae_pp": 0.936462,
+        "pearson_r": 0.994016,
         "ordinal_questions": 11,
         "wasserstein": 0.02374
       },
@@ -124,13 +124,13 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 1815,
+        "forecasts_locked": 1816,
         "scored": {
-          "surveys": 44,
-          "questions": 165,
-          "tvd": 0.103214,
-          "mae_pp": 4.050326,
-          "pearson_r": 0.939339,
+          "surveys": 45,
+          "questions": 171,
+          "tvd": 0.102634,
+          "mae_pp": 4.164544,
+          "pearson_r": 0.93984,
           "ordinal_questions": 101,
           "wasserstein": 0.047573
         }
@@ -178,11 +178,11 @@
         "label": "Additional research forecast 3",
         "forecasts_locked": 480,
         "scored": {
-          "surveys": 6,
-          "questions": 46,
-          "tvd": 0.055128,
-          "mae_pp": 2.108758,
-          "pearson_r": 0.984602,
+          "surveys": 7,
+          "questions": 52,
+          "tvd": 0.054719,
+          "mae_pp": 2.356425,
+          "pearson_r": 0.984561,
           "ordinal_questions": 41,
           "wasserstein": 0.02285
         }
@@ -246,17 +246,17 @@
       }
     },
     "approximation": {
-      "value": 0.957888,
+      "value": 0.957867,
       "series": 56,
-      "surveys": 76,
-      "questions": 205,
+      "surveys": 77,
+      "questions": 211,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
-      "value": 0.979589,
+      "value": 0.979469,
       "series": 9,
-      "surveys": 13,
-      "questions": 385,
+      "surveys": 14,
+      "questions": 499,
       "weighting": "each series weighted equally; questions averaged within a series"
     }
   },
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 4934,
+    "attitude": 4937,
     "stated_intent": 712,
     "behaviour": 786
   },
@@ -278,10 +278,10 @@
     "attitude": {
       "research-1": {
         "overall": {
-          "n": 143,
-          "n_distribution": 143,
-          "tvd": 0.139449,
-          "mae_pp": 5.090899,
+          "n": 148,
+          "n_distribution": 148,
+          "tvd": 0.137981,
+          "mae_pp": 5.208324,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -289,16 +289,16 @@
           }
         },
         "subgroups": {
-          "n": 185,
-          "n_distribution": 185,
-          "tvd": 0.105964,
-          "mae_pp": 5.879759
+          "n": 280,
+          "n_distribution": 280,
+          "tvd": 0.104992,
+          "mae_pp": 6.994537
         },
         "all": {
-          "n": 328,
-          "n_distribution": 328,
-          "tvd": 0.120562,
-          "mae_pp": 5.535836,
+          "n": 428,
+          "n_distribution": 428,
+          "tvd": 0.116399,
+          "mae_pp": 6.376875,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -308,10 +308,10 @@
       },
       "mosaic": {
         "overall": {
-          "n": 131,
-          "n_distribution": 131,
-          "tvd": 0.079327,
-          "mae_pp": 2.492225,
+          "n": 136,
+          "n_distribution": 136,
+          "tvd": 0.077165,
+          "mae_pp": 2.467633,
           "numeric": {
             "n": 8,
             "abs_error": 0.763328,
@@ -319,16 +319,16 @@
           }
         },
         "subgroups": {
-          "n": 280,
-          "n_distribution": 280,
-          "tvd": 0.040167,
-          "mae_pp": 2.431691
+          "n": 375,
+          "n_distribution": 375,
+          "tvd": 0.037805,
+          "mae_pp": 2.530767
         },
         "all": {
-          "n": 411,
-          "n_distribution": 411,
-          "tvd": 0.052649,
-          "mae_pp": 2.450985,
+          "n": 511,
+          "n_distribution": 511,
+          "tvd": 0.04828,
+          "mae_pp": 2.513964,
           "numeric": {
             "n": 8,
             "abs_error": 0.763328,
@@ -368,17 +368,22 @@
       },
       "research-3": {
         "overall": {
-          "n": 38,
-          "n_distribution": 38,
-          "tvd": 0.055089,
-          "mae_pp": 2.142798
+          "n": 43,
+          "n_distribution": 43,
+          "tvd": 0.055177,
+          "mae_pp": 2.469799
         },
-        "subgroups": null,
+        "subgroups": {
+          "n": 95,
+          "n_distribution": 95,
+          "tvd": 0.060452,
+          "mae_pp": 5.366034
+        },
         "all": {
-          "n": 38,
-          "n_distribution": 38,
-          "tvd": 0.055089,
-          "mae_pp": 2.142798
+          "n": 138,
+          "n_distribution": 138,
+          "tvd": 0.058809,
+          "mae_pp": 4.463584
         }
       },
       "research-5": {
@@ -475,42 +480,42 @@
     "stated_intent": {
       "research-1": {
         "overall": {
-          "n": 35,
-          "n_distribution": 35,
-          "tvd": 0.076806,
-          "mae_pp": 2.863528
+          "n": 36,
+          "n_distribution": 36,
+          "tvd": 0.075784,
+          "mae_pp": 2.811763
         },
         "subgroups": {
-          "n": 42,
-          "n_distribution": 42,
-          "tvd": 0.183066,
-          "mae_pp": 10.741986
+          "n": 61,
+          "n_distribution": 61,
+          "tvd": 0.15388,
+          "mae_pp": 8.091987
         },
         "all": {
-          "n": 77,
-          "n_distribution": 77,
-          "tvd": 0.134766,
-          "mae_pp": 7.160869
+          "n": 97,
+          "n_distribution": 97,
+          "tvd": 0.124896,
+          "mae_pp": 6.132317
         }
       },
       "mosaic": {
         "overall": {
-          "n": 37,
-          "n_distribution": 37,
-          "tvd": 0.027064,
-          "mae_pp": 0.941164
+          "n": 38,
+          "n_distribution": 38,
+          "tvd": 0.027154,
+          "mae_pp": 0.936462
         },
         "subgroups": {
-          "n": 65,
-          "n_distribution": 65,
-          "tvd": 0.04671,
-          "mae_pp": 1.793399
+          "n": 84,
+          "n_distribution": 84,
+          "tvd": 0.051829,
+          "mae_pp": 1.779848
         },
         "all": {
-          "n": 102,
-          "n_distribution": 102,
-          "tvd": 0.039584,
-          "mae_pp": 1.484255
+          "n": 122,
+          "n_distribution": 122,
+          "tvd": 0.044143,
+          "mae_pp": 1.517154
         }
       },
       "research-4e71fe": {
@@ -545,17 +550,22 @@
       },
       "research-3": {
         "overall": {
-          "n": 8,
-          "n_distribution": 8,
-          "tvd": 0.055314,
-          "mae_pp": 1.947066
+          "n": 9,
+          "n_distribution": 9,
+          "tvd": 0.052529,
+          "mae_pp": 1.814753
         },
-        "subgroups": null,
+        "subgroups": {
+          "n": 19,
+          "n_distribution": 19,
+          "tvd": 0.067165,
+          "mae_pp": 1.679124
+        },
         "all": {
-          "n": 8,
-          "n_distribution": 8,
-          "tvd": 0.055314,
-          "mae_pp": 1.947066
+          "n": 28,
+          "n_distribution": 28,
+          "tvd": 0.062461,
+          "mae_pp": 1.722719
         }
       },
       "research-5": {
@@ -31775,9 +31785,9 @@
         "label": "GB adults"
       },
       "wave": "Weekly wave expected 6-7 December 2026 (B0: 29-30 November 2026, the latest published wave at build time)",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -31786,8 +31796,8 @@
       ],
       "cutoff_utc": "2026-12-05T18:00:00Z",
       "first_lock_utc": "2026-12-05T12:13:49Z",
-      "released_at": null,
-      "publication_url": "https://yougov.com/en-gb/trackers/government-approval",
+      "released_at": "2026-12-08T17:20:06Z",
+      "publication_url": "https://api-test.yougov.com/public-data/v5/uk/trackers/government-approval/download/",
       "forecasts_count": 360,
       "variants": [
         "research-1",
@@ -31799,7 +31809,7 @@
         "mosaic": "forecasts/gb-yougov-trackers-2026-12-06/mosaic.json",
         "research-3": "forecasts/gb-yougov-trackers-2026-12-06/research-3.json"
       },
-      "results": null,
+      "results": "results/gb-yougov-trackers-2026-12-06.json",
       "batches": [
         {
           "batch_id": "gb-yougov-trackers-2026-12-06__anchored3__20261205T121349305565Z__s5922",
@@ -31843,7 +31853,102 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "attitude",
+          "scope": "overall",
+          "bucket": "2-3",
+          "questions": 5,
+          "accuracy_sum": 4.908833333,
+          "sums": {
+            "tvd": 0.1025
+          },
+          "counts": {
+            "tvd": 5
+          },
+          "pearson": {
+            "n": 11,
+            "sx": 5.0,
+            "sy": 5.0,
+            "sxx": 2.5792125,
+            "syy": 2.5514,
+            "sxy": 2.56276
+          }
+        },
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "stated_intent",
+          "scope": "overall",
+          "bucket": "7+",
+          "questions": 1,
+          "accuracy_sum": 0.992375,
+          "sums": {
+            "tvd": 0.0305
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 8,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.1900245,
+            "syy": 0.1858,
+            "sxy": 0.187565
+          }
+        },
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "attitude",
+          "scope": "subgroup",
+          "bucket": "2-3",
+          "questions": 95,
+          "accuracy_sum": 92.318357764,
+          "sums": {
+            "tvd": 2.929963354
+          },
+          "counts": {
+            "tvd": 95
+          },
+          "pearson": {
+            "n": 209,
+            "sx": 95.0,
+            "sy": 95.0,
+            "sxx": 50.053864,
+            "syy": 49.907962766,
+            "sxy": 49.845374477
+          }
+        },
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "stated_intent",
+          "scope": "subgroup",
+          "bucket": "7+",
+          "questions": 19,
+          "accuracy_sum": 18.670637013,
+          "sums": {
+            "tvd": 1.317451948
+          },
+          "counts": {
+            "tvd": 19
+          },
+          "pearson": {
+            "n": 152,
+            "sx": 19.0,
+            "sy": 19.0,
+            "sxx": 4.8458475,
+            "syy": 4.927538918,
+            "sxy": 4.838785424
+          }
+        }
+      ],
+      "series": "gb-yougov-trackers"
     },
     {
       "target_id": "readerpoll-gamefaqs-10488",
@@ -41325,6 +41430,219 @@
           "manifest": "proofs/batches/readerpoll-minutos20-7996__20261203T190739529461Z__s5899.json",
           "manifest_sha256": "4b0a3d18ebfb2979be6855a4be1c3c481810996c1cec1d132da55e8e3100e8c6",
           "ots_proof": "proofs/batches/readerpoll-minutos20-7996__20261203T190739529461Z__s5899.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "gb-system1-xmas-2026-sky",
+      "survey": "System1 Test Your Ad Star Rating, UK Christmas 2026 ad: Sky \"We Left Our Christmas Advert Set Unattended… SNL UK Had Other Plans.\"",
+      "publisher": "System1 Group (Test Your Ad)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/system1.png",
+          "alt": "System1",
+          "width": 152,
+          "height": 152
+        }
+      ],
+      "display": {
+        "label": "Sky Ad Rating",
+        "country": "United Kingdom",
+        "country_code": "gb",
+        "topic": "Advertising",
+        "source": "System1",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Panel of UK advertising effectiveness researchers, brand strategists and media planners, each asked for their best single estimate of the published figure",
+        "n": 300,
+        "field_period": "System1 test of the UK ad after its release on 08 Dec 2026",
+        "composition": [
+          {
+            "label": "Panel role (design)",
+            "values": [
+              {
+                "label": "Advertising effectiveness researchers",
+                "share": 0.4
+              },
+              {
+                "label": "Brand strategists",
+                "share": 0.35
+              },
+              {
+                "label": "Media planners",
+                "share": 0.25
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "UK ad experts"
+      },
+      "wave": "Christmas 2026 (Sky, released 2026-12-08 18:02Z)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-10T18:02:08Z",
+      "first_lock_utc": "2026-12-08T18:20:58Z",
+      "released_at": null,
+      "publication_url": "https://system1group.com/christmas",
+      "forecasts_count": 2,
+      "variants": [
+        "research-1",
+        "mosaic"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/gb-system1-xmas-2026-sky/research-1.json",
+        "mosaic": "forecasts/gb-system1-xmas-2026-sky/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "gb-system1-xmas-2026-sky__20261208T182058818135Z__s6441",
+          "locked_at": "2026-12-08T18:20:58Z",
+          "entries": 1,
+          "merkle_root": "7b9c98e3f9647cbf9fe33114e6b02d702c7f9ffb64311a86f7b83d053c34b32e",
+          "manifest": "proofs/batches/gb-system1-xmas-2026-sky__20261208T182058818135Z__s6441.json",
+          "manifest_sha256": "3b36545cd2beff95e04df970ffe78de523d995283eefc1aab5cf43191aa24d51",
+          "ots_proof": "proofs/batches/gb-system1-xmas-2026-sky__20261208T182058818135Z__s6441.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "gb-system1-xmas-2026-sky__anchored3__20261208T182113041153Z__s6442",
+          "locked_at": "2026-12-08T18:21:13Z",
+          "entries": 1,
+          "merkle_root": "a7ebf4228496eb1659f8a78380020a5246a60020bc97d410c8639fc349fc6b2d",
+          "manifest": "proofs/batches/gb-system1-xmas-2026-sky__anchored3__20261208T182113041153Z__s6442.json",
+          "manifest_sha256": "540cdae8dccb309d29876e1c0cd4feb568009177779c0674385b0a1e2028190d",
+          "ots_proof": "proofs/batches/gb-system1-xmas-2026-sky__anchored3__20261208T182113041153Z__s6442.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "gb-system1-xmas-2026-sky-consumer",
+      "survey": "System1 Test Your Ad Star Rating, UK Christmas 2026 ad: Sky \"We Left Our Christmas Advert Set Unattended… SNL UK Had Other Plans.\" (consumer arm)",
+      "publisher": "System1 Group (Test Your Ad)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/system1.png",
+          "alt": "System1",
+          "width": 152,
+          "height": 152
+        }
+      ],
+      "display": {
+        "label": "Sky Ad Rating",
+        "country": "United Kingdom",
+        "country_code": "gb",
+        "topic": "Advertising",
+        "source": "System1",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "UK adults 18+ taking part in System1's nationally representative online ad test (150 per ad); composition: ONS mid-2025 population estimates, UK, ages 18+",
+        "n": 150,
+        "field_period": "System1 test of the UK ad after its release on 08 Dec 2026",
+        "composition": [
+          {
+            "label": "Age",
+            "values": [
+              {
+                "label": "18-24",
+                "share": 0.104
+              },
+              {
+                "label": "25-34",
+                "share": 0.1673
+              },
+              {
+                "label": "35-44",
+                "share": 0.1698
+              },
+              {
+                "label": "45-54",
+                "share": 0.1539
+              },
+              {
+                "label": "55-64",
+                "share": 0.1624
+              },
+              {
+                "label": "65+",
+                "share": 0.2426
+              }
+            ]
+          },
+          {
+            "label": "Sex",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.4841
+              },
+              {
+                "label": "Female",
+                "share": 0.5159
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "UK adults"
+      },
+      "wave": "Christmas 2026 (Sky, released 2026-12-08 18:02Z)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-10T18:02:08Z",
+      "first_lock_utc": "2026-12-08T18:21:39Z",
+      "released_at": null,
+      "publication_url": "https://system1group.com/christmas",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/gb-system1-xmas-2026-sky-consumer/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "gb-system1-xmas-2026-sky-consumer__20261208T182139582983Z__s6443",
+          "locked_at": "2026-12-08T18:21:39Z",
+          "entries": 1,
+          "merkle_root": "c358effb83c5bd0d0296babed3f48b2317da27407fd2b79d17c37132e55c6900",
+          "manifest": "proofs/batches/gb-system1-xmas-2026-sky-consumer__20261208T182139582983Z__s6443.json",
+          "manifest_sha256": "9dc8beea4ddc0a9b869554423b40c6d94996a43cfdb6544a07f721b2c05cae51",
+          "ots_proof": "proofs/batches/gb-system1-xmas-2026-sky-consumer__20261208T182139582983Z__s6443.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
