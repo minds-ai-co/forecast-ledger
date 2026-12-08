@@ -3,15 +3,43 @@
  "variant": "mosaic",
  "variant_label": "Minds Mosaic",
  "arm": "primary",
- "disclosure": "hashes_only",
- "model": null,
+ "disclosure": "full",
+ "model": "Minds Mosaic",
  "entries": [
   {
    "entry_id": "mbpoll-2026-12-03-reshaping-the-us-public-media-kit__poll__overall__r1",
    "entry_sha256": "aaee90cb1cfdce6f7f38d7602da8e168a0e3eec50b944b976fe0b3588e760e77",
    "seq": 4,
    "batch_id": "mbpoll-2026-12-03-reshaping-the-us-public-media-kit__20261203T103105341838Z__s14",
-   "locked_at": "2026-12-03T10:31:05.341838Z"
+   "locked_at": "2026-12-03T10:31:05.341838Z",
+   "state": "scored",
+   "question": {
+    "id": "poll",
+    "text": "Do you want an AI hardware device?",
+    "type": "categorical",
+    "options": [
+     "Yes.",
+     "No.",
+     "Maybe someday, but not yet.",
+     "I already have one."
+    ]
+   },
+   "group": {
+    "id": "overall",
+    "label": "Overall"
+   },
+   "forecast": [
+    0.06,
+    0.6,
+    0.3,
+    0.04
+   ],
+   "repetitions": 2,
+   "model": "Minds Mosaic",
+   "revision": 1,
+   "supersedes": null,
+   "raw_entry_file": null,
+   "raw_entry_withheld": "Inputs are not published."
   }
  ]
 }

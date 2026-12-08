@@ -3,15 +3,41 @@
  "variant": "mosaic",
  "variant_label": "Minds Mosaic",
  "arm": "primary",
- "disclosure": "hashes_only",
- "model": null,
+ "disclosure": "full",
+ "model": "Minds Mosaic",
  "entries": [
   {
    "entry_id": "mbpoll-2026-12-04-trifecta-of-transgressions-public-media-kit__poll__overall__r1",
    "entry_sha256": "28fc7356a8cf70e3a1780a5bd545fefa9d3d40e1ef913e957827033008ce94e5",
    "seq": 3,
    "batch_id": "mbpoll-2026-12-04-trifecta-of-transgressions-public-media-kit__20261204T103037964054Z__s18",
-   "locked_at": "2026-12-04T10:30:37.964054Z"
+   "locked_at": "2026-12-04T10:30:37.964054Z",
+   "state": "scored",
+   "question": {
+    "id": "poll",
+    "text": "Should protein bars taste good?",
+    "type": "categorical",
+    "options": [
+     "Yes, I like yummy things.",
+     "Don’t care. Not my thing.",
+     "No, they’re supposed to taste bad."
+    ]
+   },
+   "group": {
+    "id": "overall",
+    "label": "Overall"
+   },
+   "forecast": [
+    0.695,
+    0.23,
+    0.075
+   ],
+   "repetitions": 2,
+   "model": "Minds Mosaic",
+   "revision": 1,
+   "supersedes": null,
+   "raw_entry_file": null,
+   "raw_entry_withheld": "Inputs are not published."
   }
  ]
 }

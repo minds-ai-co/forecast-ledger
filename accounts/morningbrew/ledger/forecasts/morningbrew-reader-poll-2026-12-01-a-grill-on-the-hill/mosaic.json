@@ -3,15 +3,43 @@
  "variant": "mosaic",
  "variant_label": "Minds Mosaic",
  "arm": "primary",
- "disclosure": "hashes_only",
- "model": null,
+ "disclosure": "full",
+ "model": "Minds Mosaic",
  "entries": [
   {
    "entry_id": "mbpoll-2026-12-01-a-grill-on-the-hill-public-media-kit__poll__overall__r1",
    "entry_sha256": "147e9a18b778f52a63b1808f8b286cdc037b8b44281ac816f722015dc7e81f25",
    "seq": 6,
    "batch_id": "mbpoll-2026-12-01-a-grill-on-the-hill-public-media-kit__20261201T103035456711Z__s6",
-   "locked_at": "2026-12-01T10:30:35.456711Z"
+   "locked_at": "2026-12-01T10:30:35.456711Z",
+   "state": "scored",
+   "question": {
+    "id": "poll",
+    "text": "Do you agree with Anthropic’s CEO on the need for AI regulation?",
+    "type": "categorical",
+    "options": [
+     "Yes.",
+     "No.",
+     "Yeah, but I disagree on how it should be regulated.",
+     "I’m not sure, but I’m curious what other readers think."
+    ]
+   },
+   "group": {
+    "id": "overall",
+    "label": "Overall"
+   },
+   "forecast": [
+    0.58,
+    0.085,
+    0.19,
+    0.145
+   ],
+   "repetitions": 2,
+   "model": "Minds Mosaic",
+   "revision": 1,
+   "supersedes": null,
+   "raw_entry_file": null,
+   "raw_entry_withheld": "Inputs are not published."
   }
  ]
 }
