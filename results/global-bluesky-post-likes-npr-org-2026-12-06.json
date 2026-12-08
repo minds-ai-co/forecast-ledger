@@ -1,0 +1,82 @@
+{
+  "target_id": "global-bluesky-post-likes-npr-org-2026-12-06",
+  "survey": "Bluesky post likes: NPR (@npr.org), post of 6 December 2026, count 48 hours after posting",
+  "status": "scored",
+  "released_at": "2026-12-08T15:05:01Z",
+  "source_url": "https://bsky.app/profile/did:plc:ln72v57ivz2g46uqf4xxqiuh/post/3n3z3jn7wjw2s",
+  "scored_at": "2026-12-08T15:24:05Z",
+  "results_sha256": "b40f67ff1ac2bd234cddc64f57b964fd2379a7790426773160b62af60b1b09f4",
+  "released_values_public": true,
+  "licence_note": "Bluesky post likes and reposts series (targets/series_bluesky_posts_2026.md). Public like and repost counts of one daily post of six news and brand accounts, read from the public, unauthenticated Bluesky AppView API, published with a link to the post. Owner standing rule: public research sources publish without asking; covers every release of this series.",
+  "publication": {
+    "status": "journalistic_publication",
+    "reviewed_on": "2026-11-29",
+    "source_url": "https://bsky.app",
+    "terms": [
+      {
+        "label": "Bluesky Developer Guidelines",
+        "url": "https://docs.bsky.app/docs/support/developer-guidelines"
+      },
+      {
+        "label": "Bluesky Terms of Service",
+        "url": "https://bsky.social/about/support/tos"
+      },
+      {
+        "label": "public.api.bsky.app robots.txt (crawling the public API is allowed)",
+        "url": "https://public.api.bsky.app/robots.txt"
+      }
+    ],
+    "note": "Bluesky post likes and reposts series (targets/series_bluesky_posts_2026.md). Public like and repost counts of one daily post of six news and brand accounts, read from the public, unauthenticated Bluesky AppView API, published with a link to the post. Owner standing rule: public research sources publish without asking; covers every release of this series.",
+    "decision_basis": "Publication of public post counts read through the open AT Protocol API for research comparison, under the owner's standing rule for public research sources (29 Nov 2026). Bluesky's robots.txt allows crawling the public API; no interaction is generated. This is not a claim of a licence."
+  },
+  "summary": {},
+  "summary_by_evidence_type": {
+    "behaviour": {
+      "mosaic": {
+        "overall": {
+          "n": 1,
+          "n_distribution": 0,
+          "tvd": null,
+          "mae_pp": null,
+          "numeric": {
+            "n": 1,
+            "abs_error": 1010.235,
+            "pct_error": 455.060811
+          }
+        },
+        "subgroups": null,
+        "all": {
+          "n": 1,
+          "n_distribution": 0,
+          "tvd": null,
+          "mae_pp": null,
+          "numeric": {
+            "n": 1,
+            "abs_error": 1010.235,
+            "pct_error": 455.060811
+          }
+        }
+      }
+    }
+  },
+  "items": [
+    {
+      "entry_id": "global-bluesky-post-likes-npr-org-2026-12-06__likes__overall__r1",
+      "entry_sha256": "6f2d3d7edf8e365e2d08997cf2084e3af810bad97033c5ddd9edbc4c1f656b1f",
+      "variant": "mosaic",
+      "question_id": "likes",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored_numeric",
+      "evidence_type": "behaviour",
+      "numeric": {
+        "unit": "Bluesky likes",
+        "point": 1232.235,
+        "abs_error": 1010.235,
+        "pct_error": 455.060811,
+        "actual": 222.0
+      },
+      "released_values_public": true
+    }
+  ]
+}
