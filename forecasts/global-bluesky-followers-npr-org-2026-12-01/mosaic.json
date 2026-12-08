@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Bluesky users who follow or unfollow the account (worldwide)",
     "n": null,
@@ -19,7 +19,41 @@
       "entry_sha256": "c3c8147f74e02f0ef1b2a49d8c4d125a27f273afc9eef95c613065d36aec2d84",
       "seq": 3398,
       "batch_id": "global-bluesky-followers-npr-org-2026-12-01__20261130T005022627930Z__s3398",
-      "locked_at": "2026-11-30T00:50:22Z"
+      "locked_at": "2026-11-30T00:50:22Z",
+      "state": "scored",
+      "question": {
+        "id": "followers",
+        "text": "Net change in Bluesky followers over the week",
+        "type": "ordinal",
+        "options": [
+          "Lost more than 5,000 followers",
+          "Lost 1,001 to 5,000 followers",
+          "Lost 1 to 1,000 followers",
+          "No change or gained up to 999 followers",
+          "Gained 1,000 to 4,999 followers",
+          "Gained 5,000 to 19,999 followers",
+          "Gained 20,000 followers or more"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.02,
+        0.03,
+        0.07,
+        0.225,
+        0.395,
+        0.20500000000000002,
+        0.055
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

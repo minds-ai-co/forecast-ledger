@@ -1,0 +1,82 @@
+{
+  "target_id": "global-bluesky-followers-cnn-com-2026-12-01",
+  "survey": "Bluesky followers: CNN (@cnn.com), net change in the week from 1 December 2026",
+  "status": "scored",
+  "released_at": "2026-12-08T00:50:01Z",
+  "source_url": "https://bsky.app/profile/did:plc:dzezcmpb3fhcpns4n4xm4ur5",
+  "scored_at": "2026-12-08T00:50:08Z",
+  "results_sha256": "648e443e17a9dc4733b3b14c9d7a21ae4c5d52e3baac91462809c83e91ad5267",
+  "released_values_public": true,
+  "licence_note": "Bluesky followers series (targets/series_bluesky_followers_2026.md). Public follower counts of six news organisation accounts read from the public, unauthenticated Bluesky AppView API, published with a link to the profile. Owner standing rule: public research sources publish without asking; covers every release of this series.",
+  "publication": {
+    "status": "journalistic_publication",
+    "reviewed_on": "2026-11-29",
+    "source_url": "https://bsky.app",
+    "terms": [
+      {
+        "label": "Bluesky Developer Guidelines",
+        "url": "https://docs.bsky.app/docs/support/developer-guidelines"
+      },
+      {
+        "label": "Bluesky Terms of Service",
+        "url": "https://bsky.social/about/support/tos"
+      },
+      {
+        "label": "public.api.bsky.app robots.txt (crawling the public API is allowed)",
+        "url": "https://public.api.bsky.app/robots.txt"
+      }
+    ],
+    "note": "Bluesky followers series (targets/series_bluesky_followers_2026.md). Public follower counts of six news organisation accounts read from the public, unauthenticated Bluesky AppView API, published with a link to the profile. Owner standing rule: public research sources publish without asking; covers every release of this series.",
+    "decision_basis": "Publication of public follower counts read through the open AT Protocol API for research comparison, under the owner's standing rule for public research sources (29 Nov 2026). Bluesky's robots.txt allows crawling the public API; no interaction is generated. This is not a claim of a licence."
+  },
+  "summary": {},
+  "summary_by_evidence_type": {
+    "behaviour": {
+      "mosaic": {
+        "overall": {
+          "n": 1,
+          "n_distribution": 0,
+          "tvd": null,
+          "mae_pp": null,
+          "numeric": {
+            "n": 1,
+            "abs_error": 3949.5,
+            "pct_error": 345.84063
+          }
+        },
+        "subgroups": null,
+        "all": {
+          "n": 1,
+          "n_distribution": 0,
+          "tvd": null,
+          "mae_pp": null,
+          "numeric": {
+            "n": 1,
+            "abs_error": 3949.5,
+            "pct_error": 345.84063
+          }
+        }
+      }
+    }
+  },
+  "items": [
+    {
+      "entry_id": "global-bluesky-followers-cnn-com-2026-12-01__followers__overall__r1",
+      "entry_sha256": "929ea027786b66243624e97f4ee0e9e6e58119ec0f462bfb9ee3fc12465a5512",
+      "variant": "mosaic",
+      "question_id": "followers",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored_numeric",
+      "evidence_type": "behaviour",
+      "numeric": {
+        "unit": "Bluesky followers (net change)",
+        "point": 5091.5,
+        "abs_error": 3949.5,
+        "pct_error": 345.84063,
+        "actual": 1142.0
+      },
+      "released_values_public": true
+    }
+  ]
+}
