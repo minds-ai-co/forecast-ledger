@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Bluesky users who see the post (worldwide)",
     "n": null,
@@ -19,7 +19,43 @@
       "entry_sha256": "eb7ddd668da631f009a6cee2fcc509a6b3bbadd23c64f1337f7edea27d4d0cb1",
       "seq": 6308,
       "batch_id": "global-bluesky-post-likes-theonion-com-2026-12-06__20261206T160517829025Z__s6308",
-      "locked_at": "2026-12-06T16:05:17Z"
+      "locked_at": "2026-12-06T16:05:17Z",
+      "state": "scored",
+      "question": {
+        "id": "likes",
+        "text": "Bluesky likes 48 hours after posting",
+        "type": "ordinal",
+        "options": [
+          "Under 10",
+          "10 to 29",
+          "30 to 99",
+          "100 to 299",
+          "300 to 999",
+          "1,000 to 2,999",
+          "3,000 to 9,999",
+          "10,000 or more"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.001,
+        0.002,
+        0.007,
+        0.025,
+        0.12,
+        0.37,
+        0.355,
+        0.12000000000000001
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
