@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-08T01:09:44Z",
+  "as_of": "2026-12-08T05:07:55Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-08T01:09:31Z",
-  "chain_head_sha256": "f5c366c036197fbf7f1035fe87c26f6c970f70b7d57551b2cf173bff4c7ffd96",
+  "latest_event_at": "2026-12-08T05:07:19Z",
+  "chain_head_sha256": "1c82396a780461ab991f949529969f39c6eef1c515daa208d7016ea4a86be1b9",
   "proof_only_entries": 9,
   "counts": {
-    "targets": 421,
+    "targets": 422,
     "targets_scored": 104,
-    "targets_pending": 297,
+    "targets_pending": 298,
     "targets_not_scoreable": 20,
-    "entries": 6418,
-    "batches": 687,
+    "entries": 6419,
+    "batches": 688,
     "entries_scored": 1654,
-    "entries_pending": 4474,
+    "entries_pending": 4475,
     "entries_not_scoreable": 290,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2371,
+    "forecasts_locked": 2372,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 4932,
+    "attitude": 4933,
     "stated_intent": 712,
     "behaviour": 774
   },
@@ -38732,6 +38732,74 @@
       ]
     },
     {
+      "target_id": "readerpoll-gamefaqs-10491",
+      "survey": "GameFAQs Poll of the Day",
+      "publisher": "GameFAQs (GameSpot)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/gamefaqs.png",
+          "alt": "GameFAQs",
+          "width": 180,
+          "height": 50
+        }
+      ],
+      "display": {
+        "label": "GameFAQs Poll of the Day",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Gaming",
+        "source": "GameFAQs",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "GameFAQs Poll of the Day voters (self-selected one-click online poll; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-12-08",
+        "composition": [],
+        "subgroups": [],
+        "label": "GameFAQs voters"
+      },
+      "wave": "Poll 10491, opened 2026-12-08",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-09T05:00:00Z",
+      "first_lock_utc": "2026-12-08T05:07:19Z",
+      "released_at": null,
+      "publication_url": "https://gamefaqs.gamespot.com/poll/10491-x",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-gamefaqs-10491/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-gamefaqs-10491__20261208T050719923539Z__s6427",
+          "locked_at": "2026-12-08T05:07:19Z",
+          "entries": 1,
+          "merkle_root": "25633e1d25b52bedd111b6feeb81cab8b8e2447f76de509ceff3c71f376a2e3d",
+          "manifest": "proofs/batches/readerpoll-gamefaqs-10491__20261208T050719923539Z__s6427.json",
+          "manifest_sha256": "ded6592b565acfaabe6daf9ff889061b07658404a0979ae130035464a8317f16",
+          "ots_proof": "proofs/batches/readerpoll-gamefaqs-10491__20261208T050719923539Z__s6427.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "gb-system1-xmas-2026-iceland",
       "survey": "System1 Test Your Ad Star Rating, UK Christmas 2026 ad: Iceland \"Make Christmas Magical - Trafford Centre Activation\"",
       "publisher": "System1 Group (Test Your Ad)",
@@ -45889,8 +45957,8 @@
   "arena": {
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
-    "source_generated_at": "2026-12-07T08:09:02+00:00",
-    "checked_at": "2026-12-08T01:05:20.655924+00:00",
+    "source_generated_at": "2026-12-08T02:04:15+00:00",
+    "checked_at": "2026-12-08T05:05:05.901671+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,
