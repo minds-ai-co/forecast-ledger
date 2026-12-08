@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-08T16:20:15Z",
+  "as_of": "2026-12-08T18:07:40Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-08T16:20:12Z",
+  "latest_event_at": "2026-12-08T18:07:35Z",
   "chain_head_sha256": "a1df525052f045fd2c1e3f9e5e372549477d28b186d45c7c9ed6acba05804850",
   "proof_only_entries": 9,
   "counts": {
     "targets": 435,
-    "targets_scored": 115,
-    "targets_pending": 295,
+    "targets_scored": 117,
+    "targets_pending": 293,
     "targets_not_scoreable": 25,
     "entries": 6432,
     "batches": 701,
-    "entries_scored": 1665,
-    "entries_pending": 4472,
+    "entries_scored": 1667,
+    "entries_pending": 4470,
     "entries_not_scoreable": 295,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -62,11 +62,11 @@
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
-      "surveys": 67,
-      "questions": 196,
-      "tvd": 0.058416,
-      "mae_pp": 1.806714,
-      "pearson_r": 0.964541,
+      "surveys": 68,
+      "questions": 197,
+      "tvd": 0.059046,
+      "mae_pp": 1.814388,
+      "pearson_r": 0.964437,
       "ordinal_questions": 100,
       "wasserstein": 0.017814
     },
@@ -94,11 +94,11 @@
     },
     "by_evidence_type": {
       "attitude": {
-        "surveys": 44,
-        "questions": 138,
-        "tvd": 0.040732,
-        "mae_pp": 1.727317,
-        "pearson_r": 0.989343,
+        "surveys": 45,
+        "questions": 139,
+        "tvd": 0.041752,
+        "mae_pp": 1.738765,
+        "pearson_r": 0.989067,
         "ordinal_questions": 89,
         "wasserstein": 0.017082
       },
@@ -246,10 +246,10 @@
       }
     },
     "approximation": {
-      "value": 0.957874,
+      "value": 0.957888,
       "series": 56,
-      "surveys": 75,
-      "questions": 204,
+      "surveys": 76,
+      "questions": 205,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
@@ -278,10 +278,10 @@
     "attitude": {
       "research-1": {
         "overall": {
-          "n": 142,
-          "n_distribution": 142,
-          "tvd": 0.139145,
-          "mae_pp": 5.10338,
+          "n": 143,
+          "n_distribution": 143,
+          "tvd": 0.139449,
+          "mae_pp": 5.090899,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -295,10 +295,10 @@
           "mae_pp": 5.879759
         },
         "all": {
-          "n": 327,
-          "n_distribution": 327,
-          "tvd": 0.120373,
-          "mae_pp": 5.542616,
+          "n": 328,
+          "n_distribution": 328,
+          "tvd": 0.120562,
+          "mae_pp": 5.535836,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -652,14 +652,14 @@
     "behaviour": {
       "research-1": {
         "overall": {
-          "n": 57,
+          "n": 58,
           "n_distribution": 17,
           "tvd": 0.329055,
           "mae_pp": 5.781189,
           "numeric": {
-            "n": 40,
-            "abs_error": 1150.520818,
-            "pct_error": 920.689064
+            "n": 41,
+            "abs_error": 1128.999773,
+            "pct_error": 981.471213
           }
         },
         "subgroups": {
@@ -669,14 +669,14 @@
           "mae_pp": 14.720017
         },
         "all": {
-          "n": 81,
+          "n": 82,
           "n_distribution": 41,
           "tvd": 0.265686,
           "mae_pp": 11.013673,
           "numeric": {
-            "n": 40,
-            "abs_error": 1150.520818,
-            "pct_error": 920.689064
+            "n": 41,
+            "abs_error": 1128.999773,
+            "pct_error": 981.471213
           }
         }
       },
@@ -33262,9 +33262,9 @@
         "label": "Bluesky users"
       },
       "wave": "2026-12-06",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -33272,7 +33272,7 @@
       ],
       "cutoff_utc": "2026-12-06T17:40:04Z",
       "first_lock_utc": "2026-12-06T16:20:42Z",
-      "released_at": null,
+      "released_at": "2026-12-08T16:20:00Z",
       "publication_url": "https://bsky.app/profile/did:plc:eclio37ymobqex2ncko63h4r/post/3n3z7ft4qv32z",
       "forecasts_count": 1,
       "variants": [
@@ -33281,7 +33281,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-bluesky-post-reposts-nytimes-com-2026-12-06/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-bluesky-post-reposts-nytimes-com-2026-12-06.json",
       "batches": [
         {
           "batch_id": "global-bluesky-post-reposts-nytimes-com-2026-12-06__20261206T162042499804Z__s6311",
@@ -33297,7 +33297,27 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.0,
+          "sums": {
+            "crps": 71.772876,
+            "error": 268.158
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        }
+      ],
+      "series": "global-bluesky-post-reposts-nytimes-com"
     },
     {
       "target_id": "global-wikipedia-pageviews-game-awards-goty-2026-12-13",
@@ -39741,9 +39761,9 @@
         "label": "20minutos readers"
       },
       "wave": "Poll 7994, opened 2026-12-01",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -39751,8 +39771,8 @@
       ],
       "cutoff_utc": "2026-12-08T17:22:00Z",
       "first_lock_utc": "2026-12-01T19:08:00Z",
-      "released_at": null,
-      "publication_url": "https://www.20minutos.es/cinemania/noticias/encuesta-cual-es-tu-pelicula-favorita-michael-caine_7994_7.html",
+      "released_at": "2026-12-08T18:07:32Z",
+      "publication_url": "https://www.20minutos.es/cinemania/noticias/encuesta-cual-es-tu-pelicula-favorita-michael-caine_7994_7.html/resultados",
       "forecasts_count": 1,
       "variants": [
         "mosaic"
@@ -39760,7 +39780,7 @@
       "forecasts": {
         "mosaic": "forecasts/readerpoll-minutos20-7994/mosaic.json"
       },
-      "results": null,
+      "results": "results/readerpoll-minutos20-7994.json",
       "batches": [
         {
           "batch_id": "readerpoll-minutos20-7994__20261201T190800508623Z__s5783",
@@ -39776,7 +39796,33 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "attitude",
+          "scope": "overall",
+          "bucket": "7+",
+          "questions": 1,
+          "accuracy_sum": 0.966814131,
+          "sums": {
+            "tvd": 0.182522279
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 11,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.14395,
+            "syy": 0.148911869,
+            "sxy": 0.137952839
+          }
+        }
+      ],
+      "series": "readerpoll-minutos20"
     },
     {
       "target_id": "readerpoll-gamefaqs-10491",
@@ -47073,7 +47119,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-08T02:04:15+00:00",
-    "checked_at": "2026-12-08T16:05:59.403283+00:00",
+    "checked_at": "2026-12-08T18:05:35.154070+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,

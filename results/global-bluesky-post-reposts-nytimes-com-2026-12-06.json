@@ -1,0 +1,82 @@
+{
+  "target_id": "global-bluesky-post-reposts-nytimes-com-2026-12-06",
+  "survey": "Bluesky post reposts: The New York Times (@nytimes.com), post of 6 December 2026, count 48 hours after posting",
+  "status": "scored",
+  "released_at": "2026-12-08T16:20:00Z",
+  "source_url": "https://bsky.app/profile/did:plc:eclio37ymobqex2ncko63h4r/post/3n3z7ft4qv32z",
+  "scored_at": "2026-12-08T16:20:18Z",
+  "results_sha256": "4e4de05c5baf84600961fc1f451ca253b4ce150bbe667e343b699f320b80e6a9",
+  "released_values_public": true,
+  "licence_note": "Bluesky post likes and reposts series (targets/series_bluesky_posts_2026.md). Public like and repost counts of one daily post of six news and brand accounts, read from the public, unauthenticated Bluesky AppView API, published with a link to the post. Owner standing rule: public research sources publish without asking; covers every release of this series.",
+  "publication": {
+    "status": "journalistic_publication",
+    "reviewed_on": "2026-11-29",
+    "source_url": "https://bsky.app",
+    "terms": [
+      {
+        "label": "Bluesky Developer Guidelines",
+        "url": "https://docs.bsky.app/docs/support/developer-guidelines"
+      },
+      {
+        "label": "Bluesky Terms of Service",
+        "url": "https://bsky.social/about/support/tos"
+      },
+      {
+        "label": "public.api.bsky.app robots.txt (crawling the public API is allowed)",
+        "url": "https://public.api.bsky.app/robots.txt"
+      }
+    ],
+    "note": "Bluesky post likes and reposts series (targets/series_bluesky_posts_2026.md). Public like and repost counts of one daily post of six news and brand accounts, read from the public, unauthenticated Bluesky AppView API, published with a link to the post. Owner standing rule: public research sources publish without asking; covers every release of this series.",
+    "decision_basis": "Publication of public post counts read through the open AT Protocol API for research comparison, under the owner's standing rule for public research sources (29 Nov 2026). Bluesky's robots.txt allows crawling the public API; no interaction is generated. This is not a claim of a licence."
+  },
+  "summary": {},
+  "summary_by_evidence_type": {
+    "behaviour": {
+      "mosaic": {
+        "overall": {
+          "n": 1,
+          "n_distribution": 0,
+          "tvd": null,
+          "mae_pp": null,
+          "numeric": {
+            "n": 1,
+            "abs_error": 268.158,
+            "pct_error": 3351.975
+          }
+        },
+        "subgroups": null,
+        "all": {
+          "n": 1,
+          "n_distribution": 0,
+          "tvd": null,
+          "mae_pp": null,
+          "numeric": {
+            "n": 1,
+            "abs_error": 268.158,
+            "pct_error": 3351.975
+          }
+        }
+      }
+    }
+  },
+  "items": [
+    {
+      "entry_id": "global-bluesky-post-reposts-nytimes-com-2026-12-06__reposts__overall__r1",
+      "entry_sha256": "53f7ab897afc42026cbd923c7d5ed71ebcab2e2759f546181705b23d7a0f7acf",
+      "variant": "mosaic",
+      "question_id": "reposts",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored_numeric",
+      "evidence_type": "behaviour",
+      "numeric": {
+        "unit": "Bluesky reposts",
+        "point": 276.158,
+        "abs_error": 268.158,
+        "pct_error": 3351.975,
+        "actual": 8.0
+      },
+      "released_values_public": true
+    }
+  ]
+}
