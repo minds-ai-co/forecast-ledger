@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "GameFAQs Poll of the Day voters (self-selected one-click online poll; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "a8da493e91dfa2896fa9940d99859a1ced436989d1409ad30c38ad95496cd32a",
       "seq": 6427,
       "batch_id": "readerpoll-gamefaqs-10491__20261208T050719923539Z__s6427",
-      "locked_at": "2026-12-08T05:07:19Z"
+      "locked_at": "2026-12-08T05:07:19Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "Have your parents ever taken away video games as a punishment?",
+        "type": "categorical",
+        "options": [
+          "Yes, they've actually broken/sold/thrown out a system",
+          "Yes, they've broken/sold/thrown out a game before",
+          "Yes, they've just taken them away temporarily",
+          "No, they took away other things, but not games",
+          "No, I've never been in that much trouble"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.032,
+        0.038,
+        0.45,
+        0.14,
+        0.33999999999999997
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
