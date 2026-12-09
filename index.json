@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-09T08:15:00Z",
+  "as_of": "2026-12-09T13:07:45Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-09T07:45:58Z",
+  "latest_event_at": "2026-12-09T13:07:41Z",
   "chain_head_sha256": "7048bf2e2da9d5d7e98808736ffbc7f9a728d27aa7135bcd2ac05f14cee1bfac",
   "proof_only_entries": 9,
   "counts": {
     "targets": 443,
-    "targets_scored": 120,
-    "targets_pending": 298,
+    "targets_scored": 121,
+    "targets_pending": 297,
     "targets_not_scoreable": 25,
     "entries": 6441,
     "batches": 710,
-    "entries_scored": 2029,
-    "entries_pending": 4117,
+    "entries_scored": 2030,
+    "entries_pending": 4116,
     "entries_not_scoreable": 295,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -62,11 +62,11 @@
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
-      "surveys": 71,
-      "questions": 205,
-      "tvd": 0.060381,
-      "mae_pp": 1.855508,
-      "pearson_r": 0.962056,
+      "surveys": 72,
+      "questions": 206,
+      "tvd": 0.060312,
+      "mae_pp": 1.861479,
+      "pearson_r": 0.962581,
       "ordinal_questions": 100,
       "wasserstein": 0.017814
     },
@@ -94,11 +94,11 @@
     },
     "by_evidence_type": {
       "attitude": {
-        "surveys": 47,
-        "questions": 145,
-        "tvd": 0.041338,
-        "mae_pp": 1.753966,
-        "pearson_r": 0.989246,
+        "surveys": 48,
+        "questions": 146,
+        "tvd": 0.041372,
+        "mae_pp": 1.763086,
+        "pearson_r": 0.989399,
         "ordinal_questions": 89,
         "wasserstein": 0.017082
       },
@@ -246,10 +246,10 @@
       }
     },
     "approximation": {
-      "value": 0.956927,
+      "value": 0.956944,
       "series": 57,
-      "surveys": 79,
-      "questions": 213,
+      "surveys": 80,
+      "questions": 214,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
@@ -278,10 +278,10 @@
     "attitude": {
       "research-1": {
         "overall": {
-          "n": 149,
-          "n_distribution": 149,
-          "tvd": 0.137645,
-          "mae_pp": 5.196993,
+          "n": 150,
+          "n_distribution": 150,
+          "tvd": 0.137036,
+          "mae_pp": 5.182916,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -295,10 +295,10 @@
           "mae_pp": 6.994537
         },
         "all": {
-          "n": 429,
-          "n_distribution": 429,
-          "tvd": 0.116333,
-          "mae_pp": 6.370215,
+          "n": 430,
+          "n_distribution": 430,
+          "tvd": 0.11617,
+          "mae_pp": 6.362576,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -40277,9 +40277,9 @@
         "label": "20minutos readers"
       },
       "wave": "Poll 7995, opened 2026-12-02",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -40287,8 +40287,8 @@
       ],
       "cutoff_utc": "2026-12-09T12:09:00Z",
       "first_lock_utc": "2026-12-02T13:08:58Z",
-      "released_at": null,
-      "publication_url": "https://www.20minutos.es/nacional/encuesta-crees-que-tezanos-deberia-abandonar-cis-antes-que-entre-proximo-gobierno_7995_7.html",
+      "released_at": "2026-12-09T13:07:37Z",
+      "publication_url": "https://www.20minutos.es/nacional/encuesta-crees-que-tezanos-deberia-abandonar-cis-antes-que-entre-proximo-gobierno_7995_7.html/resultados",
       "forecasts_count": 1,
       "variants": [
         "mosaic"
@@ -40296,7 +40296,7 @@
       "forecasts": {
         "mosaic": "forecasts/readerpoll-minutos20-7995/mosaic.json"
       },
-      "results": null,
+      "results": "results/readerpoll-minutos20-7995.json",
       "batches": [
         {
           "batch_id": "readerpoll-minutos20-7995__20261202T130858796065Z__s5890",
@@ -40312,7 +40312,33 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "attitude",
+          "scope": "overall",
+          "bucket": "2-3",
+          "questions": 1,
+          "accuracy_sum": 0.969144829,
+          "sums": {
+            "tvd": 0.046282757
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 3,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.7643375,
+            "syy": 0.839877717,
+            "sxy": 0.800286557
+          }
+        }
+      ],
+      "series": "readerpoll-minutos20"
     },
     {
       "target_id": "us-census-retail-kind-2026-11",
@@ -47897,7 +47923,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-09T03:51:53+00:00",
-    "checked_at": "2026-12-09T08:05:11.405877+00:00",
+    "checked_at": "2026-12-09T13:05:42.846893+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,

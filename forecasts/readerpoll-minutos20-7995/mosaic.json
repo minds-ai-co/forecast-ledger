@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "20minutos readers voting in its online polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,33 @@
       "entry_sha256": "afa3c691700db253ea248204ee00242c2155e8e86e494954147a677f9878f2b0",
       "seq": 5890,
       "batch_id": "readerpoll-minutos20-7995__20261202T130858796065Z__s5890",
-      "locked_at": "2026-12-02T13:08:58Z"
+      "locked_at": "2026-12-02T13:08:58Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "¿Crees que Tezanos debería abandonar el CIS antes de que entre el próximo gobierno?",
+        "type": "categorical",
+        "options": [
+          "Sí, sus últimas predicciones electorales han fallado y debe abandonar ya su puesto.",
+          "No, debe aguantar en su cargo y que decida el próximo Ejecutivo.",
+          "No lo tengo claro."
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.8674999999999999,
+        0.105,
+        0.0275
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
