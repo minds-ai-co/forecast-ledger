@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-09T20:15:03Z",
+  "as_of": "2026-12-09T20:28:56Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-09T16:36:09Z",
-  "chain_head_sha256": "a26335b8564f56e5c5d4d0bafdbe191c1d83d9765321b0f62f266143a9dc6ffc",
+  "latest_event_at": "2026-12-09T20:28:47Z",
+  "chain_head_sha256": "388d23af2a0dcd32d34408451836cc4b61c8e17a6039ec06c02bd1da198c3766",
   "proof_only_entries": 9,
   "counts": {
-    "targets": 455,
+    "targets": 457,
     "targets_scored": 133,
-    "targets_pending": 292,
+    "targets_pending": 294,
     "targets_not_scoreable": 30,
-    "entries": 6453,
-    "batches": 722,
+    "entries": 6455,
+    "batches": 724,
     "entries_scored": 2042,
-    "entries_pending": 4111,
+    "entries_pending": 4113,
     "entries_not_scoreable": 300,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2405,
+    "forecasts_locked": 2407,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 4943,
     "stated_intent": 712,
-    "behaviour": 798
+    "behaviour": 800
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -43097,6 +43097,177 @@
           "manifest": "proofs/batches/spotify-us-weekly-2026-12-17-rolling-v3__20261127T075008531844Z__s2983.json",
           "manifest_sha256": "6c069f674e3068cf6dd51ad7096cc55f9a095a815e7fb16fa4a1d16ff6e4aeb6",
           "ots_proof": "proofs/batches/spotify-us-weekly-2026-12-17-rolling-v3__20261127T075008531844Z__s2983.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "us-eia-gasoline-demand-2026-12-18",
+      "survey": "US gasoline demand (EIA weekly product supplied), week ending 18 Dec 2026",
+      "publisher": "US Energy Information Administration (Weekly Petroleum Status Report)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/eia.png",
+          "alt": "US Energy Information Administration",
+          "width": 48,
+          "height": 48
+        }
+      ],
+      "display": {
+        "label": "US Gasoline Demand, week to 18 Dec",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Travel",
+        "source": "US EIA",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "US gasoline buyers: the drivers and households whose fuel use EIA's weekly product supplied of finished motor gasoline aggregates",
+        "n": null,
+        "field_period": "11 Dec to 18 Dec 2026 (to 7:00 a.m. ET Friday)",
+        "composition": [
+          {
+            "label": "Age",
+            "values": [
+              {
+                "label": "18-29",
+                "share": 0.205
+              },
+              {
+                "label": "30-49",
+                "share": 0.33
+              },
+              {
+                "label": "50-64",
+                "share": 0.226
+              },
+              {
+                "label": "65+",
+                "share": 0.24
+              }
+            ]
+          },
+          {
+            "label": "Gender",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.485
+              },
+              {
+                "label": "Female",
+                "share": 0.515
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "US gasoline buyers"
+      },
+      "wave": "week ending 2026-12-18",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-11T12:00:00Z",
+      "first_lock_utc": "2026-12-09T20:28:26Z",
+      "released_at": null,
+      "publication_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WGFUPUS2&f=W",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/us-eia-gasoline-demand-2026-12-18/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-eia-gasoline-demand-2026-12-18__20261209T202826032175Z__s6462",
+          "locked_at": "2026-12-09T20:28:26Z",
+          "entries": 1,
+          "merkle_root": "c95941060398c930fc1bd4cf19b4e470c80d3cda005c4ca9e3ad6608bcd6e197",
+          "manifest": "proofs/batches/us-eia-gasoline-demand-2026-12-18__20261209T202826032175Z__s6462.json",
+          "manifest_sha256": "9e3d1db555e7e18f2700fb82a8e5e1b15a9c3f3d16f153ae7f45cbe180831fec",
+          "ots_proof": "proofs/batches/us-eia-gasoline-demand-2026-12-18__20261209T202826032175Z__s6462.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "us-eia-jet-fuel-demand-2026-12-18",
+      "survey": "US jet fuel demand (EIA weekly product supplied), week ending 18 Dec 2026",
+      "publisher": "US Energy Information Administration (Weekly Petroleum Status Report)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/eia.png",
+          "alt": "US Energy Information Administration",
+          "width": 48,
+          "height": 48
+        }
+      ],
+      "display": {
+        "label": "US Jet Fuel Demand, week to 18 Dec",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Travel",
+        "source": "US EIA",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "US air travel and air freight: the flights whose jet fuel use EIA's weekly product supplied of kerosene-type jet fuel aggregates",
+        "n": null,
+        "field_period": "11 Dec to 18 Dec 2026 (to 7:00 a.m. ET Friday)",
+        "composition": [],
+        "subgroups": [],
+        "label": "US air travel"
+      },
+      "wave": "week ending 2026-12-18",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-11T12:00:00Z",
+      "first_lock_utc": "2026-12-09T20:28:47Z",
+      "released_at": null,
+      "publication_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WKJUPUS2&f=W",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/us-eia-jet-fuel-demand-2026-12-18/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-eia-jet-fuel-demand-2026-12-18__20261209T202847823144Z__s6463",
+          "locked_at": "2026-12-09T20:28:47Z",
+          "entries": 1,
+          "merkle_root": "2824887a68bb40660562371999a8e1a1bb155362532b9ffab8cf3f1d549293eb",
+          "manifest": "proofs/batches/us-eia-jet-fuel-demand-2026-12-18__20261209T202847823144Z__s6463.json",
+          "manifest_sha256": "231b9bbd56f0c2f496dc3821067c4e9037cfe048bd88741361ee13af594a700d",
+          "ots_proof": "proofs/batches/us-eia-jet-fuel-demand-2026-12-18__20261209T202847823144Z__s6463.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
