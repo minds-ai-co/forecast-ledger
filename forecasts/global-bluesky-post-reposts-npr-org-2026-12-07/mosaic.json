@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Bluesky users who see the post (worldwide)",
     "n": null,
@@ -19,7 +19,43 @@
       "entry_sha256": "8001e450b78d73e57d6b9a5bd77374c540cb58042179a006495f2854c8a25c1e",
       "seq": 6413,
       "batch_id": "global-bluesky-post-reposts-npr-org-2026-12-07__20261207T160546142606Z__s6413",
-      "locked_at": "2026-12-07T16:05:46Z"
+      "locked_at": "2026-12-07T16:05:46Z",
+      "state": "scored",
+      "question": {
+        "id": "reposts",
+        "text": "Bluesky reposts 48 hours after posting",
+        "type": "ordinal",
+        "options": [
+          "Under 10",
+          "10 to 29",
+          "30 to 99",
+          "100 to 299",
+          "300 to 999",
+          "1,000 to 2,999",
+          "3,000 to 9,999",
+          "10,000 or more"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.035,
+        0.165,
+        0.37,
+        0.27,
+        0.11499999999999999,
+        0.035,
+        0.008,
+        0.002
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
