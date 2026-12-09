@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,39 @@
       "entry_sha256": "e48955215745ed9a1386898cebd0f85761b4661579d3ef51fd6fe12c2cf49777",
       "seq": 5886,
       "batch_id": "readerpoll-yahoo-jp-78001__20261202T010821294556Z__s5886",
-      "locked_at": "2026-12-02T01:08:21Z"
+      "locked_at": "2026-12-02T01:08:21Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "秋元奈美さんの作品で、どの作品が最も印象に残っていますか？",
+        "type": "categorical",
+        "options": [
+          "ミラクル☆ガールズ",
+          "分からない",
+          "うるきゅー",
+          "その他",
+          "MIYO",
+          "LOVING YOU"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.73,
+        0.14,
+        0.05,
+        0.05,
+        0.02,
+        0.01
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "73faecc13afa6f4e3ee61afd3a507509a4843da31dae0372fd11b3edfc674d84",
       "seq": 5887,
       "batch_id": "readerpoll-yahoo-jp-78004__20261202T010838492811Z__s5887",
-      "locked_at": "2026-12-02T01:08:38Z"
+      "locked_at": "2026-12-02T01:08:38Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "ウォーレン・バフェット氏の歩みで、何に最も関心を持ちますか？",
+        "type": "categorical",
+        "options": [
+          "質素で堅実な普段の暮らし",
+          "長期的な投資を重んじる姿勢",
+          "世界経済を見つめる先見性",
+          "巨額の資産を寄付する社会貢献",
+          "その他/分からない"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.16,
+        0.435,
+        0.25,
+        0.12,
+        0.035
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

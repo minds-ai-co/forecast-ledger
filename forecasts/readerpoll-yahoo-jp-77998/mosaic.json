@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "31bd7abbdcb1cc968a86fa9303de618b4b1e4c3ed608bea141e325b05776041e",
       "seq": 5885,
       "batch_id": "readerpoll-yahoo-jp-77998__20261202T010759320014Z__s5885",
-      "locked_at": "2026-12-02T01:07:59Z"
+      "locked_at": "2026-12-02T01:07:59Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "映画「名探偵コナン」の新作で、何に最も期待しますか？",
+        "type": "categorical",
+        "options": [
+          "劇場版ならではの壮大な事件",
+          "その他/分からない",
+          "緊迫感のある本格ミステリー",
+          "予想を裏切る衝撃の結末",
+          "タイトルに隠された謎や伏線"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.355,
+        0.15000000000000002,
+        0.26,
+        0.125,
+        0.11
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

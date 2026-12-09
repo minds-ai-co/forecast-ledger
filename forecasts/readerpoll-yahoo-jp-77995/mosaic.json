@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "01f87cc983cffbe44a6157afaf3ece765dc3259ca0142aecc35eaa18568b5b55",
       "seq": 5884,
       "batch_id": "readerpoll-yahoo-jp-77995__20261202T010737615560Z__s5884",
-      "locked_at": "2026-12-02T01:07:37Z"
+      "locked_at": "2026-12-02T01:07:37Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "注目が集まるタリック・スクーバル選手に、何に最も期待しますか？",
+        "type": "categorical",
+        "options": [
+          "その他/分からない",
+          "球界を代表する左腕としての投球",
+          "年間を通じたフル回転の活躍",
+          "ファンの心をつかむ熱いプレー",
+          "期待に応える圧巻のピッチング"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.05,
+        0.265,
+        0.345,
+        0.08,
+        0.26
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

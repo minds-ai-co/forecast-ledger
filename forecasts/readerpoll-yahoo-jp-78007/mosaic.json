@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "dc08e98f0ff2b84887e2d2b68548452fc7d905fa1d0459fc7b598bfc73edcbb6",
       "seq": 5888,
       "batch_id": "readerpoll-yahoo-jp-78007__20261202T010855960299Z__s5888",
-      "locked_at": "2026-12-02T01:08:55Z"
+      "locked_at": "2026-12-02T01:08:55Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "U-17日本代表の完封勝利で、何に最も注目しますか？",
+        "type": "categorical",
+        "options": [
+          "集中力を切らさない堅い守備",
+          "好機を確実に決めた決定力",
+          "キーパーの好セーブの連発",
+          "主導権を握り続けた試合運び",
+          "その他/分からない"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.385,
+        0.245,
+        0.16,
+        0.15000000000000002,
+        0.06
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
