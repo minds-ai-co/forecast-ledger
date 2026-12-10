@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "AAII members answering the weekly Sentiment Survey (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,33 @@
       "entry_sha256": "613c99497780484657135e4fc05376b1b4b75b0b5abb149bbbb80c55ef03ad0c",
       "seq": 5897,
       "batch_id": "readerpoll-aaii-2026-12-09__20261203T060726261253Z__s5897",
-      "locked_at": "2026-12-03T06:07:26Z"
+      "locked_at": "2026-12-03T06:07:26Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "I feel that the direction of the stock market over the next 6 months will be:",
+        "type": "categorical",
+        "options": [
+          "Bullish",
+          "Neutral",
+          "Bearish"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.369,
+        0.199,
+        0.432
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
