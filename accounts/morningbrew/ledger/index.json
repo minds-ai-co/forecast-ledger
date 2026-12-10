@@ -1,8 +1,8 @@
 {
  "format": "forecast-ledger-public.v1",
- "as_of": "2026-12-09T10:46:08Z",
+ "as_of": "2026-12-10T05:00:04Z",
  "model": "Minds Mosaic",
- "latest_event_at": "2026-12-09T10:45:48.299733Z",
+ "latest_event_at": "2026-12-10T05:00:04Z",
  "primary_variant": "mosaic",
  "variants": [
   "mosaic"
@@ -99,17 +99,17 @@
     ]
    },
    "wave": "Issue of 2026-12-09",
-   "status": "pending",
-   "disclosure": "hashes_only",
-   "disclosure_note": "pending: forecasts sealed until the result is released",
+   "status": "scored",
+   "disclosure": "full",
+   "disclosure_note": null,
    "evidence_class": "before_release",
    "evidence_types": [
     "attitude"
    ],
    "cutoff_utc": null,
    "first_lock_utc": "2026-12-09T10:45:48.299733Z",
-   "released_at": null,
-   "publication_url": null,
+   "released_at": "2026-12-10T05:00:04Z",
+   "publication_url": "https://www.morningbrew.com/poll/d7b37d90-f752-4182-8e8a-3c4ad4e51214",
    "forecasts_count": 1,
    "variants": [
     "mosaic"
@@ -117,9 +117,34 @@
    "forecasts": {
     "mosaic": "accounts/morningbrew/ledger/forecasts/morningbrew-reader-poll-2026-12-09-damning-revelations/mosaic.json"
    },
-   "results": null,
+   "results": "accounts/morningbrew/ledger/results/morningbrew-reader-poll-2026-12-09-damning-revelations.json",
    "batches": [],
-   "series": "morningbrew-reader-poll"
+   "series": "morningbrew-reader-poll",
+   "metric_blocks": [
+    {
+     "type": "shares",
+     "family": "shares",
+     "evidence_type": "attitude",
+     "scope": "overall",
+     "bucket": "2-3",
+     "questions": 1,
+     "accuracy_sum": 0.9133,
+     "sums": {
+      "tvd": 0.13
+     },
+     "counts": {
+      "tvd": 1
+     },
+     "pearson": {
+      "n": 3,
+      "sx": 1.0,
+      "sy": 1.0,
+      "sxx": 0.4078,
+      "syy": 0.520822041,
+      "sxy": 0.45140664
+     }
+    }
+   ]
   },
   {
    "target_id": "morningbrew-reader-poll-2026-12-08-done-talking",

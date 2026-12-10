@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-10T02:12:12Z",
+  "as_of": "2026-12-10T05:07:58Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-10T02:08:32Z",
-  "chain_head_sha256": "b4883ef58164975b9f8dab3e942ad4c7d557a46a0cc07be47d0db4f2cdb093b1",
+  "latest_event_at": "2026-12-10T05:07:20Z",
+  "chain_head_sha256": "5e700b23fe27d12d4490e63bdd77d9e9f7673158cba7578391bcbdaa6ff572ee",
   "proof_only_entries": 9,
   "counts": {
-    "targets": 462,
+    "targets": 463,
     "targets_scored": 135,
-    "targets_pending": 297,
+    "targets_pending": 298,
     "targets_not_scoreable": 30,
-    "entries": 6460,
-    "batches": 729,
+    "entries": 6461,
+    "batches": 730,
     "entries_scored": 2044,
-    "entries_pending": 4116,
+    "entries_pending": 4117,
     "entries_not_scoreable": 300,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2412,
+    "forecasts_locked": 2413,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 4948,
+    "attitude": 4949,
     "stated_intent": 712,
     "behaviour": 800
   },
@@ -43158,6 +43158,74 @@
       ]
     },
     {
+      "target_id": "readerpoll-gamefaqs-10493",
+      "survey": "GameFAQs Poll of the Day",
+      "publisher": "GameFAQs (GameSpot)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/gamefaqs.png",
+          "alt": "GameFAQs",
+          "width": 180,
+          "height": 50
+        }
+      ],
+      "display": {
+        "label": "GameFAQs Poll of the Day",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Gaming",
+        "source": "GameFAQs",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "GameFAQs Poll of the Day voters (self-selected one-click online poll; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-12-10",
+        "composition": [],
+        "subgroups": [],
+        "label": "GameFAQs voters"
+      },
+      "wave": "Poll 10493, opened 2026-12-10",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-11T05:00:00Z",
+      "first_lock_utc": "2026-12-10T05:07:20Z",
+      "released_at": null,
+      "publication_url": "https://gamefaqs.gamespot.com/poll/10493-x",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-gamefaqs-10493/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-gamefaqs-10493__20261210T050720393573Z__s6469",
+          "locked_at": "2026-12-10T05:07:20Z",
+          "entries": 1,
+          "merkle_root": "1d650b976f9046394347de02061f37406621d34864e4567cafe0b2575219540e",
+          "manifest": "proofs/batches/readerpoll-gamefaqs-10493__20261210T050720393573Z__s6469.json",
+          "manifest_sha256": "d5bee0a07b32d75060db6b02ea2512e91c73d7650649a2af6f14751f4b8c4f25",
+          "ots_proof": "proofs/batches/readerpoll-gamefaqs-10493__20261210T050720393573Z__s6469.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "us-eia-gasoline-demand-2026-12-18",
       "survey": "US gasoline demand (EIA weekly product supplied), week ending 18 Dec 2026",
       "publisher": "US Energy Information Administration (Weekly Petroleum Status Report)",
@@ -49547,7 +49615,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-09T20:55:38+00:00",
-    "checked_at": "2026-12-10T02:05:39.173979+00:00",
+    "checked_at": "2026-12-10T05:05:21.157847+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
