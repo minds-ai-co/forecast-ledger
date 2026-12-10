@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Bluesky users who see the post (worldwide)",
     "n": null,
@@ -19,7 +19,43 @@
       "entry_sha256": "acc63d52db21c2a44c3083e28b00350663c63ebb2ddbadf455f829b436e25582",
       "seq": 6433,
       "batch_id": "global-bluesky-post-likes-cnn-com-2026-12-08__20261208T150659877457Z__s6433",
-      "locked_at": "2026-12-08T15:06:59Z"
+      "locked_at": "2026-12-08T15:06:59Z",
+      "state": "scored",
+      "question": {
+        "id": "likes",
+        "text": "Bluesky likes 48 hours after posting",
+        "type": "ordinal",
+        "options": [
+          "Under 10",
+          "10 to 29",
+          "30 to 99",
+          "100 to 299",
+          "300 to 999",
+          "1,000 to 2,999",
+          "3,000 to 9,999",
+          "10,000 or more"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.015,
+        0.105,
+        0.345,
+        0.33,
+        0.14500000000000002,
+        0.04,
+        0.015,
+        0.005
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
