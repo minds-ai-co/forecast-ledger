@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-10T16:50:47Z",
+  "as_of": "2026-12-10T17:27:57Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-10T16:50:38Z",
-  "chain_head_sha256": "6ff7e3c36ed9e753295325c4ac636c3b5bd5e075dce206ad4dcbf0c11957f2bd",
+  "latest_event_at": "2026-12-10T17:27:30Z",
+  "chain_head_sha256": "6007fb864380fd332ad2b51094c388f701f7e2675f5fe7909e2843c08eb566e7",
   "proof_only_entries": 9,
   "counts": {
-    "targets": 477,
+    "targets": 478,
     "targets_scored": 152,
-    "targets_pending": 291,
+    "targets_pending": 292,
     "targets_not_scoreable": 34,
-    "entries": 6476,
-    "batches": 745,
+    "entries": 6478,
+    "batches": 747,
     "entries_scored": 2061,
-    "entries_pending": 4111,
+    "entries_pending": 4113,
     "entries_not_scoreable": 304,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2428,
+    "forecasts_locked": 2430,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 4952,
     "stated_intent": 712,
-    "behaviour": 812
+    "behaviour": 814
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -44996,6 +44996,88 @@
       ]
     },
     {
+      "target_id": "mkt-mrbeast-week1-views-20261210",
+      "survey": "MrBeast next video week-1 views (of-views-of-next-mrbeast-video-on-week-1-20261210), market-open forecast",
+      "publisher": "YouTube (MrBeast channel view counter)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/youtube.png",
+          "alt": "YouTube",
+          "width": 144,
+          "height": 144
+        }
+      ],
+      "display": {
+        "label": "MrBeast next video, week-1 views",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Online Video",
+        "source": "YouTube",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "YouTube viewers worldwide (public view counter)",
+        "n": null,
+        "field_period": "7 days from the upload of the next long-form video after 2026-12-10T16:10:09Z",
+        "composition": [],
+        "subgroups": [],
+        "label": "YouTube viewers worldwide"
+      },
+      "wave": "2026-12-10",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-11T16:10:09Z",
+      "first_lock_utc": "2026-12-10T17:27:15Z",
+      "released_at": null,
+      "publication_url": "https://www.youtube.com/@MrBeast",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/mkt-mrbeast-week1-views-20261210/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "mkt-mrbeast-week1-views-20261210__20261210T172715142802Z__s6485",
+          "locked_at": "2026-12-10T17:27:15Z",
+          "entries": 1,
+          "merkle_root": "a4ac2fb3242ec151b5121139b5c5359a5056f34c4c83e576e6deb9cb699f0f35",
+          "manifest": "proofs/batches/mkt-mrbeast-week1-views-20261210__20261210T172715142802Z__s6485.json",
+          "manifest_sha256": "a7f613f4442fb454ab917746b76ce5cbed8a181cb9c86b7330c84d08c7dfc7d6",
+          "ots_proof": "proofs/batches/mkt-mrbeast-week1-views-20261210__20261210T172715142802Z__s6485.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "mkt-mrbeast-week1-views-20261210__20261210T172730374036Z__s6486",
+          "locked_at": "2026-12-10T17:27:30Z",
+          "entries": 1,
+          "merkle_root": "32f7b598ab824d2379f5e70ab86273a0bae863b9557694460cf0b8dbfd5cfbec",
+          "manifest": "proofs/batches/mkt-mrbeast-week1-views-20261210__20261210T172730374036Z__s6486.json",
+          "manifest_sha256": "708c68bcae9d3be3f614bb2dc69c475bfaf60892624edf3bd6725f83976a07ca",
+          "ots_proof": "proofs/batches/mkt-mrbeast-week1-views-20261210__20261210T172730374036Z__s6486.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-yahoo-jp-78442",
       "survey": "Yahoo! News Japan poll",
       "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
@@ -50933,7 +51015,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-10T14:29:44+00:00",
-    "checked_at": "2026-12-10T16:05:23.911315+00:00",
+    "checked_at": "2026-12-10T17:05:56.405641+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
