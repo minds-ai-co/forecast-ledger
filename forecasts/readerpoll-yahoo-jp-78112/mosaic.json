@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "336bed0c11808d61076b255276dac208901ab2399daa0883c9a6aac2c8b1cf43",
       "seq": 5893,
       "batch_id": "readerpoll-yahoo-jp-78112__20261203T010821849249Z__s5893",
-      "locked_at": "2026-12-03T01:08:21Z"
+      "locked_at": "2026-12-03T01:08:21Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "日銀の追加利上げで、生活への影響として何に最も注目しますか？",
+        "type": "categorical",
+        "options": [
+          "住宅ローンの金利",
+          "預金金利の上昇",
+          "為替や円相場の動き",
+          "物価の変動",
+          "その他/分からない"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.245,
+        0.13,
+        0.175,
+        0.42500000000000004,
+        0.025
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

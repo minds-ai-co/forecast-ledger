@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "20minutos readers voting in its online polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,33 @@
       "entry_sha256": "deb62ac04f2551dcb3a2c94f715bc909bbebd8ac81bc16e2d65ea6981d92d2df",
       "seq": 5899,
       "batch_id": "readerpoll-minutos20-7996__20261203T190739529461Z__s5899",
-      "locked_at": "2026-12-03T19:07:39Z"
+      "locked_at": "2026-12-03T19:07:39Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "¿Cree que el congreso del PSOE para elegir nuevo líder debe celebrarse antes o después de las elecciones?",
+        "type": "categorical",
+        "options": [
+          "Antes, el PSOE debe encontrar nuevo líder lo más rápido posible.",
+          "Después, el PSOE debe preparar con tiempo una alternativa fuerte en la oposición.",
+          "No lo tengo claro."
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.54,
+        0.375,
+        0.085
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "627250727b206b17f9771d8870d2fdacf2f78a1c0fa1715cfb259940b3bb0771",
       "seq": 5891,
       "batch_id": "readerpoll-yahoo-jp-78106__20261203T010741100933Z__s5891",
-      "locked_at": "2026-12-03T01:07:41Z"
+      "locked_at": "2026-12-03T01:07:41Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "引退する沢口愛華さんに、最も伝えたい言葉は何ですか？",
+        "type": "categorical",
+        "options": [
+          "その他/分からない",
+          "これからの人生を楽しんでください",
+          "新しい道でも応援しています",
+          "これまでお疲れさまでした",
+          "たくさんの元気をありがとう"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.16,
+        0.25,
+        0.14,
+        0.35,
+        0.1
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

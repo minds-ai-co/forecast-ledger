@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "819d08d0452aaef502d1f31584db58d9338e50b92fd5a6d0a8068419f995f87e",
       "seq": 5892,
       "batch_id": "readerpoll-yahoo-jp-78109__20261203T010802297869Z__s5892",
-      "locked_at": "2026-12-03T01:08:02Z"
+      "locked_at": "2026-12-03T01:08:02Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "鈴木唯人選手のカウンター弾を見て、何に最も驚きましたか？",
+        "type": "categorical",
+        "options": [
+          "冷静で正確なシュート",
+          "ゴールまでの迫力",
+          "その他/分からない",
+          "スピード感ある突破",
+          "一瞬の判断力の速さ"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.33,
+        0.14,
+        0.1,
+        0.255,
+        0.175
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

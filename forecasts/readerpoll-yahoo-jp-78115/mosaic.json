@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "be45c7322bf4ee6c08b0155aaa486f135c2be4d165801fa872ba30e1f9039bc2",
       "seq": 5894,
       "batch_id": "readerpoll-yahoo-jp-78115__20261203T010844732109Z__s5894",
-      "locked_at": "2026-12-03T01:08:44Z"
+      "locked_at": "2026-12-03T01:08:44Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "広瀬アリスさん主演映画のキャスト解禁で、何に最も期待しますか？",
+        "type": "categorical",
+        "options": [
+          "その他/分からない",
+          "物語や世界観の広がり",
+          "共演者との演技の掛け合い",
+          "豪華な出演陣の顔ぶれ",
+          "予告映像やビジュアル公開"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.35,
+        0.25,
+        0.20500000000000002,
+        0.135,
+        0.06
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
