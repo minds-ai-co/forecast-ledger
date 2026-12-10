@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-09T20:28:56Z",
+  "as_of": "2026-12-10T01:08:23Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-09T20:28:47Z",
-  "chain_head_sha256": "388d23af2a0dcd32d34408451836cc4b61c8e17a6039ec06c02bd1da198c3766",
+  "latest_event_at": "2026-12-10T01:08:10Z",
+  "chain_head_sha256": "87c2ef3c572223fa6c2775aeef13eb6926dd527c181d23b867dd9546f571969a",
   "proof_only_entries": 9,
   "counts": {
-    "targets": 457,
-    "targets_scored": 133,
-    "targets_pending": 294,
+    "targets": 459,
+    "targets_scored": 134,
+    "targets_pending": 295,
     "targets_not_scoreable": 30,
-    "entries": 6455,
-    "batches": 724,
-    "entries_scored": 2042,
-    "entries_pending": 4113,
+    "entries": 6457,
+    "batches": 726,
+    "entries_scored": 2043,
+    "entries_pending": 4114,
     "entries_not_scoreable": 300,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,15 +58,15 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2407,
+    "forecasts_locked": 2409,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
-      "surveys": 72,
-      "questions": 206,
-      "tvd": 0.060312,
-      "mae_pp": 1.861479,
-      "pearson_r": 0.962581,
+      "surveys": 73,
+      "questions": 207,
+      "tvd": 0.060109,
+      "mae_pp": 1.854089,
+      "pearson_r": 0.963533,
       "ordinal_questions": 100,
       "wasserstein": 0.017814
     },
@@ -84,11 +84,11 @@
       "pairs_total": 19
     },
     "locked_before_fieldwork": {
-      "surveys": 33,
-      "questions": 91,
-      "tvd": 0.058949,
-      "mae_pp": 1.801474,
-      "pearson_r": 0.951021,
+      "surveys": 34,
+      "questions": 92,
+      "tvd": 0.058507,
+      "mae_pp": 1.785499,
+      "pearson_r": 0.953494,
       "ordinal_questions": 24,
       "wasserstein": 0.021806
     },
@@ -112,11 +112,11 @@
         "wasserstein": 0.02374
       },
       "behaviour": {
-        "surveys": 16,
-        "questions": 22,
-        "tvd": 0.243277,
-        "mae_pp": 4.112203,
-        "pearson_r": 0.830173,
+        "surveys": 17,
+        "questions": 23,
+        "tvd": 0.233494,
+        "mae_pp": 3.947839,
+        "pearson_r": 0.850707,
         "ordinal_questions": 0,
         "wasserstein": null
       }
@@ -246,10 +246,10 @@
       }
     },
     "approximation": {
-      "value": 0.956944,
-      "series": 57,
-      "surveys": 80,
-      "questions": 214,
+      "value": 0.957629,
+      "series": 58,
+      "surveys": 81,
+      "questions": 215,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 4943,
+    "attitude": 4945,
     "stated_intent": 712,
     "behaviour": 800
   },
@@ -662,10 +662,10 @@
     "behaviour": {
       "research-1": {
         "overall": {
-          "n": 71,
-          "n_distribution": 18,
-          "tvd": 0.339941,
-          "mae_pp": 5.990315,
+          "n": 72,
+          "n_distribution": 19,
+          "tvd": 0.323009,
+          "mae_pp": 5.692499,
           "numeric": {
             "n": 53,
             "abs_error": 1007.389579,
@@ -679,10 +679,10 @@
           "mae_pp": 14.720017
         },
         "all": {
-          "n": 95,
-          "n_distribution": 42,
-          "tvd": 0.27186,
-          "mae_pp": 10.978716,
+          "n": 96,
+          "n_distribution": 43,
+          "tvd": 0.265962,
+          "mae_pp": 10.731114,
           "numeric": {
             "n": 53,
             "abs_error": 1007.389579,
@@ -22443,9 +22443,9 @@
         "label": "German Spotify listeners"
       },
       "wave": "2026-12-03",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -22453,7 +22453,7 @@
       ],
       "cutoff_utc": "2026-11-26T23:00:00Z",
       "first_lock_utc": "2026-11-16T07:47:32Z",
-      "released_at": null,
+      "released_at": "2026-12-10T00:56:27Z",
       "publication_url": "https://kworb.net/spotify/country/de_weekly.html",
       "forecasts_count": 1,
       "variants": [
@@ -22462,7 +22462,7 @@
       "forecasts": {
         "mosaic": "forecasts/spotify-de-weekly-2026-12-03-rolling-v3/mosaic.json"
       },
-      "results": null,
+      "results": "results/spotify-de-weekly-2026-12-03-rolling-v3.json",
       "batches": [
         {
           "batch_id": "spotify-de-weekly-2026-12-03-rolling-v3__20261116T074732510298Z__s2489",
@@ -22478,7 +22478,33 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "7+",
+          "questions": 1,
+          "accuracy_sum": 0.996681818,
+          "sums": {
+            "tvd": 0.01825
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 11,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.96389182,
+            "syy": 1.0,
+            "sxy": 0.98175
+          }
+        }
+      ],
+      "series": "spotify-de-weekly-2026-12-03-rolling-v3"
     },
     {
       "target_id": "spotify-us-weekly-2026-12-03-rolling-v3",
@@ -46531,6 +46557,74 @@
       ]
     },
     {
+      "target_id": "readerpoll-yahoo-jp-78871",
+      "survey": "Yahoo! News Japan poll",
+      "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yahoo-news-japan.png",
+          "alt": "Yahoo! News Japan",
+          "width": 412,
+          "height": 68
+        }
+      ],
+      "display": {
+        "label": "Yahoo! News Japan Poll",
+        "country": "Japan",
+        "country_code": "jp",
+        "topic": "Society",
+        "source": "Yahoo! News Japan",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-12-10",
+        "composition": [],
+        "subgroups": [],
+        "label": "Yahoo! News Japan readers"
+      },
+      "wave": "Poll 78871, opened 2026-12-10",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-16T15:00:00Z",
+      "first_lock_utc": "2026-12-10T01:07:49Z",
+      "released_at": null,
+      "publication_url": "https://news.yahoo.co.jp/polls/78871",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-yahoo-jp-78871/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-yahoo-jp-78871__20261210T010749741939Z__s6464",
+          "locked_at": "2026-12-10T01:07:49Z",
+          "entries": 1,
+          "merkle_root": "c89224668a2b4f5b4ae9112420d2aaf813ca54f7fa7c544f4f64e5b2373213d3",
+          "manifest": "proofs/batches/readerpoll-yahoo-jp-78871__20261210T010749741939Z__s6464.json",
+          "manifest_sha256": "69b93dd9f5f9d0c6ed10398b7dc9e356d92bbe4b0964a8339614b89050cfd419",
+          "ots_proof": "proofs/batches/readerpoll-yahoo-jp-78871__20261210T010749741939Z__s6464.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-androidauthority-3739463",
       "survey": "Android Authority reader poll",
       "publisher": "Android Authority",
@@ -47557,6 +47651,74 @@
           "manifest": "proofs/batches/mkt-rt-scores-werwulf-2026-12-28__20261205T085843526210Z__s5918.json",
           "manifest_sha256": "1490eeaa59128654c23ad670ba44af32c50fc24e41485e78ded2c5901b19f24e",
           "ots_proof": "proofs/batches/mkt-rt-scores-werwulf-2026-12-28__20261205T085843526210Z__s5918.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "readerpoll-yahoo-jp-78874",
+      "survey": "Yahoo! News Japan poll",
+      "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yahoo-news-japan.png",
+          "alt": "Yahoo! News Japan",
+          "width": 412,
+          "height": 68
+        }
+      ],
+      "display": {
+        "label": "Yahoo! News Japan Poll",
+        "country": "Japan",
+        "country_code": "jp",
+        "topic": "Society",
+        "source": "Yahoo! News Japan",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-12-10",
+        "composition": [],
+        "subgroups": [],
+        "label": "Yahoo! News Japan readers"
+      },
+      "wave": "Poll 78874, opened 2026-12-10",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-23T15:00:00Z",
+      "first_lock_utc": "2026-12-10T01:08:10Z",
+      "released_at": null,
+      "publication_url": "https://news.yahoo.co.jp/polls/78874",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-yahoo-jp-78874/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-yahoo-jp-78874__20261210T010810166723Z__s6465",
+          "locked_at": "2026-12-10T01:08:10Z",
+          "entries": 1,
+          "merkle_root": "54fe4d0a561edce2edcb81ff84e995b238021b6e48502e312c326bdebbaf898e",
+          "manifest": "proofs/batches/readerpoll-yahoo-jp-78874__20261210T010810166723Z__s6465.json",
+          "manifest_sha256": "9f30c86d2b59be38eec9785672f48a9590c18bd4ea368ade77942f0c352f5b2d",
+          "ots_proof": "proofs/batches/readerpoll-yahoo-jp-78874__20261210T010810166723Z__s6465.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
@@ -49154,11 +49316,16 @@
   "arena": {
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
-    "source_generated_at": "2026-12-09T03:51:53+00:00",
-    "checked_at": "2026-12-09T20:05:01.658609+00:00",
+    "source_generated_at": "2026-12-09T20:55:38+00:00",
+    "checked_at": "2026-12-10T01:05:46.428584+00:00",
     "stale": false,
-    "ranking_available": false,
-    "overall": null,
+    "ranking_available": true,
+    "overall": {
+      "rank": 23,
+      "methods": 26,
+      "answered": 23,
+      "scored_questions": 180
+    },
     "profiles": [
       {
         "round_id": "yougov-xtab-2026-w45",
