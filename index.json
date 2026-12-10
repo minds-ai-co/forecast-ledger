@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-10T01:11:45Z",
+  "as_of": "2026-12-10T01:50:17Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-10T01:08:10Z",
+  "latest_event_at": "2026-12-10T01:50:10Z",
   "chain_head_sha256": "87c2ef3c572223fa6c2775aeef13eb6926dd527c181d23b867dd9546f571969a",
   "proof_only_entries": 9,
   "counts": {
     "targets": 459,
-    "targets_scored": 134,
-    "targets_pending": 295,
+    "targets_scored": 135,
+    "targets_pending": 294,
     "targets_not_scoreable": 30,
     "entries": 6457,
     "batches": 726,
-    "entries_scored": 2043,
-    "entries_pending": 4114,
+    "entries_scored": 2044,
+    "entries_pending": 4113,
     "entries_not_scoreable": 300,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -62,11 +62,11 @@
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
-      "surveys": 73,
-      "questions": 207,
-      "tvd": 0.060109,
-      "mae_pp": 1.854089,
-      "pearson_r": 0.963533,
+      "surveys": 74,
+      "questions": 208,
+      "tvd": 0.059914,
+      "mae_pp": 1.84688,
+      "pearson_r": 0.964436,
       "ordinal_questions": 100,
       "wasserstein": 0.017814
     },
@@ -84,11 +84,11 @@
       "pairs_total": 19
     },
     "locked_before_fieldwork": {
-      "surveys": 34,
-      "questions": 92,
-      "tvd": 0.058507,
-      "mae_pp": 1.785499,
-      "pearson_r": 0.953494,
+      "surveys": 35,
+      "questions": 93,
+      "tvd": 0.058087,
+      "mae_pp": 1.770113,
+      "pearson_r": 0.95572,
       "ordinal_questions": 24,
       "wasserstein": 0.021806
     },
@@ -112,11 +112,11 @@
         "wasserstein": 0.02374
       },
       "behaviour": {
-        "surveys": 17,
-        "questions": 23,
-        "tvd": 0.233494,
-        "mae_pp": 3.947839,
-        "pearson_r": 0.850707,
+        "surveys": 18,
+        "questions": 24,
+        "tvd": 0.224577,
+        "mae_pp": 3.798118,
+        "pearson_r": 0.866784,
         "ordinal_questions": 0,
         "wasserstein": null
       }
@@ -246,10 +246,10 @@
       }
     },
     "approximation": {
-      "value": 0.957629,
-      "series": 58,
-      "surveys": 81,
-      "questions": 215,
+      "value": 0.958287,
+      "series": 59,
+      "surveys": 82,
+      "questions": 216,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
@@ -662,10 +662,10 @@
     "behaviour": {
       "research-1": {
         "overall": {
-          "n": 72,
-          "n_distribution": 19,
-          "tvd": 0.323009,
-          "mae_pp": 5.692499,
+          "n": 73,
+          "n_distribution": 20,
+          "tvd": 0.307834,
+          "mae_pp": 5.425602,
           "numeric": {
             "n": 53,
             "abs_error": 1007.389579,
@@ -679,10 +679,10 @@
           "mae_pp": 14.720017
         },
         "all": {
-          "n": 96,
-          "n_distribution": 43,
-          "tvd": 0.265962,
-          "mae_pp": 10.731114,
+          "n": 97,
+          "n_distribution": 44,
+          "tvd": 0.260361,
+          "mae_pp": 10.495283,
           "numeric": {
             "n": 53,
             "abs_error": 1007.389579,
@@ -22375,9 +22375,9 @@
         "label": "German Spotify listeners"
       },
       "wave": "2026-12-03",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -22385,7 +22385,7 @@
       ],
       "cutoff_utc": "2026-11-26T23:00:00Z",
       "first_lock_utc": "2026-11-22T19:37:26Z",
-      "released_at": null,
+      "released_at": "2026-12-10T00:56:27Z",
       "publication_url": "https://kworb.net/spotify/country/de_weekly.html",
       "forecasts_count": 1,
       "variants": [
@@ -22394,7 +22394,7 @@
       "forecasts": {
         "mosaic": "forecasts/spotify-de-listeners-weekly-2026-12-03/mosaic.json"
       },
-      "results": null,
+      "results": "results/spotify-de-listeners-weekly-2026-12-03.json",
       "batches": [
         {
           "batch_id": "spotify-de-listeners-weekly-2026-12-03__20261122T193726404146Z__s2663",
@@ -22410,7 +22410,33 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "7+",
+          "questions": 1,
+          "accuracy_sum": 0.996454545,
+          "sums": {
+            "tvd": 0.0195
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 11,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.961438845,
+            "syy": 1.0,
+            "sxy": 0.9805
+          }
+        }
+      ],
+      "series": "spotify-de-listeners-weekly"
     },
     {
       "target_id": "spotify-de-weekly-2026-12-03-rolling-v3",
