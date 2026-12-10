@@ -1,18 +1,18 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-10T05:10:58Z",
+  "as_of": "2026-12-10T06:08:11Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-10T05:07:20Z",
-  "chain_head_sha256": "5e700b23fe27d12d4490e63bdd77d9e9f7673158cba7578391bcbdaa6ff572ee",
+  "latest_event_at": "2026-12-10T06:08:07Z",
+  "chain_head_sha256": "17384b8a76742ad3001865af2d34bebf391b2d2e271b80e1c8f0b5054988f7d7",
   "proof_only_entries": 9,
   "counts": {
-    "targets": 463,
-    "targets_scored": 135,
+    "targets": 464,
+    "targets_scored": 136,
     "targets_pending": 298,
     "targets_not_scoreable": 30,
-    "entries": 6461,
-    "batches": 730,
-    "entries_scored": 2044,
+    "entries": 6462,
+    "batches": 731,
+    "entries_scored": 2045,
     "entries_pending": 4117,
     "entries_not_scoreable": 300,
     "entries_refused": 0,
@@ -58,15 +58,15 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2413,
+    "forecasts_locked": 2414,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
-      "surveys": 74,
-      "questions": 208,
-      "tvd": 0.059914,
-      "mae_pp": 1.84688,
-      "pearson_r": 0.964436,
+      "surveys": 75,
+      "questions": 209,
+      "tvd": 0.061325,
+      "mae_pp": 1.905962,
+      "pearson_r": 0.962217,
       "ordinal_questions": 100,
       "wasserstein": 0.017814
     },
@@ -94,11 +94,11 @@
     },
     "by_evidence_type": {
       "attitude": {
-        "surveys": 48,
-        "questions": 146,
-        "tvd": 0.041372,
-        "mae_pp": 1.763086,
-        "pearson_r": 0.989399,
+        "surveys": 49,
+        "questions": 147,
+        "tvd": 0.043505,
+        "mae_pp": 1.847658,
+        "pearson_r": 0.985623,
         "ordinal_questions": 89,
         "wasserstein": 0.017082
       },
@@ -246,10 +246,10 @@
       }
     },
     "approximation": {
-      "value": 0.958287,
+      "value": 0.958133,
       "series": 59,
-      "surveys": 82,
-      "questions": 216,
+      "surveys": 83,
+      "questions": 217,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 4949,
+    "attitude": 4950,
     "stated_intent": 712,
     "behaviour": 800
   },
@@ -278,10 +278,10 @@
     "attitude": {
       "research-1": {
         "overall": {
-          "n": 150,
-          "n_distribution": 150,
-          "tvd": 0.137036,
-          "mae_pp": 5.182916,
+          "n": 151,
+          "n_distribution": 151,
+          "tvd": 0.138479,
+          "mae_pp": 5.2426,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -295,10 +295,10 @@
           "mae_pp": 6.994537
         },
         "all": {
-          "n": 430,
-          "n_distribution": 430,
-          "tvd": 0.11617,
-          "mae_pp": 6.362576,
+          "n": 431,
+          "n_distribution": 431,
+          "tvd": 0.116724,
+          "mae_pp": 6.38075,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -42524,9 +42524,9 @@
         "label": "GameFAQs voters"
       },
       "wave": "Poll 10492, opened 2026-12-09",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -42534,7 +42534,7 @@
       ],
       "cutoff_utc": "2026-12-10T05:00:00Z",
       "first_lock_utc": "2026-12-09T05:07:17Z",
-      "released_at": null,
+      "released_at": "2026-12-09T10:00:00Z",
       "publication_url": "https://gamefaqs.gamespot.com/poll/10492-x",
       "forecasts_count": 1,
       "variants": [
@@ -42543,7 +42543,7 @@
       "forecasts": {
         "mosaic": "forecasts/readerpoll-gamefaqs-10492/mosaic.json"
       },
-      "results": null,
+      "results": "results/readerpoll-gamefaqs-10492.json",
       "batches": [
         {
           "batch_id": "readerpoll-gamefaqs-10492__20261209T050717010034Z__s6449",
@@ -42559,7 +42559,33 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "attitude",
+          "scope": "overall",
+          "bucket": "4-6",
+          "questions": 1,
+          "accuracy_sum": 0.858048005,
+          "sums": {
+            "tvd": 0.354879988
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 5,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.2631,
+            "syy": 0.361908188,
+            "sxy": 0.21989749
+          }
+        }
+      ],
+      "series": "readerpoll-gamefaqs"
     },
     {
       "target_id": "readerpoll-yahoo-jp-77563",
@@ -46855,6 +46881,74 @@
       ]
     },
     {
+      "target_id": "readerpoll-aaii-2026-12-16",
+      "survey": "AAII Sentiment Survey",
+      "publisher": "American Association of Individual Investors (AAII)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/aaii.png",
+          "alt": "AAII",
+          "width": 512,
+          "height": 518
+        }
+      ],
+      "display": {
+        "label": "AAII Investor Sentiment",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Economy",
+        "source": "AAII",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "AAII members answering the weekly Sentiment Survey (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-12-10",
+        "composition": [],
+        "subgroups": [],
+        "label": "AAII members"
+      },
+      "wave": "Week ending 2026-12-16, opened 2026-12-10",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-17T04:59:00Z",
+      "first_lock_utc": "2026-12-10T06:07:21Z",
+      "released_at": null,
+      "publication_url": "https://www.aaii.com/sentimentsurvey",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-aaii-2026-12-16/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-aaii-2026-12-16__20261210T060721761216Z__s6470",
+          "locked_at": "2026-12-10T06:07:21Z",
+          "entries": 1,
+          "merkle_root": "0a2dade0a535630df64dcc4c7196694eea2a18e77b3899a439af1fa8b95153aa",
+          "manifest": "proofs/batches/readerpoll-aaii-2026-12-16__20261210T060721761216Z__s6470.json",
+          "manifest_sha256": "c06b888cd5ff7927338d5a778128237e51da4e9b53e38d043a4f2a8e97505a30",
+          "ots_proof": "proofs/batches/readerpoll-aaii-2026-12-16__20261210T060721761216Z__s6470.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-androidauthority-3739463",
       "survey": "Android Authority reader poll",
       "publisher": "Android Authority",
@@ -49615,7 +49709,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-09T20:55:38+00:00",
-    "checked_at": "2026-12-10T05:05:21.157847+00:00",
+    "checked_at": "2026-12-10T06:05:16.158031+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {

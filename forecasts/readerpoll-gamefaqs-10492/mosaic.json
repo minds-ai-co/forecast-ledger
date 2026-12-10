@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "GameFAQs Poll of the Day voters (self-selected one-click online poll; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "668eebb1bbb071c6554694a22c02b43b2f37aceabc0827a6b0d5e8a1dbf0446b",
       "seq": 6449,
       "batch_id": "readerpoll-gamefaqs-10492__20261209T050717010034Z__s6449",
-      "locked_at": "2026-12-09T05:07:17Z"
+      "locked_at": "2026-12-09T05:07:17Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "What would you most like to receive as a gift for the holidays?",
+        "type": "categorical",
+        "options": [
+          "A new gaming system",
+          "A new high-end gaming PC",
+          "A new phone or tablet",
+          "Just some games, or some game store gift cards to buy my own",
+          "Peace on earth for all, the rest of you are so selfish"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.145,
+        0.365,
+        0.045,
+        0.285,
+        0.16
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
