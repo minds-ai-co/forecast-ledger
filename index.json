@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-10T20:15:04Z",
+  "as_of": "2026-12-10T22:48:40Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-10T17:27:30Z",
-  "chain_head_sha256": "6007fb864380fd332ad2b51094c388f701f7e2675f5fe7909e2843c08eb566e7",
-  "proof_only_entries": 9,
+  "latest_event_at": "2026-12-10T22:48:08Z",
+  "chain_head_sha256": "d37fed3bd2810c84a1b0ffcba7084447423d70f26e24cef4933c81f622bef6cd",
+  "proof_only_entries": 11,
   "counts": {
     "targets": 478,
     "targets_scored": 152,
     "targets_pending": 292,
     "targets_not_scoreable": 34,
-    "entries": 6478,
-    "batches": 747,
+    "entries": 6566,
+    "batches": 748,
     "entries_scored": 2061,
-    "entries_pending": 4113,
+    "entries_pending": 4201,
     "entries_not_scoreable": 304,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2430,
+    "forecasts_locked": 2458,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 1816,
+        "forecasts_locked": 1846,
         "scored": {
           "surveys": 45,
           "questions": 171,
@@ -176,7 +176,7 @@
       },
       "research-3": {
         "label": "Additional research forecast 3",
-        "forecasts_locked": 480,
+        "forecasts_locked": 510,
         "scored": {
           "surveys": 7,
           "questions": 52,
@@ -270,9 +270,9 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 4952,
+    "attitude": 5042,
     "stated_intent": 712,
-    "behaviour": 814
+    "behaviour": 812
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -44417,6 +44417,168 @@
       ]
     },
     {
+      "target_id": "us-economist-yougov-2026-12-11",
+      "survey": "The Economist/YouGov Poll (weekly, US adult citizens)",
+      "publisher": "YouGov for The Economist",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yougov.png",
+          "alt": "YouGov",
+          "width": 128,
+          "height": 128
+        }
+      ],
+      "display": {
+        "label": "Political Opinions",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Politics",
+        "source": "The Economist / YouGov",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "YouGov online opt-in panel, matched sampling (stratified by gender, age, race, education, region and voter registration) and weighting to US adult citizens; Economist/YouGov Poll, December 2026",
+        "n": 1623,
+        "field_period": "December 11-14, 2026 (expected from the published pattern; not announced)",
+        "composition": [
+          {
+            "label": "Sex",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.49
+              },
+              {
+                "label": "Female",
+                "share": 0.51
+              }
+            ]
+          },
+          {
+            "label": "Age",
+            "values": [
+              {
+                "label": "Under 30",
+                "share": 0.2
+              },
+              {
+                "label": "30-44",
+                "share": 0.25
+              },
+              {
+                "label": "45-64",
+                "share": 0.31
+              },
+              {
+                "label": "65+",
+                "share": 0.24
+              }
+            ]
+          },
+          {
+            "label": "Race/ethnicity",
+            "values": [
+              {
+                "label": "White",
+                "share": 0.63
+              },
+              {
+                "label": "Black",
+                "share": 0.12
+              },
+              {
+                "label": "Hispanic",
+                "share": 0.14
+              },
+              {
+                "label": "Other",
+                "share": 0.1
+              }
+            ]
+          }
+        ],
+        "subgroups": [
+          "Democrats (Party ID crosstab column)",
+          "Independents (Party ID crosstab column)",
+          "Republicans (Party ID crosstab column)",
+          "Age 18-29",
+          "Age 65+"
+        ],
+        "label": "US adults"
+      },
+      "wave": "First weekly wave whose fieldwork starts within 3 days of December 11, 2026 (expected December 11-14, 2026; dates not announced)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-11T04:30:00Z",
+      "first_lock_utc": "2026-12-10T22:44:43Z",
+      "released_at": null,
+      "publication_url": "https://yougov.com/en-us/content/the-economist",
+      "forecasts_count": 90,
+      "variants": [
+        "research-1",
+        "mosaic",
+        "research-3"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/us-economist-yougov-2026-12-11/research-1.json",
+        "mosaic": "forecasts/us-economist-yougov-2026-12-11/mosaic.json",
+        "research-3": "forecasts/us-economist-yougov-2026-12-11/research-3.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-economist-yougov-2026-12-11__anchored3__20261210T224443791098Z__s6487",
+          "locked_at": "2026-12-10T22:44:43Z",
+          "entries": 30,
+          "merkle_root": "b50c6479f05c30bbfa55a386641036cf65a8d08acaa53cc5e2c6d5a87376818b",
+          "manifest": "proofs/batches/us-economist-yougov-2026-12-11__anchored3__20261210T224443791098Z__s6487.json",
+          "manifest_sha256": "191f27bf8fa9182359a3b0450a90c59e548e12cfa0a69f8ce5cb54dd6da13660",
+          "ots_proof": "proofs/batches/us-economist-yougov-2026-12-11__anchored3__20261210T224443791098Z__s6487.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "us-economist-yougov-2026-12-11__20261210T224757407572Z__s6517",
+          "locked_at": "2026-12-10T22:47:57Z",
+          "entries": 30,
+          "merkle_root": "4405c38de701cf8b32699a48dd6df4421346465c2351ada7a3c02aa38d00c72c",
+          "manifest": "proofs/batches/us-economist-yougov-2026-12-11__20261210T224757407572Z__s6517.json",
+          "manifest_sha256": "bb2321148e5b6dcc1c193d2745335afc4cd2a29a8abf794eaf39f34ea7a4402e",
+          "ots_proof": "proofs/batches/us-economist-yougov-2026-12-11__20261210T224757407572Z__s6517.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "us-economist-yougov-2026-12-11__blend__20261210T224808157209Z__s6547",
+          "locked_at": "2026-12-10T22:48:08Z",
+          "entries": 30,
+          "merkle_root": "dc058760e12159f406218934328ed9c2531572afa1cce27dadccb29c48e565da",
+          "manifest": "proofs/batches/us-economist-yougov-2026-12-11__blend__20261210T224808157209Z__s6547.json",
+          "manifest_sha256": "f0f842063fa6cc5a9257f28f1a7df3da51717d3babcf9bcdf05bb205a3ee042c",
+          "ots_proof": "proofs/batches/us-economist-yougov-2026-12-11__blend__20261210T224808157209Z__s6547.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-gamefaqs-10493",
       "survey": "GameFAQs Poll of the Day",
       "publisher": "GameFAQs (GameSpot)",
@@ -44987,88 +45149,6 @@
           "manifest": "proofs/batches/readerpoll-yahoo-jp-78400__20261205T040918563409Z__s5905.json",
           "manifest_sha256": "6f14d0b0ecabc13c21a2ac94b80ffae5aee765122e669d0d21fde91f2cd055f3",
           "ots_proof": "proofs/batches/readerpoll-yahoo-jp-78400__20261205T040918563409Z__s5905.json.ots",
-          "ots_status": "pending",
-          "bitcoin_block_height": null,
-          "bitcoin_block_time_utc": null,
-          "bitcoin_block_hash": null,
-          "bitcoin_block_merkle_root": null
-        }
-      ]
-    },
-    {
-      "target_id": "mkt-mrbeast-week1-views-20261210",
-      "survey": "MrBeast next video week-1 views (of-views-of-next-mrbeast-video-on-week-1-20261210), market-open forecast",
-      "publisher": "YouTube (MrBeast channel view counter)",
-      "source_logos": [
-        {
-          "src": "/assets/source-logos/youtube.png",
-          "alt": "YouTube",
-          "width": 144,
-          "height": 144
-        }
-      ],
-      "display": {
-        "label": "MrBeast next video, week-1 views",
-        "country": "Global",
-        "country_code": "global",
-        "topic": "Online Video",
-        "source": "YouTube",
-        "categories": [
-          "Behaviour"
-        ]
-      },
-      "audience": {
-        "sample": "YouTube viewers worldwide (public view counter)",
-        "n": null,
-        "field_period": "7 days from the upload of the next long-form video after 2026-12-10T16:10:09Z",
-        "composition": [],
-        "subgroups": [],
-        "label": "YouTube viewers worldwide"
-      },
-      "wave": "2026-12-10",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
-      "live": false,
-      "evidence_class": "pre_fieldwork",
-      "evidence_types": [
-        "behaviour"
-      ],
-      "cutoff_utc": "2026-12-11T16:10:09Z",
-      "first_lock_utc": "2026-12-10T17:27:15Z",
-      "released_at": null,
-      "publication_url": "https://www.youtube.com/@MrBeast",
-      "forecasts_count": 2,
-      "variants": [
-        "mosaic"
-      ],
-      "forecasts": {
-        "mosaic": "forecasts/mkt-mrbeast-week1-views-20261210/mosaic.json"
-      },
-      "results": null,
-      "batches": [
-        {
-          "batch_id": "mkt-mrbeast-week1-views-20261210__20261210T172715142802Z__s6485",
-          "locked_at": "2026-12-10T17:27:15Z",
-          "entries": 1,
-          "merkle_root": "a4ac2fb3242ec151b5121139b5c5359a5056f34c4c83e576e6deb9cb699f0f35",
-          "manifest": "proofs/batches/mkt-mrbeast-week1-views-20261210__20261210T172715142802Z__s6485.json",
-          "manifest_sha256": "a7f613f4442fb454ab917746b76ce5cbed8a181cb9c86b7330c84d08c7dfc7d6",
-          "ots_proof": "proofs/batches/mkt-mrbeast-week1-views-20261210__20261210T172715142802Z__s6485.json.ots",
-          "ots_status": "pending",
-          "bitcoin_block_height": null,
-          "bitcoin_block_time_utc": null,
-          "bitcoin_block_hash": null,
-          "bitcoin_block_merkle_root": null
-        },
-        {
-          "batch_id": "mkt-mrbeast-week1-views-20261210__20261210T172730374036Z__s6486",
-          "locked_at": "2026-12-10T17:27:30Z",
-          "entries": 1,
-          "merkle_root": "32f7b598ab824d2379f5e70ab86273a0bae863b9557694460cf0b8dbfd5cfbec",
-          "manifest": "proofs/batches/mkt-mrbeast-week1-views-20261210__20261210T172730374036Z__s6486.json",
-          "manifest_sha256": "708c68bcae9d3be3f614bb2dc69c475bfaf60892624edf3bd6725f83976a07ca",
-          "ots_proof": "proofs/batches/mkt-mrbeast-week1-views-20261210__20261210T172730374036Z__s6486.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
@@ -51015,7 +51095,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-10T14:29:44+00:00",
-    "checked_at": "2026-12-10T20:05:35.657209+00:00",
+    "checked_at": "2026-12-10T22:05:03.665988+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
