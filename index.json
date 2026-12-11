@@ -1,20 +1,20 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-11T16:05:52Z",
+  "as_of": "2026-12-11T16:07:44Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-11T16:05:43Z",
+  "latest_event_at": "2026-12-11T16:07:39Z",
   "chain_head_sha256": "975ba783f5a8f93df0518644152eac800b63d048b42acc777e2bcbd71cb703f9",
   "proof_only_entries": 11,
   "counts": {
     "targets": 500,
     "targets_scored": 159,
-    "targets_pending": 307,
-    "targets_not_scoreable": 34,
+    "targets_pending": 306,
+    "targets_not_scoreable": 35,
     "entries": 6598,
     "batches": 772,
     "entries_scored": 2068,
-    "entries_pending": 4226,
-    "entries_not_scoreable": 304,
+    "entries_pending": 4225,
+    "entries_not_scoreable": 305,
     "entries_refused": 0,
     "entries_superseded": 0
   },
@@ -43035,9 +43035,9 @@
         "label": "Yahoo! News Japan readers"
       },
       "wave": "Poll 77563, opened 2026-11-27",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "not_scoreable",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -43045,7 +43045,7 @@
       ],
       "cutoff_utc": "2026-12-10T15:00:00Z",
       "first_lock_utc": "2026-11-26T23:07:59Z",
-      "released_at": null,
+      "released_at": "2026-12-10T10:00:00Z",
       "publication_url": "https://news.yahoo.co.jp/polls/77563",
       "forecasts_count": 1,
       "variants": [
@@ -43054,7 +43054,7 @@
       "forecasts": {
         "mosaic": "forecasts/readerpoll-yahoo-jp-77563/mosaic.json"
       },
-      "results": null,
+      "results": "results/readerpoll-yahoo-jp-77563.json",
       "batches": [
         {
           "batch_id": "readerpoll-yahoo-jp-77563__20261126T230759156747Z__s2975",
@@ -43070,7 +43070,8 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "series": "readerpoll-yahoo-jp"
     },
     {
       "target_id": "readerpoll-minutos20-7996",
