@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-11T01:12:26Z",
+  "as_of": "2026-12-11T04:28:27Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-11T01:09:52Z",
-  "chain_head_sha256": "b6384c3705c63af0edc10c462e29747d54ec3c43843281172faae1756f8d5c78",
+  "latest_event_at": "2026-12-11T04:28:18Z",
+  "chain_head_sha256": "b65c874d8aecc406a48ac064d04e1166621b308a9c05d463df0675014c2e8b1e",
   "proof_only_entries": 11,
   "counts": {
-    "targets": 485,
+    "targets": 486,
     "targets_scored": 152,
-    "targets_pending": 299,
+    "targets_pending": 300,
     "targets_not_scoreable": 34,
-    "entries": 6583,
-    "batches": 757,
+    "entries": 6584,
+    "batches": 758,
     "entries_scored": 2061,
-    "entries_pending": 4218,
+    "entries_pending": 4219,
     "entries_not_scoreable": 304,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2475,
+    "forecasts_locked": 2476,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 5047,
     "stated_intent": 712,
-    "behaviour": 824
+    "behaviour": 825
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -49086,6 +49086,74 @@
       ]
     },
     {
+      "target_id": "us-tsa-checkpoint-travelers-day-2026-12-18",
+      "survey": "US air travel: TSA checkpoint travelers, 18 Dec 2026",
+      "publisher": "US Transportation Security Administration (TSA checkpoint travel numbers)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/tsa.png",
+          "alt": "Transportation Security Administration",
+          "width": 48,
+          "height": 48
+        }
+      ],
+      "display": {
+        "label": "US Air Travelers, 18 Dec",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Travel",
+        "source": "TSA",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "People screened at TSA airport security checkpoints in the US",
+        "n": null,
+        "field_period": "2026-12-18 (local day)",
+        "composition": [],
+        "subgroups": [],
+        "label": "US air travelers"
+      },
+      "wave": "2026-12-18",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-18T04:00:00Z",
+      "first_lock_utc": "2026-12-11T04:28:18Z",
+      "released_at": null,
+      "publication_url": "https://www.tsa.gov/travel/passenger-volumes",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/us-tsa-checkpoint-travelers-day-2026-12-18/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-tsa-checkpoint-travelers-day-2026-12-18__20261211T042818265976Z__s6594",
+          "locked_at": "2026-12-11T04:28:18Z",
+          "entries": 1,
+          "merkle_root": "55a4f8db398dfbe9c5c782037fc5f06a928e842a048fd688baed160defab4898",
+          "manifest": "proofs/batches/us-tsa-checkpoint-travelers-day-2026-12-18__20261211T042818265976Z__s6594.json",
+          "manifest_sha256": "3a1198229830174bb97f4a4b8ffb3a4faf5497a75e47daa80e4e0e3f4afe7f25",
+          "ots_proof": "proofs/batches/us-tsa-checkpoint-travelers-day-2026-12-18__20261211T042818265976Z__s6594.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "global-worldwide-gross-wikipedia-the-angry-birds-movie-3-2027-01-11",
       "survey": "Worldwide box office of The Angry Birds Movie 3 as stated on English Wikipedia on 11 Jan 2027",
       "publisher": "English Wikipedia (worldwide box office as stated in the film article)",
@@ -51599,7 +51667,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-10T14:29:44+00:00",
-    "checked_at": "2026-12-11T01:05:52.662454+00:00",
+    "checked_at": "2026-12-11T04:05:03.661567+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
