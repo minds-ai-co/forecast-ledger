@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-10T22:48:40Z",
+  "as_of": "2026-12-11T00:15:26Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-10T22:48:08Z",
-  "chain_head_sha256": "d37fed3bd2810c84a1b0ffcba7084447423d70f26e24cef4933c81f622bef6cd",
+  "latest_event_at": "2026-12-11T00:14:51Z",
+  "chain_head_sha256": "a1f727966674cc3a494145d3a920dd4c9d9d716c617cc9448ebda9d8a9db3c60",
   "proof_only_entries": 11,
   "counts": {
-    "targets": 478,
+    "targets": 480,
     "targets_scored": 152,
-    "targets_pending": 292,
+    "targets_pending": 294,
     "targets_not_scoreable": 34,
-    "entries": 6566,
-    "batches": 748,
+    "entries": 6578,
+    "batches": 752,
     "entries_scored": 2061,
-    "entries_pending": 4201,
+    "entries_pending": 4213,
     "entries_not_scoreable": 304,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2458,
+    "forecasts_locked": 2470,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 5042,
     "stated_intent": 712,
-    "behaviour": 812
+    "behaviour": 824
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -44818,6 +44818,170 @@
       ]
     },
     {
+      "target_id": "mkt-billboard-weekly-2026-12-11",
+      "survey": "Billboard Hot 100 and Billboard 200 dated 2026-12-26, market-open forecast",
+      "publisher": "Billboard (billboard.com chart pages); data Luminate",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/billboard.png",
+          "alt": "Billboard",
+          "width": 192,
+          "height": 192
+        }
+      ],
+      "display": {
+        "label": "Billboard #1 and #2, tracking 11 Dec",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Music",
+        "source": "Billboard",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "US music consumption measured by Luminate for Billboard (streams, sales, radio airplay for songs; album units)",
+        "n": null,
+        "field_period": "tracking week 2026-12-11 to 2026-12-17 (Friday to Thursday)",
+        "composition": [],
+        "subgroups": [],
+        "label": "US music listeners"
+      },
+      "wave": "2026-12-26",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-11T12:00:00Z",
+      "first_lock_utc": "2026-12-11T00:13:13Z",
+      "released_at": null,
+      "publication_url": "https://www.billboard.com/charts/",
+      "forecasts_count": 8,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/mkt-billboard-weekly-2026-12-11/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "mkt-billboard-weekly-2026-12-11__20261211T001313603544Z__s6577",
+          "locked_at": "2026-12-11T00:13:13Z",
+          "entries": 4,
+          "merkle_root": "346534ab83a009f953f7a1f70babba65c2e3d6525021f4d52df01954f7d15f33",
+          "manifest": "proofs/batches/mkt-billboard-weekly-2026-12-11__20261211T001313603544Z__s6577.json",
+          "manifest_sha256": "030de5c96a8104aeb59e2481ad4965ab2d549b908dff4cbe12a8f41664c2f364",
+          "ots_proof": "proofs/batches/mkt-billboard-weekly-2026-12-11__20261211T001313603544Z__s6577.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "mkt-billboard-weekly-2026-12-11__20261211T001350167517Z__s6581",
+          "locked_at": "2026-12-11T00:13:50Z",
+          "entries": 4,
+          "merkle_root": "531c474ba1451c8ac3614aa20171fb6c4a4ce1620388cf45ef74cf75e38b6b19",
+          "manifest": "proofs/batches/mkt-billboard-weekly-2026-12-11__20261211T001350167517Z__s6581.json",
+          "manifest_sha256": "d1fe6beacde3e4fb8eb73fa2f6903a812a7efed875a85d85326132790f007d37",
+          "ots_proof": "proofs/batches/mkt-billboard-weekly-2026-12-11__20261211T001350167517Z__s6581.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "mkt-spotify-global-weekly-2026-12-11",
+      "survey": "Spotify weekly global Top Songs labelled 2026-12-18, market-open forecast",
+      "publisher": "Spotify",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/spotify.png",
+          "alt": "Spotify",
+          "width": 939,
+          "height": 940
+        }
+      ],
+      "display": {
+        "label": "Spotify Global #1 and #2, week of 11 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Music",
+        "source": "Spotify",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Spotify listeners worldwide (chart-eligible streams)",
+        "n": null,
+        "field_period": "2026-12-11 to 2026-12-17 (Friday to Thursday)",
+        "composition": [],
+        "subgroups": [],
+        "label": "Global Spotify listeners"
+      },
+      "wave": "2026-12-18",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-11T12:00:00Z",
+      "first_lock_utc": "2026-12-11T00:14:28Z",
+      "released_at": null,
+      "publication_url": "https://charts.spotify.com/charts/view/regional-global-weekly/latest",
+      "forecasts_count": 4,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/mkt-spotify-global-weekly-2026-12-11/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "mkt-spotify-global-weekly-2026-12-11__20261211T001428544217Z__s6585",
+          "locked_at": "2026-12-11T00:14:28Z",
+          "entries": 2,
+          "merkle_root": "d9cd0e02fcc93b919868d8d5ae829431bb6a6e90c93811109e043a620ac017ca",
+          "manifest": "proofs/batches/mkt-spotify-global-weekly-2026-12-11__20261211T001428544217Z__s6585.json",
+          "manifest_sha256": "b59b16eab1e2c9aacd75246ac9cd97a0548aabd18800ee585e9cc4d81123faf3",
+          "ots_proof": "proofs/batches/mkt-spotify-global-weekly-2026-12-11__20261211T001428544217Z__s6585.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "mkt-spotify-global-weekly-2026-12-11__20261211T001451885079Z__s6587",
+          "locked_at": "2026-12-11T00:14:51Z",
+          "entries": 2,
+          "merkle_root": "c79b065e1d6615c26ca0bfde38e7d0b8426a307ea8c1a6b240ae171c42df1d3a",
+          "manifest": "proofs/batches/mkt-spotify-global-weekly-2026-12-11__20261211T001451885079Z__s6587.json",
+          "manifest_sha256": "0d97c5453b83dc87d78beea4ea2c1fa03d901383475ae54df5dea3e3df869de7",
+          "ots_proof": "proofs/batches/mkt-spotify-global-weekly-2026-12-11__20261211T001451885079Z__s6587.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-yahoo-jp-78388",
       "survey": "Yahoo! News Japan poll",
       "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
@@ -51095,7 +51259,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-10T14:29:44+00:00",
-    "checked_at": "2026-12-10T22:05:03.665988+00:00",
+    "checked_at": "2026-12-11T00:05:03.670127+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
