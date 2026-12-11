@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-11T16:42:59Z",
+  "as_of": "2026-12-11T18:21:32Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-11T16:36:18Z",
-  "chain_head_sha256": "922a7877c78458b4f8ff0aa5f3549a8bdfcf1fd9d5c7b8f433fdadeecdaf0e12",
+  "latest_event_at": "2026-12-11T18:21:17Z",
+  "chain_head_sha256": "e51622c8e7e38c525e07e5002a20f74d18859004df973cb3550733b482399de4",
   "proof_only_entries": 11,
   "counts": {
-    "targets": 502,
+    "targets": 503,
     "targets_scored": 163,
-    "targets_pending": 304,
+    "targets_pending": 305,
     "targets_not_scoreable": 35,
-    "entries": 6600,
-    "batches": 774,
+    "entries": 6602,
+    "batches": 776,
     "entries_scored": 2072,
-    "entries_pending": 4223,
+    "entries_pending": 4225,
     "entries_not_scoreable": 305,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2492,
+    "forecasts_locked": 2493,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 1846,
+        "forecasts_locked": 1847,
         "scored": {
           "surveys": 45,
           "questions": 171,
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 5048,
+    "attitude": 5050,
     "stated_intent": 712,
     "behaviour": 840
   },
@@ -47230,6 +47230,108 @@
       ]
     },
     {
+      "target_id": "gb-system1-xmas-2026-boots-2",
+      "survey": "System1 Test Your Ad Star Rating, UK Christmas 2026 ad: Boots \"Niko's Christmas Job At Boots Goes Horribly Wrong!\"",
+      "publisher": "System1 Group (Test Your Ad)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/system1.png",
+          "alt": "System1",
+          "width": 152,
+          "height": 152
+        }
+      ],
+      "display": {
+        "label": "Boots Ad Rating",
+        "country": "United Kingdom",
+        "country_code": "gb",
+        "topic": "Advertising",
+        "source": "System1",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Panel of UK advertising effectiveness researchers, brand strategists and media planners, each asked for their best single estimate of the published figure",
+        "n": 300,
+        "field_period": "System1 test of the UK ad after its release on 11 Dec 2026",
+        "composition": [
+          {
+            "label": "Panel role (design)",
+            "values": [
+              {
+                "label": "Advertising effectiveness researchers",
+                "share": 0.4
+              },
+              {
+                "label": "Brand strategists",
+                "share": 0.35
+              },
+              {
+                "label": "Media planners",
+                "share": 0.25
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "UK ad experts"
+      },
+      "wave": "Christmas 2026 (Boots, released 2026-12-11 16:45Z)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-13T16:45:04Z",
+      "first_lock_utc": "2026-12-11T18:20:57Z",
+      "released_at": null,
+      "publication_url": "https://system1group.com/christmas",
+      "forecasts_count": 2,
+      "variants": [
+        "research-1",
+        "mosaic"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/gb-system1-xmas-2026-boots-2/research-1.json",
+        "mosaic": "forecasts/gb-system1-xmas-2026-boots-2/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "gb-system1-xmas-2026-boots-2__20261211T182057376178Z__s6611",
+          "locked_at": "2026-12-11T18:20:57Z",
+          "entries": 1,
+          "merkle_root": "1f29a7b758821471b61f59b52c3f1c23fff3930c98e22c16d1faf61bac24e969",
+          "manifest": "proofs/batches/gb-system1-xmas-2026-boots-2__20261211T182057376178Z__s6611.json",
+          "manifest_sha256": "ac4aab48fcf7f24b774400834fce2f3634b5e0f70ac6483f1dd23fb296c1c510",
+          "ots_proof": "proofs/batches/gb-system1-xmas-2026-boots-2__20261211T182057376178Z__s6611.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "gb-system1-xmas-2026-boots-2__anchored3__20261211T182117161394Z__s6612",
+          "locked_at": "2026-12-11T18:21:17Z",
+          "entries": 1,
+          "merkle_root": "7596590a86a1e07e28f7ae250f944f53994ab6ac4d15a09a3c03aba0d7063326",
+          "manifest": "proofs/batches/gb-system1-xmas-2026-boots-2__anchored3__20261211T182117161394Z__s6612.json",
+          "manifest_sha256": "1abd9ad07434fca5a4824ae2a1cefe2a66b438f10a6e9fcc9f87e5853a704855",
+          "ots_proof": "proofs/batches/gb-system1-xmas-2026-boots-2__anchored3__20261211T182117161394Z__s6612.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "global-wikipedia-pageviews-game-awards-goty-2026-12-20",
       "survey": "English Wikipedia article views of The Game Awards 2026 Game of the Year nominees, week 14 Dec to 20 Dec 2026",
       "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
@@ -53015,7 +53117,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-11T09:17:00+00:00",
-    "checked_at": "2026-12-11T16:05:05.651964+00:00",
+    "checked_at": "2026-12-11T18:05:48.920747+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
