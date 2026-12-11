@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Bluesky users who see the post (worldwide)",
     "n": null,
@@ -19,7 +19,43 @@
       "entry_sha256": "f894da5df1d0e06cd8470f441fea28d5f5c6d4e95393e437ab49773bd137ceb9",
       "seq": 6460,
       "batch_id": "global-bluesky-post-likes-propublica-org-2026-12-09__20261209T163550633810Z__s6460",
-      "locked_at": "2026-12-09T16:35:50Z"
+      "locked_at": "2026-12-09T16:35:50Z",
+      "state": "scored",
+      "question": {
+        "id": "likes",
+        "text": "Bluesky likes 48 hours after posting",
+        "type": "ordinal",
+        "options": [
+          "Under 10",
+          "10 to 29",
+          "30 to 99",
+          "100 to 299",
+          "300 to 999",
+          "1,000 to 2,999",
+          "3,000 to 9,999",
+          "10,000 or more"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.005,
+        0.015,
+        0.07,
+        0.225,
+        0.345,
+        0.225,
+        0.09,
+        0.025
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
