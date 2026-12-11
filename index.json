@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-11T18:21:32Z",
+  "as_of": "2026-12-11T18:23:21Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-11T18:21:17Z",
-  "chain_head_sha256": "e51622c8e7e38c525e07e5002a20f74d18859004df973cb3550733b482399de4",
+  "latest_event_at": "2026-12-11T18:21:38Z",
+  "chain_head_sha256": "5e967c0134869337f309bb1bd20ef03b6584fbcfc248d7a3808b434dadb551db",
   "proof_only_entries": 11,
   "counts": {
-    "targets": 503,
+    "targets": 504,
     "targets_scored": 163,
-    "targets_pending": 305,
+    "targets_pending": 306,
     "targets_not_scoreable": 35,
-    "entries": 6602,
-    "batches": 776,
+    "entries": 6603,
+    "batches": 777,
     "entries_scored": 2072,
-    "entries_pending": 4225,
+    "entries_pending": 4226,
     "entries_not_scoreable": 305,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2493,
+    "forecasts_locked": 2494,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 5050,
+    "attitude": 5051,
     "stated_intent": 712,
     "behaviour": 840
   },
@@ -47323,6 +47323,117 @@
           "manifest": "proofs/batches/gb-system1-xmas-2026-boots-2__anchored3__20261211T182117161394Z__s6612.json",
           "manifest_sha256": "1abd9ad07434fca5a4824ae2a1cefe2a66b438f10a6e9fcc9f87e5853a704855",
           "ots_proof": "proofs/batches/gb-system1-xmas-2026-boots-2__anchored3__20261211T182117161394Z__s6612.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "gb-system1-xmas-2026-boots-2-consumer",
+      "survey": "System1 Test Your Ad Star Rating, UK Christmas 2026 ad: Boots \"Niko's Christmas Job At Boots Goes Horribly Wrong!\" (consumer arm)",
+      "publisher": "System1 Group (Test Your Ad)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/system1.png",
+          "alt": "System1",
+          "width": 152,
+          "height": 152
+        }
+      ],
+      "display": {
+        "label": "Boots Ad Rating",
+        "country": "United Kingdom",
+        "country_code": "gb",
+        "topic": "Advertising",
+        "source": "System1",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "UK adults 18+ taking part in System1's nationally representative online ad test (150 per ad); composition: ONS mid-2025 population estimates, UK, ages 18+",
+        "n": 150,
+        "field_period": "System1 test of the UK ad after its release on 11 Dec 2026",
+        "composition": [
+          {
+            "label": "Age",
+            "values": [
+              {
+                "label": "18-24",
+                "share": 0.104
+              },
+              {
+                "label": "25-34",
+                "share": 0.1673
+              },
+              {
+                "label": "35-44",
+                "share": 0.1698
+              },
+              {
+                "label": "45-54",
+                "share": 0.1539
+              },
+              {
+                "label": "55-64",
+                "share": 0.1624
+              },
+              {
+                "label": "65+",
+                "share": 0.2426
+              }
+            ]
+          },
+          {
+            "label": "Sex",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.4841
+              },
+              {
+                "label": "Female",
+                "share": 0.5159
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "UK adults"
+      },
+      "wave": "Christmas 2026 (Boots, released 2026-12-11 16:45Z)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-13T16:45:04Z",
+      "first_lock_utc": "2026-12-11T18:21:38Z",
+      "released_at": null,
+      "publication_url": "https://system1group.com/christmas",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/gb-system1-xmas-2026-boots-2-consumer/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "gb-system1-xmas-2026-boots-2-consumer__20261211T182138423679Z__s6613",
+          "locked_at": "2026-12-11T18:21:38Z",
+          "entries": 1,
+          "merkle_root": "4722f361782ad0295deaab350857f4836afe1d964d016798e0daa7bfb22dfbe6",
+          "manifest": "proofs/batches/gb-system1-xmas-2026-boots-2-consumer__20261211T182138423679Z__s6613.json",
+          "manifest_sha256": "a2c185f494c90dacb349f3e7691450fa653eb5bc5b466b5686ca0f5254efc04f",
+          "ots_proof": "proofs/batches/gb-system1-xmas-2026-boots-2-consumer__20261211T182138423679Z__s6613.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
