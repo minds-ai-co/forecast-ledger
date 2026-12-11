@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "GameFAQs Poll of the Day voters (self-selected one-click online poll; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "2ba030f1bb92b5a129adbee0913d7d111cce2181427500ee350e5323e4103e01",
       "seq": 6469,
       "batch_id": "readerpoll-gamefaqs-10493__20261210T050720393573Z__s6469",
-      "locked_at": "2026-12-10T05:07:20Z"
+      "locked_at": "2026-12-10T05:07:20Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "33 years later, have you ever played the original Doom?",
+        "type": "categorical",
+        "options": [
+          "Yes, I first played the original back on an MS-DOS PC",
+          "Yes, I first played one of the many, many ports of it on a computer",
+          "Yes, I first played one of the many, many ports of it on a console",
+          "Not the original, but I've played other games in the series",
+          "No, I've never played a single game in the Doom series"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.31000000000000005,
+        0.15000000000000002,
+        0.195,
+        0.095,
+        0.25
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
