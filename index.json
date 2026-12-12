@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-12T15:23:37Z",
+  "as_of": "2026-12-12T16:06:34Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-12T15:21:43Z",
-  "chain_head_sha256": "ff75b9e08b9aa51e730e9e7ab8d2a0cbfd2d5a69f1ad43f64593b55188f1f7dc",
+  "latest_event_at": "2026-12-12T16:06:24Z",
+  "chain_head_sha256": "8300d4dc508fb8de63dfeb8eac1996dcc6484923f7f136eea4a1571ec21f56ad",
   "proof_only_entries": 11,
   "counts": {
-    "targets": 518,
+    "targets": 522,
     "targets_scored": 175,
-    "targets_pending": 306,
+    "targets_pending": 310,
     "targets_not_scoreable": 37,
-    "entries": 7131,
-    "batches": 795,
+    "entries": 7135,
+    "batches": 799,
     "entries_scored": 2084,
-    "entries_pending": 4740,
+    "entries_pending": 4744,
     "entries_not_scoreable": 307,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2678,
+    "forecasts_locked": 2682,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 5357,
     "stated_intent": 850,
-    "behaviour": 924
+    "behaviour": 928
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -47544,6 +47544,278 @@
       ]
     },
     {
+      "target_id": "global-bluesky-post-likes-nytimes-com-2026-12-12",
+      "survey": "Bluesky post likes: The New York Times (@nytimes.com), post of 12 December 2026, count 48 hours after posting",
+      "publisher": "Bluesky (public post counts)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "The New York Times Bluesky Post Likes, 12 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who see the post (worldwide)",
+        "n": null,
+        "field_period": "12 Dec 2026 15:54 UTC (posted) to 14 Dec 2026 15:54 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-12",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-12T17:24:45Z",
+      "first_lock_utc": "2026-12-12T16:05:24Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:eclio37ymobqex2ncko63h4r/post/3n4ibdwbeik2v",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-post-likes-nytimes-com-2026-12-12/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-post-likes-nytimes-com-2026-12-12__20261212T160524339778Z__s7142",
+          "locked_at": "2026-12-12T16:05:24Z",
+          "entries": 1,
+          "merkle_root": "db629f356a7e1b17aedf1b3246e5204d923ffb2064270d598ec58d4d62742ff9",
+          "manifest": "proofs/batches/global-bluesky-post-likes-nytimes-com-2026-12-12__20261212T160524339778Z__s7142.json",
+          "manifest_sha256": "bf2afe06273d2d5d9835b99e1cb31ec0bc064103d7a89f1b9af4c35ec90d1ff9",
+          "ots_proof": "proofs/batches/global-bluesky-post-likes-nytimes-com-2026-12-12__20261212T160524339778Z__s7142.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-post-reposts-nytimes-com-2026-12-12",
+      "survey": "Bluesky post reposts: The New York Times (@nytimes.com), post of 12 December 2026, count 48 hours after posting",
+      "publisher": "Bluesky (public post counts)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "The New York Times Bluesky Post Reposts, 12 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who see the post (worldwide)",
+        "n": null,
+        "field_period": "12 Dec 2026 15:54 UTC (posted) to 14 Dec 2026 15:54 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-12",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-12T17:24:45Z",
+      "first_lock_utc": "2026-12-12T16:05:41Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:eclio37ymobqex2ncko63h4r/post/3n4ibdwbeik2v",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-post-reposts-nytimes-com-2026-12-12/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-post-reposts-nytimes-com-2026-12-12__20261212T160541830426Z__s7143",
+          "locked_at": "2026-12-12T16:05:41Z",
+          "entries": 1,
+          "merkle_root": "c5d43484c94bd4807e4dbabb23b39b8b70eb25970950d2019d18e3e190c67838",
+          "manifest": "proofs/batches/global-bluesky-post-reposts-nytimes-com-2026-12-12__20261212T160541830426Z__s7143.json",
+          "manifest_sha256": "7e1654ee143fcfcd4e11db1d7675f6d66eba22347622fea475df5e9b9ba6835d",
+          "ots_proof": "proofs/batches/global-bluesky-post-reposts-nytimes-com-2026-12-12__20261212T160541830426Z__s7143.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-post-likes-theonion-com-2026-12-12",
+      "survey": "Bluesky post likes: The Onion (@theonion.com), post of 12 December 2026, count 48 hours after posting",
+      "publisher": "Bluesky (public post counts)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "The Onion Bluesky Post Likes, 12 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who see the post (worldwide)",
+        "n": null,
+        "field_period": "12 Dec 2026 16:00 UTC (posted) to 14 Dec 2026 16:00 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-12",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-12T17:30:16Z",
+      "first_lock_utc": "2026-12-12T16:06:00Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:a4pqq234yw7fqbddawjo7y35/post/3n4ibnswbxq2u",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-post-likes-theonion-com-2026-12-12/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-post-likes-theonion-com-2026-12-12__20261212T160600183883Z__s7144",
+          "locked_at": "2026-12-12T16:06:00Z",
+          "entries": 1,
+          "merkle_root": "cd29b90fbd5e63745551382703deaba19c9ce281ce2c8287a1b9c8d891a315ec",
+          "manifest": "proofs/batches/global-bluesky-post-likes-theonion-com-2026-12-12__20261212T160600183883Z__s7144.json",
+          "manifest_sha256": "c2ad33c308402491f8aa463a12110695489ab959169871ce368b8356f5929070",
+          "ots_proof": "proofs/batches/global-bluesky-post-likes-theonion-com-2026-12-12__20261212T160600183883Z__s7144.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-post-reposts-theonion-com-2026-12-12",
+      "survey": "Bluesky post reposts: The Onion (@theonion.com), post of 12 December 2026, count 48 hours after posting",
+      "publisher": "Bluesky (public post counts)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "The Onion Bluesky Post Reposts, 12 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who see the post (worldwide)",
+        "n": null,
+        "field_period": "12 Dec 2026 16:00 UTC (posted) to 14 Dec 2026 16:00 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-12",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-12T17:30:16Z",
+      "first_lock_utc": "2026-12-12T16:06:24Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:a4pqq234yw7fqbddawjo7y35/post/3n4ibnswbxq2u",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-post-reposts-theonion-com-2026-12-12/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-post-reposts-theonion-com-2026-12-12__20261212T160624353628Z__s7145",
+          "locked_at": "2026-12-12T16:06:24Z",
+          "entries": 1,
+          "merkle_root": "25e68d4c2ff2dbee23297e663463c105081840141e0e3b50ec4b880b9b0d4e91",
+          "manifest": "proofs/batches/global-bluesky-post-reposts-theonion-com-2026-12-12__20261212T160624353628Z__s7145.json",
+          "manifest_sha256": "767625911688172cb926601f8a1ce39405f3ddd38752f5ab0a4cecb17543381f",
+          "ots_proof": "proofs/batches/global-bluesky-post-reposts-theonion-com-2026-12-12__20261212T160624353628Z__s7145.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "gb-yougov-trackers-2026-12-13",
       "survey": "YouGov GB weekly trackers (government approval, most important issues, Westminster voting intention)",
       "publisher": "YouGov (voting intention commissioned by The Times and Sky News)",
@@ -54612,7 +54884,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-12T05:55:43+00:00",
-    "checked_at": "2026-12-12T15:05:23.658777+00:00",
+    "checked_at": "2026-12-12T16:05:09.671922+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
