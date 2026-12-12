@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-12T04:08:31Z",
+  "as_of": "2026-12-12T04:23:39Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-12T04:08:16Z",
-  "chain_head_sha256": "48a9165519cd15b30d27d82a717df32f2054eea182a11ab5bcf5211ae33283f6",
+  "latest_event_at": "2026-12-12T04:22:59Z",
+  "chain_head_sha256": "59a9abdf69591f33427cabc622dc6f313fa05456dcb8c836f062960e797c9dea",
   "proof_only_entries": 11,
   "counts": {
-    "targets": 509,
+    "targets": 510,
     "targets_scored": 163,
-    "targets_pending": 309,
+    "targets_pending": 310,
     "targets_not_scoreable": 37,
-    "entries": 6608,
-    "batches": 782,
+    "entries": 6764,
+    "batches": 785,
     "entries_scored": 2072,
-    "entries_pending": 4229,
+    "entries_pending": 4385,
     "entries_not_scoreable": 307,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2499,
+    "forecasts_locked": 2551,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 1847,
+        "forecasts_locked": 1899,
         "scored": {
           "surveys": 45,
           "questions": 171,
@@ -176,7 +176,7 @@
       },
       "research-3": {
         "label": "Additional research forecast 3",
-        "forecasts_locked": 510,
+        "forecasts_locked": 562,
         "scored": {
           "surveys": 7,
           "questions": 52,
@@ -271,8 +271,8 @@
   },
   "counts_by_evidence_type": {
     "attitude": 5056,
-    "stated_intent": 712,
-    "behaviour": 840
+    "stated_intent": 790,
+    "behaviour": 918
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -46407,6 +46407,134 @@
           "manifest": "proofs/batches/readerpoll-gamefaqs-10494__20261211T050719280276Z__s6595.json",
           "manifest_sha256": "b9875ce6a75c02a2751e126a7d11d6c0bde2fadd6491954eed5e3206cdac052b",
           "ots_proof": "proofs/batches/readerpoll-gamefaqs-10494__20261211T050719280276Z__s6595.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "us-census-btos-ai-202626",
+      "survey": "US Census Bureau Business Trends and Outlook Survey (BTOS): business use of AI (Super Intelligence) items",
+      "publisher": "US Census Bureau",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/census.png",
+          "alt": "US Census Bureau",
+          "width": 256,
+          "height": 256
+        }
+      ],
+      "display": {
+        "label": "Business AI Use",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "B2B",
+        "source": "US Census Bureau",
+        "categories": [
+          "Stated intent",
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "US Census Bureau Business Trends and Outlook Survey: biweekly online survey of a sample of single-location and multi-location employer businesses from the Census Business Register, reported by business; breakdown: all businesses (national estimate). BTOS cycle 202626: collection December 14, 2026 to January 3, 2027 (Census schedule), reference period November 30 to December 13, 2026; questions answered for that reference period (\"In the last two weeks\").",
+        "n": null,
+        "field_period": "BTOS cycle 202626: collection December 14, 2026 to January 3, 2027 (Census schedule), reference period November 30 to December 13, 2026; questions answered for that reference period (\"In the last two weeks\")",
+        "composition": [],
+        "subgroups": [
+          "NAICS sector 21: Mining, Quarrying, and Oil and Gas Extraction",
+          "NAICS sector 22: Utilities",
+          "NAICS sector 23: Construction",
+          "NAICS sector 31: Manufacturing",
+          "NAICS sector 42: Wholesale Trade",
+          "NAICS sector 44: Retail Trade",
+          "NAICS sector 48: Transportation and Warehousing",
+          "NAICS sector 51: Information",
+          "NAICS sector 52: Finance and Insurance",
+          "NAICS sector 53: Real Estate and Rental and Leasing",
+          "NAICS sector 54: Professional, Scientific, and Technical Services",
+          "NAICS sector 56: Administrative and Support and Waste Management and Remediation Services",
+          "NAICS sector 61: Educational Services",
+          "NAICS sector 62: Health Care and Social Assistance",
+          "NAICS sector 71: Arts, Entertainment, and Recreation",
+          "NAICS sector 72: Accommodation and Food Services",
+          "NAICS sector 81: Other Services (except Public Administration)",
+          "NAICS sector XX: Multi-sector companies (multi-unit companies operating in multiple sectors)",
+          "Employment size class A: 1 to 4 employees",
+          "Employment size class B: 5 to 9 employees",
+          "Employment size class C: 10 to 19 employees",
+          "Employment size class D: 20 to 49 employees",
+          "Employment size class E: 50 to 99 employees",
+          "Employment size class F: 100 to 249 employees",
+          "Employment size class G: 250 or more employees"
+        ],
+        "label": "US businesses"
+      },
+      "wave": "BTOS cycle 202626 (collection December 14, 2026 to January 3, 2027)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "stated_intent",
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-12T10:00:00Z",
+      "first_lock_utc": "2026-12-12T04:16:49Z",
+      "released_at": null,
+      "publication_url": "https://www.census.gov/hfp/btos/data_downloads",
+      "forecasts_count": 156,
+      "variants": [
+        "research-1",
+        "mosaic",
+        "research-3"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/us-census-btos-ai-202626/research-1.json",
+        "mosaic": "forecasts/us-census-btos-ai-202626/mosaic.json",
+        "research-3": "forecasts/us-census-btos-ai-202626/research-3.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-census-btos-ai-202626__anchored3__20261212T041649263141Z__s6619",
+          "locked_at": "2026-12-12T04:16:49Z",
+          "entries": 52,
+          "merkle_root": "aecbeb710e61178a897a0307a8eab12f76a2f72fc5cced7af16ed7c8b6bebcd9",
+          "manifest": "proofs/batches/us-census-btos-ai-202626__anchored3__20261212T041649263141Z__s6619.json",
+          "manifest_sha256": "c589ad346e350f28356d55e501592d27b1e4fc04a2a2d8fcf4fc92c1ba7b5780",
+          "ots_proof": "proofs/batches/us-census-btos-ai-202626__anchored3__20261212T041649263141Z__s6619.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "us-census-btos-ai-202626__20261212T042245279580Z__s6671",
+          "locked_at": "2026-12-12T04:22:45Z",
+          "entries": 52,
+          "merkle_root": "070b6b50d8bd79d4e4516849a9ca1fdb91c927bc8229b767e2eb94a307581d73",
+          "manifest": "proofs/batches/us-census-btos-ai-202626__20261212T042245279580Z__s6671.json",
+          "manifest_sha256": "c6df6906e3cb1f0c359ff3638c7403d82e6fc618a242ef422140b311a4083f05",
+          "ots_proof": "proofs/batches/us-census-btos-ai-202626__20261212T042245279580Z__s6671.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "us-census-btos-ai-202626__blend__20261212T042259092199Z__s6723",
+          "locked_at": "2026-12-12T04:22:59Z",
+          "entries": 52,
+          "merkle_root": "bcdd687b78a4b1c8e6c8db47f72e63e611caf7c590218ffeb0ea0b75f8ba0541",
+          "manifest": "proofs/batches/us-census-btos-ai-202626__blend__20261212T042259092199Z__s6723.json",
+          "manifest_sha256": "2a69d4e87b29007ba9b01ffbe8173bcd5145a9f4306db36b678fcac4d0bbfb66",
+          "ots_proof": "proofs/batches/us-census-btos-ai-202626__blend__20261212T042259092199Z__s6723.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
