@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-12T02:13:43Z",
+  "as_of": "2026-12-12T03:07:54Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-12T02:08:01Z",
-  "chain_head_sha256": "6c906a3c22b8cc63ed53172ee97255401fca5836acf245b37697e13579eb0289",
+  "latest_event_at": "2026-12-12T03:07:39Z",
+  "chain_head_sha256": "5643ea29e917dfba5b45485d79f0079a4bc5605b298bb7a484795dbf197ce08b",
   "proof_only_entries": 11,
   "counts": {
-    "targets": 506,
+    "targets": 507,
     "targets_scored": 163,
-    "targets_pending": 306,
+    "targets_pending": 307,
     "targets_not_scoreable": 37,
-    "entries": 6605,
-    "batches": 779,
+    "entries": 6606,
+    "batches": 780,
     "entries_scored": 2072,
-    "entries_pending": 4226,
+    "entries_pending": 4227,
     "entries_not_scoreable": 307,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2496,
+    "forecasts_locked": 2497,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 5053,
+    "attitude": 5054,
     "stated_intent": 712,
     "behaviour": 840
   },
@@ -50606,6 +50606,74 @@
       ]
     },
     {
+      "target_id": "readerpoll-yahoo-jp-79090",
+      "survey": "Yahoo! News Japan poll",
+      "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yahoo-news-japan.png",
+          "alt": "Yahoo! News Japan",
+          "width": 412,
+          "height": 68
+        }
+      ],
+      "display": {
+        "label": "Yahoo! News Japan Poll",
+        "country": "Japan",
+        "country_code": "jp",
+        "topic": "Society",
+        "source": "Yahoo! News Japan",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-12-12",
+        "composition": [],
+        "subgroups": [],
+        "label": "Yahoo! News Japan readers"
+      },
+      "wave": "Poll 79090, opened 2026-12-12",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-18T15:00:00Z",
+      "first_lock_utc": "2026-12-12T03:07:39Z",
+      "released_at": null,
+      "publication_url": "https://news.yahoo.co.jp/polls/79090",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-yahoo-jp-79090/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-yahoo-jp-79090__20261212T030739010154Z__s6616",
+          "locked_at": "2026-12-12T03:07:39Z",
+          "entries": 1,
+          "merkle_root": "e8bb6f4d9d49dd14be61e629b7feab064115027b35c61eda44bb429150307fa5",
+          "manifest": "proofs/batches/readerpoll-yahoo-jp-79090__20261212T030739010154Z__s6616.json",
+          "manifest_sha256": "1d0715c2ab050a1191dca2e5fcfb84f23f4ba21129df83c842eecf2d9e739109",
+          "ots_proof": "proofs/batches/readerpoll-yahoo-jp-79090__20261212T030739010154Z__s6616.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "global-worldwide-gross-wikipedia-the-angry-birds-movie-3-2027-01-11",
       "survey": "Worldwide box office of The Angry Birds Movie 3 as stated on English Wikipedia on 11 Jan 2027",
       "publisher": "English Wikipedia (worldwide box office as stated in the film article)",
@@ -53366,7 +53434,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-11T09:17:00+00:00",
-    "checked_at": "2026-12-12T02:05:03.669558+00:00",
+    "checked_at": "2026-12-12T03:05:54.160298+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
