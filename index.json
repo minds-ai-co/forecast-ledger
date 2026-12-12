@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-12T06:12:53Z",
+  "as_of": "2026-12-12T08:15:04Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-12T06:07:35Z",
+  "latest_event_at": "2026-12-12T07:56:12Z",
   "chain_head_sha256": "92314206c5e9f3529976ef54e7615016036c611586fbfd0cd0a84e40076f1f6d",
   "proof_only_entries": 11,
   "counts": {
     "targets": 511,
-    "targets_scored": 164,
-    "targets_pending": 310,
+    "targets_scored": 165,
+    "targets_pending": 309,
     "targets_not_scoreable": 37,
     "entries": 6765,
     "batches": 786,
-    "entries_scored": 2073,
-    "entries_pending": 4385,
+    "entries_scored": 2074,
+    "entries_pending": 4384,
     "entries_not_scoreable": 307,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -62,11 +62,11 @@
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
-      "surveys": 80,
-      "questions": 214,
-      "tvd": 0.062955,
-      "mae_pp": 1.999266,
-      "pearson_r": 0.960398,
+      "surveys": 81,
+      "questions": 215,
+      "tvd": 0.062895,
+      "mae_pp": 1.994195,
+      "pearson_r": 0.961124,
       "ordinal_questions": 100,
       "wasserstein": 0.017814
     },
@@ -84,11 +84,11 @@
       "pairs_total": 19
     },
     "locked_before_fieldwork": {
-      "surveys": 35,
-      "questions": 93,
-      "tvd": 0.058087,
-      "mae_pp": 1.770113,
-      "pearson_r": 0.95572,
+      "surveys": 36,
+      "questions": 94,
+      "tvd": 0.058001,
+      "mae_pp": 1.760953,
+      "pearson_r": 0.957292,
       "ordinal_questions": 24,
       "wasserstein": 0.021806
     },
@@ -112,11 +112,11 @@
         "wasserstein": 0.02374
       },
       "behaviour": {
-        "surveys": 18,
-        "questions": 24,
-        "tvd": 0.224577,
-        "mae_pp": 3.798118,
-        "pearson_r": 0.866784,
+        "surveys": 19,
+        "questions": 25,
+        "tvd": 0.217594,
+        "mae_pp": 3.682557,
+        "pearson_r": 0.876984,
         "ordinal_questions": 0,
         "wasserstein": null
       }
@@ -246,10 +246,10 @@
       }
     },
     "approximation": {
-      "value": 0.957282,
-      "series": 59,
-      "surveys": 88,
-      "questions": 222,
+      "value": 0.957842,
+      "series": 60,
+      "surveys": 89,
+      "questions": 223,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
@@ -662,10 +662,10 @@
     "behaviour": {
       "research-1": {
         "overall": {
-          "n": 96,
-          "n_distribution": 20,
-          "tvd": 0.307834,
-          "mae_pp": 5.425602,
+          "n": 97,
+          "n_distribution": 21,
+          "tvd": 0.295556,
+          "mae_pp": 5.21053,
           "numeric": {
             "n": 76,
             "abs_error": 941.311449,
@@ -679,10 +679,10 @@
           "mae_pp": 14.720017
         },
         "all": {
-          "n": 120,
-          "n_distribution": 44,
-          "tvd": 0.260361,
-          "mae_pp": 10.495283,
+          "n": 121,
+          "n_distribution": 45,
+          "tvd": 0.255686,
+          "mae_pp": 10.282256,
           "numeric": {
             "n": 76,
             "abs_error": 941.311449,
@@ -30140,9 +30140,9 @@
         "label": "US Spotify listeners"
       },
       "wave": "2026-12-10",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -30150,7 +30150,7 @@
       ],
       "cutoff_utc": "2026-12-03T23:00:00Z",
       "first_lock_utc": "2026-11-20T07:53:57Z",
-      "released_at": null,
+      "released_at": "2026-12-12T07:56:06Z",
       "publication_url": "https://kworb.net/spotify/country/us_weekly.html",
       "forecasts_count": 1,
       "variants": [
@@ -30159,7 +30159,7 @@
       "forecasts": {
         "mosaic": "forecasts/spotify-us-weekly-2026-12-10-rolling-v3/mosaic.json"
       },
-      "results": null,
+      "results": "results/spotify-us-weekly-2026-12-10-rolling-v3.json",
       "batches": [
         {
           "batch_id": "spotify-us-weekly-2026-12-10-rolling-v3__20261120T075357963279Z__s2492",
@@ -30175,7 +30175,33 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "7+",
+          "questions": 1,
+          "accuracy_sum": 0.990909091,
+          "sums": {
+            "tvd": 0.05
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 11,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.725446,
+            "syy": 0.799381065,
+            "sxy": 0.76130497
+          }
+        }
+      ],
+      "series": "spotify-us-weekly-2026-12-10-rolling-v3"
     },
     {
       "target_id": "readerpoll-gamefaqs-10486",
@@ -33560,11 +33586,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-14T00:00:00Z",
       "live_score": {
-        "agreement": 0.916,
+        "agreement": 0.936,
         "basis": "shares counted week so far",
-        "as_of": "2026-12-11T06:30:04Z",
+        "as_of": "2026-12-12T06:30:00Z",
         "window_from": "2026-12-07",
-        "window_to": "2026-12-10"
+        "window_to": "2026-12-11"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -33773,11 +33799,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-14T00:00:00Z",
       "live_score": {
-        "agreement": 0.9764,
+        "agreement": 0.9727,
         "basis": "shares counted week so far",
-        "as_of": "2026-12-11T06:30:04Z",
+        "as_of": "2026-12-12T06:30:00Z",
         "window_from": "2026-12-07",
-        "window_to": "2026-12-10"
+        "window_to": "2026-12-11"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -33850,11 +33876,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-14T00:00:00Z",
       "live_score": {
-        "agreement": 0.9153,
+        "agreement": 0.9158,
         "basis": "shares counted week so far",
-        "as_of": "2026-12-11T06:30:04Z",
+        "as_of": "2026-12-12T06:30:00Z",
         "window_from": "2026-12-07",
-        "window_to": "2026-12-10"
+        "window_to": "2026-12-11"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -33927,11 +33953,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-14T00:00:00Z",
       "live_score": {
-        "agreement": 0.9741,
+        "agreement": 0.9763,
         "basis": "shares counted week so far",
-        "as_of": "2026-12-11T06:30:04Z",
+        "as_of": "2026-12-12T06:30:00Z",
         "window_from": "2026-12-07",
-        "window_to": "2026-12-10"
+        "window_to": "2026-12-11"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -34004,11 +34030,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-14T00:00:00Z",
       "live_score": {
-        "agreement": 0.9801,
+        "agreement": 0.9822,
         "basis": "shares counted week so far",
-        "as_of": "2026-12-11T06:30:04Z",
+        "as_of": "2026-12-12T06:30:00Z",
         "window_from": "2026-12-07",
-        "window_to": "2026-12-10"
+        "window_to": "2026-12-11"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -34081,11 +34107,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-14T00:00:00Z",
       "live_score": {
-        "agreement": 0.9464,
+        "agreement": 0.9475,
         "basis": "shares counted week so far",
-        "as_of": "2026-12-11T06:30:04Z",
+        "as_of": "2026-12-12T06:30:00Z",
         "window_from": "2026-12-07",
-        "window_to": "2026-12-10"
+        "window_to": "2026-12-11"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -34158,11 +34184,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-14T00:00:00Z",
       "live_score": {
-        "agreement": 0.9129,
+        "agreement": 0.9143,
         "basis": "shares counted week so far",
-        "as_of": "2026-12-11T06:30:04Z",
+        "as_of": "2026-12-12T06:30:00Z",
         "window_from": "2026-12-07",
-        "window_to": "2026-12-10"
+        "window_to": "2026-12-11"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -34235,11 +34261,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-14T00:00:00Z",
       "live_score": {
-        "agreement": 0.9655,
+        "agreement": 0.9649,
         "basis": "shares counted week so far",
-        "as_of": "2026-12-11T06:30:04Z",
+        "as_of": "2026-12-12T06:30:00Z",
         "window_from": "2026-12-07",
-        "window_to": "2026-12-10"
+        "window_to": "2026-12-11"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -34312,11 +34338,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-14T00:00:00Z",
       "live_score": {
-        "agreement": 0.95,
+        "agreement": 0.9499,
         "basis": "shares counted week so far",
-        "as_of": "2026-12-11T06:30:04Z",
+        "as_of": "2026-12-12T06:30:00Z",
         "window_from": "2026-12-07",
-        "window_to": "2026-12-10"
+        "window_to": "2026-12-11"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -34389,11 +34415,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-14T00:00:00Z",
       "live_score": {
-        "agreement": 0.9541,
+        "agreement": 0.9532,
         "basis": "shares counted week so far",
-        "as_of": "2026-12-11T06:30:04Z",
+        "as_of": "2026-12-12T06:30:00Z",
         "window_from": "2026-12-07",
-        "window_to": "2026-12-10"
+        "window_to": "2026-12-11"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -34466,11 +34492,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-14T00:00:00Z",
       "live_score": {
-        "agreement": 0.9816,
+        "agreement": 0.9818,
         "basis": "shares counted week so far",
-        "as_of": "2026-12-11T06:30:04Z",
+        "as_of": "2026-12-12T06:30:00Z",
         "window_from": "2026-12-07",
-        "window_to": "2026-12-10"
+        "window_to": "2026-12-11"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -34543,11 +34569,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-14T00:00:00Z",
       "live_score": {
-        "agreement": 0.9537,
+        "agreement": 0.9544,
         "basis": "shares counted week so far",
-        "as_of": "2026-12-11T06:30:04Z",
+        "as_of": "2026-12-12T06:30:00Z",
         "window_from": "2026-12-07",
-        "window_to": "2026-12-10"
+        "window_to": "2026-12-11"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -34620,11 +34646,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-14T00:00:00Z",
       "live_score": {
-        "agreement": 0.9553,
+        "agreement": 0.9534,
         "basis": "shares counted week so far",
-        "as_of": "2026-12-11T06:30:04Z",
+        "as_of": "2026-12-12T06:30:00Z",
         "window_from": "2026-12-07",
-        "window_to": "2026-12-10"
+        "window_to": "2026-12-11"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -34697,11 +34723,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-14T00:00:00Z",
       "live_score": {
-        "agreement": 0.9873,
+        "agreement": 0.9859,
         "basis": "shares counted week so far",
-        "as_of": "2026-12-11T06:30:04Z",
+        "as_of": "2026-12-12T06:30:00Z",
         "window_from": "2026-12-07",
-        "window_to": "2026-12-10"
+        "window_to": "2026-12-11"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -47704,11 +47730,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-21T00:00:00Z",
       "live_score": {
-        "agreement": 0.8936,
+        "agreement": 0.9167,
         "basis": "shares pre-window",
-        "as_of": "2026-12-11T06:30:04Z",
-        "window_from": "2026-12-04",
-        "window_to": "2026-12-10"
+        "as_of": "2026-12-12T06:30:00Z",
+        "window_from": "2026-12-05",
+        "window_to": "2026-12-11"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -47781,11 +47807,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-21T00:00:00Z",
       "live_score": {
-        "agreement": 0.9728,
+        "agreement": 0.967,
         "basis": "shares pre-window",
-        "as_of": "2026-12-11T06:30:04Z",
-        "window_from": "2026-12-04",
-        "window_to": "2026-12-10"
+        "as_of": "2026-12-12T06:30:00Z",
+        "window_from": "2026-12-05",
+        "window_to": "2026-12-11"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -47858,11 +47884,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-21T00:00:00Z",
       "live_score": {
-        "agreement": 0.8986,
+        "agreement": 0.8991,
         "basis": "shares pre-window",
-        "as_of": "2026-12-11T06:30:04Z",
-        "window_from": "2026-12-04",
-        "window_to": "2026-12-10"
+        "as_of": "2026-12-12T06:30:00Z",
+        "window_from": "2026-12-05",
+        "window_to": "2026-12-11"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -47935,11 +47961,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-21T00:00:00Z",
       "live_score": {
-        "agreement": 0.9702,
+        "agreement": 0.971,
         "basis": "shares pre-window",
-        "as_of": "2026-12-11T06:30:04Z",
-        "window_from": "2026-12-04",
-        "window_to": "2026-12-10"
+        "as_of": "2026-12-12T06:30:00Z",
+        "window_from": "2026-12-05",
+        "window_to": "2026-12-11"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -48012,11 +48038,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-21T00:00:00Z",
       "live_score": {
-        "agreement": 0.9716,
+        "agreement": 0.9726,
         "basis": "shares pre-window",
-        "as_of": "2026-12-11T06:30:04Z",
-        "window_from": "2026-12-04",
-        "window_to": "2026-12-10"
+        "as_of": "2026-12-12T06:30:00Z",
+        "window_from": "2026-12-05",
+        "window_to": "2026-12-11"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -48089,11 +48115,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-21T00:00:00Z",
       "live_score": {
-        "agreement": 0.9465,
+        "agreement": 0.9448,
         "basis": "shares pre-window",
-        "as_of": "2026-12-11T06:30:04Z",
-        "window_from": "2026-12-04",
-        "window_to": "2026-12-10"
+        "as_of": "2026-12-12T06:30:00Z",
+        "window_from": "2026-12-05",
+        "window_to": "2026-12-11"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -48166,11 +48192,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-21T00:00:00Z",
       "live_score": {
-        "agreement": 0.8891,
+        "agreement": 0.891,
         "basis": "shares pre-window",
-        "as_of": "2026-12-11T06:30:04Z",
-        "window_from": "2026-12-04",
-        "window_to": "2026-12-10"
+        "as_of": "2026-12-12T06:30:00Z",
+        "window_from": "2026-12-05",
+        "window_to": "2026-12-11"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -48243,11 +48269,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-21T00:00:00Z",
       "live_score": {
-        "agreement": 0.9509,
+        "agreement": 0.9503,
         "basis": "shares pre-window",
-        "as_of": "2026-12-11T06:30:04Z",
-        "window_from": "2026-12-04",
-        "window_to": "2026-12-10"
+        "as_of": "2026-12-12T06:30:00Z",
+        "window_from": "2026-12-05",
+        "window_to": "2026-12-11"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -48320,11 +48346,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-21T00:00:00Z",
       "live_score": {
-        "agreement": 0.9559,
+        "agreement": 0.955,
         "basis": "shares pre-window",
-        "as_of": "2026-12-11T06:30:04Z",
-        "window_from": "2026-12-04",
-        "window_to": "2026-12-10"
+        "as_of": "2026-12-12T06:30:00Z",
+        "window_from": "2026-12-05",
+        "window_to": "2026-12-11"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -48397,11 +48423,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-21T00:00:00Z",
       "live_score": {
-        "agreement": 0.9427,
+        "agreement": 0.9425,
         "basis": "shares pre-window",
-        "as_of": "2026-12-11T06:30:04Z",
-        "window_from": "2026-12-04",
-        "window_to": "2026-12-10"
+        "as_of": "2026-12-12T06:30:00Z",
+        "window_from": "2026-12-05",
+        "window_to": "2026-12-11"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -48474,11 +48500,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-21T00:00:00Z",
       "live_score": {
-        "agreement": 0.9807,
+        "agreement": 0.9816,
         "basis": "shares pre-window",
-        "as_of": "2026-12-11T06:30:04Z",
-        "window_from": "2026-12-04",
-        "window_to": "2026-12-10"
+        "as_of": "2026-12-12T06:30:00Z",
+        "window_from": "2026-12-05",
+        "window_to": "2026-12-11"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -48551,11 +48577,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-21T00:00:00Z",
       "live_score": {
-        "agreement": 0.9669,
+        "agreement": 0.9668,
         "basis": "shares pre-window",
-        "as_of": "2026-12-11T06:30:04Z",
-        "window_from": "2026-12-04",
-        "window_to": "2026-12-10"
+        "as_of": "2026-12-12T06:30:00Z",
+        "window_from": "2026-12-05",
+        "window_to": "2026-12-11"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -48628,11 +48654,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-21T00:00:00Z",
       "live_score": {
-        "agreement": 0.9557,
+        "agreement": 0.9533,
         "basis": "shares pre-window",
-        "as_of": "2026-12-11T06:30:04Z",
-        "window_from": "2026-12-04",
-        "window_to": "2026-12-10"
+        "as_of": "2026-12-12T06:30:00Z",
+        "window_from": "2026-12-05",
+        "window_to": "2026-12-11"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -48705,11 +48731,11 @@
       "live_priority": 0,
       "resolves_utc": "2026-12-21T00:00:00Z",
       "live_score": {
-        "agreement": 0.9863,
+        "agreement": 0.986,
         "basis": "shares pre-window",
-        "as_of": "2026-12-11T06:30:04Z",
-        "window_from": "2026-12-04",
-        "window_to": "2026-12-10"
+        "as_of": "2026-12-12T06:30:00Z",
+        "window_from": "2026-12-05",
+        "window_to": "2026-12-11"
       },
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -53792,7 +53818,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-12T05:55:43+00:00",
-    "checked_at": "2026-12-12T06:05:09.665048+00:00",
+    "checked_at": "2026-12-12T08:05:46.669155+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
