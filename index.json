@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-12T08:15:04Z",
+  "as_of": "2026-12-12T12:12:26Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-12T07:56:12Z",
-  "chain_head_sha256": "92314206c5e9f3529976ef54e7615016036c611586fbfd0cd0a84e40076f1f6d",
+  "latest_event_at": "2026-12-12T12:12:21Z",
+  "chain_head_sha256": "19475b21bf85d7a005c0fb696df08d6a573a0b41dfe3e5c57dbcf91c860355d5",
   "proof_only_entries": 11,
   "counts": {
-    "targets": 511,
+    "targets": 512,
     "targets_scored": 165,
-    "targets_pending": 309,
+    "targets_pending": 310,
     "targets_not_scoreable": 37,
-    "entries": 6765,
-    "batches": 786,
+    "entries": 6885,
+    "batches": 787,
     "entries_scored": 2074,
-    "entries_pending": 4384,
+    "entries_pending": 4504,
     "entries_not_scoreable": 307,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2552,
+    "forecasts_locked": 2672,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -270,8 +270,8 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 5057,
-    "stated_intent": 790,
+    "attitude": 5157,
+    "stated_intent": 810,
     "behaviour": 918
   },
   "results_by_evidence_type": {
@@ -46936,6 +46936,160 @@
       ]
     },
     {
+      "target_id": "gb-yougov-trackers-2026-12-13",
+      "survey": "YouGov GB weekly trackers (government approval, most important issues, Westminster voting intention)",
+      "publisher": "YouGov (voting intention commissioned by The Times and Sky News)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yougov.png",
+          "alt": "YouGov",
+          "width": 128,
+          "height": 128
+        }
+      ],
+      "display": {
+        "label": "Political Opinions",
+        "country": "United Kingdom",
+        "country_code": "gb",
+        "topic": "Politics",
+        "source": "YouGov",
+        "categories": [
+          "Attitude",
+          "Stated intent"
+        ]
+      },
+      "audience": {
+        "sample": "YouGov, an online opt-in panel of GB adults aged 18+, sampled and weighted to be representative of GB adults (age, sex, region, social grade, 2024 general election vote, EU referendum vote); YouGov weekly tracker survey, December 2026",
+        "n": 1797,
+        "field_period": "13-14 December 2026",
+        "composition": [
+          {
+            "label": "Age",
+            "values": [
+              {
+                "label": "18-24",
+                "share": 0.109
+              },
+              {
+                "label": "25-49",
+                "share": 0.417
+              },
+              {
+                "label": "50-64",
+                "share": 0.241
+              },
+              {
+                "label": "65+",
+                "share": 0.233
+              }
+            ]
+          },
+          {
+            "label": "Sex",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.486
+              },
+              {
+                "label": "Female",
+                "share": 0.514
+              }
+            ]
+          },
+          {
+            "label": "Region",
+            "values": [
+              {
+                "label": "London",
+                "share": 0.121
+              },
+              {
+                "label": "Rest of South",
+                "share": 0.343
+              },
+              {
+                "label": "Midlands",
+                "share": 0.164
+              },
+              {
+                "label": "North",
+                "share": 0.237
+              },
+              {
+                "label": "Scotland",
+                "share": 0.087
+              },
+              {
+                "label": "Wales",
+                "share": 0.048
+              }
+            ]
+          }
+        ],
+        "subgroups": [
+          "Age 18-24",
+          "Age 25-49",
+          "Age 50-64",
+          "Age 65+",
+          "Men",
+          "Women",
+          "London",
+          "Rest of South",
+          "Midlands",
+          "North",
+          "Scotland",
+          "Wales",
+          "2024 Conservative voters",
+          "2024 Labour voters",
+          "2024 Liberal Democrat voters",
+          "2016 Remain voters",
+          "2016 Leave voters",
+          "Social grade ABC1",
+          "Social grade C2DE"
+        ],
+        "label": "GB adults"
+      },
+      "wave": "Weekly wave expected 13-14 December 2026 (B0: 6-7 December 2026, the latest published wave at build time)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude",
+        "stated_intent"
+      ],
+      "cutoff_utc": "2026-12-12T18:00:00Z",
+      "first_lock_utc": "2026-12-12T12:12:21Z",
+      "released_at": null,
+      "publication_url": "https://yougov.com/en-gb/trackers/government-approval",
+      "forecasts_count": 120,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/gb-yougov-trackers-2026-12-13/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "gb-yougov-trackers-2026-12-13__anchored3__20261212T121221755500Z__s6776",
+          "locked_at": "2026-12-12T12:12:21Z",
+          "entries": 120,
+          "merkle_root": "9d7e32309f75d19bb2d56d884667795d30da834786ec795eca18787e2660dc1a",
+          "manifest": "proofs/batches/gb-yougov-trackers-2026-12-13__anchored3__20261212T121221755500Z__s6776.json",
+          "manifest_sha256": "6096d7297608804d5c4871a4c2907eb35668b977abe100fd4f3f2dc9ec887433",
+          "ots_proof": "proofs/batches/gb-yougov-trackers-2026-12-13__anchored3__20261212T121221755500Z__s6776.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-gamefaqs-10495",
       "survey": "GameFAQs Poll of the Day",
       "publisher": "GameFAQs (GameSpot)",
@@ -53818,7 +53972,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-12T05:55:43+00:00",
-    "checked_at": "2026-12-12T08:05:46.669155+00:00",
+    "checked_at": "2026-12-12T12:05:34.158398+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
