@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-12T12:12:26Z",
+  "as_of": "2026-12-12T12:26:21Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-12T12:12:21Z",
-  "chain_head_sha256": "19475b21bf85d7a005c0fb696df08d6a573a0b41dfe3e5c57dbcf91c860355d5",
+  "latest_event_at": "2026-12-12T12:23:54Z",
+  "chain_head_sha256": "bed95176b7af595e90b6e94b0641c85f80b34abd837a1461fad09c043d2bae5d",
   "proof_only_entries": 11,
   "counts": {
     "targets": 512,
     "targets_scored": 165,
     "targets_pending": 310,
     "targets_not_scoreable": 37,
-    "entries": 6885,
-    "batches": 787,
+    "entries": 7125,
+    "batches": 789,
     "entries_scored": 2074,
-    "entries_pending": 4504,
+    "entries_pending": 4744,
     "entries_not_scoreable": 307,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 1899,
+        "forecasts_locked": 2019,
         "scored": {
           "surveys": 45,
           "questions": 171,
@@ -176,7 +176,7 @@
       },
       "research-3": {
         "label": "Additional research forecast 3",
-        "forecasts_locked": 562,
+        "forecasts_locked": 682,
         "scored": {
           "surveys": 7,
           "questions": 52,
@@ -270,8 +270,8 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 5157,
-    "stated_intent": 810,
+    "attitude": 5357,
+    "stated_intent": 850,
     "behaviour": 918
   },
   "results_by_evidence_type": {
@@ -47064,12 +47064,16 @@
       "first_lock_utc": "2026-12-12T12:12:21Z",
       "released_at": null,
       "publication_url": "https://yougov.com/en-gb/trackers/government-approval",
-      "forecasts_count": 120,
+      "forecasts_count": 360,
       "variants": [
-        "mosaic"
+        "research-1",
+        "mosaic",
+        "research-3"
       ],
       "forecasts": {
-        "mosaic": "forecasts/gb-yougov-trackers-2026-12-13/mosaic.json"
+        "research-1": "forecasts/gb-yougov-trackers-2026-12-13/research-1.json",
+        "mosaic": "forecasts/gb-yougov-trackers-2026-12-13/mosaic.json",
+        "research-3": "forecasts/gb-yougov-trackers-2026-12-13/research-3.json"
       },
       "results": null,
       "batches": [
@@ -47081,6 +47085,34 @@
           "manifest": "proofs/batches/gb-yougov-trackers-2026-12-13__anchored3__20261212T121221755500Z__s6776.json",
           "manifest_sha256": "6096d7297608804d5c4871a4c2907eb35668b977abe100fd4f3f2dc9ec887433",
           "ots_proof": "proofs/batches/gb-yougov-trackers-2026-12-13__anchored3__20261212T121221755500Z__s6776.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "gb-yougov-trackers-2026-12-13__20261212T122343812999Z__s6896",
+          "locked_at": "2026-12-12T12:23:43Z",
+          "entries": 120,
+          "merkle_root": "30e5d2db2ddf2bf051168f1e66521324e7d4615ab7f8b785f9334a7029b78409",
+          "manifest": "proofs/batches/gb-yougov-trackers-2026-12-13__20261212T122343812999Z__s6896.json",
+          "manifest_sha256": "014656790726a7339e1dc95ec91695c2ef11a6e9fa8e26dc272321b706d3916f",
+          "ots_proof": "proofs/batches/gb-yougov-trackers-2026-12-13__20261212T122343812999Z__s6896.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "gb-yougov-trackers-2026-12-13__blend__20261212T122354965357Z__s7016",
+          "locked_at": "2026-12-12T12:23:54Z",
+          "entries": 120,
+          "merkle_root": "5430cb22b2dfe0f0f24fd3b92766f4c5127f8499fe7b39136bc322c6ad1d4965",
+          "manifest": "proofs/batches/gb-yougov-trackers-2026-12-13__blend__20261212T122354965357Z__s7016.json",
+          "manifest_sha256": "3007a6af509404b569f2a1582624b436fed35257dc666bcf904c7c27396a4be9",
+          "ots_proof": "proofs/batches/gb-yougov-trackers-2026-12-13__blend__20261212T122354965357Z__s7016.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
