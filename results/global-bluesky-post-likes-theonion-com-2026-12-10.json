@@ -1,0 +1,82 @@
+{
+  "target_id": "global-bluesky-post-likes-theonion-com-2026-12-10",
+  "survey": "Bluesky post likes: The Onion (@theonion.com), post of 10 December 2026, count 48 hours after posting",
+  "status": "scored",
+  "released_at": "2026-12-12T15:05:00Z",
+  "source_url": "https://bsky.app/profile/did:plc:a4pqq234yw7fqbddawjo7y35/post/3n4d5f47a6f25",
+  "scored_at": "2026-12-12T15:06:30Z",
+  "results_sha256": "788987298755a5aac3ea6c75bed624394e93bd795993f5fb75bb201ab35c9b1a",
+  "released_values_public": true,
+  "licence_note": "Bluesky post likes and reposts series (targets/series_bluesky_posts_2026.md). Public like and repost counts of one daily post of six news and brand accounts, read from the public, unauthenticated Bluesky AppView API, published with a link to the post. Owner standing rule: public research sources publish without asking; covers every release of this series.",
+  "publication": {
+    "status": "journalistic_publication",
+    "reviewed_on": "2026-11-29",
+    "source_url": "https://bsky.app",
+    "terms": [
+      {
+        "label": "Bluesky Developer Guidelines",
+        "url": "https://docs.bsky.app/docs/support/developer-guidelines"
+      },
+      {
+        "label": "Bluesky Terms of Service",
+        "url": "https://bsky.social/about/support/tos"
+      },
+      {
+        "label": "public.api.bsky.app robots.txt (crawling the public API is allowed)",
+        "url": "https://public.api.bsky.app/robots.txt"
+      }
+    ],
+    "note": "Bluesky post likes and reposts series (targets/series_bluesky_posts_2026.md). Public like and repost counts of one daily post of six news and brand accounts, read from the public, unauthenticated Bluesky AppView API, published with a link to the post. Owner standing rule: public research sources publish without asking; covers every release of this series.",
+    "decision_basis": "Publication of public post counts read through the open AT Protocol API for research comparison, under the owner's standing rule for public research sources (29 Nov 2026). Bluesky's robots.txt allows crawling the public API; no interaction is generated. This is not a claim of a licence."
+  },
+  "summary": {},
+  "summary_by_evidence_type": {
+    "behaviour": {
+      "mosaic": {
+        "overall": {
+          "n": 1,
+          "n_distribution": 0,
+          "tvd": null,
+          "mae_pp": null,
+          "numeric": {
+            "n": 1,
+            "abs_error": 2506.776,
+            "pct_error": 276.381036
+          }
+        },
+        "subgroups": null,
+        "all": {
+          "n": 1,
+          "n_distribution": 0,
+          "tvd": null,
+          "mae_pp": null,
+          "numeric": {
+            "n": 1,
+            "abs_error": 2506.776,
+            "pct_error": 276.381036
+          }
+        }
+      }
+    }
+  },
+  "items": [
+    {
+      "entry_id": "global-bluesky-post-likes-theonion-com-2026-12-10__likes__overall__r1",
+      "entry_sha256": "9ccf7e1de4e296d9dc10b999355dcc2f4cefc9017bda5b31ea56d41b7b56abbf",
+      "variant": "mosaic",
+      "question_id": "likes",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored_numeric",
+      "evidence_type": "behaviour",
+      "numeric": {
+        "unit": "Bluesky likes",
+        "point": 3413.776,
+        "abs_error": 2506.776,
+        "pct_error": 276.381036,
+        "actual": 907.0
+      },
+      "released_values_public": true
+    }
+  ]
+}

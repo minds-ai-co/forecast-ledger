@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Bluesky users who see the post (worldwide)",
     "n": null,
@@ -19,7 +19,43 @@
       "entry_sha256": "3092eb2e916586762d2719b1914e96f61bf7164b422633ff3d7b38fd3cacbe2a",
       "seq": 6476,
       "batch_id": "global-bluesky-post-reposts-washingtonpost-com-2026-12-10__20261210T150614841579Z__s6476",
-      "locked_at": "2026-12-10T15:06:14Z"
+      "locked_at": "2026-12-10T15:06:14Z",
+      "state": "scored",
+      "question": {
+        "id": "reposts",
+        "text": "Bluesky reposts 48 hours after posting",
+        "type": "ordinal",
+        "options": [
+          "Under 10",
+          "10 to 29",
+          "30 to 99",
+          "100 to 299",
+          "300 to 999",
+          "1,000 to 2,999",
+          "3,000 to 9,999",
+          "10,000 or more"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.035,
+        0.13,
+        0.31000000000000005,
+        0.28500000000000003,
+        0.16,
+        0.05500000000000001,
+        0.0175,
+        0.0075
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

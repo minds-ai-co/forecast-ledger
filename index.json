@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-12T12:26:21Z",
+  "as_of": "2026-12-12T15:07:10Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-12T12:23:54Z",
-  "chain_head_sha256": "bed95176b7af595e90b6e94b0641c85f80b34abd837a1461fad09c043d2bae5d",
+  "latest_event_at": "2026-12-12T15:07:08Z",
+  "chain_head_sha256": "de28de65c5d02628340e3b1e685364e7eaba592c97d23d5f2d87afc0411f12b7",
   "proof_only_entries": 11,
   "counts": {
-    "targets": 512,
-    "targets_scored": 165,
-    "targets_pending": 310,
+    "targets": 514,
+    "targets_scored": 173,
+    "targets_pending": 304,
     "targets_not_scoreable": 37,
-    "entries": 7125,
-    "batches": 789,
-    "entries_scored": 2074,
-    "entries_pending": 4744,
+    "entries": 7127,
+    "batches": 791,
+    "entries_scored": 2082,
+    "entries_pending": 4738,
     "entries_not_scoreable": 307,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2672,
+    "forecasts_locked": 2674,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 5357,
     "stated_intent": 850,
-    "behaviour": 918
+    "behaviour": 920
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -662,14 +662,14 @@
     "behaviour": {
       "research-1": {
         "overall": {
-          "n": 97,
+          "n": 105,
           "n_distribution": 21,
           "tvd": 0.295556,
           "mae_pp": 5.21053,
           "numeric": {
-            "n": 76,
-            "abs_error": 941.311449,
-            "pct_error": 1159.589534
+            "n": 84,
+            "abs_error": 929.203644,
+            "pct_error": 1316.027715
           }
         },
         "subgroups": {
@@ -679,14 +679,14 @@
           "mae_pp": 14.720017
         },
         "all": {
-          "n": 121,
+          "n": 129,
           "n_distribution": 45,
           "tvd": 0.255686,
           "mae_pp": 10.282256,
           "numeric": {
-            "n": 76,
-            "abs_error": 941.311449,
-            "pct_error": 1159.589534
+            "n": 84,
+            "abs_error": 929.203644,
+            "pct_error": 1316.027715
           }
         }
       },
@@ -43306,9 +43306,9 @@
         "label": "Bluesky users"
       },
       "wave": "2026-12-10",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -43316,7 +43316,7 @@
       ],
       "cutoff_utc": "2026-12-10T16:30:30Z",
       "first_lock_utc": "2026-12-10T15:05:24Z",
-      "released_at": null,
+      "released_at": "2026-12-12T15:05:00Z",
       "publication_url": "https://bsky.app/profile/did:plc:a4pqq234yw7fqbddawjo7y35/post/3n4d5f47a6f25",
       "forecasts_count": 1,
       "variants": [
@@ -43325,7 +43325,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-bluesky-post-likes-theonion-com-2026-12-10/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-bluesky-post-likes-theonion-com-2026-12-10.json",
       "batches": [
         {
           "batch_id": "global-bluesky-post-likes-theonion-com-2026-12-10__20261210T150524211234Z__s6473",
@@ -43341,7 +43341,27 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.0,
+          "sums": {
+            "crps": 943.1063565,
+            "error": 2506.776
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        }
+      ],
+      "series": "global-bluesky-post-likes-theonion-com"
     },
     {
       "target_id": "global-bluesky-post-reposts-theonion-com-2026-12-10",
@@ -43374,9 +43394,9 @@
         "label": "Bluesky users"
       },
       "wave": "2026-12-10",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -43384,7 +43404,7 @@
       ],
       "cutoff_utc": "2026-12-10T16:30:30Z",
       "first_lock_utc": "2026-12-10T15:05:42Z",
-      "released_at": null,
+      "released_at": "2026-12-12T15:05:00Z",
       "publication_url": "https://bsky.app/profile/did:plc:a4pqq234yw7fqbddawjo7y35/post/3n4d5f47a6f25",
       "forecasts_count": 1,
       "variants": [
@@ -43393,7 +43413,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-bluesky-post-reposts-theonion-com-2026-12-10/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-bluesky-post-reposts-theonion-com-2026-12-10.json",
       "batches": [
         {
           "batch_id": "global-bluesky-post-reposts-theonion-com-2026-12-10__20261210T150542025717Z__s6474",
@@ -43409,7 +43429,27 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.0,
+          "sums": {
+            "crps": 188.57831875,
+            "error": 643.8175
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        }
+      ],
+      "series": "global-bluesky-post-reposts-theonion-com"
     },
     {
       "target_id": "global-bluesky-post-likes-washingtonpost-com-2026-12-10",
@@ -43442,9 +43482,9 @@
         "label": "Bluesky users"
       },
       "wave": "2026-12-10",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -43452,7 +43492,7 @@
       ],
       "cutoff_utc": "2026-12-10T16:30:37Z",
       "first_lock_utc": "2026-12-10T15:05:58Z",
-      "released_at": null,
+      "released_at": "2026-12-12T15:05:00Z",
       "publication_url": "https://bsky.app/profile/did:plc:k5nskatzhyxersjilvtnz4lh/post/3n4d5fd3t7x26",
       "forecasts_count": 1,
       "variants": [
@@ -43461,7 +43501,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-bluesky-post-likes-washingtonpost-com-2026-12-10/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-bluesky-post-likes-washingtonpost-com-2026-12-10.json",
       "batches": [
         {
           "batch_id": "global-bluesky-post-likes-washingtonpost-com-2026-12-10__20261210T150558089112Z__s6475",
@@ -43477,7 +43517,27 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.0,
+          "sums": {
+            "crps": 264.3685125,
+            "error": 907.145
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        }
+      ],
+      "series": "global-bluesky-post-likes-washingtonpost-com"
     },
     {
       "target_id": "global-bluesky-post-reposts-washingtonpost-com-2026-12-10",
@@ -43510,9 +43570,9 @@
         "label": "Bluesky users"
       },
       "wave": "2026-12-10",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -43520,7 +43580,7 @@
       ],
       "cutoff_utc": "2026-12-10T16:30:37Z",
       "first_lock_utc": "2026-12-10T15:06:14Z",
-      "released_at": null,
+      "released_at": "2026-12-12T15:05:00Z",
       "publication_url": "https://bsky.app/profile/did:plc:k5nskatzhyxersjilvtnz4lh/post/3n4d5fd3t7x26",
       "forecasts_count": 1,
       "variants": [
@@ -43529,7 +43589,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-bluesky-post-reposts-washingtonpost-com-2026-12-10/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-bluesky-post-reposts-washingtonpost-com-2026-12-10.json",
       "batches": [
         {
           "batch_id": "global-bluesky-post-reposts-washingtonpost-com-2026-12-10__20261210T150614841579Z__s6476",
@@ -43545,7 +43605,27 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.0,
+          "sums": {
+            "crps": 91.2199,
+            "error": 460.365
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        }
+      ],
+      "series": "global-bluesky-post-reposts-washingtonpost-com"
     },
     {
       "target_id": "global-bluesky-post-likes-cnn-com-2026-12-10",
@@ -43578,9 +43658,9 @@
         "label": "Bluesky users"
       },
       "wave": "2026-12-10",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -43588,7 +43668,7 @@
       ],
       "cutoff_utc": "2026-12-10T16:30:38Z",
       "first_lock_utc": "2026-12-10T15:06:30Z",
-      "released_at": null,
+      "released_at": "2026-12-12T15:05:00Z",
       "publication_url": "https://bsky.app/profile/did:plc:dzezcmpb3fhcpns4n4xm4ur5/post/3n4d5fdbguj2d",
       "forecasts_count": 1,
       "variants": [
@@ -43597,7 +43677,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-bluesky-post-likes-cnn-com-2026-12-10/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-bluesky-post-likes-cnn-com-2026-12-10.json",
       "batches": [
         {
           "batch_id": "global-bluesky-post-likes-cnn-com-2026-12-10__20261210T150630937770Z__s6477",
@@ -43613,7 +43693,27 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.0,
+          "sums": {
+            "crps": 71.7624,
+            "error": 291.125
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        }
+      ],
+      "series": "global-bluesky-post-likes-cnn-com"
     },
     {
       "target_id": "global-bluesky-post-reposts-cnn-com-2026-12-10",
@@ -43646,9 +43746,9 @@
         "label": "Bluesky users"
       },
       "wave": "2026-12-10",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -43656,7 +43756,7 @@
       ],
       "cutoff_utc": "2026-12-10T16:30:38Z",
       "first_lock_utc": "2026-12-10T15:06:48Z",
-      "released_at": null,
+      "released_at": "2026-12-12T15:05:00Z",
       "publication_url": "https://bsky.app/profile/did:plc:dzezcmpb3fhcpns4n4xm4ur5/post/3n4d5fdbguj2d",
       "forecasts_count": 1,
       "variants": [
@@ -43665,7 +43765,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-bluesky-post-reposts-cnn-com-2026-12-10/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-bluesky-post-reposts-cnn-com-2026-12-10.json",
       "batches": [
         {
           "batch_id": "global-bluesky-post-reposts-cnn-com-2026-12-10__20261210T150648422002Z__s6478",
@@ -43681,7 +43781,27 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.0,
+          "sums": {
+            "crps": 26.92200525,
+            "error": 152.9235
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        }
+      ],
+      "series": "global-bluesky-post-reposts-cnn-com"
     },
     {
       "target_id": "global-bluesky-post-likes-nytimes-com-2026-12-10",
@@ -43714,9 +43834,9 @@
         "label": "Bluesky users"
       },
       "wave": "2026-12-10",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -43724,7 +43844,7 @@
       ],
       "cutoff_utc": "2026-12-10T16:32:32Z",
       "first_lock_utc": "2026-12-10T15:07:08Z",
-      "released_at": null,
+      "released_at": "2026-12-12T15:05:00Z",
       "publication_url": "https://bsky.app/profile/did:plc:eclio37ymobqex2ncko63h4r/post/3n4d5iqm24624",
       "forecasts_count": 1,
       "variants": [
@@ -43733,7 +43853,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-bluesky-post-likes-nytimes-com-2026-12-10/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-bluesky-post-likes-nytimes-com-2026-12-10.json",
       "batches": [
         {
           "batch_id": "global-bluesky-post-likes-nytimes-com-2026-12-10__20261210T150708863642Z__s6479",
@@ -43749,7 +43869,27 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.0,
+          "sums": {
+            "crps": 403.086975,
+            "error": 1217.36
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        }
+      ],
+      "series": "global-bluesky-post-likes-nytimes-com"
     },
     {
       "target_id": "global-bluesky-post-reposts-nytimes-com-2026-12-10",
@@ -43782,9 +43922,9 @@
         "label": "Bluesky users"
       },
       "wave": "2026-12-10",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -43792,7 +43932,7 @@
       ],
       "cutoff_utc": "2026-12-10T16:32:32Z",
       "first_lock_utc": "2026-12-10T15:07:25Z",
-      "released_at": null,
+      "released_at": "2026-12-12T15:05:00Z",
       "publication_url": "https://bsky.app/profile/did:plc:eclio37ymobqex2ncko63h4r/post/3n4d5iqm24624",
       "forecasts_count": 1,
       "variants": [
@@ -43801,7 +43941,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-bluesky-post-reposts-nytimes-com-2026-12-10/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-bluesky-post-reposts-nytimes-com-2026-12-10.json",
       "batches": [
         {
           "batch_id": "global-bluesky-post-reposts-nytimes-com-2026-12-10__20261210T150725845597Z__s6480",
@@ -43817,7 +43957,27 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.0,
+          "sums": {
+            "crps": 84.331789,
+            "error": 333.924
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        }
+      ],
+      "series": "global-bluesky-post-reposts-nytimes-com"
     },
     {
       "target_id": "global-bluesky-post-likes-npr-org-2026-12-10",
@@ -46927,6 +47087,142 @@
           "manifest": "proofs/batches/readerpoll-yahoo-jp-78457__20261206T030811863228Z__s6298.json",
           "manifest_sha256": "ada67a0c375685860b360695c940032ab6f50efc30e5c69e22fb23a5251ad8b3",
           "ots_proof": "proofs/batches/readerpoll-yahoo-jp-78457__20261206T030811863228Z__s6298.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-post-likes-cnn-com-2026-12-12",
+      "survey": "Bluesky post likes: CNN (@cnn.com), post of 12 December 2026, count 48 hours after posting",
+      "publisher": "Bluesky (public post counts)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "CNN Bluesky Post Likes, 12 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who see the post (worldwide)",
+        "n": null,
+        "field_period": "12 Dec 2026 15:00 UTC (posted) to 14 Dec 2026 15:00 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-12",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-12T16:30:25Z",
+      "first_lock_utc": "2026-12-12T15:05:25Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:dzezcmpb3fhcpns4n4xm4ur5/post/3n4i6crw6mk2w",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-post-likes-cnn-com-2026-12-12/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-post-likes-cnn-com-2026-12-12__20261212T150525607218Z__s7136",
+          "locked_at": "2026-12-12T15:05:25Z",
+          "entries": 1,
+          "merkle_root": "fab2fbd989fcb8468ea9a783786c9fe530207161d2458943a58dd8f5a55766bf",
+          "manifest": "proofs/batches/global-bluesky-post-likes-cnn-com-2026-12-12__20261212T150525607218Z__s7136.json",
+          "manifest_sha256": "32c00db6f42798afc5c6ac8849656ea2768d6ced197c39258bdf7245e9028ef5",
+          "ots_proof": "proofs/batches/global-bluesky-post-likes-cnn-com-2026-12-12__20261212T150525607218Z__s7136.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-bluesky-post-reposts-cnn-com-2026-12-12",
+      "survey": "Bluesky post reposts: CNN (@cnn.com), post of 12 December 2026, count 48 hours after posting",
+      "publisher": "Bluesky (public post counts)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/bluesky.png",
+          "alt": "Bluesky",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "CNN Bluesky Post Reposts, 12 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Bluesky",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Bluesky users who see the post (worldwide)",
+        "n": null,
+        "field_period": "12 Dec 2026 15:00 UTC (posted) to 14 Dec 2026 15:00 UTC",
+        "composition": [],
+        "subgroups": [],
+        "label": "Bluesky users"
+      },
+      "wave": "2026-12-12",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-12T16:30:25Z",
+      "first_lock_utc": "2026-12-12T15:05:59Z",
+      "released_at": null,
+      "publication_url": "https://bsky.app/profile/did:plc:dzezcmpb3fhcpns4n4xm4ur5/post/3n4i6crw6mk2w",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-bluesky-post-reposts-cnn-com-2026-12-12/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-bluesky-post-reposts-cnn-com-2026-12-12__20261212T150559641623Z__s7137",
+          "locked_at": "2026-12-12T15:05:59Z",
+          "entries": 1,
+          "merkle_root": "74b3c8de18de31acb3729b0542c35e67a4bc1e45b9e70abcbaa982408dce746e",
+          "manifest": "proofs/batches/global-bluesky-post-reposts-cnn-com-2026-12-12__20261212T150559641623Z__s7137.json",
+          "manifest_sha256": "0984381b4ae088f5ee61227f3c3d8c4c6b25ab54a0e1b7a1a9a92bfba2956a4d",
+          "ots_proof": "proofs/batches/global-bluesky-post-reposts-cnn-com-2026-12-12__20261212T150559641623Z__s7137.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
@@ -54004,7 +54300,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-12T05:55:43+00:00",
-    "checked_at": "2026-12-12T12:05:34.158398+00:00",
+    "checked_at": "2026-12-12T15:05:23.658777+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
