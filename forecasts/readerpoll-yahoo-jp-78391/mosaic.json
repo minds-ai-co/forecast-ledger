@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "f2004674bc7107e13154e79a939b47dcdc9109b9ec2584f461745fec0740d1c1",
       "seq": 5902,
       "batch_id": "readerpoll-yahoo-jp-78391__20261205T040805740414Z__s5902",
-      "locked_at": "2026-12-05T04:08:05Z"
+      "locked_at": "2026-12-05T04:08:05Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "公共インフラの安全性確保について、何が重要だと思いますか？",
+        "type": "categorical",
+        "options": [
+          "施工・納入プロセスの透明化",
+          "資材基準や管理ルールの定期的な見直し",
+          "不良資材の混入防止を徹底",
+          "施設全体の強度確認・安全点検",
+          "その他／分からない"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.365,
+        0.17,
+        0.245,
+        0.195,
+        0.025
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

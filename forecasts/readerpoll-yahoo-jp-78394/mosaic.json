@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "adf3d1f12dddfeb5578c79e2b89a0db912439d406adddde4824526d6a80b5fa3",
       "seq": 5903,
       "batch_id": "readerpoll-yahoo-jp-78394__20261205T040837434345Z__s5903",
-      "locked_at": "2026-12-05T04:08:37Z"
+      "locked_at": "2026-12-05T04:08:37Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "日本ラグビー協会の「殿堂」創設、どう思いますか？",
+        "type": "categorical",
+        "options": [
+          "功労者の再評価に期待したい",
+          "その他／分からない",
+          "歴史や功績を伝える良い試み",
+          "人気向上やファン拡大に期待",
+          "公平で透明な選出に注目"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.19,
+        0.07500000000000001,
+        0.46499999999999997,
+        0.11,
+        0.16
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

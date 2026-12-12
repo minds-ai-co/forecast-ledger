@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "cd6fece7532b36fd749c8a6369e3fcd9f8cd3cb07eb1bcfebc98c3050d38a55f",
       "seq": 5905,
       "batch_id": "readerpoll-yahoo-jp-78400__20261205T040918563409Z__s5905",
-      "locked_at": "2026-12-05T04:09:18Z"
+      "locked_at": "2026-12-05T04:09:18Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "元西武・渡部健人選手の現役引退、どう思いますか？",
+        "type": "categorical",
+        "options": [
+          "その他／分からない",
+          "これまでの挑戦やプレーをねぎらいたい",
+          "次のステージや第二の人生での活躍を応援したい",
+          "ドラフト上位入団からの決断に寂しさを感じる",
+          "持ち前の長打力や印象的な場面が思い出される"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.16,
+        0.14,
+        0.34,
+        0.28,
+        0.08
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
