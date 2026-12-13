@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "861d16a19cc880476e7765193d800ef97568f030b937c5fbac823565e3f53880",
       "seq": 6295,
       "batch_id": "readerpoll-yahoo-jp-78445__20261206T020807227769Z__s6295",
-      "locked_at": "2026-12-06T02:08:07Z"
+      "locked_at": "2026-12-06T02:08:07Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "上田綺世選手の公式戦3戦連続ゴール、どう思いますか？",
+        "type": "categorical",
+        "options": [
+          "安定した得点力が頼もしい",
+          "日本代表での活躍も楽しみ",
+          "さらなるゴール量産に期待したい",
+          "このまま好調を維持してほしい",
+          "その他／分からない"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.34,
+        0.31,
+        0.16999999999999998,
+        0.14500000000000002,
+        0.035
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
