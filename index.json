@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-13T03:14:36Z",
+  "as_of": "2026-12-13T04:28:30Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-13T03:08:05Z",
-  "chain_head_sha256": "3f1c55ccd05c10d815e4d95e1fce0aa02f3e7f8ef0057025b1c7d7a3b77b21a4",
+  "latest_event_at": "2026-12-13T04:28:21Z",
+  "chain_head_sha256": "9342c93f32af1e171e2a1bbdb4593b12e566a67a7ab71c04a18db3084d6c8897",
   "proof_only_entries": 11,
   "counts": {
-    "targets": 529,
+    "targets": 530,
     "targets_scored": 177,
-    "targets_pending": 310,
+    "targets_pending": 311,
     "targets_not_scoreable": 42,
-    "entries": 7142,
-    "batches": 806,
+    "entries": 7143,
+    "batches": 807,
     "entries_scored": 2086,
-    "entries_pending": 4744,
+    "entries_pending": 4745,
     "entries_not_scoreable": 312,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2689,
+    "forecasts_locked": 2690,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 5362,
     "stated_intent": 850,
-    "behaviour": 930
+    "behaviour": 931
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -52713,6 +52713,74 @@
       ]
     },
     {
+      "target_id": "us-tsa-checkpoint-travelers-day-2026-12-20",
+      "survey": "US air travel: TSA checkpoint travelers, 20 Dec 2026",
+      "publisher": "US Transportation Security Administration (TSA checkpoint travel numbers)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/tsa.png",
+          "alt": "Transportation Security Administration",
+          "width": 48,
+          "height": 48
+        }
+      ],
+      "display": {
+        "label": "US Air Travelers, 20 Dec",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Travel",
+        "source": "TSA",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "People screened at TSA airport security checkpoints in the US",
+        "n": null,
+        "field_period": "2026-12-20 (local day)",
+        "composition": [],
+        "subgroups": [],
+        "label": "US air travelers"
+      },
+      "wave": "2026-12-20",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-20T04:00:00Z",
+      "first_lock_utc": "2026-12-13T04:28:21Z",
+      "released_at": null,
+      "publication_url": "https://www.tsa.gov/travel/passenger-volumes",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/us-tsa-checkpoint-travelers-day-2026-12-20/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-tsa-checkpoint-travelers-day-2026-12-20__20261213T042821125242Z__s7153",
+          "locked_at": "2026-12-13T04:28:21Z",
+          "entries": 1,
+          "merkle_root": "23e42db2c8d5f09875c6c9334e1fba8e2af87c8e9f46cc9827e4b3efc8f5ddd3",
+          "manifest": "proofs/batches/us-tsa-checkpoint-travelers-day-2026-12-20__20261213T042821125242Z__s7153.json",
+          "manifest_sha256": "6ab191e8c7fe568fdc2d99b62c9a2432d137e6a4ba9e8c4ad662b9bd3b7491ed",
+          "ots_proof": "proofs/batches/us-tsa-checkpoint-travelers-day-2026-12-20__20261213T042821125242Z__s7153.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "netflix-global-english-films-2026-12-27-rolling-v3",
       "survey": "Netflix global English films (volume shares; measurement v2)",
       "publisher": "Netflix Tudum",
@@ -55405,7 +55473,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-12T22:08:48+00:00",
-    "checked_at": "2026-12-13T03:05:44.074815+00:00",
+    "checked_at": "2026-12-13T04:05:40.161753+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
