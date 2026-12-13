@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "GameFAQs Poll of the Day voters (self-selected one-click online poll; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "1cfea2a18dc2eff37667fb1a76fc889211a403b251fcf2cc2ea618a313431bb0",
       "seq": 6775,
       "batch_id": "readerpoll-gamefaqs-10495__20261212T050723443579Z__s6775",
-      "locked_at": "2026-12-12T05:07:23Z"
+      "locked_at": "2026-12-12T05:07:23Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "Do you still own a PSP?",
+        "type": "categorical",
+        "options": [
+          "Yes, I still have a digital-only PSP Go",
+          "Yes, I still have a UMD-based original or slim PSP",
+          "No, I used to have one, but I lost/sold/traded it away",
+          "No, I never had a PSP, but I did get a Vita",
+          "No, and I've never owned either portable Sony gaming system"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.0215,
+        0.34750000000000003,
+        0.14250000000000002,
+        0.07100000000000001,
+        0.4175
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
