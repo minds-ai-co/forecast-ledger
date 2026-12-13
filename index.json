@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-13T20:15:00Z",
+  "as_of": "2026-12-13T23:25:51Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-13T18:07:34Z",
-  "chain_head_sha256": "0820f40cca30da60bd148425793c86af24fca8e20afcfa24b960174b6a7653c5",
+  "latest_event_at": "2026-12-13T23:25:31Z",
+  "chain_head_sha256": "aef7e2216c26f7339a6d23d3ebd8a85c60cf7ed96ee3dbeb8ebcd466f834b959",
   "proof_only_entries": 11,
   "counts": {
-    "targets": 543,
+    "targets": 545,
     "targets_scored": 190,
-    "targets_pending": 306,
+    "targets_pending": 308,
     "targets_not_scoreable": 47,
-    "entries": 7156,
-    "batches": 820,
+    "entries": 7572,
+    "batches": 824,
     "entries_scored": 2099,
-    "entries_pending": 4740,
+    "entries_pending": 5156,
     "entries_not_scoreable": 317,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2703,
+    "forecasts_locked": 2959,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 2019,
+        "forecasts_locked": 2099,
         "scored": {
           "surveys": 45,
           "questions": 171,
@@ -176,7 +176,7 @@
       },
       "research-3": {
         "label": "Additional research forecast 3",
-        "forecasts_locked": 682,
+        "forecasts_locked": 762,
         "scored": {
           "surveys": 7,
           "questions": 52,
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 5363,
+    "attitude": 5779,
     "stated_intent": 850,
     "behaviour": 943
   },
@@ -51241,6 +51241,358 @@
       ]
     },
     {
+      "target_id": "us-umich-sca-buying-2027-01",
+      "survey": "University of Michigan Surveys of Consumers (monthly), January 2027, buying conditions for durables, vehicles and houses, and gasoline price expectations",
+      "publisher": "Survey Research Center, University of Michigan",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/umich-surveys-of-consumers.png",
+          "alt": "University of Michigan Surveys of Consumers",
+          "width": 923,
+          "height": 117
+        }
+      ],
+      "display": {
+        "label": "Consumer Confidence",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Economy",
+        "source": "University of Michigan",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "University of Michigan Surveys of Consumers: self-administered web survey of US adults in households in the 48 contiguous states and DC, recruited by mail from an address-based sample (since 2024), with a rotating panel (fresh respondents plus re-interviews about six and twelve months later); January 2027 wave, interviews 2026-12-15 to 2027-01-18",
+        "n": 1024,
+        "field_period": "2026-12-15 to 2027-01-18 (announced); subgroup figures are three-month moving averages pooling November 2026 to January 2027",
+        "composition": [
+          {
+            "label": "Age of householder (APPROXIMATION from US Census CPS ASEC 2025 HINC-01, all US households incl. AK/HI, https://www2.census.gov/programs-surveys/cps/tables/hinc-01/2025/hinc01_1.xlsx)",
+            "values": [
+              {
+                "label": "Under 35",
+                "share": 0.202
+              },
+              {
+                "label": "35-44",
+                "share": 0.175
+              },
+              {
+                "label": "45-54",
+                "share": 0.161
+              },
+              {
+                "label": "55-64",
+                "share": 0.17
+              },
+              {
+                "label": "65+",
+                "share": 0.291
+              }
+            ]
+          },
+          {
+            "label": "Household income 2024 (APPROXIMATION from CPS ASEC 2025 HINC-01, same URL; SCA reports income terciles)",
+            "values": [
+              {
+                "label": "Under $25,000",
+                "share": 0.135
+              },
+              {
+                "label": "$25,000-$49,999",
+                "share": 0.167
+              },
+              {
+                "label": "$50,000-$74,999",
+                "share": 0.151
+              },
+              {
+                "label": "$75,000-$99,999",
+                "share": 0.12
+              },
+              {
+                "label": "$100,000-$124,999",
+                "share": 0.096
+              },
+              {
+                "label": "$125,000 and over",
+                "share": 0.332
+              }
+            ]
+          },
+          {
+            "label": "Census region of household (APPROXIMATION from CPS ASEC 2025 HINC-01, same URL; West includes AK/HI, which SCA excludes)",
+            "values": [
+              {
+                "label": "Northeast",
+                "share": 0.172
+              },
+              {
+                "label": "Midwest",
+                "share": 0.211
+              },
+              {
+                "label": "South",
+                "share": 0.39
+              },
+              {
+                "label": "West",
+                "share": 0.227
+              }
+            ]
+          }
+        ],
+        "subgroups": [
+          "Aged 18 to 34",
+          "Aged 35 to 54",
+          "Aged 55 and over",
+          "Household income in the bottom third",
+          "Household income in the middle third",
+          "Household income in the top third",
+          "High school education or less",
+          "Some college",
+          "College degree",
+          "Lives in the Northeast",
+          "Lives in the North Central (Midwest) region",
+          "Lives in the South",
+          "Lives in the West",
+          "Men",
+          "Women"
+        ],
+        "label": "US adults"
+      },
+      "wave": "January 2027 final (interviews 2026-12-15 to 2027-01-18 per the U-M interview calendar; preliminary release 2027-01-08, final release 2027-01-22)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-14T05:00:00Z",
+      "first_lock_utc": "2026-12-13T23:14:46Z",
+      "released_at": null,
+      "publication_url": "https://data.sca.isr.umich.edu/tables.php",
+      "forecasts_count": 240,
+      "variants": [
+        "research-1",
+        "mosaic",
+        "research-3"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/us-umich-sca-buying-2027-01/research-1.json",
+        "mosaic": "forecasts/us-umich-sca-buying-2027-01/mosaic.json",
+        "research-3": "forecasts/us-umich-sca-buying-2027-01/research-3.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-umich-sca-buying-2027-01__anchored3__20261213T231446439711Z__s7167",
+          "locked_at": "2026-12-13T23:14:46Z",
+          "entries": 80,
+          "merkle_root": "82b64ae94ee3fe7e2bb9d37e686f9f97df6fe0878157c005a34217998fed9d21",
+          "manifest": "proofs/batches/us-umich-sca-buying-2027-01__anchored3__20261213T231446439711Z__s7167.json",
+          "manifest_sha256": "3754ca04ffd82374167ba1960218c52de9bc938493f7b79163568a9cbb77a021",
+          "ots_proof": "proofs/batches/us-umich-sca-buying-2027-01__anchored3__20261213T231446439711Z__s7167.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "us-umich-sca-buying-2027-01__20261213T232200374819Z__s7247",
+          "locked_at": "2026-12-13T23:22:00Z",
+          "entries": 80,
+          "merkle_root": "970796d90bd71cc8bc3da52ff45cee271cb31f201ecc7f69c0cfe4e0f365db3f",
+          "manifest": "proofs/batches/us-umich-sca-buying-2027-01__20261213T232200374819Z__s7247.json",
+          "manifest_sha256": "ffba00ddbdf35f2585c0b6fc714cee4d79d2b3fcbb1d7b93e7d0d7c5cf4f2bbe",
+          "ots_proof": "proofs/batches/us-umich-sca-buying-2027-01__20261213T232200374819Z__s7247.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+          "locked_at": "2026-12-13T23:22:12Z",
+          "entries": 80,
+          "merkle_root": "b9c5b8ca85fb56215ff7863b36f831c75ad0097ba5608a9409f112491e325b3f",
+          "manifest": "proofs/batches/us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327.json",
+          "manifest_sha256": "098097c9fb180623080200383318106f69ef617383a0d761d460a8f0a21d9a14",
+          "ots_proof": "proofs/batches/us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "us-umich-sca-econ-2027-01",
+      "survey": "University of Michigan Surveys of Consumers (monthly), January 2027, personal finances, business conditions, unemployment, interest rates and economic policy",
+      "publisher": "Survey Research Center, University of Michigan",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/umich-surveys-of-consumers.png",
+          "alt": "University of Michigan Surveys of Consumers",
+          "width": 923,
+          "height": 117
+        }
+      ],
+      "display": {
+        "label": "Consumer Confidence",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Economy",
+        "source": "University of Michigan",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "University of Michigan Surveys of Consumers: self-administered web survey of US adults in households in the 48 contiguous states and DC, recruited by mail from an address-based sample (since 2024), with a rotating panel (fresh respondents plus re-interviews about six and twelve months later); January 2027 wave, interviews 2026-12-15 to 2027-01-18",
+        "n": 1024,
+        "field_period": "2026-12-15 to 2027-01-18 (announced); subgroup figures are three-month moving averages pooling November 2026 to January 2027",
+        "composition": [
+          {
+            "label": "Age of householder (APPROXIMATION from US Census CPS ASEC 2025 HINC-01, all US households incl. AK/HI, https://www2.census.gov/programs-surveys/cps/tables/hinc-01/2025/hinc01_1.xlsx)",
+            "values": [
+              {
+                "label": "Under 35",
+                "share": 0.202
+              },
+              {
+                "label": "35-44",
+                "share": 0.175
+              },
+              {
+                "label": "45-54",
+                "share": 0.161
+              },
+              {
+                "label": "55-64",
+                "share": 0.17
+              },
+              {
+                "label": "65+",
+                "share": 0.291
+              }
+            ]
+          },
+          {
+            "label": "Household income 2024 (APPROXIMATION from CPS ASEC 2025 HINC-01, same URL; SCA reports income terciles)",
+            "values": [
+              {
+                "label": "Under $25,000",
+                "share": 0.135
+              },
+              {
+                "label": "$25,000-$49,999",
+                "share": 0.167
+              },
+              {
+                "label": "$50,000-$74,999",
+                "share": 0.151
+              },
+              {
+                "label": "$75,000-$99,999",
+                "share": 0.12
+              },
+              {
+                "label": "$100,000-$124,999",
+                "share": 0.096
+              },
+              {
+                "label": "$125,000 and over",
+                "share": 0.332
+              }
+            ]
+          },
+          {
+            "label": "Census region of household (APPROXIMATION from CPS ASEC 2025 HINC-01, same URL; West includes AK/HI, which SCA excludes)",
+            "values": [
+              {
+                "label": "Northeast",
+                "share": 0.172
+              },
+              {
+                "label": "Midwest",
+                "share": 0.211
+              },
+              {
+                "label": "South",
+                "share": 0.39
+              },
+              {
+                "label": "West",
+                "share": 0.227
+              }
+            ]
+          }
+        ],
+        "subgroups": [
+          "Aged 18 to 34",
+          "Aged 35 to 54",
+          "Aged 55 and over",
+          "Household income in the bottom third",
+          "Household income in the middle third",
+          "Household income in the top third",
+          "High school education or less",
+          "Some college",
+          "College degree",
+          "Lives in the Northeast",
+          "Lives in the North Central (Midwest) region",
+          "Lives in the South",
+          "Lives in the West",
+          "Men",
+          "Women"
+        ],
+        "label": "US adults"
+      },
+      "wave": "January 2027 final (interviews 2026-12-15 to 2027-01-18 per the U-M interview calendar; preliminary release 2027-01-08, final release 2027-01-22)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-14T05:00:00Z",
+      "first_lock_utc": "2026-12-13T23:25:31Z",
+      "released_at": null,
+      "publication_url": "https://data.sca.isr.umich.edu/tables.php",
+      "forecasts_count": 176,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/us-umich-sca-econ-2027-01/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-umich-sca-econ-2027-01__anchored3__20261213T232531358296Z__s7407",
+          "locked_at": "2026-12-13T23:25:31Z",
+          "entries": 176,
+          "merkle_root": "e71c68a0815588ce9cddbb8bc9fe41959bb22d9bc9831712a7ba7b1198579a6b",
+          "manifest": "proofs/batches/us-umich-sca-econ-2027-01__anchored3__20261213T232531358296Z__s7407.json",
+          "manifest_sha256": "bb7b79358725d24b1a5bf165fca62abc1d5b332b599c08302713cb4b773b05ad",
+          "ots_proof": "proofs/batches/us-umich-sca-econ-2027-01__anchored3__20261213T232531358296Z__s7407.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-yahoo-jp-78610",
       "survey": "Yahoo! News Japan poll",
       "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
@@ -56628,7 +56980,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-13T13:26:35+00:00",
-    "checked_at": "2026-12-13T20:05:02.964711+00:00",
+    "checked_at": "2026-12-13T23:05:32.158278+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {

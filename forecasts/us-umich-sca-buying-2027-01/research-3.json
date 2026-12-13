@@ -1,0 +1,670 @@
+{
+  "target_id": "us-umich-sca-buying-2027-01",
+  "variant": "research-3",
+  "variant_label": "Additional research forecast 3",
+  "arm": "additional_research",
+  "disclosure": "hashes_only",
+  "model": null,
+  "audience": {
+    "sample": "University of Michigan Surveys of Consumers: self-administered web survey of US adults in households in the 48 contiguous states and DC, recruited by mail from an address-based sample (since 2024), with a rotating panel (fresh respondents plus re-interviews about six and twelve months later); January 2027 wave, interviews 2026-12-15 to 2027-01-18",
+    "n": 1024,
+    "field_period": "2026-12-15 to 2027-01-18 (announced); subgroup figures are three-month moving averages pooling November 2026 to January 2027",
+    "composition": [
+      {
+        "label": "Age of householder (APPROXIMATION from US Census CPS ASEC 2025 HINC-01, all US households incl. AK/HI, https://www2.census.gov/programs-surveys/cps/tables/hinc-01/2025/hinc01_1.xlsx)",
+        "values": [
+          {
+            "label": "Under 35",
+            "share": 0.202
+          },
+          {
+            "label": "35-44",
+            "share": 0.175
+          },
+          {
+            "label": "45-54",
+            "share": 0.161
+          },
+          {
+            "label": "55-64",
+            "share": 0.17
+          },
+          {
+            "label": "65+",
+            "share": 0.291
+          }
+        ]
+      },
+      {
+        "label": "Household income 2024 (APPROXIMATION from CPS ASEC 2025 HINC-01, same URL; SCA reports income terciles)",
+        "values": [
+          {
+            "label": "Under $25,000",
+            "share": 0.135
+          },
+          {
+            "label": "$25,000-$49,999",
+            "share": 0.167
+          },
+          {
+            "label": "$50,000-$74,999",
+            "share": 0.151
+          },
+          {
+            "label": "$75,000-$99,999",
+            "share": 0.12
+          },
+          {
+            "label": "$100,000-$124,999",
+            "share": 0.096
+          },
+          {
+            "label": "$125,000 and over",
+            "share": 0.332
+          }
+        ]
+      },
+      {
+        "label": "Census region of household (APPROXIMATION from CPS ASEC 2025 HINC-01, same URL; West includes AK/HI, which SCA excludes)",
+        "values": [
+          {
+            "label": "Northeast",
+            "share": 0.172
+          },
+          {
+            "label": "Midwest",
+            "share": 0.211
+          },
+          {
+            "label": "South",
+            "share": 0.39
+          },
+          {
+            "label": "West",
+            "share": 0.227
+          }
+        ]
+      }
+    ],
+    "subgroups": [
+      "Aged 18 to 34",
+      "Aged 35 to 54",
+      "Aged 55 and over",
+      "Household income in the bottom third",
+      "Household income in the middle third",
+      "Household income in the top third",
+      "High school education or less",
+      "Some college",
+      "College degree",
+      "Lives in the Northeast",
+      "Lives in the North Central (Midwest) region",
+      "Lives in the South",
+      "Lives in the West",
+      "Men",
+      "Women"
+    ],
+    "label": "US adults"
+  },
+  "entries": [
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__dur__overall__r1",
+      "entry_sha256": "acde6af674d70d995f0abce7a9dbc31412c5f8367f8232b39e1f517253b232e8",
+      "seq": 7327,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__dur__age_18_34__r1",
+      "entry_sha256": "253dcb57d17a9acac563b2184d4a8f3f591bab0ce886aa3cd12ab6cb2ba6de05",
+      "seq": 7328,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__dur__age_35_54__r1",
+      "entry_sha256": "b90d55e07225137921b834c4f9eb9ed3e6941e5317adc5be7a3bad9b162ac737",
+      "seq": 7329,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__dur__age_55_plus__r1",
+      "entry_sha256": "0e1dee4c6f03fdcfd8804446d1bc6ceef60e7a88c0c71a2e084d95cb19669119",
+      "seq": 7330,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__dur__income_bottom_third__r1",
+      "entry_sha256": "8c453da82e80caaa62a084b138ff54cc4d07f8b30cc622f0920d3adb6ed55256",
+      "seq": 7331,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__dur__income_middle_third__r1",
+      "entry_sha256": "97c92852d6f4c521ce89261d20abbeed81879b045a292ebe807076c7d9b12d5a",
+      "seq": 7332,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__dur__income_top_third__r1",
+      "entry_sha256": "2411e4301f75f786d7bf43b3fe2fefa0f30079ab96f0428d5b9af0e934f3ff7e",
+      "seq": 7333,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__dur__educ_hs_or_less__r1",
+      "entry_sha256": "fd93fb5a445b7d01eea606a3abcee09390518e2a17d8d3e3ef2471801583617e",
+      "seq": 7334,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__dur__educ_some_college__r1",
+      "entry_sha256": "9732047bad204f5fb6350f1bc681d825907af871f483ade01c7b1c4c4f0849e0",
+      "seq": 7335,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__dur__educ_college_degree__r1",
+      "entry_sha256": "63d4461ae644b4563da333314a043126e1ef407ea2f49490d991575055fb1596",
+      "seq": 7336,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__dur__region_northeast__r1",
+      "entry_sha256": "8a7938ee048e3b642c02f91b4076d7b3bec616d58eb302c2ba9a87b8e9dd8dfc",
+      "seq": 7337,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__dur__region_north_central__r1",
+      "entry_sha256": "1102cb652cd4207060b1e9d1813f2603e4a712f87ae79a7ea89950e5945f1c21",
+      "seq": 7338,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__dur__region_south__r1",
+      "entry_sha256": "da6269e6f3f2f14ed93ead028817bcea0f041d1907b743828997834ffa86ebb0",
+      "seq": 7339,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__dur__region_west__r1",
+      "entry_sha256": "646fa24fa7e232f748ee2ca3f036a07b38b917a038f2317cba56572d88f3c557",
+      "seq": 7340,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__dur__male__r1",
+      "entry_sha256": "61ec2f931825bb4bcba97577da85635a51bd78508291a4d9c1b0e0c59b3aae83",
+      "seq": 7341,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__dur__female__r1",
+      "entry_sha256": "57a8b8a821c021c84c2c9bd7323726c9132de0aeed28c181dfd07d331d19bba9",
+      "seq": 7342,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__veh__overall__r1",
+      "entry_sha256": "300820a71885eea02cc520ad0c98fd7e15e4d95e72d345ca18620a1f61096e6e",
+      "seq": 7343,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__veh__age_18_34__r1",
+      "entry_sha256": "ec4aca80a1d1b6536e6e8a872c0dcdae1af36d7a247c70d487e54b0dc87bd344",
+      "seq": 7344,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__veh__age_35_54__r1",
+      "entry_sha256": "76766e9bd63444abd2439f9f59afdf3ec119691b0453b0999a5bd98720f1e25e",
+      "seq": 7345,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__veh__age_55_plus__r1",
+      "entry_sha256": "3f8f4bcb8344bec5fa2496c4df06c642f110304d155381ae81bbc3811c1eb528",
+      "seq": 7346,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__veh__income_bottom_third__r1",
+      "entry_sha256": "5057046aac9f3850cabe8a1fcc6ce0a5f03ac7671e6880f5416fcfc1807b63bd",
+      "seq": 7347,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__veh__income_middle_third__r1",
+      "entry_sha256": "b4c2887d91d1545cec68a9f1b49864ffa364a3208abc52d813aaaa0bdbe71f3f",
+      "seq": 7348,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__veh__income_top_third__r1",
+      "entry_sha256": "e48eaaff3c5c757e4a94bb19b4bece734d45fcc1f3c3a8c9630ef8a5aecf945a",
+      "seq": 7349,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__veh__educ_hs_or_less__r1",
+      "entry_sha256": "59f3e712a49387d3dcdd40008a1b19ca59ee669936ae57cd04236aca8af384bd",
+      "seq": 7350,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__veh__educ_some_college__r1",
+      "entry_sha256": "594bed631ddb8c21cc7acb453f619bcc88def627986a353354a10b4123b2f2ac",
+      "seq": 7351,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__veh__educ_college_degree__r1",
+      "entry_sha256": "f01363d0b8a759af54685adbf2a461cfcf363bab63e1423e9fa0ef2a69187629",
+      "seq": 7352,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__veh__region_northeast__r1",
+      "entry_sha256": "80007b2ba5ab708e5203e20b79df506e8c8b8724f061f7b5d76d99c53daa35cf",
+      "seq": 7353,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__veh__region_north_central__r1",
+      "entry_sha256": "2163fe5c6f77f59937e7c54c4b45e998a458fc8699f1880bdbbaf654dfd62810",
+      "seq": 7354,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__veh__region_south__r1",
+      "entry_sha256": "8193382a8b28eb28c0b07f6d8e2cbbd27fdd948f842a1c489e9ef669193d0e66",
+      "seq": 7355,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__veh__region_west__r1",
+      "entry_sha256": "dadbc4fdae19c1e4384778f44e2c4943179302fd6e9c93bbab0d542cff0cece3",
+      "seq": 7356,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__veh__male__r1",
+      "entry_sha256": "eff3aed865eed94737c657086d12b4d5554b1459b67c39ba8c37f1d3b01e688b",
+      "seq": 7357,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__veh__female__r1",
+      "entry_sha256": "9473272cb89df5536d4984f8febb53b5945ab204f6e633d9c2455871e23589ef",
+      "seq": 7358,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_buy__overall__r1",
+      "entry_sha256": "8b76ffa036d83df24c936cb0be16ca599aac19bdfe30052d9e53e6b20a949384",
+      "seq": 7359,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_buy__age_18_34__r1",
+      "entry_sha256": "b0275fcf169a27b49aabf9b36a56274b8a03230271a88e4e0652e82065c8399f",
+      "seq": 7360,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_buy__age_35_54__r1",
+      "entry_sha256": "bf55c83e0d52c0da52bdb88a0314571a122d8db5550e81de91e509e310411c4a",
+      "seq": 7361,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_buy__age_55_plus__r1",
+      "entry_sha256": "21877b28a2bca462df6595e69e9d380f8f3f71245df281ba681e5fdd30e3c9d4",
+      "seq": 7362,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_buy__income_bottom_third__r1",
+      "entry_sha256": "560669523bbdc6ea169d6fdeb6f5e067d617c52819b3e5468067f01af59b0699",
+      "seq": 7363,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_buy__income_middle_third__r1",
+      "entry_sha256": "9f4cb6a4b435b12fcbc03724851aab4d84e47e267d8688d4cca406d77065b7f1",
+      "seq": 7364,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_buy__income_top_third__r1",
+      "entry_sha256": "a5964f34bb3c17f3b3c703cc7747bbe2945f0df94e7c6515df7b611ff9f1d3bd",
+      "seq": 7365,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_buy__educ_hs_or_less__r1",
+      "entry_sha256": "e0dc0edd91b24a67f61f35ea3d2257e0614babcc50dfe985b11dc2c8d2ba2e30",
+      "seq": 7366,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_buy__educ_some_college__r1",
+      "entry_sha256": "7463b134801b718fc4e5168ebec366198210c829f868677b6eca7f54063be984",
+      "seq": 7367,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_buy__educ_college_degree__r1",
+      "entry_sha256": "6b65aa7c4ee1743cfe8a73b76a2b8e5f6411db1796cf3e11eb39e7414793bda7",
+      "seq": 7368,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_buy__region_northeast__r1",
+      "entry_sha256": "8d302928f0ce9375ab340c3af19880ab74a6930956d3e3892d0a86305a86ff4d",
+      "seq": 7369,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_buy__region_north_central__r1",
+      "entry_sha256": "6d93cc5f5793ebc8cec544b9269cef8aa8b024b8c3ca23b4ae2357fb7d736926",
+      "seq": 7370,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_buy__region_south__r1",
+      "entry_sha256": "e317e10845d0298ed0e36072a017c3aa3001efe90d4e6c72c353b07e36f56bef",
+      "seq": 7371,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_buy__region_west__r1",
+      "entry_sha256": "95a7205dea3af384fe1719c03f97ccc7528ecfedb1c68d10b64da759733349a3",
+      "seq": 7372,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_buy__male__r1",
+      "entry_sha256": "b2fc5d31aee6c39329c26ead6ea008d5405fa357d1e68048c7dca21ec4eb138a",
+      "seq": 7373,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_buy__female__r1",
+      "entry_sha256": "7109144d7857b6cabdcafee8f99e3a2b4fc5b4b79ab9a9d4d957dcad22912b54",
+      "seq": 7374,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_sell__overall__r1",
+      "entry_sha256": "0cbc99529ef30a807132d447066e3ab001e61fe444963428c65a9556afb323c5",
+      "seq": 7375,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_sell__age_18_34__r1",
+      "entry_sha256": "b963777b747803c23dfd74a9a21fd47de5bba31591b40ca564fb89b2b031b2f3",
+      "seq": 7376,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_sell__age_35_54__r1",
+      "entry_sha256": "00974532bf84a73bd388ccba3ae14db2da8abb8ed25cb7e55209c6dc9ff6b4af",
+      "seq": 7377,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_sell__age_55_plus__r1",
+      "entry_sha256": "390ccbbd88bcdae12442a80d148e45e58467d4148d6113d9396c817e1f08d86a",
+      "seq": 7378,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_sell__income_bottom_third__r1",
+      "entry_sha256": "fd667fad74f6815074e43fafff6471962354f3662cbabb26cb3112db3a7c0ebb",
+      "seq": 7379,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_sell__income_middle_third__r1",
+      "entry_sha256": "1431560f909c47ecfb5586cb9b60cd829adcb873f589d94fcd48840a6421f686",
+      "seq": 7380,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_sell__income_top_third__r1",
+      "entry_sha256": "4f8a238462cf698b119af8bb616d315fad0ffc8a9f7a21bb242ef84c640ddb86",
+      "seq": 7381,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_sell__educ_hs_or_less__r1",
+      "entry_sha256": "a219645791320113536fb1b52483bd36b91e623f48728e5a52d1875afa7a7435",
+      "seq": 7382,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_sell__educ_some_college__r1",
+      "entry_sha256": "f403eed1a45b27a2bf4b9edc82540b9e374d6b33b923ab6d1d487e1f53d0f549",
+      "seq": 7383,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_sell__educ_college_degree__r1",
+      "entry_sha256": "7fc180d3508f33baee82a0cb0fed462fd30faf286b74686e10573338618e2d51",
+      "seq": 7384,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_sell__region_northeast__r1",
+      "entry_sha256": "f68dc1f525910a75f65f7a2d852d511cfedc5d7be784c4545cbdef0eab6b73de",
+      "seq": 7385,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_sell__region_north_central__r1",
+      "entry_sha256": "82c1fc9005ec611423b701f664c1fecc219d9b1d99556ade43b513802d28b72d",
+      "seq": 7386,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_sell__region_south__r1",
+      "entry_sha256": "833c224a7e3a67cdba3d638124ba84ddefaf55152c6c88544b9b7fe87a03d732",
+      "seq": 7387,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_sell__region_west__r1",
+      "entry_sha256": "28d70081b8c0c73246b2e01883aaea048810e1dc146b423a6e6b46aa68da55a9",
+      "seq": 7388,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_sell__male__r1",
+      "entry_sha256": "fb352f609ba45591294807ed296978b42bb0126d48742b3e841229a9d21aea8d",
+      "seq": 7389,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__house_sell__female__r1",
+      "entry_sha256": "313c588360c3efad068e021cbbeaf9386710d28f02c6eb0d4193a0bd0e9beaa6",
+      "seq": 7390,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__gas12__overall__r1",
+      "entry_sha256": "66378bf090d9ec4e07aa0b9d2082b8e6bf8bf3f3fcdfeb77780880e9e5d3ff83",
+      "seq": 7391,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__gas12__age_18_34__r1",
+      "entry_sha256": "1ff9162f76438a4967298c91ca3b7cc3c6af3561b052d7d1f52b177cac95e05d",
+      "seq": 7392,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__gas12__age_35_54__r1",
+      "entry_sha256": "6a1ce1416213ad5f49fd1646b9636cfe3791043ec2b82ac09359d1a1851bf1fc",
+      "seq": 7393,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__gas12__age_55_plus__r1",
+      "entry_sha256": "63f0e09ad237b817c8e047595a830a799ab71da7e338317340ccf1e9353e7619",
+      "seq": 7394,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__gas12__income_bottom_third__r1",
+      "entry_sha256": "9ff9a60fbe2aef2fa0167d232e77de1aa415cb760f3dd0ce2541097cf691d8fc",
+      "seq": 7395,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__gas12__income_middle_third__r1",
+      "entry_sha256": "13398cf187752916a4aa250a5371bd4a7c0ed6f54a6b4ba848e088b841efd6d5",
+      "seq": 7396,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__gas12__income_top_third__r1",
+      "entry_sha256": "2dd8dc84c0364ff529b1dca1bea2f14bb52daeac31481ba6da5095f058c3f2bb",
+      "seq": 7397,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__gas12__educ_hs_or_less__r1",
+      "entry_sha256": "ca9858e05c049a12442b6061fe91df9064782e137faa1abc1434ab25bb5a60e5",
+      "seq": 7398,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__gas12__educ_some_college__r1",
+      "entry_sha256": "745b830556e795d12ba224057afd1c9c071f0cdb84dc5fc4effc65968b880356",
+      "seq": 7399,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__gas12__educ_college_degree__r1",
+      "entry_sha256": "644cee7fa88cb991238ffc77f1716069a5d43c80a4ba0f22c75f5b6c8a731852",
+      "seq": 7400,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__gas12__region_northeast__r1",
+      "entry_sha256": "206c45fff7e061b692a085e3a4e961e9c616cb4d25b866ecb35d08db94cd3b38",
+      "seq": 7401,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__gas12__region_north_central__r1",
+      "entry_sha256": "69fb5d02ff0499dbb92988591cd4d1cfb14e99d1264b07efac441d28eb2128fd",
+      "seq": 7402,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__gas12__region_south__r1",
+      "entry_sha256": "9865aadda3ad0c5d43c685b0b86f942df727cc791d7a9702e168042005dd3237",
+      "seq": 7403,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__gas12__region_west__r1",
+      "entry_sha256": "26409150d82222fd97375813a6fa63d9d4e79f027f944a43190452592feaad31",
+      "seq": 7404,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__gas12__male__r1",
+      "entry_sha256": "3fdd6bc4800ac540d049823d917c90f0136a69d29d4860adbd8dae39188543e7",
+      "seq": 7405,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    },
+    {
+      "entry_id": "us-umich-sca-buying-2027-01__blend__gas12__female__r1",
+      "entry_sha256": "1d527f75e65bfb96e3593ec3baf859796335ac35c2ab62caadb6928eb054e4ef",
+      "seq": 7406,
+      "batch_id": "us-umich-sca-buying-2027-01__blend__20261213T232212256694Z__s7327",
+      "locked_at": "2026-12-13T23:22:12Z"
+    }
+  ]
+}
