@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "830ccdc30b65f155d0b71ed1c0b3a701421620a3488d48f2d0f8d27f4dcf9032",
       "seq": 6297,
       "batch_id": "readerpoll-yahoo-jp-78454__20261206T030750983593Z__s6297",
-      "locked_at": "2026-12-06T03:07:50Z"
+      "locked_at": "2026-12-06T03:07:50Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "条例違反の不動産広告を防ぐには何が大切ですか？",
+        "type": "categorical",
+        "options": [
+          "違反時の罰則や事業者公表の厳格化",
+          "その他／分からない",
+          "自治体による監視や指導の強化",
+          "事業者側の法令遵守や確認体制の徹底",
+          "住民や消費者が通報しやすい窓口の整備"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.68,
+        0.0175,
+        0.1125,
+        0.125,
+        0.065
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

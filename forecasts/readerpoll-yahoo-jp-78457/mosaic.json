@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "a708d71a35f42493a6553baaee96966c479e984b95d069694047137b675c1427",
       "seq": 6298,
       "batch_id": "readerpoll-yahoo-jp-78457__20261206T030811863228Z__s6298",
-      "locked_at": "2026-12-06T03:08:11Z"
+      "locked_at": "2026-12-06T03:08:11Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "阿部慎之助氏の松井新監督への言及、どう思いますか？",
+        "type": "categorical",
+        "options": [
+          "その他／分からない",
+          "協力し合う姿勢が心強い",
+          "松井新監督の采配が楽しみ",
+          "球界全体が盛り上がってほしい",
+          "二人の関係性に期待したい"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.255,
+        0.25,
+        0.23,
+        0.13,
+        0.135
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
