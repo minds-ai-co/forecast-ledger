@@ -1,0 +1,82 @@
+{
+  "target_id": "global-bluesky-post-likes-propublica-org-2026-12-12",
+  "survey": "Bluesky post likes: ProPublica (@propublica.org), post of 12 December 2026, count 48 hours after posting",
+  "status": "scored",
+  "released_at": "2026-12-14T15:20:00Z",
+  "source_url": "https://bsky.app/profile/did:plc:k4jt6heuiamymgi46yeuxtpt/post/3n4i6s7ynts2j",
+  "scored_at": "2026-12-14T15:20:11Z",
+  "results_sha256": "bdfcf7db6fa2ac622ad56b1de5d40cfbcf65136cc6da84f9c1224b79204bfe18",
+  "released_values_public": true,
+  "licence_note": "Bluesky post likes and reposts series (targets/series_bluesky_posts_2026.md). Public like and repost counts of one daily post of six news and brand accounts, read from the public, unauthenticated Bluesky AppView API, published with a link to the post. Owner standing rule: public research sources publish without asking; covers every release of this series.",
+  "publication": {
+    "status": "journalistic_publication",
+    "reviewed_on": "2026-11-29",
+    "source_url": "https://bsky.app",
+    "terms": [
+      {
+        "label": "Bluesky Developer Guidelines",
+        "url": "https://docs.bsky.app/docs/support/developer-guidelines"
+      },
+      {
+        "label": "Bluesky Terms of Service",
+        "url": "https://bsky.social/about/support/tos"
+      },
+      {
+        "label": "public.api.bsky.app robots.txt (crawling the public API is allowed)",
+        "url": "https://public.api.bsky.app/robots.txt"
+      }
+    ],
+    "note": "Bluesky post likes and reposts series (targets/series_bluesky_posts_2026.md). Public like and repost counts of one daily post of six news and brand accounts, read from the public, unauthenticated Bluesky AppView API, published with a link to the post. Owner standing rule: public research sources publish without asking; covers every release of this series.",
+    "decision_basis": "Publication of public post counts read through the open AT Protocol API for research comparison, under the owner's standing rule for public research sources (29 Nov 2026). Bluesky's robots.txt allows crawling the public API; no interaction is generated. This is not a claim of a licence."
+  },
+  "summary": {},
+  "summary_by_evidence_type": {
+    "behaviour": {
+      "mosaic": {
+        "overall": {
+          "n": 1,
+          "n_distribution": 0,
+          "tvd": null,
+          "mae_pp": null,
+          "numeric": {
+            "n": 1,
+            "abs_error": 303.895,
+            "pct_error": 26.334055
+          }
+        },
+        "subgroups": null,
+        "all": {
+          "n": 1,
+          "n_distribution": 0,
+          "tvd": null,
+          "mae_pp": null,
+          "numeric": {
+            "n": 1,
+            "abs_error": 303.895,
+            "pct_error": 26.334055
+          }
+        }
+      }
+    }
+  },
+  "items": [
+    {
+      "entry_id": "global-bluesky-post-likes-propublica-org-2026-12-12__likes__overall__r1",
+      "entry_sha256": "513c906bdd9e6876d9be2c86ce8466785f9b4e1adc0b01954204275201a13549",
+      "variant": "mosaic",
+      "question_id": "likes",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored_numeric",
+      "evidence_type": "behaviour",
+      "numeric": {
+        "unit": "Bluesky likes",
+        "point": 1457.895,
+        "abs_error": 303.895,
+        "pct_error": 26.334055,
+        "actual": 1154.0
+      },
+      "released_values_public": true
+    }
+  ]
+}
