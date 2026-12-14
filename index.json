@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-13T23:25:51Z",
+  "as_of": "2026-12-14T00:18:45Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-13T23:25:31Z",
-  "chain_head_sha256": "aef7e2216c26f7339a6d23d3ebd8a85c60cf7ed96ee3dbeb8ebcd466f834b959",
+  "latest_event_at": "2026-12-14T00:18:07Z",
+  "chain_head_sha256": "f174d10598f1637a21ee03217082af87ba6f768c8308b50afc191f91c8c7729a",
   "proof_only_entries": 11,
   "counts": {
-    "targets": 545,
+    "targets": 546,
     "targets_scored": 190,
-    "targets_pending": 308,
+    "targets_pending": 309,
     "targets_not_scoreable": 47,
-    "entries": 7572,
-    "batches": 824,
+    "entries": 7592,
+    "batches": 826,
     "entries_scored": 2099,
-    "entries_pending": 5156,
+    "entries_pending": 5176,
     "entries_not_scoreable": 317,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2959,
+    "forecasts_locked": 2979,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 5779,
     "stated_intent": 850,
-    "behaviour": 943
+    "behaviour": 963
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -51593,6 +51593,88 @@
       ]
     },
     {
+      "target_id": "mkt-netflix-weekly-2026-12-14",
+      "survey": "Netflix Top 10 weekly, market-open forecast (week 14 to 20 December 2026)",
+      "publisher": "Netflix",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/netflix.png",
+          "alt": "Netflix",
+          "width": 64,
+          "height": 64
+        }
+      ],
+      "display": {
+        "label": "Netflix Top 10, week of 14 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Film & TV",
+        "source": "Netflix",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Netflix members worldwide and in the United States (Netflix Top 10 weekly lists)",
+        "n": null,
+        "field_period": "2026-12-14 to 2026-12-20 (Monday to Sunday)",
+        "composition": [],
+        "subgroups": [],
+        "label": "Global Netflix viewers"
+      },
+      "wave": "2026-12-14",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-14T12:00:00Z",
+      "first_lock_utc": "2026-12-14T00:16:58Z",
+      "released_at": null,
+      "publication_url": "https://www.netflix.com/tudum/top10",
+      "forecasts_count": 20,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/mkt-netflix-weekly-2026-12-14/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "mkt-netflix-weekly-2026-12-14__20261214T001658813132Z__s7583",
+          "locked_at": "2026-12-14T00:16:58Z",
+          "entries": 10,
+          "merkle_root": "61b4f681f26679bf354d2b0730c50c8c5a01d4543099f0828e425059a2c18e96",
+          "manifest": "proofs/batches/mkt-netflix-weekly-2026-12-14__20261214T001658813132Z__s7583.json",
+          "manifest_sha256": "58e6c17df96d3c9d3db13b158e4a264c88b5418bfb9b576c6bbb4b238af93899",
+          "ots_proof": "proofs/batches/mkt-netflix-weekly-2026-12-14__20261214T001658813132Z__s7583.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "mkt-netflix-weekly-2026-12-14__20261214T001807853918Z__s7593",
+          "locked_at": "2026-12-14T00:18:07Z",
+          "entries": 10,
+          "merkle_root": "8492f1992239d810d25f890c5c8206ac05a0726b2741298c363f803a380845dd",
+          "manifest": "proofs/batches/mkt-netflix-weekly-2026-12-14__20261214T001807853918Z__s7593.json",
+          "manifest_sha256": "cb834334bef90cbd74a937d0d75446d1143c71b4a015bc311d98aac69a9417f7",
+          "ots_proof": "proofs/batches/mkt-netflix-weekly-2026-12-14__20261214T001807853918Z__s7593.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-yahoo-jp-78610",
       "survey": "Yahoo! News Japan poll",
       "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
@@ -56980,7 +57062,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-13T13:26:35+00:00",
-    "checked_at": "2026-12-13T23:05:32.158278+00:00",
+    "checked_at": "2026-12-14T00:05:10.909316+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
