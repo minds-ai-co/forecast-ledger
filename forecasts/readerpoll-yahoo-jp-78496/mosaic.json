@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "754bc1261dacc33fb3fbf0070b63eed3ef589c80fff7b69da3a1c3340533cf73",
       "seq": 6379,
       "batch_id": "readerpoll-yahoo-jp-78496__20261207T010800821390Z__s6379",
-      "locked_at": "2026-12-07T01:08:00Z"
+      "locked_at": "2026-12-07T01:08:00Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "ローソンの増量商品を食べたことがありますか？",
+        "type": "categorical",
+        "options": [
+          "よく買って食べている",
+          "何度か食べたことがある",
+          "見たことはあるが未購入",
+          "まだ食べたことがない",
+          "その他/分からない"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.16,
+        0.43,
+        0.14,
+        0.25,
+        0.02
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

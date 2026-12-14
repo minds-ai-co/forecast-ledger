@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "d1be245842e5c13a9ab4f90ee41345c0bd901a1ad30feb2d5b266089e62444aa",
       "seq": 6381,
       "batch_id": "readerpoll-yahoo-jp-78502__20261207T010845492988Z__s6381",
-      "locked_at": "2026-12-07T01:08:45Z"
+      "locked_at": "2026-12-07T01:08:45Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "子どもの好奇心を伸ばすには何が最も大切だと思いますか？",
+        "type": "categorical",
+        "options": [
+          "好きなことを続ける環境",
+          "体験や観察をする機会",
+          "小さな疑問を調べる時間",
+          "身近な大人の後押し",
+          "その他/分からない"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.43,
+        0.25,
+        0.09,
+        0.21000000000000002,
+        0.02
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
