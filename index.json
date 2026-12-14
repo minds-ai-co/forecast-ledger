@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-14T00:18:45Z",
+  "as_of": "2026-12-14T00:42:32Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-14T00:18:07Z",
-  "chain_head_sha256": "f174d10598f1637a21ee03217082af87ba6f768c8308b50afc191f91c8c7729a",
+  "latest_event_at": "2026-12-14T00:42:27Z",
+  "chain_head_sha256": "ccf6779f11580c5cfb66eeb69aa545a7a97923f7bccdb6dcd73d251d1b11381b",
   "proof_only_entries": 11,
   "counts": {
-    "targets": 546,
+    "targets": 551,
     "targets_scored": 190,
-    "targets_pending": 309,
+    "targets_pending": 314,
     "targets_not_scoreable": 47,
-    "entries": 7592,
-    "batches": 826,
+    "entries": 7599,
+    "batches": 831,
     "entries_scored": 2099,
-    "entries_pending": 5176,
+    "entries_pending": 5183,
     "entries_not_scoreable": 317,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2979,
+    "forecasts_locked": 2986,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 5779,
     "stated_intent": 850,
-    "behaviour": 963
+    "behaviour": 970
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -54429,6 +54429,346 @@
           "manifest": "proofs/batches/netflix-global-english-films-2026-12-27-rolling-v3__20261207T075039293863Z__s6400.json",
           "manifest_sha256": "8a81578d1f17f0ac43089d0a09fdf888a75b9f6527b43e21da36592bda79c7fc",
           "ots_proof": "proofs/batches/netflix-global-english-films-2026-12-27-rolling-v3__20261207T075039293863Z__s6400.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-wikipedia-pageviews-boxing-day-2026-12-27",
+      "survey": "English Wikipedia views of the article \"Boxing Day\", week 21 Dec to 27 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Boxing Day on Wikipedia, week to 27 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Society",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose views of this article are counted",
+        "n": null,
+        "field_period": "21 Dec to 27 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-21 to 2026-12-27 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-21T00:00:00Z",
+      "first_lock_utc": "2026-12-14T00:32:33Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-21&end=2026-12-27&pages=Boxing_Day",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-pageviews-boxing-day-2026-12-27/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-pageviews-boxing-day-2026-12-27__20261214T003233001061Z__s7603",
+          "locked_at": "2026-12-14T00:32:33Z",
+          "entries": 1,
+          "merkle_root": "510ca99bb76a161c4b389dbe6df3171091e8ae62fe5ec3247f483bb28423def3",
+          "manifest": "proofs/batches/global-wikipedia-pageviews-boxing-day-2026-12-27__20261214T003233001061Z__s7603.json",
+          "manifest_sha256": "23f7f42101bc9ff57a105b5dad88050117ff22c6e0e12336a308ce6dc9530c55",
+          "ots_proof": "proofs/batches/global-wikipedia-pageviews-boxing-day-2026-12-27__20261214T003233001061Z__s7603.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-wikipedia-pageviews-christmas-2026-12-27",
+      "survey": "English Wikipedia views of the article \"Christmas\", week 21 Dec to 27 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Christmas on Wikipedia, week to 27 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Society",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose views of this article are counted",
+        "n": null,
+        "field_period": "21 Dec to 27 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-21 to 2026-12-27 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-21T00:00:00Z",
+      "first_lock_utc": "2026-12-14T00:38:16Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-21&end=2026-12-27&pages=Christmas",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-pageviews-christmas-2026-12-27/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-pageviews-christmas-2026-12-27__20261214T003816999059Z__s7604",
+          "locked_at": "2026-12-14T00:38:16Z",
+          "entries": 1,
+          "merkle_root": "e360460d7a9282bfc70486391f00759c4bf9a8b3776067eb7e502cca5bd8dd84",
+          "manifest": "proofs/batches/global-wikipedia-pageviews-christmas-2026-12-27__20261214T003816999059Z__s7604.json",
+          "manifest_sha256": "d04b51edca05264de164dd28725021cf93c4c860f55ca7c03665f6856e86f24f",
+          "ots_proof": "proofs/batches/global-wikipedia-pageviews-christmas-2026-12-27__20261214T003816999059Z__s7604.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-wikipedia-pageviews-xmas-films-2026-12-27",
+      "survey": "English Wikipedia article views of the December 2026 films, week 21 Dec to 27 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Which Christmas film gets the most Wikipedia views?",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Film & TV",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
+        "n": null,
+        "field_period": "21 Dec to 27 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-21 to 2026-12-27 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-21T00:00:00Z",
+      "first_lock_utc": "2026-12-14T00:39:32Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-21&end=2026-12-27&pages=Avengers:_Doomsday|Dune:_Part_Three|The_Angry_Birds_Movie_3|Jumanji:_Open_World|Werwulf|Mr._Irrelevant_(film)|Artificial_(2026_film)",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-pageviews-xmas-films-2026-12-27/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-pageviews-xmas-films-2026-12-27__20261214T003932409654Z__s7605",
+          "locked_at": "2026-12-14T00:39:32Z",
+          "entries": 1,
+          "merkle_root": "a13ea46e10fbbabd28ae957abea4bac96546f9527c2c1f7183e551dd17629db1",
+          "manifest": "proofs/batches/global-wikipedia-pageviews-xmas-films-2026-12-27__20261214T003932409654Z__s7605.json",
+          "manifest_sha256": "4d95340ab0728ddd289def43d85777e8bd662e4b2c502fdad6306d68f6b5b029",
+          "ots_proof": "proofs/batches/global-wikipedia-pageviews-xmas-films-2026-12-27__20261214T003932409654Z__s7605.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-wikipedia-share-ai-assistants-2026-12-27",
+      "survey": "English Wikipedia article views of seven AI assistant articles, week 21 Dec to 27 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Which AI assistant gets the most Wikipedia views?",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Technology",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
+        "n": null,
+        "field_period": "21 Dec to 27 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-21 to 2026-12-27 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-21T00:00:00Z",
+      "first_lock_utc": "2026-12-14T00:40:42Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-21&end=2026-12-27&pages=ChatGPT|Google_Gemini|Claude_(language_model)|Microsoft_Copilot|Grok_(chatbot)|DeepSeek|Perplexity_AI",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-share-ai-assistants-2026-12-27/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-share-ai-assistants-2026-12-27__20261214T004042208501Z__s7606",
+          "locked_at": "2026-12-14T00:40:42Z",
+          "entries": 2,
+          "merkle_root": "568e0d3ff40a6fc82cfaccd9ddeb52b0a0d25829f10750bf691dc1672b3d0331",
+          "manifest": "proofs/batches/global-wikipedia-share-ai-assistants-2026-12-27__20261214T004042208501Z__s7606.json",
+          "manifest_sha256": "9c9dc863f6a2567738792184200bca949d81167a10c8e37801e5c101078ee527",
+          "ots_proof": "proofs/batches/global-wikipedia-share-ai-assistants-2026-12-27__20261214T004042208501Z__s7606.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-wikipedia-share-airlines-2026-12-27",
+      "survey": "English Wikipedia article views of seven airline articles, week 21 Dec to 27 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Which airline gets the most Wikipedia views?",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Travel",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
+        "n": null,
+        "field_period": "21 Dec to 27 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-21 to 2026-12-27 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-21T00:00:00Z",
+      "first_lock_utc": "2026-12-14T00:42:27Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-21&end=2026-12-27&pages=Delta_Air_Lines|United_Airlines|American_Airlines|Southwest_Airlines|Ryanair|Emirates_(airline)|Lufthansa",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-share-airlines-2026-12-27/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-share-airlines-2026-12-27__20261214T004227965017Z__s7608",
+          "locked_at": "2026-12-14T00:42:27Z",
+          "entries": 2,
+          "merkle_root": "f1fe5519bda60e216dec8e24c510c6375e5650e946f958d2adacd23fc0953632",
+          "manifest": "proofs/batches/global-wikipedia-share-airlines-2026-12-27__20261214T004227965017Z__s7608.json",
+          "manifest_sha256": "03a97878b0cf79cd76d779f622860074cf47c78d3bf33bd93d02ca400eb4ff7b",
+          "ots_proof": "proofs/batches/global-wikipedia-share-airlines-2026-12-27__20261214T004227965017Z__s7608.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
