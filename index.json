@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-14T01:54:42Z",
+  "as_of": "2026-12-14T04:13:42Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-14T01:54:32Z",
-  "chain_head_sha256": "b973ff9feda2b90b17e586d106e23198d5768be2671e1e061f76b2a2289d5a79",
+  "latest_event_at": "2026-12-14T04:13:01Z",
+  "chain_head_sha256": "ddde15c715eda4fd6bc4bbd4382ffd72fcec702c8584e87cc736f3280c87b1df",
   "proof_only_entries": 11,
   "counts": {
-    "targets": 601,
+    "targets": 602,
     "targets_scored": 190,
-    "targets_pending": 364,
+    "targets_pending": 365,
     "targets_not_scoreable": 47,
-    "entries": 7659,
-    "batches": 881,
+    "entries": 7662,
+    "batches": 882,
     "entries_scored": 2099,
-    "entries_pending": 5243,
+    "entries_pending": 5246,
     "entries_not_scoreable": 317,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3046,
+    "forecasts_locked": 3049,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 5784,
     "stated_intent": 850,
-    "behaviour": 1025
+    "behaviour": 1028
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -54531,6 +54531,67 @@
       ]
     },
     {
+      "target_id": "mkt-audience-vote-contests-the-voice-s30",
+      "survey": "The Voice (US) Season 30 live finale, market-open forecast",
+      "publisher": "NBC",
+      "source_logos": [],
+      "display": {
+        "label": "The Voice (US) Season 30 live finale",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Film & TV",
+        "source": "Broadcaster",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "US viewers voting by TikTok and SMS during the finale",
+        "n": null,
+        "field_period": "live finale vote, 2026-12-15T02:00:00Z to 2026-12-15T04:00:00Z",
+        "composition": [],
+        "subgroups": [],
+        "label": "Global TV viewers voting"
+      },
+      "wave": "2026-12-15",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-15T01:00:00Z",
+      "first_lock_utc": "2026-12-14T04:13:01Z",
+      "released_at": null,
+      "publication_url": "https://www.nbc.com/the-voice",
+      "forecasts_count": 3,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/mkt-audience-vote-contests-the-voice-s30/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "mkt-audience-vote-contests-the-voice-s30__20261214T041301669617Z__s7670",
+          "locked_at": "2026-12-14T04:13:01Z",
+          "entries": 3,
+          "merkle_root": "ef451e38c29ece019fa46b537d35475cf6c1f6d577ade8599f5f1c31e43869d8",
+          "manifest": "proofs/batches/mkt-audience-vote-contests-the-voice-s30__20261214T041301669617Z__s7670.json",
+          "manifest_sha256": "01c5439c6f4c42d96cda086115dfad791fa7a024304da56433dfd9a764ff0e85",
+          "ots_proof": "proofs/batches/mkt-audience-vote-contests-the-voice-s30__20261214T041301669617Z__s7670.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-yahoo-jp-78724",
       "survey": "Yahoo! News Japan poll",
       "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
@@ -60802,7 +60863,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-13T13:26:35+00:00",
-    "checked_at": "2026-12-14T01:05:00.417010+00:00",
+    "checked_at": "2026-12-14T04:05:31.913049+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
