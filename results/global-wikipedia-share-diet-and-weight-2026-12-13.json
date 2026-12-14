@@ -1,0 +1,107 @@
+{
+  "target_id": "global-wikipedia-share-diet-and-weight-2026-12-13",
+  "survey": "English Wikipedia article views of seven diet and weight-loss articles, week 07 Dec to 13 Dec 2026",
+  "status": "scored",
+  "released_at": "2026-12-14T20:28:00Z",
+  "source_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=Semaglutide|Tirzepatide|Intermittent_fasting|Ketogenic_diet|Mediterranean_diet|Dry_January|Veganuary",
+  "scored_at": "2026-12-14T20:35:12Z",
+  "results_sha256": "35d77d4c779a67abedb574690fdf9cf7e0e1fae8e1bbc9083dde34aba88627fc",
+  "released_values_public": true,
+  "licence_note": "Source: Wikimedia Foundation, English Wikipedia user pageviews (Wikimedia Analytics API, data CC0). Source linked. Minds forecasts are independent estimates.",
+  "publication": {
+    "status": "journalistic_publication",
+    "reviewed_on": "2026-11-30",
+    "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/",
+    "credit": "Source: Wikimedia Foundation, English Wikipedia user pageviews (Wikimedia Analytics API, data CC0). Source linked. Minds forecasts are independent estimates.",
+    "terms": [
+      {
+        "label": "Wikimedia Analytics API access policy (data under CC0 1.0)",
+        "url": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/documentation/access-policy.html"
+      },
+      {
+        "label": "Wikimedia Foundation Terms of Use",
+        "url": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+      }
+    ],
+    "note": "Behaviour series amendment 2 (targets/series_behavior_2026_amendment_2.md), weekly Wikipedia rosters: shares of the combined English Wikipedia user pageviews of a fixed roster of articles and the combined count, per UTC week (Wikimedia Analytics API, data CC0). Owner standing rule (29 Nov 2026): public research sources publish without asking. Covers every week of every roster; a target-specific record still overrides it.",
+    "decision_basis": "Publication of observed weekly pageview counts and shares, released by the Wikimedia Foundation under CC0, with a source link, for journalistic research comparison under the owner's standing rule for public research sources."
+  },
+  "summary": {
+    "mosaic": {
+      "items": 1,
+      "tvd": 0.179317,
+      "mae_pp": 5.123339
+    }
+  },
+  "summary_by_evidence_type": {
+    "behaviour": {
+      "mosaic": {
+        "overall": {
+          "n": 2,
+          "n_distribution": 1,
+          "tvd": 0.179317,
+          "mae_pp": 5.123339,
+          "numeric": {
+            "n": 1,
+            "abs_error": 99018.492,
+            "pct_error": 455.236504
+          }
+        },
+        "subgroups": null,
+        "all": {
+          "n": 2,
+          "n_distribution": 1,
+          "tvd": 0.179317,
+          "mae_pp": 5.123339,
+          "numeric": {
+            "n": 1,
+            "abs_error": 99018.492,
+            "pct_error": 455.236504
+          }
+        }
+      }
+    }
+  },
+  "items": [
+    {
+      "entry_id": "global-wikipedia-share-diet-and-weight-2026-12-13__article_views__overall__r1",
+      "entry_sha256": "a48c76ac6f69c4bc4f35bfefb60e769c61b3ac32c22674637ecc9a1a918e1c65",
+      "variant": "mosaic",
+      "question_id": "article_views",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.179317,
+      "mae_pp": 5.123339,
+      "released": [
+        0.38936138936138937,
+        0.3694083694083694,
+        0.04533104533104534,
+        0.06795106795106795,
+        0.10054710054710055,
+        0.018712018712018712,
+        0.00868900868900869
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "global-wikipedia-share-diet-and-weight-2026-12-13__combined_views__overall__r1",
+      "entry_sha256": "4fa1dba107a6fbba1615c47659fa3322781b26d1ce0021330e2c755446ae2aab",
+      "variant": "mosaic",
+      "question_id": "combined_views",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored_numeric",
+      "evidence_type": "behaviour",
+      "numeric": {
+        "unit": "pageviews",
+        "point": 120769.492,
+        "abs_error": 99018.492,
+        "pct_error": 455.236504,
+        "actual": 21751.0
+      },
+      "released_values_public": true
+    }
+  ]
+}

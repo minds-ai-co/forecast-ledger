@@ -1,0 +1,107 @@
+{
+  "target_id": "global-wikipedia-share-ai-assistants-2026-12-13",
+  "survey": "English Wikipedia article views of seven AI assistant articles, week 07 Dec to 13 Dec 2026",
+  "status": "scored",
+  "released_at": "2026-12-14T20:28:00Z",
+  "source_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=ChatGPT|Google_Gemini|Claude_(language_model)|Microsoft_Copilot|Grok_(chatbot)|DeepSeek|Perplexity_AI",
+  "scored_at": "2026-12-14T20:29:37Z",
+  "results_sha256": "64a8ee66551cb8cb672c279eba09a56016099ab0af6d8b90a12f097baa9f63c5",
+  "released_values_public": true,
+  "licence_note": "Source: Wikimedia Foundation, English Wikipedia user pageviews (Wikimedia Analytics API, data CC0). Source linked. Minds forecasts are independent estimates.",
+  "publication": {
+    "status": "journalistic_publication",
+    "reviewed_on": "2026-11-30",
+    "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/",
+    "credit": "Source: Wikimedia Foundation, English Wikipedia user pageviews (Wikimedia Analytics API, data CC0). Source linked. Minds forecasts are independent estimates.",
+    "terms": [
+      {
+        "label": "Wikimedia Analytics API access policy (data under CC0 1.0)",
+        "url": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/documentation/access-policy.html"
+      },
+      {
+        "label": "Wikimedia Foundation Terms of Use",
+        "url": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+      }
+    ],
+    "note": "Behaviour series amendment 2 (targets/series_behavior_2026_amendment_2.md), weekly Wikipedia rosters: shares of the combined English Wikipedia user pageviews of a fixed roster of articles and the combined count, per UTC week (Wikimedia Analytics API, data CC0). Owner standing rule (29 Nov 2026): public research sources publish without asking. Covers every week of every roster; a target-specific record still overrides it.",
+    "decision_basis": "Publication of observed weekly pageview counts and shares, released by the Wikimedia Foundation under CC0, with a source link, for journalistic research comparison under the owner's standing rule for public research sources."
+  },
+  "summary": {
+    "mosaic": {
+      "items": 1,
+      "tvd": 0.291386,
+      "mae_pp": 8.32532
+    }
+  },
+  "summary_by_evidence_type": {
+    "behaviour": {
+      "mosaic": {
+        "overall": {
+          "n": 2,
+          "n_distribution": 1,
+          "tvd": 0.291386,
+          "mae_pp": 8.32532,
+          "numeric": {
+            "n": 1,
+            "abs_error": 94836.855,
+            "pct_error": 31.590488
+          }
+        },
+        "subgroups": null,
+        "all": {
+          "n": 2,
+          "n_distribution": 1,
+          "tvd": 0.291386,
+          "mae_pp": 8.32532,
+          "numeric": {
+            "n": 1,
+            "abs_error": 94836.855,
+            "pct_error": 31.590488
+          }
+        }
+      }
+    }
+  },
+  "items": [
+    {
+      "entry_id": "global-wikipedia-share-ai-assistants-2026-12-13__article_views__overall__r1",
+      "entry_sha256": "6cfbbb6fa3c42cc44d3992fd1ee2701941954c5ddcd0057b156dd119c6ce5552",
+      "variant": "mosaic",
+      "question_id": "article_views",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.291386,
+      "mae_pp": 8.32532,
+      "released": [
+        0.8113861886138114,
+        0.04222795777204223,
+        0.008050991949008053,
+        0.017534982465017536,
+        0.03374696625303375,
+        0.04948895051104949,
+        0.037563962436037567
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "global-wikipedia-share-ai-assistants-2026-12-13__combined_views__overall__r1",
+      "entry_sha256": "572c653fa30e46452cbb7a9f1486d768863a5f6f93df397addebf69d7829d123",
+      "variant": "mosaic",
+      "question_id": "combined_views",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored_numeric",
+      "evidence_type": "behaviour",
+      "numeric": {
+        "unit": "pageviews",
+        "point": 395043.855,
+        "abs_error": 94836.855,
+        "pct_error": 31.590488,
+        "actual": 300207.0
+      },
+      "released_values_public": true
+    }
+  ]
+}

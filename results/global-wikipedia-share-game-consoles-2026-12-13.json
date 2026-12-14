@@ -1,0 +1,104 @@
+{
+  "target_id": "global-wikipedia-share-game-consoles-2026-12-13",
+  "survey": "English Wikipedia article views of four games console articles, week 07 Dec to 13 Dec 2026",
+  "status": "scored",
+  "released_at": "2026-12-14T20:28:00Z",
+  "source_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=Nintendo_Switch_2|PlayStation_5|Xbox_Series_X_and_Series_S|Steam_Deck",
+  "scored_at": "2026-12-14T20:35:32Z",
+  "results_sha256": "134a368e4ebe99e2b87ea283445e949c777fc1b8e058e2aed88372c12d5ff960",
+  "released_values_public": true,
+  "licence_note": "Source: Wikimedia Foundation, English Wikipedia user pageviews (Wikimedia Analytics API, data CC0). Source linked. Minds forecasts are independent estimates.",
+  "publication": {
+    "status": "journalistic_publication",
+    "reviewed_on": "2026-11-30",
+    "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/",
+    "credit": "Source: Wikimedia Foundation, English Wikipedia user pageviews (Wikimedia Analytics API, data CC0). Source linked. Minds forecasts are independent estimates.",
+    "terms": [
+      {
+        "label": "Wikimedia Analytics API access policy (data under CC0 1.0)",
+        "url": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/documentation/access-policy.html"
+      },
+      {
+        "label": "Wikimedia Foundation Terms of Use",
+        "url": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+      }
+    ],
+    "note": "Behaviour series amendment 2 (targets/series_behavior_2026_amendment_2.md), weekly Wikipedia rosters: shares of the combined English Wikipedia user pageviews of a fixed roster of articles and the combined count, per UTC week (Wikimedia Analytics API, data CC0). Owner standing rule (29 Nov 2026): public research sources publish without asking. Covers every week of every roster; a target-specific record still overrides it.",
+    "decision_basis": "Publication of observed weekly pageview counts and shares, released by the Wikimedia Foundation under CC0, with a source link, for journalistic research comparison under the owner's standing rule for public research sources."
+  },
+  "summary": {
+    "mosaic": {
+      "items": 1,
+      "tvd": 0.164366,
+      "mae_pp": 8.2183
+    }
+  },
+  "summary_by_evidence_type": {
+    "behaviour": {
+      "mosaic": {
+        "overall": {
+          "n": 2,
+          "n_distribution": 1,
+          "tvd": 0.164366,
+          "mae_pp": 8.2183,
+          "numeric": {
+            "n": 1,
+            "abs_error": 69375.208,
+            "pct_error": 97.787311
+          }
+        },
+        "subgroups": null,
+        "all": {
+          "n": 2,
+          "n_distribution": 1,
+          "tvd": 0.164366,
+          "mae_pp": 8.2183,
+          "numeric": {
+            "n": 1,
+            "abs_error": 69375.208,
+            "pct_error": 97.787311
+          }
+        }
+      }
+    }
+  },
+  "items": [
+    {
+      "entry_id": "global-wikipedia-share-game-consoles-2026-12-13__article_views__overall__r1",
+      "entry_sha256": "c902c4a5a93b2fef7db94ef195f3dd629ae1ddb37ac33f9e84489a46a0285f0a",
+      "variant": "mosaic",
+      "question_id": "article_views",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.164366,
+      "mae_pp": 8.2183,
+      "released": [
+        0.290986,
+        0.461118,
+        0.193248,
+        0.054648
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "global-wikipedia-share-game-consoles-2026-12-13__combined_views__overall__r1",
+      "entry_sha256": "83860380d4ff4bcf4367dfb762029fc2fccb882b6e8a0731239eac9dd72aecae",
+      "variant": "mosaic",
+      "question_id": "combined_views",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored_numeric",
+      "evidence_type": "behaviour",
+      "numeric": {
+        "unit": "pageviews",
+        "point": 140320.208,
+        "abs_error": 69375.208,
+        "pct_error": 97.787311,
+        "actual": 70945.0
+      },
+      "released_values_public": true
+    }
+  ]
+}

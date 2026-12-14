@@ -1,0 +1,79 @@
+{
+  "target_id": "global-wikipedia-pageviews-hanukkah-2026-12-13",
+  "survey": "English Wikipedia views of the article \"Hanukkah\", week 07 Dec to 13 Dec 2026",
+  "status": "scored",
+  "released_at": "2026-12-14T20:28:00Z",
+  "source_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=Hanukkah",
+  "scored_at": "2026-12-14T20:37:40Z",
+  "results_sha256": "e6ddd8bc2aa9cfc8460c32fde2339ac8b8a7e229efe42bc26037e26631de8e8a",
+  "released_values_public": true,
+  "licence_note": "Source: Wikimedia Foundation, English Wikipedia user pageviews (Wikimedia Analytics API, data CC0). Source linked. Minds forecasts are independent estimates.",
+  "publication": {
+    "status": "journalistic_publication",
+    "reviewed_on": "2026-11-29",
+    "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/",
+    "credit": "Source: Wikimedia Foundation, English Wikipedia user pageviews (Wikimedia Analytics API, data CC0). Source linked. Minds forecasts are independent estimates.",
+    "terms": [
+      {
+        "label": "Wikimedia Analytics API access policy (data under CC0 1.0)",
+        "url": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/documentation/access-policy.html"
+      },
+      {
+        "label": "Wikimedia Foundation Terms of Use",
+        "url": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+      }
+    ],
+    "note": "Behaviour series (targets/series_behavior_2026.md), Wikipedia source. Owner standing rule (29 Nov 2026): public research sources publish without asking. Covers every week of this source; a target-specific record still overrides it.",
+    "decision_basis": "Publication of observed weekly pageview counts and shares, released by the Wikimedia Foundation under CC0, with a source link, for journalistic research comparison under the owner's standing rule for public research sources."
+  },
+  "summary": {},
+  "summary_by_evidence_type": {
+    "behaviour": {
+      "mosaic": {
+        "overall": {
+          "n": 1,
+          "n_distribution": 0,
+          "tvd": null,
+          "mae_pp": null,
+          "numeric": {
+            "n": 1,
+            "abs_error": 431567.2555,
+            "pct_error": 452.390804
+          }
+        },
+        "subgroups": null,
+        "all": {
+          "n": 1,
+          "n_distribution": 0,
+          "tvd": null,
+          "mae_pp": null,
+          "numeric": {
+            "n": 1,
+            "abs_error": 431567.2555,
+            "pct_error": 452.390804
+          }
+        }
+      }
+    }
+  },
+  "items": [
+    {
+      "entry_id": "global-wikipedia-pageviews-hanukkah-2026-12-13__article_views__overall__r1",
+      "entry_sha256": "c25137bb169a28367afd7fa2912c421eb9e71cfbe447497fd443e56512159d06",
+      "variant": "mosaic",
+      "question_id": "article_views",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored_numeric",
+      "evidence_type": "behaviour",
+      "numeric": {
+        "unit": "pageviews",
+        "point": 526964.2555,
+        "abs_error": 431567.2555,
+        "pct_error": 452.390804,
+        "actual": 95397.0
+      },
+      "released_values_public": true
+    }
+  ]
+}

@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-14T20:15:04Z",
+  "as_of": "2026-12-14T20:37:43Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-14T16:35:18Z",
+  "latest_event_at": "2026-12-14T20:37:40Z",
   "chain_head_sha256": "5594680df1b74c4ad886f35f7d83adb28362aa3f1f3bf1f0cb84a3f22c9eb8aa",
   "proof_only_entries": 11,
   "counts": {
     "targets": 605,
-    "targets_scored": 204,
-    "targets_pending": 349,
+    "targets_scored": 220,
+    "targets_pending": 333,
     "targets_not_scoreable": 52,
     "entries": 7665,
     "batches": 885,
-    "entries_scored": 2113,
-    "entries_pending": 5230,
+    "entries_scored": 2141,
+    "entries_pending": 5202,
     "entries_not_scoreable": 322,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -62,11 +62,11 @@
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
-      "surveys": 84,
-      "questions": 218,
-      "tvd": 0.06283,
-      "mae_pp": 1.998779,
-      "pearson_r": 0.961423,
+      "surveys": 98,
+      "questions": 232,
+      "tvd": 0.067461,
+      "mae_pp": 2.135681,
+      "pearson_r": 0.959212,
       "ordinal_questions": 100,
       "wasserstein": 0.017814
     },
@@ -84,11 +84,11 @@
       "pairs_total": 19
     },
     "locked_before_fieldwork": {
-      "surveys": 36,
-      "questions": 94,
-      "tvd": 0.058001,
-      "mae_pp": 1.760953,
-      "pearson_r": 0.957292,
+      "surveys": 50,
+      "questions": 108,
+      "tvd": 0.068577,
+      "mae_pp": 2.085868,
+      "pearson_r": 0.953579,
       "ordinal_questions": 24,
       "wasserstein": 0.021806
     },
@@ -112,11 +112,11 @@
         "wasserstein": 0.02374
       },
       "behaviour": {
-        "surveys": 19,
-        "questions": 25,
-        "tvd": 0.217594,
-        "mae_pp": 3.682557,
-        "pearson_r": 0.876984,
+        "surveys": 33,
+        "questions": 39,
+        "tvd": 0.18959,
+        "mae_pp": 3.892515,
+        "pearson_r": 0.885373,
         "ordinal_questions": 0,
         "wasserstein": null
       }
@@ -246,10 +246,10 @@
       }
     },
     "approximation": {
-      "value": 0.958128,
-      "series": 60,
-      "surveys": 92,
-      "questions": 226,
+      "value": 0.880819,
+      "series": 76,
+      "surveys": 108,
+      "questions": 254,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
@@ -662,14 +662,14 @@
     "behaviour": {
       "research-1": {
         "overall": {
-          "n": 133,
-          "n_distribution": 21,
-          "tvd": 0.295556,
-          "mae_pp": 5.21053,
+          "n": 161,
+          "n_distribution": 35,
+          "tvd": 0.233167,
+          "mae_pp": 4.833294,
           "numeric": {
-            "n": 112,
-            "abs_error": 824.964772,
-            "pct_error": 1242.42031
+            "n": 126,
+            "abs_error": 14366.459484,
+            "pct_error": 1121.832766
           }
         },
         "subgroups": {
@@ -679,14 +679,14 @@
           "mae_pp": 14.720017
         },
         "all": {
-          "n": 157,
-          "n_distribution": 45,
-          "tvd": 0.255686,
-          "mae_pp": 10.282256,
+          "n": 185,
+          "n_distribution": 59,
+          "tvd": 0.228136,
+          "mae_pp": 8.855012,
           "numeric": {
-            "n": 112,
-            "abs_error": 824.964772,
-            "pct_error": 1242.42031
+            "n": 126,
+            "abs_error": 14366.459484,
+            "pct_error": 1121.832766
           }
         }
       },
@@ -33579,26 +33579,17 @@
         "label": "English Wikipedia readers"
       },
       "wave": "2026-12-07 to 2026-12-13 (UTC)",
-      "status": "pending",
+      "status": "scored",
       "disclosure": "full",
       "disclosure_note": null,
-      "live": true,
-      "live_priority": 0,
-      "resolves_utc": "2026-12-14T00:00:00Z",
-      "live_score": {
-        "agreement": 0.9362,
-        "basis": "shares counted week so far",
-        "as_of": "2026-12-14T06:30:00Z",
-        "window_from": "2026-12-07",
-        "window_to": "2026-12-13"
-      },
+      "live": false,
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
         "behaviour"
       ],
       "cutoff_utc": "2026-12-07T00:00:00Z",
       "first_lock_utc": "2026-11-30T00:29:14Z",
-      "released_at": null,
+      "released_at": "2026-12-14T20:28:00Z",
       "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=007_First_Light|Control_Resonant|Grand_Theft_Auto_VI|The_Legend_of_Zelda:_Ocarina_of_Time_(2026_video_game)|Phantom_Blade_Zero|Resident_Evil_Requiem",
       "forecasts_count": 1,
       "variants": [
@@ -33607,7 +33598,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-wikipedia-pageviews-game-awards-goty-2026-12-13/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-wikipedia-pageviews-game-awards-goty-2026-12-13.json",
       "batches": [
         {
           "batch_id": "global-wikipedia-pageviews-game-awards-goty-2026-12-13__20261130T002914397950Z__s3388",
@@ -33623,7 +33614,33 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "4-6",
+          "questions": 1,
+          "accuracy_sum": 0.936193333,
+          "sums": {
+            "tvd": 0.19142
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 6,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.34435,
+            "syy": 0.531230773,
+            "sxy": 0.413437025
+          }
+        }
+      ],
+      "series": "global-wikipedia-pageviews-game-awards-goty"
     },
     {
       "target_id": "global-wikipedia-pageviews-hanukkah-2026-12-13",
@@ -33656,9 +33673,9 @@
         "label": "English Wikipedia readers"
       },
       "wave": "2026-12-07 to 2026-12-13 (UTC)",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -33666,7 +33683,7 @@
       ],
       "cutoff_utc": "2026-12-07T00:00:00Z",
       "first_lock_utc": "2026-11-30T06:46:31Z",
-      "released_at": null,
+      "released_at": "2026-12-14T20:28:00Z",
       "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=Hanukkah",
       "forecasts_count": 1,
       "variants": [
@@ -33675,7 +33692,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-wikipedia-pageviews-hanukkah-2026-12-13/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-wikipedia-pageviews-hanukkah-2026-12-13.json",
       "batches": [
         {
           "batch_id": "global-wikipedia-pageviews-hanukkah-2026-12-13__20261130T064631958474Z__s3417",
@@ -33691,7 +33708,27 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.0,
+          "sums": {
+            "crps": 191462.97852375,
+            "error": 431567.2555
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        }
+      ],
+      "series": "global-wikipedia-pageviews-hanukkah"
     },
     {
       "target_id": "global-wikipedia-pageviews-the-game-awards-2026-2026-12-13",
@@ -33724,9 +33761,9 @@
         "label": "English Wikipedia readers"
       },
       "wave": "2026-12-07 to 2026-12-13 (UTC)",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -33734,7 +33771,7 @@
       ],
       "cutoff_utc": "2026-12-07T00:00:00Z",
       "first_lock_utc": "2026-11-30T00:29:31Z",
-      "released_at": null,
+      "released_at": "2026-12-14T20:28:00Z",
       "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=The_Game_Awards_2026",
       "forecasts_count": 1,
       "variants": [
@@ -33743,7 +33780,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-wikipedia-pageviews-the-game-awards-2026-2026-12-13/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-wikipedia-pageviews-the-game-awards-2026-2026-12-13.json",
       "batches": [
         {
           "batch_id": "global-wikipedia-pageviews-the-game-awards-2026-2026-12-13__20261130T002931181843Z__s3389",
@@ -33759,7 +33796,27 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.905955204,
+          "sums": {
+            "crps": 122868.346759,
+            "error": -55460.285
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        }
+      ],
+      "series": "global-wikipedia-pageviews-the-game-awards-2026"
     },
     {
       "target_id": "global-wikipedia-pageviews-xmas-films-2026-12-13",
@@ -33792,26 +33849,17 @@
         "label": "English Wikipedia readers"
       },
       "wave": "2026-12-07 to 2026-12-13 (UTC)",
-      "status": "pending",
+      "status": "scored",
       "disclosure": "full",
       "disclosure_note": null,
-      "live": true,
-      "live_priority": 0,
-      "resolves_utc": "2026-12-14T00:00:00Z",
-      "live_score": {
-        "agreement": 0.9763,
-        "basis": "shares counted week so far",
-        "as_of": "2026-12-14T06:30:00Z",
-        "window_from": "2026-12-07",
-        "window_to": "2026-12-13"
-      },
+      "live": false,
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
         "behaviour"
       ],
       "cutoff_utc": "2026-12-07T00:00:00Z",
       "first_lock_utc": "2026-11-30T00:30:28Z",
-      "released_at": null,
+      "released_at": "2026-12-14T20:28:00Z",
       "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=Avengers:_Doomsday|Dune:_Part_Three|The_Angry_Birds_Movie_3|Jumanji:_Open_World|Werwulf|Mr._Irrelevant_(film)|Artificial_(2026_film)",
       "forecasts_count": 1,
       "variants": [
@@ -33820,7 +33868,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-wikipedia-pageviews-xmas-films-2026-12-13/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-wikipedia-pageviews-xmas-films-2026-12-13.json",
       "batches": [
         {
           "batch_id": "global-wikipedia-pageviews-xmas-films-2026-12-13__20261130T003028142650Z__s3390",
@@ -33836,7 +33884,33 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "7+",
+          "questions": 1,
+          "accuracy_sum": 0.974638286,
+          "sums": {
+            "tvd": 0.088766
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 7,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.31845,
+            "syy": 0.306259819,
+            "sxy": 0.30913083
+          }
+        }
+      ],
+      "series": "global-wikipedia-pageviews-xmas-films"
     },
     {
       "target_id": "global-wikipedia-share-ai-assistants-2026-12-13",
@@ -33869,26 +33943,17 @@
         "label": "English Wikipedia readers"
       },
       "wave": "2026-12-07 to 2026-12-13 (UTC)",
-      "status": "pending",
+      "status": "scored",
       "disclosure": "full",
       "disclosure_note": null,
-      "live": true,
-      "live_priority": 0,
-      "resolves_utc": "2026-12-14T00:00:00Z",
-      "live_score": {
-        "agreement": 0.9181,
-        "basis": "shares counted week so far",
-        "as_of": "2026-12-14T06:30:00Z",
-        "window_from": "2026-12-07",
-        "window_to": "2026-12-13"
-      },
+      "live": false,
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
         "behaviour"
       ],
       "cutoff_utc": "2026-12-07T00:00:00Z",
       "first_lock_utc": "2026-11-30T06:47:10Z",
-      "released_at": null,
+      "released_at": "2026-12-14T20:28:00Z",
       "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=ChatGPT|Google_Gemini|Claude_(language_model)|Microsoft_Copilot|Grok_(chatbot)|DeepSeek|Perplexity_AI",
       "forecasts_count": 2,
       "variants": [
@@ -33897,7 +33962,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-wikipedia-share-ai-assistants-2026-12-13/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-wikipedia-share-ai-assistants-2026-12-13.json",
       "batches": [
         {
           "batch_id": "global-wikipedia-share-ai-assistants-2026-12-13__20261130T064710461943Z__s3418",
@@ -33913,7 +33978,50 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.684095124,
+          "sums": {
+            "crps": 44776.981871,
+            "error": 94836.855
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        },
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "7+",
+          "questions": 1,
+          "accuracy_sum": 0.916746803,
+          "sums": {
+            "tvd": 0.291386189
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 7,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.3118,
+            "syy": 0.665502107,
+            "sxy": 0.437716312
+          }
+        }
+      ],
+      "series": "global-wikipedia-share-ai-assistants"
     },
     {
       "target_id": "global-wikipedia-share-airlines-2026-12-13",
@@ -33946,26 +34054,17 @@
         "label": "English Wikipedia readers"
       },
       "wave": "2026-12-07 to 2026-12-13 (UTC)",
-      "status": "pending",
+      "status": "scored",
       "disclosure": "full",
       "disclosure_note": null,
-      "live": true,
-      "live_priority": 0,
-      "resolves_utc": "2026-12-14T00:00:00Z",
-      "live_score": {
-        "agreement": 0.9808,
-        "basis": "shares counted week so far",
-        "as_of": "2026-12-14T06:30:00Z",
-        "window_from": "2026-12-07",
-        "window_to": "2026-12-13"
-      },
+      "live": false,
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
         "behaviour"
       ],
       "cutoff_utc": "2026-12-07T00:00:00Z",
       "first_lock_utc": "2026-11-30T06:48:28Z",
-      "released_at": null,
+      "released_at": "2026-12-14T20:28:00Z",
       "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=Delta_Air_Lines|United_Airlines|American_Airlines|Southwest_Airlines|Ryanair|Emirates_(airline)|Lufthansa",
       "forecasts_count": 2,
       "variants": [
@@ -33974,7 +34073,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-wikipedia-share-airlines-2026-12-13/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-wikipedia-share-airlines-2026-12-13.json",
       "batches": [
         {
           "batch_id": "global-wikipedia-share-airlines-2026-12-13__20261130T064828516635Z__s3420",
@@ -33990,7 +34089,50 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.110847947,
+          "sums": {
+            "crps": 24657.586116,
+            "error": 69481.898
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        },
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "7+",
+          "questions": 1,
+          "accuracy_sum": 0.981324998,
+          "sums": {
+            "tvd": 0.065362505
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 7,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.146875,
+            "syy": 0.152502254,
+            "sxy": 0.147433105
+          }
+        }
+      ],
+      "series": "global-wikipedia-share-airlines"
     },
     {
       "target_id": "global-wikipedia-share-car-brands-2026-12-13",
@@ -34023,26 +34165,17 @@
         "label": "English Wikipedia readers"
       },
       "wave": "2026-12-07 to 2026-12-13 (UTC)",
-      "status": "pending",
+      "status": "scored",
       "disclosure": "full",
       "disclosure_note": null,
-      "live": true,
-      "live_priority": 0,
-      "resolves_utc": "2026-12-14T00:00:00Z",
-      "live_score": {
-        "agreement": 0.9828,
-        "basis": "shares counted week so far",
-        "as_of": "2026-12-14T06:30:00Z",
-        "window_from": "2026-12-07",
-        "window_to": "2026-12-13"
-      },
+      "live": false,
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
         "behaviour"
       ],
       "cutoff_utc": "2026-12-07T00:00:00Z",
       "first_lock_utc": "2026-11-30T06:49:13Z",
-      "released_at": null,
+      "released_at": "2026-12-14T20:28:00Z",
       "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=Tesla",
       "forecasts_count": 2,
       "variants": [
@@ -34051,7 +34184,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-wikipedia-share-car-brands-2026-12-13/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-wikipedia-share-car-brands-2026-12-13.json",
       "batches": [
         {
           "batch_id": "global-wikipedia-share-car-brands-2026-12-13__20261130T064913864432Z__s3422",
@@ -34067,7 +34200,50 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.0,
+          "sums": {
+            "crps": 67833.59624,
+            "error": 142923.49
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        },
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "7+",
+          "questions": 1,
+          "accuracy_sum": 0.982875893,
+          "sums": {
+            "tvd": 0.059934375
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 7,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.15645,
+            "syy": 0.151879457,
+            "sxy": 0.152842648
+          }
+        }
+      ],
+      "series": "global-wikipedia-share-car-brands"
     },
     {
       "target_id": "global-wikipedia-share-diet-and-weight-2026-12-13",
@@ -34100,26 +34276,17 @@
         "label": "English Wikipedia readers"
       },
       "wave": "2026-12-07 to 2026-12-13 (UTC)",
-      "status": "pending",
+      "status": "scored",
       "disclosure": "full",
       "disclosure_note": null,
-      "live": true,
-      "live_priority": 0,
-      "resolves_utc": "2026-12-14T00:00:00Z",
-      "live_score": {
-        "agreement": 0.9479,
-        "basis": "shares counted week so far",
-        "as_of": "2026-12-14T06:30:00Z",
-        "window_from": "2026-12-07",
-        "window_to": "2026-12-13"
-      },
+      "live": false,
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
         "behaviour"
       ],
       "cutoff_utc": "2026-12-07T00:00:00Z",
       "first_lock_utc": "2026-11-30T06:50:08Z",
-      "released_at": null,
+      "released_at": "2026-12-14T20:28:00Z",
       "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=Semaglutide|Tirzepatide|Intermittent_fasting|Ketogenic_diet|Mediterranean_diet|Dry_January|Veganuary",
       "forecasts_count": 2,
       "variants": [
@@ -34128,7 +34295,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-wikipedia-share-diet-and-weight-2026-12-13/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-wikipedia-share-diet-and-weight-2026-12-13.json",
       "batches": [
         {
           "batch_id": "global-wikipedia-share-diet-and-weight-2026-12-13__20261130T065008703942Z__s3424",
@@ -34144,7 +34311,50 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.0,
+          "sums": {
+            "crps": 48171.469116,
+            "error": 99018.492
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        },
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "7+",
+          "questions": 1,
+          "accuracy_sum": 0.948766612,
+          "sums": {
+            "tvd": 0.179316859
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 7,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.22075,
+            "syy": 0.305272444,
+            "sxy": 0.247100147
+          }
+        }
+      ],
+      "series": "global-wikipedia-share-diet-and-weight"
     },
     {
       "target_id": "global-wikipedia-share-game-consoles-2026-12-13",
@@ -34177,26 +34387,17 @@
         "label": "English Wikipedia readers"
       },
       "wave": "2026-12-07 to 2026-12-13 (UTC)",
-      "status": "pending",
+      "status": "scored",
       "disclosure": "full",
       "disclosure_note": null,
-      "live": true,
-      "live_priority": 0,
-      "resolves_utc": "2026-12-14T00:00:00Z",
-      "live_score": {
-        "agreement": 0.9317,
-        "basis": "shares counted week so far",
-        "as_of": "2026-12-14T06:30:00Z",
-        "window_from": "2026-12-07",
-        "window_to": "2026-12-13"
-      },
+      "live": false,
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
         "behaviour"
       ],
       "cutoff_utc": "2026-12-07T00:00:00Z",
       "first_lock_utc": "2026-11-30T06:50:48Z",
-      "released_at": null,
+      "released_at": "2026-12-14T20:28:00Z",
       "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=Nintendo_Switch_2|PlayStation_5|Xbox_Series_X_and_Series_S|Steam_Deck",
       "forecasts_count": 2,
       "variants": [
@@ -34205,7 +34406,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-wikipedia-share-game-consoles-2026-12-13/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-wikipedia-share-game-consoles-2026-12-13.json",
       "batches": [
         {
           "batch_id": "global-wikipedia-share-game-consoles-2026-12-13__20261130T065048476035Z__s3426",
@@ -34221,7 +34422,50 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.022126887,
+          "sums": {
+            "crps": 18890.9698515,
+            "error": 69375.208
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        },
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "4-6",
+          "questions": 1,
+          "accuracy_sum": 0.917817,
+          "sums": {
+            "tvd": 0.164366
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 4,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.28455,
+            "syy": 0.337633856,
+            "sxy": 0.29485909
+          }
+        }
+      ],
+      "series": "global-wikipedia-share-game-consoles"
     },
     {
       "target_id": "global-wikipedia-share-mental-health-2026-12-13",
@@ -34254,26 +34498,17 @@
         "label": "English Wikipedia readers"
       },
       "wave": "2026-12-07 to 2026-12-13 (UTC)",
-      "status": "pending",
+      "status": "scored",
       "disclosure": "full",
       "disclosure_note": null,
-      "live": true,
-      "live_priority": 0,
-      "resolves_utc": "2026-12-14T00:00:00Z",
-      "live_score": {
-        "agreement": 0.9672,
-        "basis": "shares counted week so far",
-        "as_of": "2026-12-14T06:30:00Z",
-        "window_from": "2026-12-07",
-        "window_to": "2026-12-13"
-      },
+      "live": false,
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
         "behaviour"
       ],
       "cutoff_utc": "2026-12-07T00:00:00Z",
       "first_lock_utc": "2026-11-30T06:51:27Z",
-      "released_at": null,
+      "released_at": "2026-12-14T20:28:00Z",
       "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=Major_depressive_disorder|Anxiety_disorder|Seasonal_affective_disorder|Insomnia|Attention_deficit_hyperactivity_disorder",
       "forecasts_count": 2,
       "variants": [
@@ -34282,7 +34517,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-wikipedia-share-mental-health-2026-12-13/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-wikipedia-share-mental-health-2026-12-13.json",
       "batches": [
         {
           "batch_id": "global-wikipedia-share-mental-health-2026-12-13__20261130T065127525571Z__s3428",
@@ -34298,7 +34533,50 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.0,
+          "sums": {
+            "crps": 72712.288702,
+            "error": 147381.928
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        },
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "4-6",
+          "questions": 1,
+          "accuracy_sum": 0.964936305,
+          "sums": {
+            "tvd": 0.087659237
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 5,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.30375,
+            "syy": 0.375953039,
+            "sxy": 0.334662325
+          }
+        }
+      ],
+      "series": "global-wikipedia-share-mental-health"
     },
     {
       "target_id": "global-wikipedia-share-music-streaming-2026-12-13",
@@ -34331,26 +34609,17 @@
         "label": "English Wikipedia readers"
       },
       "wave": "2026-12-07 to 2026-12-13 (UTC)",
-      "status": "pending",
+      "status": "scored",
       "disclosure": "full",
       "disclosure_note": null,
-      "live": true,
-      "live_priority": 0,
-      "resolves_utc": "2026-12-14T00:00:00Z",
-      "live_score": {
-        "agreement": 0.9458,
-        "basis": "shares counted week so far",
-        "as_of": "2026-12-14T06:30:00Z",
-        "window_from": "2026-12-07",
-        "window_to": "2026-12-13"
-      },
+      "live": false,
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
         "behaviour"
       ],
       "cutoff_utc": "2026-12-07T00:00:00Z",
       "first_lock_utc": "2026-11-30T06:52:20Z",
-      "released_at": null,
+      "released_at": "2026-12-14T20:28:00Z",
       "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=Spotify|Apple_Music|YouTube_Music|Amazon_Music|SoundCloud|Tidal_(service)|Deezer",
       "forecasts_count": 2,
       "variants": [
@@ -34359,7 +34628,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-wikipedia-share-music-streaming-2026-12-13/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-wikipedia-share-music-streaming-2026-12-13.json",
       "batches": [
         {
           "batch_id": "global-wikipedia-share-music-streaming-2026-12-13__20261130T065220925176Z__s3430",
@@ -34375,7 +34644,50 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.0,
+          "sums": {
+            "crps": 22877.893675,
+            "error": 60621.551
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        },
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "7+",
+          "questions": 1,
+          "accuracy_sum": 0.947885143,
+          "sums": {
+            "tvd": 0.182402
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 7,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.3169,
+            "syy": 0.253948341,
+            "sxy": 0.27013566
+          }
+        }
+      ],
+      "series": "global-wikipedia-share-music-streaming"
     },
     {
       "target_id": "global-wikipedia-share-respiratory-illness-2026-12-13",
@@ -34408,26 +34720,17 @@
         "label": "English Wikipedia readers"
       },
       "wave": "2026-12-07 to 2026-12-13 (UTC)",
-      "status": "pending",
+      "status": "scored",
       "disclosure": "full",
       "disclosure_note": null,
-      "live": true,
-      "live_priority": 0,
-      "resolves_utc": "2026-12-14T00:00:00Z",
-      "live_score": {
-        "agreement": 0.9517,
-        "basis": "shares counted week so far",
-        "as_of": "2026-12-14T06:30:00Z",
-        "window_from": "2026-12-07",
-        "window_to": "2026-12-13"
-      },
+      "live": false,
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
         "behaviour"
       ],
       "cutoff_utc": "2026-12-07T00:00:00Z",
       "first_lock_utc": "2026-11-30T06:53:08Z",
-      "released_at": null,
+      "released_at": "2026-12-14T20:28:00Z",
       "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=Influenza|COVID-19|Common_cold|Respiratory_syncytial_virus|Norovirus|Pneumonia|Measles",
       "forecasts_count": 2,
       "variants": [
@@ -34436,7 +34739,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-wikipedia-share-respiratory-illness-2026-12-13/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-wikipedia-share-respiratory-illness-2026-12-13.json",
       "batches": [
         {
           "batch_id": "global-wikipedia-share-respiratory-illness-2026-12-13__20261130T065308073652Z__s3432",
@@ -34452,7 +34755,50 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.0,
+          "sums": {
+            "crps": 46080.66845375,
+            "error": 122691.0625
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        },
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "7+",
+          "questions": 1,
+          "accuracy_sum": 0.953041429,
+          "sums": {
+            "tvd": 0.164355
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 7,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.15215,
+            "syy": 0.174388443,
+            "sxy": 0.15373392
+          }
+        }
+      ],
+      "series": "global-wikipedia-share-respiratory-illness"
     },
     {
       "target_id": "global-wikipedia-share-restaurant-chains-2026-12-13",
@@ -34485,26 +34831,17 @@
         "label": "English Wikipedia readers"
       },
       "wave": "2026-12-07 to 2026-12-13 (UTC)",
-      "status": "pending",
+      "status": "scored",
       "disclosure": "full",
       "disclosure_note": null,
-      "live": true,
-      "live_priority": 0,
-      "resolves_utc": "2026-12-14T00:00:00Z",
-      "live_score": {
-        "agreement": 0.9833,
-        "basis": "shares counted week so far",
-        "as_of": "2026-12-14T06:30:00Z",
-        "window_from": "2026-12-07",
-        "window_to": "2026-12-13"
-      },
+      "live": false,
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
         "behaviour"
       ],
       "cutoff_utc": "2026-12-07T00:00:00Z",
       "first_lock_utc": "2026-11-30T06:53:55Z",
-      "released_at": null,
+      "released_at": "2026-12-14T20:28:00Z",
       "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=McDonald",
       "forecasts_count": 2,
       "variants": [
@@ -34513,7 +34850,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-wikipedia-share-restaurant-chains-2026-12-13/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-wikipedia-share-restaurant-chains-2026-12-13.json",
       "batches": [
         {
           "batch_id": "global-wikipedia-share-restaurant-chains-2026-12-13__20261130T065355768843Z__s3434",
@@ -34529,7 +34866,50 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.0,
+          "sums": {
+            "crps": 65090.423344,
+            "error": 132090.962
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        },
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "7+",
+          "questions": 1,
+          "accuracy_sum": 0.983158,
+          "sums": {
+            "tvd": 0.067368
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 8,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.148,
+            "syy": 0.153924754,
+            "sxy": 0.14952101
+          }
+        }
+      ],
+      "series": "global-wikipedia-share-restaurant-chains"
     },
     {
       "target_id": "global-wikipedia-share-retailers-2026-12-13",
@@ -34562,26 +34942,17 @@
         "label": "English Wikipedia readers"
       },
       "wave": "2026-12-07 to 2026-12-13 (UTC)",
-      "status": "pending",
+      "status": "scored",
       "disclosure": "full",
       "disclosure_note": null,
-      "live": true,
-      "live_priority": 0,
-      "resolves_utc": "2026-12-14T00:00:00Z",
-      "live_score": {
-        "agreement": 0.9563,
-        "basis": "shares counted week so far",
-        "as_of": "2026-12-14T06:30:00Z",
-        "window_from": "2026-12-07",
-        "window_to": "2026-12-13"
-      },
+      "live": false,
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
         "behaviour"
       ],
       "cutoff_utc": "2026-12-07T00:00:00Z",
       "first_lock_utc": "2026-11-30T06:55:37Z",
-      "released_at": null,
+      "released_at": "2026-12-14T20:28:00Z",
       "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=Amazon_(company)|Walmart|Costco|Target_Corporation|Temu|Shein|IKEA|Aldi",
       "forecasts_count": 2,
       "variants": [
@@ -34590,7 +34961,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-wikipedia-share-retailers-2026-12-13/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-wikipedia-share-retailers-2026-12-13.json",
       "batches": [
         {
           "batch_id": "global-wikipedia-share-retailers-2026-12-13__20261130T065537420590Z__s3436",
@@ -34606,7 +34977,50 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.0,
+          "sums": {
+            "crps": 65618.183371,
+            "error": 147980.091
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        },
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "7+",
+          "questions": 1,
+          "accuracy_sum": 0.958018116,
+          "sums": {
+            "tvd": 0.167927538
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 8,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.1374,
+            "syy": 0.195912401,
+            "sxy": 0.153068163
+          }
+        }
+      ],
+      "series": "global-wikipedia-share-retailers"
     },
     {
       "target_id": "global-wikipedia-share-social-platforms-2026-12-13",
@@ -34639,26 +35053,17 @@
         "label": "English Wikipedia readers"
       },
       "wave": "2026-12-07 to 2026-12-13 (UTC)",
-      "status": "pending",
+      "status": "scored",
       "disclosure": "full",
       "disclosure_note": null,
-      "live": true,
-      "live_priority": 0,
-      "resolves_utc": "2026-12-14T00:00:00Z",
-      "live_score": {
-        "agreement": 0.9528,
-        "basis": "shares counted week so far",
-        "as_of": "2026-12-14T06:30:00Z",
-        "window_from": "2026-12-07",
-        "window_to": "2026-12-13"
-      },
+      "live": false,
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
         "behaviour"
       ],
       "cutoff_utc": "2026-12-07T00:00:00Z",
       "first_lock_utc": "2026-11-30T06:56:18Z",
-      "released_at": null,
+      "released_at": "2026-12-14T20:28:00Z",
       "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=Instagram|Facebook|Reddit|X_(social_network)|TikTok|Snapchat|Bluesky|Threads_(social_network)",
       "forecasts_count": 2,
       "variants": [
@@ -34667,7 +35072,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-wikipedia-share-social-platforms-2026-12-13/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-wikipedia-share-social-platforms-2026-12-13.json",
       "batches": [
         {
           "batch_id": "global-wikipedia-share-social-platforms-2026-12-13__20261130T065618335017Z__s3438",
@@ -34683,7 +35088,50 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.966780827,
+          "sums": {
+            "crps": 77285.924771,
+            "error": -12873.725
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        },
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "7+",
+          "questions": 1,
+          "accuracy_sum": 0.9521165,
+          "sums": {
+            "tvd": 0.191534
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 8,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.1532,
+            "syy": 0.203631452,
+            "sxy": 0.16782151
+          }
+        }
+      ],
+      "series": "global-wikipedia-share-social-platforms"
     },
     {
       "target_id": "global-wikipedia-share-streaming-services-2026-12-13",
@@ -34716,26 +35164,17 @@
         "label": "English Wikipedia readers"
       },
       "wave": "2026-12-07 to 2026-12-13 (UTC)",
-      "status": "pending",
+      "status": "scored",
       "disclosure": "full",
       "disclosure_note": null,
-      "live": true,
-      "live_priority": 0,
-      "resolves_utc": "2026-12-14T00:00:00Z",
-      "live_score": {
-        "agreement": 0.9849,
-        "basis": "shares counted week so far",
-        "as_of": "2026-12-14T06:30:00Z",
-        "window_from": "2026-12-07",
-        "window_to": "2026-12-13"
-      },
+      "live": false,
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
         "behaviour"
       ],
       "cutoff_utc": "2026-12-07T00:00:00Z",
       "first_lock_utc": "2026-11-30T06:57:52Z",
-      "released_at": null,
+      "released_at": "2026-12-14T20:28:00Z",
       "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-07&end=2026-12-13&pages=Netflix|Disney+|Amazon_Prime_Video|HBO_Max|Paramount+|Peacock_(streaming_service)|Apple_TV_(streaming_service)",
       "forecasts_count": 2,
       "variants": [
@@ -34744,7 +35183,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-wikipedia-share-streaming-services-2026-12-13/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-wikipedia-share-streaming-services-2026-12-13.json",
       "batches": [
         {
           "batch_id": "global-wikipedia-share-streaming-services-2026-12-13__20261130T065752639515Z__s3440",
@@ -34760,7 +35199,50 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.0,
+          "sums": {
+            "crps": 52978.35410375,
+            "error": 131475.0375
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        },
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "7+",
+          "questions": 1,
+          "accuracy_sum": 0.98504,
+          "sums": {
+            "tvd": 0.05236
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 7,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.2318,
+            "syy": 0.247615412,
+            "sxy": 0.238574625
+          }
+        }
+      ],
+      "series": "global-wikipedia-share-streaming-services"
     },
     {
       "target_id": "us-tsa-checkpoint-travelers-week-2026-12-13",
