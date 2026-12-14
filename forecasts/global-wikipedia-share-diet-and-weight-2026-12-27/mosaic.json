@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
     "n": null,
@@ -19,14 +19,86 @@
       "entry_sha256": "622bb45cf79c06fbf2f76b386d7fc2c1fe0f2121c8b443b8e7c16a056879db83",
       "seq": 7612,
       "batch_id": "global-wikipedia-share-diet-and-weight-2026-12-27__20261214T004448029948Z__s7612",
-      "locked_at": "2026-12-14T00:44:48Z"
+      "locked_at": "2026-12-14T00:44:48Z",
+      "state": "pending",
+      "question": {
+        "id": "article_views",
+        "text": "Which of these seven diet and weight-loss articles on English Wikipedia will a randomly chosen view from Monday 21 December 2026 to Sunday 27 December 2026 be for?",
+        "type": "categorical",
+        "options": [
+          "Semaglutide",
+          "Tirzepatide",
+          "Intermittent fasting",
+          "Ketogenic diet",
+          "Mediterranean diet",
+          "Dry January",
+          "Veganuary"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.32,
+        0.21000000000000002,
+        0.12,
+        0.155,
+        0.09,
+        0.07,
+        0.035
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     },
     {
       "entry_id": "global-wikipedia-share-diet-and-weight-2026-12-27__combined_views__overall__r1",
       "entry_sha256": "17d70a979cce62c9917fcca3f7f46596fa56d648a59357c0837c11c25a08449b",
       "seq": 7613,
       "batch_id": "global-wikipedia-share-diet-and-weight-2026-12-27__20261214T004448029948Z__s7612",
-      "locked_at": "2026-12-14T00:44:48Z"
+      "locked_at": "2026-12-14T00:44:48Z",
+      "state": "pending",
+      "question": {
+        "id": "combined_views",
+        "text": "How many times in total will people view these seven diet and weight-loss articles on English Wikipedia from Monday 21 December 2026 to Sunday 27 December 2026?",
+        "type": "ordinal",
+        "options": [
+          "Under 10,000",
+          "10,000 to 19,999",
+          "20,000 to 49,999",
+          "50,000 to 99,999",
+          "100,000 to 199,999",
+          "200,000 to 499,999",
+          "500,000 to 999,999",
+          "1 million to 1.99 million",
+          "2 million or more"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.005,
+        0.015,
+        0.12,
+        0.38,
+        0.345,
+        0.11,
+        0.0175,
+        0.0045000000000000005,
+        0.003
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

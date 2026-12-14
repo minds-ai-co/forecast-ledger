@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
     "n": null,
@@ -19,14 +19,86 @@
       "entry_sha256": "b0564d2bc2c51441bc23560e6ec1c26f35990ec0a6de5afc3144655389552bc1",
       "seq": 7618,
       "batch_id": "global-wikipedia-share-music-streaming-2026-12-27__20261214T004821803720Z__s7618",
-      "locked_at": "2026-12-14T00:48:21Z"
+      "locked_at": "2026-12-14T00:48:21Z",
+      "state": "pending",
+      "question": {
+        "id": "article_views",
+        "text": "Which of these seven music streaming service articles on English Wikipedia will a randomly chosen view from Monday 21 December 2026 to Sunday 27 December 2026 be for?",
+        "type": "categorical",
+        "options": [
+          "Spotify",
+          "Apple Music",
+          "YouTube Music",
+          "Amazon Music",
+          "SoundCloud",
+          "Tidal (service)",
+          "Deezer"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.483,
+        0.14750000000000002,
+        0.0785,
+        0.049,
+        0.14150000000000001,
+        0.06,
+        0.0405
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     },
     {
       "entry_id": "global-wikipedia-share-music-streaming-2026-12-27__combined_views__overall__r1",
       "entry_sha256": "efba239d1924dd444bd4bab54aa6f43cb6971b5e0e4569c5e2dd3b65700d5476",
       "seq": 7619,
       "batch_id": "global-wikipedia-share-music-streaming-2026-12-27__20261214T004821803720Z__s7618",
-      "locked_at": "2026-12-14T00:48:21Z"
+      "locked_at": "2026-12-14T00:48:21Z",
+      "state": "pending",
+      "question": {
+        "id": "combined_views",
+        "text": "How many times in total will people view these seven music streaming service articles on English Wikipedia from Monday 21 December 2026 to Sunday 27 December 2026?",
+        "type": "ordinal",
+        "options": [
+          "Under 10,000",
+          "10,000 to 19,999",
+          "20,000 to 49,999",
+          "50,000 to 99,999",
+          "100,000 to 199,999",
+          "200,000 to 499,999",
+          "500,000 to 999,999",
+          "1 million to 1.99 million",
+          "2 million or more"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.005,
+        0.045,
+        0.45,
+        0.37,
+        0.0975,
+        0.0225,
+        0.006,
+        0.0025,
+        0.0015
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

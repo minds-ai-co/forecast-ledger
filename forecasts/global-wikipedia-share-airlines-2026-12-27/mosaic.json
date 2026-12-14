@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
     "n": null,
@@ -19,14 +19,86 @@
       "entry_sha256": "8f2173453e43daf340386cfb36730d4809d8da84e685560bff428676ac30b924",
       "seq": 7608,
       "batch_id": "global-wikipedia-share-airlines-2026-12-27__20261214T004227965017Z__s7608",
-      "locked_at": "2026-12-14T00:42:27Z"
+      "locked_at": "2026-12-14T00:42:27Z",
+      "state": "pending",
+      "question": {
+        "id": "article_views",
+        "text": "Which of these seven airline articles on English Wikipedia will a randomly chosen view from Monday 21 December 2026 to Sunday 27 December 2026 be for?",
+        "type": "categorical",
+        "options": [
+          "Delta Air Lines",
+          "United Airlines",
+          "American Airlines",
+          "Southwest Airlines",
+          "Ryanair",
+          "Emirates (airline)",
+          "Lufthansa"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.1725,
+        0.1625,
+        0.1775,
+        0.1125,
+        0.11,
+        0.1525,
+        0.1125
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     },
     {
       "entry_id": "global-wikipedia-share-airlines-2026-12-27__combined_views__overall__r1",
       "entry_sha256": "a877f789a368232490be511f999a9ca813a5a4fa6c8ac986fa4e84b4d1b2de08",
       "seq": 7609,
       "batch_id": "global-wikipedia-share-airlines-2026-12-27__20261214T004227965017Z__s7608",
-      "locked_at": "2026-12-14T00:42:27Z"
+      "locked_at": "2026-12-14T00:42:27Z",
+      "state": "pending",
+      "question": {
+        "id": "combined_views",
+        "text": "How many times in total will people view these seven airline articles on English Wikipedia from Monday 21 December 2026 to Sunday 27 December 2026?",
+        "type": "ordinal",
+        "options": [
+          "Under 10,000",
+          "10,000 to 19,999",
+          "20,000 to 49,999",
+          "50,000 to 99,999",
+          "100,000 to 199,999",
+          "200,000 to 499,999",
+          "500,000 to 999,999",
+          "1 million to 1.99 million",
+          "2 million or more"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.0035,
+        0.0115,
+        0.09,
+        0.35,
+        0.37,
+        0.14,
+        0.025,
+        0.0075,
+        0.0025
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
