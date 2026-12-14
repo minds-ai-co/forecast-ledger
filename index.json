@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-14T01:13:35Z",
+  "as_of": "2026-12-14T01:29:33Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-14T01:09:20Z",
-  "chain_head_sha256": "764b32495f9a99520d68992f118f6f6832f39efe011e1160aba082e16c8f137a",
+  "latest_event_at": "2026-12-14T01:29:23Z",
+  "chain_head_sha256": "7007765d4e8e55aa709294e3474e929f59bea83ac7663b32a5c7d88ce128c52c",
   "proof_only_entries": 11,
   "counts": {
-    "targets": 585,
+    "targets": 586,
     "targets_scored": 190,
-    "targets_pending": 348,
+    "targets_pending": 349,
     "targets_not_scoreable": 47,
-    "entries": 7642,
-    "batches": 865,
+    "entries": 7644,
+    "batches": 866,
     "entries_scored": 2099,
-    "entries_pending": 5226,
+    "entries_pending": 5228,
     "entries_not_scoreable": 317,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3029,
+    "forecasts_locked": 3031,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 5784,
     "stated_intent": 850,
-    "behaviour": 1008
+    "behaviour": 1010
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -57013,6 +57013,74 @@
           "manifest": "proofs/batches/global-wikipedia-share-retailers-2026-12-27__20261214T005327223153Z__s7632.json",
           "manifest_sha256": "5efdd49761ca444948671fcf6cab82994aa938e21caada12889b8634d6739922",
           "ots_proof": "proofs/batches/global-wikipedia-share-retailers-2026-12-27__20261214T005327223153Z__s7632.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "global-wikipedia-share-social-platforms-2026-12-27",
+      "survey": "English Wikipedia article views of eight social media platform articles, week 21 Dec to 27 Dec 2026",
+      "publisher": "Wikimedia Foundation (Wikipedia pageviews)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/wikimedia-foundation.png",
+          "alt": "Wikimedia Foundation",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Which social platform gets the most Wikipedia views?",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Social Media",
+        "source": "Wikipedia",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "English Wikipedia readers worldwide whose article views of these titles are counted",
+        "n": null,
+        "field_period": "21 Dec to 27 Dec 2026 (UTC days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "English Wikipedia readers"
+      },
+      "wave": "2026-12-21 to 2026-12-27 (UTC)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-21T00:00:00Z",
+      "first_lock_utc": "2026-12-14T01:29:23Z",
+      "released_at": null,
+      "publication_url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&start=2026-12-21&end=2026-12-27&pages=Instagram|Facebook|Reddit|X_(social_network)|TikTok|Snapchat|Bluesky|Threads_(social_network)",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/global-wikipedia-share-social-platforms-2026-12-27/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "global-wikipedia-share-social-platforms-2026-12-27__20261214T012923638751Z__s7653",
+          "locked_at": "2026-12-14T01:29:23Z",
+          "entries": 2,
+          "merkle_root": "c2f10b7e18c7f3c3afdcde0104e1ff623c21288582fe5fe930d9738ca614b1b5",
+          "manifest": "proofs/batches/global-wikipedia-share-social-platforms-2026-12-27__20261214T012923638751Z__s7653.json",
+          "manifest_sha256": "9159b1410984d1377e0f8cd54efd45579cd72e224d03bca6016f48a60b049006",
+          "ots_proof": "proofs/batches/global-wikipedia-share-social-platforms-2026-12-27__20261214T012923638751Z__s7653.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
