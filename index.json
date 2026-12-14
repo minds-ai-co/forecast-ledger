@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-14T04:13:42Z",
+  "as_of": "2026-12-14T04:28:24Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-14T04:13:01Z",
-  "chain_head_sha256": "ddde15c715eda4fd6bc4bbd4382ffd72fcec702c8584e87cc736f3280c87b1df",
+  "latest_event_at": "2026-12-14T04:28:15Z",
+  "chain_head_sha256": "88abc8a3e6b3665dc7e3ab80631586ceba2975b323e0a3bba6a4b275bf8d0d66",
   "proof_only_entries": 11,
   "counts": {
-    "targets": 602,
+    "targets": 603,
     "targets_scored": 190,
-    "targets_pending": 365,
+    "targets_pending": 366,
     "targets_not_scoreable": 47,
-    "entries": 7662,
-    "batches": 882,
+    "entries": 7663,
+    "batches": 883,
     "entries_scored": 2099,
-    "entries_pending": 5246,
+    "entries_pending": 5247,
     "entries_not_scoreable": 317,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3049,
+    "forecasts_locked": 3050,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 5784,
     "stated_intent": 850,
-    "behaviour": 1028
+    "behaviour": 1029
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -58230,6 +58230,74 @@
           "manifest": "proofs/batches/global-wikipedia-share-streaming-services-2026-12-27__20261214T005558580558Z__s7641.json",
           "manifest_sha256": "426520f8fdcb183a46b6d00424776647bc914db7ff1690de32b4042fc889cff7",
           "ots_proof": "proofs/batches/global-wikipedia-share-streaming-services-2026-12-27__20261214T005558580558Z__s7641.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "us-tsa-checkpoint-travelers-week-2026-12-27",
+      "survey": "US air travel: TSA checkpoint travelers, week 21 Dec to 27 Dec 2026",
+      "publisher": "US Transportation Security Administration (TSA checkpoint travel numbers)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/tsa.png",
+          "alt": "Transportation Security Administration",
+          "width": 48,
+          "height": 48
+        }
+      ],
+      "display": {
+        "label": "US Air Travelers, week to 27 Dec",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Travel",
+        "source": "TSA",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "People screened at TSA airport security checkpoints in the US",
+        "n": null,
+        "field_period": "2026-12-21 to 2026-12-27 (local days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "US air travelers"
+      },
+      "wave": "2026-12-21 to 2026-12-27",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-21T04:00:00Z",
+      "first_lock_utc": "2026-12-14T04:28:15Z",
+      "released_at": null,
+      "publication_url": "https://www.tsa.gov/travel/passenger-volumes",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/us-tsa-checkpoint-travelers-week-2026-12-27/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-tsa-checkpoint-travelers-week-2026-12-27__20261214T042815241340Z__s7673",
+          "locked_at": "2026-12-14T04:28:15Z",
+          "entries": 1,
+          "merkle_root": "22beae231c27cde3dbefefb91e8f135360f5d7630979ce4524d92c25a3c5469f",
+          "manifest": "proofs/batches/us-tsa-checkpoint-travelers-week-2026-12-27__20261214T042815241340Z__s7673.json",
+          "manifest_sha256": "39546886d1769413f6cce2ba2aa30ffcbf7eb0e5f15bc7bb6b76309d36d242d7",
+          "ots_proof": "proofs/batches/us-tsa-checkpoint-travelers-week-2026-12-27__20261214T042815241340Z__s7673.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
