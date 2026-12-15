@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-15T15:20:30Z",
+  "as_of": "2026-12-15T15:26:19Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-15T15:20:27Z",
+  "latest_event_at": "2026-12-15T15:25:27Z",
   "chain_head_sha256": "c56bdfefb13003b89b82af6b55c09cfe78467337830d80f2f4f9956495ddc0da",
   "proof_only_entries": 350,
   "counts": {
     "targets": 352,
-    "targets_scored": 94,
-    "targets_pending": 208,
+    "targets_scored": 95,
+    "targets_pending": 207,
     "targets_not_scoreable": 50,
     "entries": 7333,
     "batches": 632,
-    "entries_scored": 2003,
-    "entries_pending": 5010,
+    "entries_scored": 2093,
+    "entries_pending": 4920,
     "entries_not_scoreable": 320,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -62,13 +62,13 @@
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
-      "surveys": 85,
-      "questions": 219,
-      "tvd": 0.062921,
-      "mae_pp": 2.004763,
-      "pearson_r": 0.961433,
-      "ordinal_questions": 100,
-      "wasserstein": 0.017814
+      "surveys": 86,
+      "questions": 224,
+      "tvd": 0.062188,
+      "mae_pp": 1.982421,
+      "pearson_r": 0.962204,
+      "ordinal_questions": 103,
+      "wasserstein": 0.017652
     },
     "ratings": {
       "surveys": 8,
@@ -84,23 +84,23 @@
       "pairs_total": 19
     },
     "locked_before_fieldwork": {
-      "surveys": 36,
-      "questions": 94,
-      "tvd": 0.058001,
-      "mae_pp": 1.760953,
-      "pearson_r": 0.957292,
-      "ordinal_questions": 24,
-      "wasserstein": 0.021806
+      "surveys": 37,
+      "questions": 99,
+      "tvd": 0.056592,
+      "mae_pp": 1.722714,
+      "pearson_r": 0.958924,
+      "ordinal_questions": 27,
+      "wasserstein": 0.020743
     },
     "by_evidence_type": {
       "attitude": {
-        "surveys": 58,
-        "questions": 156,
-        "tvd": 0.046845,
-        "mae_pp": 1.996113,
-        "pearson_r": 0.982151,
-        "ordinal_questions": 89,
-        "wasserstein": 0.017082
+        "surveys": 59,
+        "questions": 161,
+        "tvd": 0.046326,
+        "mae_pp": 1.965296,
+        "pearson_r": 0.982754,
+        "ordinal_questions": 92,
+        "wasserstein": 0.016924
       },
       "stated_intent": {
         "surveys": 27,
@@ -126,13 +126,13 @@
         "label": "Additional research forecast 1",
         "forecasts_locked": 2099,
         "scored": {
-          "surveys": 45,
-          "questions": 171,
-          "tvd": 0.102634,
-          "mae_pp": 4.164544,
-          "pearson_r": 0.93984,
-          "ordinal_questions": 101,
-          "wasserstein": 0.047573
+          "surveys": 46,
+          "questions": 176,
+          "tvd": 0.102456,
+          "mae_pp": 4.1531,
+          "pearson_r": 0.940614,
+          "ordinal_questions": 104,
+          "wasserstein": 0.048579
         }
       },
       "research-4": {
@@ -178,13 +178,13 @@
         "label": "Additional research forecast 3",
         "forecasts_locked": 762,
         "scored": {
-          "surveys": 7,
-          "questions": 52,
-          "tvd": 0.054719,
-          "mae_pp": 2.356425,
-          "pearson_r": 0.984561,
-          "ordinal_questions": 41,
-          "wasserstein": 0.02285
+          "surveys": 8,
+          "questions": 57,
+          "tvd": 0.054303,
+          "mae_pp": 2.30974,
+          "pearson_r": 0.985416,
+          "ordinal_questions": 44,
+          "wasserstein": 0.02391
         }
       },
       "research-4e71fe": {
@@ -246,17 +246,17 @@
       }
     },
     "approximation": {
-      "value": 0.957294,
+      "value": 0.957322,
       "series": 61,
-      "surveys": 94,
-      "questions": 228,
+      "surveys": 95,
+      "questions": 233,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
-      "value": 0.979469,
+      "value": 0.979741,
       "series": 9,
-      "surveys": 14,
-      "questions": 499,
+      "surveys": 15,
+      "questions": 524,
       "weighting": "each series weighted equally; questions averaged within a series"
     }
   },
@@ -278,10 +278,10 @@
     "attitude": {
       "research-1": {
         "overall": {
-          "n": 160,
-          "n_distribution": 160,
-          "tvd": 0.136393,
-          "mae_pp": 5.196378,
+          "n": 165,
+          "n_distribution": 165,
+          "tvd": 0.135181,
+          "mae_pp": 5.152904,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -289,16 +289,16 @@
           }
         },
         "subgroups": {
-          "n": 280,
-          "n_distribution": 280,
-          "tvd": 0.104992,
-          "mae_pp": 6.994537
+          "n": 305,
+          "n_distribution": 305,
+          "tvd": 0.106965,
+          "mae_pp": 6.832833
         },
         "all": {
-          "n": 440,
-          "n_distribution": 440,
-          "tvd": 0.116411,
-          "mae_pp": 6.340661,
+          "n": 470,
+          "n_distribution": 470,
+          "tvd": 0.116871,
+          "mae_pp": 6.243071,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -308,10 +308,10 @@
       },
       "mosaic": {
         "overall": {
-          "n": 136,
-          "n_distribution": 136,
-          "tvd": 0.077165,
-          "mae_pp": 2.467633,
+          "n": 141,
+          "n_distribution": 141,
+          "tvd": 0.075496,
+          "mae_pp": 2.415725,
           "numeric": {
             "n": 8,
             "abs_error": 0.763328,
@@ -319,16 +319,16 @@
           }
         },
         "subgroups": {
-          "n": 375,
-          "n_distribution": 375,
-          "tvd": 0.037805,
-          "mae_pp": 2.530767
+          "n": 400,
+          "n_distribution": 400,
+          "tvd": 0.03824,
+          "mae_pp": 2.468149
         },
         "all": {
-          "n": 511,
-          "n_distribution": 511,
-          "tvd": 0.04828,
-          "mae_pp": 2.513964,
+          "n": 541,
+          "n_distribution": 541,
+          "tvd": 0.04795,
+          "mae_pp": 2.454486,
           "numeric": {
             "n": 8,
             "abs_error": 0.763328,
@@ -368,22 +368,22 @@
       },
       "research-3": {
         "overall": {
-          "n": 43,
-          "n_distribution": 43,
-          "tvd": 0.055177,
-          "mae_pp": 2.469799
+          "n": 48,
+          "n_distribution": 48,
+          "tvd": 0.054636,
+          "mae_pp": 2.40255
         },
         "subgroups": {
-          "n": 95,
-          "n_distribution": 95,
-          "tvd": 0.060452,
-          "mae_pp": 5.366034
+          "n": 120,
+          "n_distribution": 120,
+          "tvd": 0.063256,
+          "mae_pp": 4.82564
         },
         "all": {
-          "n": 138,
-          "n_distribution": 138,
-          "tvd": 0.058809,
-          "mae_pp": 4.463584
+          "n": 168,
+          "n_distribution": 168,
+          "tvd": 0.060793,
+          "mae_pp": 4.133329
         }
       },
       "research-5": {
@@ -33335,9 +33335,9 @@
         "label": "US adults"
       },
       "wave": "First weekly wave whose fieldwork starts within 3 days of December 11, 2026 (expected December 11-14, 2026; dates not announced)",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -33345,8 +33345,8 @@
       ],
       "cutoff_utc": "2026-12-11T04:30:00Z",
       "first_lock_utc": "2026-12-10T22:44:43Z",
-      "released_at": null,
-      "publication_url": "https://yougov.com/en-us/content/the-economist",
+      "released_at": "2026-12-15T09:00:00Z",
+      "publication_url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/econTabReport_444YoRm.pdf",
       "forecasts_count": 90,
       "variants": [
         "research-1",
@@ -33358,7 +33358,7 @@
         "mosaic": "forecasts/us-economist-yougov-2026-12-11/mosaic.json",
         "research-3": "forecasts/us-economist-yougov-2026-12-11/research-3.json"
       },
-      "results": null,
+      "results": "results/us-economist-yougov-2026-12-11.json",
       "batches": [
         {
           "batch_id": "us-economist-yougov-2026-12-11__anchored3__20261210T224443791098Z__s6487",
@@ -33402,7 +33402,152 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "ordinal",
+          "family": "shares",
+          "evidence_type": "attitude",
+          "scope": "overall",
+          "bucket": "4-6",
+          "questions": 3,
+          "accuracy_sum": 2.966742079,
+          "sums": {
+            "tvd": 0.075519802,
+            "wasserstein": 0.036710418
+          },
+          "counts": {
+            "tvd": 3,
+            "wasserstein": 3
+          },
+          "pearson": {
+            "n": 14,
+            "sx": 3.0,
+            "sy": 3.0,
+            "sxx": 1.057344,
+            "syy": 1.027227252,
+            "sxy": 1.041020347
+          }
+        },
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "attitude",
+          "scope": "overall",
+          "bucket": "2-3",
+          "questions": 1,
+          "accuracy_sum": 0.991333333,
+          "sums": {
+            "tvd": 0.013
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 3,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.5017615,
+            "syy": 0.4898,
+            "sxy": 0.495645
+          }
+        },
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "attitude",
+          "scope": "overall",
+          "bucket": "7+",
+          "questions": 1,
+          "accuracy_sum": 0.991733333,
+          "sums": {
+            "tvd": 0.062
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 15,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.1622185,
+            "syy": 0.153,
+            "sxy": 0.15682
+          }
+        },
+        {
+          "type": "ordinal",
+          "family": "shares",
+          "evidence_type": "attitude",
+          "scope": "subgroup",
+          "bucket": "4-6",
+          "questions": 15,
+          "accuracy_sum": 14.780205749,
+          "sums": {
+            "tvd": 0.507979439,
+            "wasserstein": 0.219871587
+          },
+          "counts": {
+            "tvd": 15,
+            "wasserstein": 15
+          },
+          "pearson": {
+            "n": 70,
+            "sx": 15.0,
+            "sy": 15.0,
+            "sxx": 6.0361405,
+            "syy": 5.9580172,
+            "sxy": 5.983988486
+          }
+        },
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "attitude",
+          "scope": "subgroup",
+          "bucket": "2-3",
+          "questions": 5,
+          "accuracy_sum": 4.898814667,
+          "sums": {
+            "tvd": 0.151778
+          },
+          "counts": {
+            "tvd": 5
+          },
+          "pearson": {
+            "n": 15,
+            "sx": 5.0,
+            "sy": 5.0,
+            "sxx": 2.56226,
+            "syy": 2.608379281,
+            "sxy": 2.580856605
+          }
+        },
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "attitude",
+          "scope": "subgroup",
+          "bucket": "7+",
+          "questions": 5,
+          "accuracy_sum": 4.938759778,
+          "sums": {
+            "tvd": 0.459301662
+          },
+          "counts": {
+            "tvd": 5
+          },
+          "pearson": {
+            "n": 75,
+            "sx": 5.0,
+            "sy": 5.0,
+            "sxx": 0.8171085,
+            "syy": 0.767856418,
+            "sxy": 0.782458159
+          }
+        }
+      ],
+      "series": "us-economist-yougov"
     },
     {
       "target_id": "readerpoll-gamefaqs-10493",
