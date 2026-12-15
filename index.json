@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-15T00:50:11Z",
+  "as_of": "2026-12-15T00:51:47Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-15T00:50:09Z",
+  "latest_event_at": "2026-12-15T00:51:43Z",
   "chain_head_sha256": "4bcf4a872475849987566e979507c2f3951efb9ead92fbef78b65078f28ed26b",
   "proof_only_entries": 11,
   "counts": {
     "targets": 606,
-    "targets_scored": 222,
-    "targets_pending": 332,
+    "targets_scored": 233,
+    "targets_pending": 321,
     "targets_not_scoreable": 52,
     "entries": 7666,
     "batches": 886,
-    "entries_scored": 2143,
-    "entries_pending": 5201,
+    "entries_scored": 2154,
+    "entries_pending": 5190,
     "entries_not_scoreable": 322,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -662,14 +662,14 @@
     "behaviour": {
       "research-1": {
         "overall": {
-          "n": 163,
+          "n": 174,
           "n_distribution": 35,
           "tvd": 0.233167,
           "mae_pp": 4.833294,
           "numeric": {
-            "n": 128,
-            "abs_error": 25432.21793,
-            "pct_error": 1104.130124
+            "n": 139,
+            "abs_error": 24124.157518,
+            "pct_error": 1052.996661
           }
         },
         "subgroups": {
@@ -679,14 +679,14 @@
           "mae_pp": 14.720017
         },
         "all": {
-          "n": 187,
+          "n": 198,
           "n_distribution": 59,
           "tvd": 0.228136,
           "mae_pp": 8.855012,
           "numeric": {
-            "n": 128,
-            "abs_error": 25432.21793,
-            "pct_error": 1104.130124
+            "n": 139,
+            "abs_error": 24124.157518,
+            "pct_error": 1052.996661
           }
         }
       },
@@ -37190,9 +37190,9 @@
         "label": "Bluesky users"
       },
       "wave": "2026-12-08 to 2026-12-15",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -37200,7 +37200,7 @@
       ],
       "cutoff_utc": "2026-12-08T00:00:00Z",
       "first_lock_utc": "2026-12-07T00:50:35Z",
-      "released_at": null,
+      "released_at": "2026-12-15T00:50:00Z",
       "publication_url": "https://bsky.app/profile/did:plc:2lofqead276vtc5647ye7sl2",
       "forecasts_count": 1,
       "variants": [
@@ -37209,7 +37209,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-bluesky-followers-aljazeera-com-2026-12-08/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-bluesky-followers-aljazeera-com-2026-12-08.json",
       "batches": [
         {
           "batch_id": "global-bluesky-followers-aljazeera-com-2026-12-08__20261207T005035301784Z__s6359",
@@ -37225,7 +37225,27 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.0,
+          "sums": {
+            "crps": 860.735,
+            "error": 2620.0
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        }
+      ],
+      "series": "global-bluesky-followers-aljazeera-com"
     },
     {
       "target_id": "global-bluesky-followers-apnews-com-2026-12-08",
@@ -37258,9 +37278,9 @@
         "label": "Bluesky users"
       },
       "wave": "2026-12-08 to 2026-12-15",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -37268,7 +37288,7 @@
       ],
       "cutoff_utc": "2026-12-08T00:00:00Z",
       "first_lock_utc": "2026-12-07T00:50:50Z",
-      "released_at": null,
+      "released_at": "2026-12-15T00:50:00Z",
       "publication_url": "https://bsky.app/profile/did:plc:a67zdrt4nl2tv2qojpngogbq",
       "forecasts_count": 1,
       "variants": [
@@ -37277,7 +37297,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-bluesky-followers-apnews-com-2026-12-08/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-bluesky-followers-apnews-com-2026-12-08.json",
       "batches": [
         {
           "batch_id": "global-bluesky-followers-apnews-com-2026-12-08__20261207T005050750857Z__s6360",
@@ -37293,7 +37313,27 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.0,
+          "sums": {
+            "crps": 700.14,
+            "error": 1563.0
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        }
+      ],
+      "series": "global-bluesky-followers-apnews-com"
     },
     {
       "target_id": "global-bluesky-followers-arstechnica-com-2026-12-08",
@@ -37326,9 +37366,9 @@
         "label": "Bluesky users"
       },
       "wave": "2026-12-08 to 2026-12-15",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -37336,7 +37376,7 @@
       ],
       "cutoff_utc": "2026-12-08T00:00:00Z",
       "first_lock_utc": "2026-12-07T00:51:07Z",
-      "released_at": null,
+      "released_at": "2026-12-15T00:50:00Z",
       "publication_url": "https://bsky.app/profile/did:plc:wld6fad6xsm4tz4kfkoikun2",
       "forecasts_count": 1,
       "variants": [
@@ -37345,7 +37385,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-bluesky-followers-arstechnica-com-2026-12-08/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-bluesky-followers-arstechnica-com-2026-12-08.json",
       "batches": [
         {
           "batch_id": "global-bluesky-followers-arstechnica-com-2026-12-08__20261207T005107427186Z__s6361",
@@ -37361,7 +37401,27 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.545274551,
+          "sums": {
+            "crps": 633.074375,
+            "error": 861.25
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        }
+      ],
+      "series": "global-bluesky-followers-arstechnica-com"
     },
     {
       "target_id": "global-bluesky-followers-bloomberg-com-2026-12-08",
@@ -37394,9 +37454,9 @@
         "label": "Bluesky users"
       },
       "wave": "2026-12-08 to 2026-12-15",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -37404,7 +37464,7 @@
       ],
       "cutoff_utc": "2026-12-08T00:00:00Z",
       "first_lock_utc": "2026-12-07T00:51:25Z",
-      "released_at": null,
+      "released_at": "2026-12-15T00:50:00Z",
       "publication_url": "https://bsky.app/profile/did:plc:uewxgchsjy4kmtu7dcxa77us",
       "forecasts_count": 1,
       "variants": [
@@ -37413,7 +37473,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-bluesky-followers-bloomberg-com-2026-12-08/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-bluesky-followers-bloomberg-com-2026-12-08.json",
       "batches": [
         {
           "batch_id": "global-bluesky-followers-bloomberg-com-2026-12-08__20261207T005125696245Z__s6362",
@@ -37429,7 +37489,27 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.0,
+          "sums": {
+            "crps": 862.37,
+            "error": 2451.0
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        }
+      ],
+      "series": "global-bluesky-followers-bloomberg-com"
     },
     {
       "target_id": "global-bluesky-followers-bsky-app-2026-12-08",
@@ -37462,9 +37542,9 @@
         "label": "Bluesky users"
       },
       "wave": "2026-12-08 to 2026-12-15",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -37472,7 +37552,7 @@
       ],
       "cutoff_utc": "2026-12-08T00:00:00Z",
       "first_lock_utc": "2026-12-07T00:51:43Z",
-      "released_at": null,
+      "released_at": "2026-12-15T00:50:00Z",
       "publication_url": "https://bsky.app/profile/did:plc:z72i7hdynmk6r22z27h6tvur",
       "forecasts_count": 1,
       "variants": [
@@ -37481,7 +37561,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-bluesky-followers-bsky-app-2026-12-08/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-bluesky-followers-bsky-app-2026-12-08.json",
       "batches": [
         {
           "batch_id": "global-bluesky-followers-bsky-app-2026-12-08__20261207T005143343420Z__s6363",
@@ -37497,7 +37577,27 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.295272978,
+          "sums": {
+            "crps": 74054.17,
+            "error": -79656.0
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        }
+      ],
+      "series": "global-bluesky-followers-bsky-app"
     },
     {
       "target_id": "global-bluesky-followers-cnn-com-2026-12-08",
@@ -37530,9 +37630,9 @@
         "label": "Bluesky users"
       },
       "wave": "2026-12-08 to 2026-12-15",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -37540,7 +37640,7 @@
       ],
       "cutoff_utc": "2026-12-08T00:00:00Z",
       "first_lock_utc": "2026-12-07T00:52:00Z",
-      "released_at": null,
+      "released_at": "2026-12-15T00:50:00Z",
       "publication_url": "https://bsky.app/profile/did:plc:dzezcmpb3fhcpns4n4xm4ur5",
       "forecasts_count": 1,
       "variants": [
@@ -37549,7 +37649,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-bluesky-followers-cnn-com-2026-12-08/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-bluesky-followers-cnn-com-2026-12-08.json",
       "batches": [
         {
           "batch_id": "global-bluesky-followers-cnn-com-2026-12-08__20261207T005200016765Z__s6364",
@@ -37565,7 +37665,27 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.0,
+          "sums": {
+            "crps": 1254.28,
+            "error": 3926.0
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        }
+      ],
+      "series": "global-bluesky-followers-cnn-com"
     },
     {
       "target_id": "global-bluesky-followers-economist-com-2026-12-08",
@@ -37598,9 +37718,9 @@
         "label": "Bluesky users"
       },
       "wave": "2026-12-08 to 2026-12-15",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -37608,7 +37728,7 @@
       ],
       "cutoff_utc": "2026-12-08T00:00:00Z",
       "first_lock_utc": "2026-12-07T00:52:26Z",
-      "released_at": null,
+      "released_at": "2026-12-15T00:50:00Z",
       "publication_url": "https://bsky.app/profile/did:plc:mhzk3blh4pfxo3fqh2meowbb",
       "forecasts_count": 1,
       "variants": [
@@ -37617,7 +37737,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-bluesky-followers-economist-com-2026-12-08/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-bluesky-followers-economist-com-2026-12-08.json",
       "batches": [
         {
           "batch_id": "global-bluesky-followers-economist-com-2026-12-08__20261207T005226630580Z__s6365",
@@ -37633,7 +37753,27 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.0,
+          "sums": {
+            "crps": 715.714375,
+            "error": 2149.25
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        }
+      ],
+      "series": "global-bluesky-followers-economist-com"
     },
     {
       "target_id": "global-bluesky-followers-engadget-com-2026-12-08",
@@ -37666,9 +37806,9 @@
         "label": "Bluesky users"
       },
       "wave": "2026-12-08 to 2026-12-15",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -37676,7 +37816,7 @@
       ],
       "cutoff_utc": "2026-12-08T00:00:00Z",
       "first_lock_utc": "2026-12-07T00:52:45Z",
-      "released_at": null,
+      "released_at": "2026-12-15T00:50:00Z",
       "publication_url": "https://bsky.app/profile/did:plc:hpnjvcdy2eb4f7wmrdfuka3h",
       "forecasts_count": 1,
       "variants": [
@@ -37685,7 +37825,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-bluesky-followers-engadget-com-2026-12-08/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-bluesky-followers-engadget-com-2026-12-08.json",
       "batches": [
         {
           "batch_id": "global-bluesky-followers-engadget-com-2026-12-08__20261207T005245193042Z__s6366",
@@ -37701,7 +37841,27 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.0,
+          "sums": {
+            "crps": 328.06875,
+            "error": 882.0
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        }
+      ],
+      "series": "global-bluesky-followers-engadget-com"
     },
     {
       "target_id": "global-bluesky-followers-espn-com-2026-12-08",
@@ -37734,9 +37894,9 @@
         "label": "Bluesky users"
       },
       "wave": "2026-12-08 to 2026-12-15",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -37744,7 +37904,7 @@
       ],
       "cutoff_utc": "2026-12-08T00:00:00Z",
       "first_lock_utc": "2026-12-07T00:53:02Z",
-      "released_at": null,
+      "released_at": "2026-12-15T00:50:00Z",
       "publication_url": "https://bsky.app/profile/did:plc:x7d6j54pm22ufehkes6jo4jf",
       "forecasts_count": 1,
       "variants": [
@@ -37753,7 +37913,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-bluesky-followers-espn-com-2026-12-08/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-bluesky-followers-espn-com-2026-12-08.json",
       "batches": [
         {
           "batch_id": "global-bluesky-followers-espn-com-2026-12-08__20261207T005302034244Z__s6367",
@@ -37769,7 +37929,27 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.0,
+          "sums": {
+            "crps": 728.47,
+            "error": 2034.0
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        }
+      ],
+      "series": "global-bluesky-followers-espn-com"
     },
     {
       "target_id": "global-bluesky-followers-forbes-com-2026-12-08",
@@ -37802,9 +37982,9 @@
         "label": "Bluesky users"
       },
       "wave": "2026-12-08 to 2026-12-15",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -37812,7 +37992,7 @@
       ],
       "cutoff_utc": "2026-12-08T00:00:00Z",
       "first_lock_utc": "2026-12-07T00:53:20Z",
-      "released_at": null,
+      "released_at": "2026-12-15T00:50:00Z",
       "publication_url": "https://bsky.app/profile/did:plc:2w45zyhuklwihpdc7oj3mi63",
       "forecasts_count": 1,
       "variants": [
@@ -37821,7 +38001,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-bluesky-followers-forbes-com-2026-12-08/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-bluesky-followers-forbes-com-2026-12-08.json",
       "batches": [
         {
           "batch_id": "global-bluesky-followers-forbes-com-2026-12-08__20261207T005320383793Z__s6368",
@@ -37837,7 +38017,27 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.0,
+          "sums": {
+            "crps": 456.0825,
+            "error": 1037.5
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        }
+      ],
+      "series": "global-bluesky-followers-forbes-com"
     },
     {
       "target_id": "global-bluesky-followers-kffhealthnews-org-2026-12-08",
@@ -37870,9 +38070,9 @@
         "label": "Bluesky users"
       },
       "wave": "2026-12-08 to 2026-12-15",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -37880,7 +38080,7 @@
       ],
       "cutoff_utc": "2026-12-08T00:00:00Z",
       "first_lock_utc": "2026-12-07T00:53:38Z",
-      "released_at": null,
+      "released_at": "2026-12-15T00:50:00Z",
       "publication_url": "https://bsky.app/profile/did:plc:ptqslujurlrnncmzlhq5sscu",
       "forecasts_count": 1,
       "variants": [
@@ -37889,7 +38089,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-bluesky-followers-kffhealthnews-org-2026-12-08/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-bluesky-followers-kffhealthnews-org-2026-12-08.json",
       "batches": [
         {
           "batch_id": "global-bluesky-followers-kffhealthnews-org-2026-12-08__20261207T005338061651Z__s6369",
@@ -37905,7 +38105,27 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.0,
+          "sums": {
+            "crps": 298.835,
+            "error": 754.0
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        }
+      ],
+      "series": "global-bluesky-followers-kffhealthnews-org"
     },
     {
       "target_id": "global-bluesky-followers-motherjones-com-2026-12-08",

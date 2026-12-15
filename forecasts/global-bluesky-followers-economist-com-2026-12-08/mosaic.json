@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Bluesky users who follow or unfollow the account (worldwide)",
     "n": null,
@@ -19,7 +19,41 @@
       "entry_sha256": "f6c01f39e68f65c1b37d8ec8dee63ec0cac94cfc486d635f8b509b0989c24f56",
       "seq": 6365,
       "batch_id": "global-bluesky-followers-economist-com-2026-12-08__20261207T005226630580Z__s6365",
-      "locked_at": "2026-12-07T00:52:26Z"
+      "locked_at": "2026-12-07T00:52:26Z",
+      "state": "scored",
+      "question": {
+        "id": "followers",
+        "text": "Net change in Bluesky followers over the week",
+        "type": "ordinal",
+        "options": [
+          "Lost more than 5,000 followers",
+          "Lost 1,001 to 5,000 followers",
+          "Lost 1 to 1,000 followers",
+          "No change or gained up to 999 followers",
+          "Gained 1,000 to 4,999 followers",
+          "Gained 5,000 to 19,999 followers",
+          "Gained 20,000 followers or more"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.0075,
+        0.0175,
+        0.065,
+        0.385,
+        0.39,
+        0.11,
+        0.025
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
