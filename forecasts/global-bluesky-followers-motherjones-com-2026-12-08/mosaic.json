@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Bluesky users who follow or unfollow the account (worldwide)",
     "n": null,
@@ -19,7 +19,41 @@
       "entry_sha256": "7958a195f58500381cb023fb11f86f3dae2ec02e4559c530366f71a3c2e50f1c",
       "seq": 6370,
       "batch_id": "global-bluesky-followers-motherjones-com-2026-12-08__20261207T005355627589Z__s6370",
-      "locked_at": "2026-12-07T00:53:55Z"
+      "locked_at": "2026-12-07T00:53:55Z",
+      "state": "scored",
+      "question": {
+        "id": "followers",
+        "text": "Net change in Bluesky followers over the week",
+        "type": "ordinal",
+        "options": [
+          "Lost more than 5,000 followers",
+          "Lost 1,001 to 5,000 followers",
+          "Lost 1 to 1,000 followers",
+          "No change or gained up to 999 followers",
+          "Gained 1,000 to 4,999 followers",
+          "Gained 5,000 to 19,999 followers",
+          "Gained 20,000 followers or more"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.01,
+        0.015,
+        0.060000000000000005,
+        0.315,
+        0.42500000000000004,
+        0.14500000000000002,
+        0.03
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
