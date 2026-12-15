@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "GameFAQs Poll of the Day voters (self-selected one-click online poll; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "49f7b95dabe478f825a81dd12c930b99f0cff63132e6d855bc9caf70b1745ea1",
       "seq": 7674,
       "batch_id": "readerpoll-gamefaqs-10497__20261214T050721406755Z__s7674",
-      "locked_at": "2026-12-14T05:07:21Z"
+      "locked_at": "2026-12-14T05:07:21Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "Do you plan to give or receive any games as gifts this year for the holidays?",
+        "type": "categorical",
+        "options": [
+          "Yes, I expect I'll both give and get at least one game",
+          "Yes, I'm buying games for others",
+          "Yes, I'll probably get one game or more as a gift",
+          "No, not this year, although I will be exchanging other gifts",
+          "No, I don't celebrate any gift-giving holidays"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.11,
+        0.135,
+        0.16999999999999998,
+        0.425,
+        0.16
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
