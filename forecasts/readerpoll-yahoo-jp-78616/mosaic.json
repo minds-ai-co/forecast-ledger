@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "5a03a8430009b93620d22e0982c297663523790205d12814c9e5977b6595c7be",
       "seq": 6424,
       "batch_id": "readerpoll-yahoo-jp-78616__20261208T010826618607Z__s6424",
-      "locked_at": "2026-12-08T01:08:26Z"
+      "locked_at": "2026-12-08T01:08:26Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "実質賃金の連続プラス、お金の使い方は変わりますか？",
+        "type": "categorical",
+        "options": [
+          "これまで通り節約を続ける",
+          "少しぜいたくを楽しみたい",
+          "貯蓄や将来への備えを増やす",
+          "その他/わからない",
+          "必要なものだけ買うようにする"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.6074999999999999,
+        0.037500000000000006,
+        0.1,
+        0.08,
+        0.175
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

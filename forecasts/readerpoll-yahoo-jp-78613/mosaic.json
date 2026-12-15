@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "c81734b3e799a190b8e170f714185ee377efe78023f6d32818e97811092a5dd6",
       "seq": 6423,
       "batch_id": "readerpoll-yahoo-jp-78613__20261208T010807091784Z__s6423",
-      "locked_at": "2026-12-08T01:08:07Z"
+      "locked_at": "2026-12-08T01:08:07Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "福原遥さんと本田響矢さんの共演、何に最も注目しますか？",
+        "type": "categorical",
+        "options": [
+          "その他/わからない",
+          "2人の掛け合いや相性",
+          "恋人役の恋愛模様",
+          "それぞれの新たな魅力",
+          "作品全体のストーリー"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.22,
+        0.26,
+        0.13,
+        0.125,
+        0.265
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

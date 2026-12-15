@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "94739d040c29d2cf72d78c94713d566baae8d585734698797c43f4f412951f00",
       "seq": 6425,
       "batch_id": "readerpoll-yahoo-jp-78619__20261208T010912503523Z__s6425",
-      "locked_at": "2026-12-08T01:09:12Z"
+      "locked_at": "2026-12-08T01:09:12Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "U17世代の今後、何に最も期待しますか？",
+        "type": "categorical",
+        "options": [
+          "次の国際大会での飛躍",
+          "選手のさらなる成長",
+          "チーム全体の底上げ",
+          "経験を生かした活躍",
+          "その他/わからない"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.16,
+        0.43,
+        0.175,
+        0.195,
+        0.04
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
