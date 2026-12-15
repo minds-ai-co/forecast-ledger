@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-14T21:28:15Z",
+  "as_of": "2026-12-15T00:50:11Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-14T21:28:11Z",
+  "latest_event_at": "2026-12-15T00:50:09Z",
   "chain_head_sha256": "4bcf4a872475849987566e979507c2f3951efb9ead92fbef78b65078f28ed26b",
   "proof_only_entries": 11,
   "counts": {
     "targets": 606,
-    "targets_scored": 221,
-    "targets_pending": 333,
+    "targets_scored": 222,
+    "targets_pending": 332,
     "targets_not_scoreable": 52,
     "entries": 7666,
     "batches": 886,
-    "entries_scored": 2142,
-    "entries_pending": 5202,
+    "entries_scored": 2143,
+    "entries_pending": 5201,
     "entries_not_scoreable": 322,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -662,14 +662,14 @@
     "behaviour": {
       "research-1": {
         "overall": {
-          "n": 162,
+          "n": 163,
           "n_distribution": 35,
           "tvd": 0.233167,
           "mae_pp": 4.833294,
           "numeric": {
-            "n": 127,
-            "abs_error": 25631.770827,
-            "pct_error": 1112.932581
+            "n": 128,
+            "abs_error": 25432.21793,
+            "pct_error": 1104.130124
           }
         },
         "subgroups": {
@@ -679,14 +679,14 @@
           "mae_pp": 14.720017
         },
         "all": {
-          "n": 186,
+          "n": 187,
           "n_distribution": 59,
           "tvd": 0.228136,
           "mae_pp": 8.855012,
           "numeric": {
-            "n": 127,
-            "abs_error": 25631.770827,
-            "pct_error": 1112.932581
+            "n": 128,
+            "abs_error": 25432.21793,
+            "pct_error": 1104.130124
           }
         }
       },
@@ -37102,9 +37102,9 @@
         "label": "Bluesky users"
       },
       "wave": "2026-12-08 to 2026-12-15",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -37112,7 +37112,7 @@
       ],
       "cutoff_utc": "2026-12-08T00:00:00Z",
       "first_lock_utc": "2026-12-07T00:50:18Z",
-      "released_at": null,
+      "released_at": "2026-12-15T00:50:00Z",
       "publication_url": "https://bsky.app/profile/did:plc:vcepp6trx4vpe5ourxso4tjl",
       "forecasts_count": 1,
       "variants": [
@@ -37121,7 +37121,7 @@
       "forecasts": {
         "mosaic": "forecasts/global-bluesky-followers-404media-co-2026-12-08/mosaic.json"
       },
-      "results": null,
+      "results": "results/global-bluesky-followers-404media-co-2026-12-08.json",
       "batches": [
         {
           "batch_id": "global-bluesky-followers-404media-co-2026-12-08__20261207T005018161439Z__s6358",
@@ -37137,7 +37137,27 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.961769759,
+          "sums": {
+            "crps": 670.29,
+            "error": 89.0
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        }
+      ],
+      "series": "global-bluesky-followers-404media-co"
     },
     {
       "target_id": "global-bluesky-followers-aljazeera-com-2026-12-08",
@@ -62051,7 +62071,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-14T07:53:07+00:00",
-    "checked_at": "2026-12-14T21:05:19.427911+00:00",
+    "checked_at": "2026-12-15T00:05:27.021648+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
