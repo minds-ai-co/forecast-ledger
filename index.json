@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-15T01:16:56Z",
+  "as_of": "2026-12-15T05:07:59Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-15T01:10:05Z",
-  "chain_head_sha256": "6f1f21cd674d7915850bb317a549cf0a9018f21c9a93a6a116329a7fb2df99db",
+  "latest_event_at": "2026-12-15T05:07:26Z",
+  "chain_head_sha256": "c56bdfefb13003b89b82af6b55c09cfe78467337830d80f2f4f9956495ddc0da",
   "proof_only_entries": 11,
   "counts": {
-    "targets": 611,
+    "targets": 612,
     "targets_scored": 256,
-    "targets_pending": 303,
+    "targets_pending": 304,
     "targets_not_scoreable": 52,
-    "entries": 7671,
-    "batches": 891,
+    "entries": 7672,
+    "batches": 892,
     "entries_scored": 2177,
-    "entries_pending": 5172,
+    "entries_pending": 5173,
     "entries_not_scoreable": 322,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3058,
+    "forecasts_locked": 3059,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 5791,
+    "attitude": 5792,
     "stated_intent": 850,
     "behaviour": 1030
   },
@@ -56499,6 +56499,74 @@
       ]
     },
     {
+      "target_id": "readerpoll-gamefaqs-10498",
+      "survey": "GameFAQs Poll of the Day",
+      "publisher": "GameFAQs (GameSpot)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/gamefaqs.png",
+          "alt": "GameFAQs",
+          "width": 180,
+          "height": 50
+        }
+      ],
+      "display": {
+        "label": "GameFAQs Poll of the Day",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Gaming",
+        "source": "GameFAQs",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "GameFAQs Poll of the Day voters (self-selected one-click online poll; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-12-15",
+        "composition": [],
+        "subgroups": [],
+        "label": "GameFAQs voters"
+      },
+      "wave": "Poll 10498, opened 2026-12-15",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-16T05:00:00Z",
+      "first_lock_utc": "2026-12-15T05:07:26Z",
+      "released_at": null,
+      "publication_url": "https://gamefaqs.gamespot.com/poll/10498-x",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-gamefaqs-10498/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-gamefaqs-10498__20261215T050726775473Z__s7682",
+          "locked_at": "2026-12-15T05:07:26Z",
+          "entries": 1,
+          "merkle_root": "2f10241c12d18dc026c0a3eeed8c4a8f9384488dec5216c67838621ba4013430",
+          "manifest": "proofs/batches/readerpoll-gamefaqs-10498__20261215T050726775473Z__s7682.json",
+          "manifest_sha256": "f0ca8ea06d425476f7a783e2c3de84dd97724c348bd91d49b7f5b24f52e763b4",
+          "ots_proof": "proofs/batches/readerpoll-gamefaqs-10498__20261215T050726775473Z__s7682.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "mkt-rt-scores-avengers-doomsday-2026-12-21",
       "survey": "Rotten Tomatoes scores of \"Avengers: Doomsday\", market-open forecast",
       "publisher": "Rotten Tomatoes",
@@ -63091,8 +63159,8 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-14T07:53:07+00:00",
-    "checked_at": "2026-12-15T01:05:02.201002+00:00",
-    "stale": false,
+    "checked_at": "2026-12-15T05:05:46.661539+00:00",
+    "stale": true,
     "ranking_available": true,
     "overall": {
       "rank": 21,
