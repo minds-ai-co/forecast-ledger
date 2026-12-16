@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-16T16:17:01Z",
+  "as_of": "2026-12-16T20:15:01Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-16T16:08:29Z",
+  "latest_event_at": "2026-12-16T19:49:53Z",
   "chain_head_sha256": "7146d557442d3a197d5ec6635b54f89cfdec77ddae550549d05c01011e7ada23",
   "proof_only_entries": 350,
   "counts": {
     "targets": 422,
-    "targets_scored": 98,
-    "targets_pending": 265,
+    "targets_scored": 99,
+    "targets_pending": 264,
     "targets_not_scoreable": 59,
     "entries": 7630,
     "batches": 823,
-    "entries_scored": 2455,
-    "entries_pending": 4846,
+    "entries_scored": 2456,
+    "entries_pending": 4845,
     "entries_not_scoreable": 329,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -62,11 +62,11 @@
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
-      "surveys": 89,
-      "questions": 232,
-      "tvd": 0.060878,
-      "mae_pp": 1.956987,
-      "pearson_r": 0.963297,
+      "surveys": 90,
+      "questions": 233,
+      "tvd": 0.063428,
+      "mae_pp": 1.9997,
+      "pearson_r": 0.958467,
       "ordinal_questions": 103,
       "wasserstein": 0.017652
     },
@@ -84,11 +84,11 @@
       "pairs_total": 19
     },
     "locked_before_fieldwork": {
-      "surveys": 38,
-      "questions": 105,
-      "tvd": 0.054106,
-      "mae_pp": 1.678876,
-      "pearson_r": 0.960994,
+      "surveys": 39,
+      "questions": 106,
+      "tvd": 0.059775,
+      "mae_pp": 1.775388,
+      "pearson_r": 0.952222,
       "ordinal_questions": 27,
       "wasserstein": 0.020743
     },
@@ -112,11 +112,11 @@
         "wasserstein": 0.02374
       },
       "behaviour": {
-        "surveys": 19,
-        "questions": 25,
-        "tvd": 0.217594,
-        "mae_pp": 3.682557,
-        "pearson_r": 0.876984,
+        "surveys": 20,
+        "questions": 26,
+        "tvd": 0.234417,
+        "mae_pp": 3.998962,
+        "pearson_r": 0.861957,
         "ordinal_questions": 0,
         "wasserstein": null
       }
@@ -246,10 +246,10 @@
       }
     },
     "approximation": {
-      "value": 0.957469,
-      "series": 61,
-      "surveys": 98,
-      "questions": 241,
+      "value": 0.956234,
+      "series": 62,
+      "surveys": 99,
+      "questions": 242,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
@@ -662,10 +662,10 @@
     "behaviour": {
       "research-1": {
         "overall": {
-          "n": 22,
-          "n_distribution": 21,
-          "tvd": 0.295556,
-          "mae_pp": 5.21053,
+          "n": 23,
+          "n_distribution": 22,
+          "tvd": 0.311895,
+          "mae_pp": 5.51501,
           "numeric": {
             "n": 1,
             "abs_error": 1445061.0,
@@ -679,10 +679,10 @@
           "mae_pp": 14.720017
         },
         "all": {
-          "n": 46,
-          "n_distribution": 45,
-          "tvd": 0.255686,
-          "mae_pp": 10.282256,
+          "n": 47,
+          "n_distribution": 46,
+          "tvd": 0.264367,
+          "mae_pp": 10.317622,
           "numeric": {
             "n": 1,
             "abs_error": 1445061.0,
@@ -29558,9 +29558,9 @@
         "label": "Global Netflix viewers"
       },
       "wave": "2026-12-13",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -29568,8 +29568,8 @@
       ],
       "cutoff_utc": "2026-12-06T09:00:00Z",
       "first_lock_utc": "2026-11-23T07:48:17Z",
-      "released_at": null,
-      "publication_url": "https://www.netflix.com/tudum/top10",
+      "released_at": "2026-12-16T07:54:22Z",
+      "publication_url": "https://www.netflix.com/tudum/top10?week=2026-12-13",
       "forecasts_count": 1,
       "variants": [
         "mosaic"
@@ -29577,7 +29577,7 @@
       "forecasts": {
         "mosaic": "forecasts/netflix-global-english-films-2026-12-13-rolling-v3/mosaic.json"
       },
-      "results": null,
+      "results": "results/netflix-global-english-films-2026-12-13-rolling-v3.json",
       "batches": [
         {
           "batch_id": "netflix-global-english-films-2026-12-13-rolling-v3__20261123T074817725318Z__s2699",
@@ -29593,7 +29593,33 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "7+",
+          "questions": 1,
+          "accuracy_sum": 0.880909091,
+          "sums": {
+            "tvd": 0.655
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 11,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.183816,
+            "syy": 1.0,
+            "sxy": 0.345
+          }
+        }
+      ],
+      "series": "netflix-global-english-films-2026-12-13-rolling-v3"
     },
     {
       "target_id": "readerpoll-yahoo-jp-77794",
@@ -50100,8 +50126,8 @@
   "arena": {
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
-    "source_generated_at": "2026-12-16T06:07:14+00:00",
-    "checked_at": "2026-12-16T16:05:51.675547+00:00",
+    "source_generated_at": "2026-12-16T17:17:37+00:00",
+    "checked_at": "2026-12-16T20:05:47.931405+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,
