@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "d294435e3c08f11ce2a0a8568f525400e13e0479dbc32eb84a8e1fc924af56c7",
       "seq": 6444,
       "batch_id": "readerpoll-yahoo-jp-78724__20261209T010746770840Z__s6444",
-      "locked_at": "2026-12-09T01:07:46Z"
+      "locked_at": "2026-12-09T01:07:46Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "更年期と向き合ううえで最も大切なことは何ですか？",
+        "type": "categorical",
+        "options": [
+          "家族や周囲の理解と支え",
+          "正しい知識や情報の共有",
+          "無理をせず休める環境",
+          "医療機関への早めの相談",
+          "その他/わからない"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.38,
+        0.14,
+        0.26,
+        0.19,
+        0.03
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

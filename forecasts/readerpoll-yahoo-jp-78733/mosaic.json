@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "e1d5d8d017d5a79577f14ddbd45a2aad69b785555b274e5168dba05f7545a09e",
       "seq": 6447,
       "batch_id": "readerpoll-yahoo-jp-78733__20261209T010907802381Z__s6447",
-      "locked_at": "2026-12-09T01:09:07Z"
+      "locked_at": "2026-12-09T01:09:07Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "子どものXmasプレゼント交換で最も重視したいことは何ですか？",
+        "type": "categorical",
+        "options": [
+          "予算や金額の目安",
+          "その他/わからない",
+          "相手の負担にならない品",
+          "親同士のルール決め",
+          "子ども本人の希望"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.37,
+        0.045,
+        0.24,
+        0.20500000000000002,
+        0.14
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

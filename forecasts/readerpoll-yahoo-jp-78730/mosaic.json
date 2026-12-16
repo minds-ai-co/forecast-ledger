@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "403ae803749809a501f99d3a2e40df0b874da5a3421a97ef60bae97c54ea273d",
       "seq": 6446,
       "batch_id": "readerpoll-yahoo-jp-78730__20261209T010845492134Z__s6446",
-      "locked_at": "2026-12-09T01:08:45Z"
+      "locked_at": "2026-12-09T01:08:45Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "「65歳から高齢者」の見直しで最も重視したい点は何ですか？",
+        "type": "categorical",
+        "options": [
+          "体力や健康面の個人差",
+          "年金や医療などの支え",
+          "働き続けられる環境",
+          "年齢にとらわれない視点",
+          "その他/わからない"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.38,
+        0.34,
+        0.15000000000000002,
+        0.095,
+        0.035
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
