@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-16T06:14:33Z",
+  "as_of": "2026-12-16T07:12:35Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-16T06:07:32Z",
-  "chain_head_sha256": "4aef3de2c7944f03448bf8ff4aea67ee704ab60bce58b4b04c23513218eb2e68",
+  "latest_event_at": "2026-12-16T07:12:09Z",
+  "chain_head_sha256": "019329e29851ce58fe8d572dc4dfdbfe55d1c79a0edaf3768311998934516306",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 360,
+    "targets": 363,
     "targets_scored": 96,
-    "targets_pending": 209,
+    "targets_pending": 212,
     "targets_not_scoreable": 55,
-    "entries": 7448,
-    "batches": 641,
+    "entries": 7457,
+    "batches": 650,
     "entries_scored": 2094,
-    "entries_pending": 5029,
+    "entries_pending": 5038,
     "entries_not_scoreable": 325,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2781,
+    "forecasts_locked": 2784,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 2153,
+        "forecasts_locked": 2156,
         "scored": {
           "surveys": 46,
           "questions": 176,
@@ -176,7 +176,7 @@
       },
       "research-3": {
         "label": "Additional research forecast 3",
-        "forecasts_locked": 762,
+        "forecasts_locked": 765,
         "scored": {
           "surveys": 8,
           "questions": 57,
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 5788,
+    "attitude": 5797,
     "stated_intent": 850,
     "behaviour": 810
   },
@@ -37515,6 +37515,399 @@
       ]
     },
     {
+      "target_id": "ar-ipsos-www-direction-2027-01",
+      "survey": "Ipsos What Worries the World (Global Advisor), Argentina: state of the country (right direction or wrong track)",
+      "publisher": "Ipsos (Global Advisor; What Worries the World, Ipsos Knowledge Centre)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/ipsos.png",
+          "alt": "Ipsos",
+          "width": 112,
+          "height": 112
+        }
+      ],
+      "display": {
+        "label": "Ipsos What Worries the World",
+        "country": "Country not specified",
+        "country_code": "ar",
+        "topic": "Other",
+        "source": "Ipsos",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Ipsos Global Advisor monthly online survey (What Worries the World), Argentina: about 500 adults aged 16-74 interviewed on the Ipsos online panel each month.",
+        "n": 500,
+        "field_period": "25 December 2026 to 8 January 2027",
+        "composition": [
+          {
+            "label": "Sex (APPROXIMATION)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.5
+              },
+              {
+                "label": "Female",
+                "share": 0.5
+              }
+            ]
+          },
+          {
+            "label": "Age (APPROXIMATION, ages 16-74)",
+            "values": [
+              {
+                "label": "16-35",
+                "share": 0.4
+              },
+              {
+                "label": "36-54",
+                "share": 0.35
+              },
+              {
+                "label": "55-74",
+                "share": 0.25
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "Country not specified adults"
+      },
+      "wave": "January 2027 edition, Global Advisor fieldwork 25 December 2026 to 8 January 2027 (expected)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-16T13:00:00Z",
+      "first_lock_utc": "2026-12-16T07:09:54Z",
+      "released_at": null,
+      "publication_url": "https://www.ipsos.com/en/what-worries-world",
+      "forecasts_count": 3,
+      "variants": [
+        "research-1",
+        "mosaic",
+        "research-3"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/ar-ipsos-www-direction-2027-01/research-1.json",
+        "mosaic": "forecasts/ar-ipsos-www-direction-2027-01/mosaic.json",
+        "research-3": "forecasts/ar-ipsos-www-direction-2027-01/research-3.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "ar-ipsos-www-direction-2027-01__anchored3__20261216T070954235042Z__s7798",
+          "locked_at": "2026-12-16T07:09:54Z",
+          "entries": 1,
+          "merkle_root": "097a6eb209d6de3c9fa9056a397caf71067d3b4520918d347e02e8f86130c733",
+          "manifest": "proofs/batches/ar-ipsos-www-direction-2027-01__anchored3__20261216T070954235042Z__s7798.json",
+          "manifest_sha256": "175b6f4677a9b16b7ce9cd77a6377dccd93750af13b4b51c91200da099597b1a",
+          "ots_proof": "proofs/batches/ar-ipsos-www-direction-2027-01__anchored3__20261216T070954235042Z__s7798.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "ar-ipsos-www-direction-2027-01__20261216T071014588680Z__s7799",
+          "locked_at": "2026-12-16T07:10:14Z",
+          "entries": 1,
+          "merkle_root": "7ad194dab2fbbacfd14879ed8957d71d3ed047f37211e90f367da8334da58ac4",
+          "manifest": "proofs/batches/ar-ipsos-www-direction-2027-01__20261216T071014588680Z__s7799.json",
+          "manifest_sha256": "053a4883845f1f509f56a530d8759259ee217e991ca0ab7a5fd7eec4c96b5828",
+          "ots_proof": "proofs/batches/ar-ipsos-www-direction-2027-01__20261216T071014588680Z__s7799.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "ar-ipsos-www-direction-2027-01__blend__20261216T071026650384Z__s7800",
+          "locked_at": "2026-12-16T07:10:26Z",
+          "entries": 1,
+          "merkle_root": "021e357a08852c68affc0ea946534345a56875bf3917d6929a2a3173ec1b6aec",
+          "manifest": "proofs/batches/ar-ipsos-www-direction-2027-01__blend__20261216T071026650384Z__s7800.json",
+          "manifest_sha256": "c3a77932018bb9c02d66aa4124bc92ddd8d45231931b18c3321f500d14f391e8",
+          "ots_proof": "proofs/batches/ar-ipsos-www-direction-2027-01__blend__20261216T071026650384Z__s7800.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "ar-ipsos-www-economy-2027-01",
+      "survey": "Ipsos What Worries the World (Global Advisor), Argentina: current economic situation (good or bad)",
+      "publisher": "Ipsos (Global Advisor; What Worries the World, Ipsos Knowledge Centre)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/ipsos.png",
+          "alt": "Ipsos",
+          "width": 112,
+          "height": 112
+        }
+      ],
+      "display": {
+        "label": "Ipsos What Worries the World",
+        "country": "Country not specified",
+        "country_code": "ar",
+        "topic": "Other",
+        "source": "Ipsos",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Ipsos Global Advisor monthly online survey (What Worries the World), Argentina: about 500 adults aged 16-74 interviewed on the Ipsos online panel each month.",
+        "n": 500,
+        "field_period": "25 December 2026 to 8 January 2027",
+        "composition": [
+          {
+            "label": "Sex (APPROXIMATION)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.5
+              },
+              {
+                "label": "Female",
+                "share": 0.5
+              }
+            ]
+          },
+          {
+            "label": "Age (APPROXIMATION, ages 16-74)",
+            "values": [
+              {
+                "label": "16-35",
+                "share": 0.4
+              },
+              {
+                "label": "36-54",
+                "share": 0.35
+              },
+              {
+                "label": "55-74",
+                "share": 0.25
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "Country not specified adults"
+      },
+      "wave": "January 2027 edition, Global Advisor fieldwork 25 December 2026 to 8 January 2027 (expected)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-16T13:00:00Z",
+      "first_lock_utc": "2026-12-16T07:10:45Z",
+      "released_at": null,
+      "publication_url": "https://www.ipsos.com/en/what-worries-world",
+      "forecasts_count": 3,
+      "variants": [
+        "research-1",
+        "mosaic",
+        "research-3"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/ar-ipsos-www-economy-2027-01/research-1.json",
+        "mosaic": "forecasts/ar-ipsos-www-economy-2027-01/mosaic.json",
+        "research-3": "forecasts/ar-ipsos-www-economy-2027-01/research-3.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "ar-ipsos-www-economy-2027-01__anchored3__20261216T071045671613Z__s7801",
+          "locked_at": "2026-12-16T07:10:45Z",
+          "entries": 1,
+          "merkle_root": "108a0f456f183632aff662363ab05b0c6fe40280a9a469634b487e2265328c8f",
+          "manifest": "proofs/batches/ar-ipsos-www-economy-2027-01__anchored3__20261216T071045671613Z__s7801.json",
+          "manifest_sha256": "82e012ec5841b718515383f2c53d77461c4b67ac88da10263fe6e539f183bc28",
+          "ots_proof": "proofs/batches/ar-ipsos-www-economy-2027-01__anchored3__20261216T071045671613Z__s7801.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "ar-ipsos-www-economy-2027-01__20261216T071104725941Z__s7802",
+          "locked_at": "2026-12-16T07:11:04Z",
+          "entries": 1,
+          "merkle_root": "a7c1f3c13e7fb8ae1f95919d70bd656040f98b3d1d1288118976bc9e776bf433",
+          "manifest": "proofs/batches/ar-ipsos-www-economy-2027-01__20261216T071104725941Z__s7802.json",
+          "manifest_sha256": "0e6f4d3f893c8d4b24f302e7d85d94dedbde1dfae47a029db208521ab62f0619",
+          "ots_proof": "proofs/batches/ar-ipsos-www-economy-2027-01__20261216T071104725941Z__s7802.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "ar-ipsos-www-economy-2027-01__blend__20261216T071117156021Z__s7803",
+          "locked_at": "2026-12-16T07:11:17Z",
+          "entries": 1,
+          "merkle_root": "f3367c5ff25124b07b25ef42790efba668c15004097f4767738b6e49348305df",
+          "manifest": "proofs/batches/ar-ipsos-www-economy-2027-01__blend__20261216T071117156021Z__s7803.json",
+          "manifest_sha256": "baf76411027258a17b6c947ebd2b7d16304b1c193659a0b4c69d62be19b985fe",
+          "ots_proof": "proofs/batches/ar-ipsos-www-economy-2027-01__blend__20261216T071117156021Z__s7803.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "au-ipsos-www-direction-2027-01",
+      "survey": "Ipsos What Worries the World (Global Advisor), Australia: state of the country (right direction or wrong track)",
+      "publisher": "Ipsos (Global Advisor; What Worries the World, Ipsos Knowledge Centre)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/ipsos.png",
+          "alt": "Ipsos",
+          "width": 112,
+          "height": 112
+        }
+      ],
+      "display": {
+        "label": "Ipsos What Worries the World",
+        "country": "Country not specified",
+        "country_code": "au",
+        "topic": "Other",
+        "source": "Ipsos",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Ipsos Global Advisor monthly online survey (What Worries the World), Australia: about 1,000 adults aged 16-74 interviewed on the Ipsos online panel each month.",
+        "n": 1000,
+        "field_period": "25 December 2026 to 8 January 2027",
+        "composition": [
+          {
+            "label": "Sex (APPROXIMATION)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.5
+              },
+              {
+                "label": "Female",
+                "share": 0.5
+              }
+            ]
+          },
+          {
+            "label": "Age (APPROXIMATION, ages 16-74)",
+            "values": [
+              {
+                "label": "16-35",
+                "share": 0.35
+              },
+              {
+                "label": "36-54",
+                "share": 0.34
+              },
+              {
+                "label": "55-74",
+                "share": 0.31
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "Country not specified adults"
+      },
+      "wave": "January 2027 edition, Global Advisor fieldwork 25 December 2026 to 8 January 2027 (expected)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-16T13:00:00Z",
+      "first_lock_utc": "2026-12-16T07:11:36Z",
+      "released_at": null,
+      "publication_url": "https://www.ipsos.com/en/what-worries-world",
+      "forecasts_count": 3,
+      "variants": [
+        "research-1",
+        "mosaic",
+        "research-3"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/au-ipsos-www-direction-2027-01/research-1.json",
+        "mosaic": "forecasts/au-ipsos-www-direction-2027-01/mosaic.json",
+        "research-3": "forecasts/au-ipsos-www-direction-2027-01/research-3.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "au-ipsos-www-direction-2027-01__anchored3__20261216T071136832675Z__s7804",
+          "locked_at": "2026-12-16T07:11:36Z",
+          "entries": 1,
+          "merkle_root": "f740c754a45f62d1c60799589cf2e8381588ccdc95bed48d63e9b3132ede8489",
+          "manifest": "proofs/batches/au-ipsos-www-direction-2027-01__anchored3__20261216T071136832675Z__s7804.json",
+          "manifest_sha256": "1baec66449c4ae91529e4d176aace91233398c6fb2cbe27c6e228b7debb61689",
+          "ots_proof": "proofs/batches/au-ipsos-www-direction-2027-01__anchored3__20261216T071136832675Z__s7804.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "au-ipsos-www-direction-2027-01__20261216T071157021947Z__s7805",
+          "locked_at": "2026-12-16T07:11:57Z",
+          "entries": 1,
+          "merkle_root": "fa07a24d793dfcab68e202f1c5de1f1e2e4af80e01dd8bf19f5a1424d92a8e6d",
+          "manifest": "proofs/batches/au-ipsos-www-direction-2027-01__20261216T071157021947Z__s7805.json",
+          "manifest_sha256": "bab779154befac3529c11f5370a4cea04f68324d6e49f0c9d00d66ed0851f4c3",
+          "ots_proof": "proofs/batches/au-ipsos-www-direction-2027-01__20261216T071157021947Z__s7805.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "au-ipsos-www-direction-2027-01__blend__20261216T071209238042Z__s7806",
+          "locked_at": "2026-12-16T07:12:09Z",
+          "entries": 1,
+          "merkle_root": "3c483c3b0ea646ba41c58e42da4770e6d60e9b87fd67c5f0de91973bfdf0a69e",
+          "manifest": "proofs/batches/au-ipsos-www-direction-2027-01__blend__20261216T071209238042Z__s7806.json",
+          "manifest_sha256": "f639fcde2ff76cb9f8395f491ea0c5c154c2c184e6da765b4aa86130159bf517",
+          "ots_proof": "proofs/batches/au-ipsos-www-direction-2027-01__blend__20261216T071209238042Z__s7806.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "mkt-rt-scores-avengers-doomsday-2026-12-21",
       "survey": "Rotten Tomatoes scores of \"Avengers: Doomsday\", market-open forecast",
       "publisher": "Rotten Tomatoes",
@@ -41972,9 +42365,9 @@
   "arena": {
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
-    "source_generated_at": "2026-12-14T07:53:07+00:00",
-    "checked_at": "2026-12-16T06:05:22.657361+00:00",
-    "stale": true,
+    "source_generated_at": "2026-12-16T06:07:14+00:00",
+    "checked_at": "2026-12-16T07:05:45.420912+00:00",
+    "stale": false,
     "ranking_available": false,
     "overall": null,
     "profiles": [
@@ -42005,8 +42398,8 @@
       {
         "round_id": "yougov-xtab-2026-w49",
         "lock_at": "2026-11-29T14:00:00+00:00",
-        "state": "awaiting_result",
-        "energy": null
+        "state": "scored",
+        "energy": 9.6648
       }
     ]
   }
