@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-16T01:14:22Z",
+  "as_of": "2026-12-16T04:28:35Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-16T01:09:28Z",
-  "chain_head_sha256": "cd6c6f32843332c2120bf387ab212645d530b57c5c25d9476d32190e3d9e646c",
+  "latest_event_at": "2026-12-16T04:28:24Z",
+  "chain_head_sha256": "e0a72b05a8f4c1d4f348a42c2381c7d4bf11b3cb1f4115b48f58747ca8b50371",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 357,
+    "targets": 358,
     "targets_scored": 95,
-    "targets_pending": 207,
+    "targets_pending": 208,
     "targets_not_scoreable": 55,
-    "entries": 7338,
-    "batches": 637,
+    "entries": 7339,
+    "batches": 638,
     "entries_scored": 2093,
-    "entries_pending": 4920,
+    "entries_pending": 4921,
     "entries_not_scoreable": 325,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2725,
+    "forecasts_locked": 2726,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 5787,
     "stated_intent": 850,
-    "behaviour": 701
+    "behaviour": 702
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -40735,6 +40735,74 @@
       ]
     },
     {
+      "target_id": "us-tsa-checkpoint-travelers-day-2026-12-23",
+      "survey": "US air travel: TSA checkpoint travelers, 23 Dec 2026",
+      "publisher": "US Transportation Security Administration (TSA checkpoint travel numbers)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/tsa.png",
+          "alt": "Transportation Security Administration",
+          "width": 48,
+          "height": 48
+        }
+      ],
+      "display": {
+        "label": "US Air Travelers, 23 Dec",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Travel",
+        "source": "TSA",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "People screened at TSA airport security checkpoints in the US",
+        "n": null,
+        "field_period": "2026-12-23 (local day)",
+        "composition": [],
+        "subgroups": [],
+        "label": "US air travelers"
+      },
+      "wave": "2026-12-23",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-23T04:00:00Z",
+      "first_lock_utc": "2026-12-16T04:28:24Z",
+      "released_at": null,
+      "publication_url": "https://www.tsa.gov/travel/passenger-volumes",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/us-tsa-checkpoint-travelers-day-2026-12-23/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-tsa-checkpoint-travelers-day-2026-12-23__20261216T042824565568Z__s7688",
+          "locked_at": "2026-12-16T04:28:24Z",
+          "entries": 1,
+          "merkle_root": "3d093ea9558c738b2e7205a17226e2368be726c3c9b822f3ee7189c010ca8888",
+          "manifest": "proofs/batches/us-tsa-checkpoint-travelers-day-2026-12-23__20261216T042824565568Z__s7688.json",
+          "manifest_sha256": "9a1cd5f33caa5710a70bf34afdb018d62da483361b151fd5e720a7495bddfee8",
+          "ots_proof": "proofs/batches/us-tsa-checkpoint-travelers-day-2026-12-23__20261216T042824565568Z__s7688.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-yahoo-jp-78874",
       "survey": "Yahoo! News Japan poll",
       "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
@@ -41682,7 +41750,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-14T07:53:07+00:00",
-    "checked_at": "2026-12-16T01:05:34.161072+00:00",
+    "checked_at": "2026-12-16T04:05:49.669679+00:00",
     "stale": true,
     "ranking_available": false,
     "overall": null,
