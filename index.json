@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-16T05:12:44Z",
+  "as_of": "2026-12-16T05:20:15Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-16T05:07:24Z",
-  "chain_head_sha256": "02034b8f2d09c58fe30deb6558242c26d7520c08d4b92c6bf7adbab2a1a1e9b6",
+  "latest_event_at": "2026-12-16T05:17:02Z",
+  "chain_head_sha256": "4aef3de2c7944f03448bf8ff4aea67ee704ab60bce58b4b04c23513218eb2e68",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 359,
+    "targets": 360,
     "targets_scored": 95,
-    "targets_pending": 209,
+    "targets_pending": 210,
     "targets_not_scoreable": 55,
-    "entries": 7340,
-    "batches": 639,
+    "entries": 7448,
+    "batches": 641,
     "entries_scored": 2093,
-    "entries_pending": 4922,
+    "entries_pending": 5030,
     "entries_not_scoreable": 325,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2727,
+    "forecasts_locked": 2781,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 2099,
+        "forecasts_locked": 2153,
         "scored": {
           "surveys": 46,
           "questions": 176,
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 5788,
     "stated_intent": 850,
-    "behaviour": 702
+    "behaviour": 810
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -37351,6 +37351,135 @@
           "manifest": "proofs/batches/readerpoll-gamefaqs-10498__20261215T050726775473Z__s7682.json",
           "manifest_sha256": "f0ca8ea06d425476f7a783e2c3de84dd97724c348bd91d49b7f5b24f52e763b4",
           "ots_proof": "proofs/batches/readerpoll-gamefaqs-10498__20261215T050726775473Z__s7682.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "eu-eurostat-ict-ai-2026",
+      "survey": "Eurostat ICT usage in households and by individuals: generative AI use, internet use and online purchases (EU27)",
+      "publisher": "Eurostat",
+      "source_logos": [],
+      "display": {
+        "label": "Eurostat ICT usage in households and by individuals: generative AI use, internet use and online purchases",
+        "country": "Country not specified",
+        "country_code": "eu",
+        "topic": "Other",
+        "source": "Eurostat",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "EU survey on the use of ICT in households and by individuals, reference year 2026: probability samples of individuals aged 16 to 74 in private households of the 27 EU member states (national statistical institutes, fieldwork in the second quarter of 2026), EU27_2020 aggregate",
+        "n": 183519,
+        "field_period": "EU ICT household survey 2026, fieldwork second quarter of 2026",
+        "composition": [
+          {
+            "label": "Age (EU population 1 January 2025, demo_pjan)",
+            "values": [
+              {
+                "label": "Aged 16 to 24",
+                "share": 0.1306
+              },
+              {
+                "label": "Aged 25 to 34",
+                "share": 0.159
+              },
+              {
+                "label": "Aged 35 to 44",
+                "share": 0.1797
+              },
+              {
+                "label": "Aged 45 to 54",
+                "share": 0.1888
+              },
+              {
+                "label": "Aged 55 to 64",
+                "share": 0.1876
+              },
+              {
+                "label": "Aged 65 to 74",
+                "share": 0.1543
+              }
+            ]
+          },
+          {
+            "label": "Sex (EU population 1 January 2025, demo_pjan)",
+            "values": [
+              {
+                "label": "Men",
+                "share": 0.4976
+              },
+              {
+                "label": "Women",
+                "share": 0.5024
+              }
+            ]
+          }
+        ],
+        "subgroups": [
+          "Aged 16 to 24",
+          "Aged 25 to 34",
+          "Aged 35 to 44",
+          "Aged 45 to 54",
+          "Aged 55 to 64",
+          "Aged 65 to 74",
+          "Men aged 16 to 74",
+          "Women aged 16 to 74"
+        ],
+        "label": "Country not specified households"
+      },
+      "wave": "2026 survey (Eurostat release 2026-12-17)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-16T11:00:00Z",
+      "first_lock_utc": "2026-12-16T05:12:37Z",
+      "released_at": null,
+      "publication_url": "https://ec.europa.eu/eurostat/cache/metadata/en/isoc_i_esms.htm",
+      "forecasts_count": 108,
+      "variants": [
+        "research-1",
+        "mosaic"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/eu-eurostat-ict-ai-2026/research-1.json",
+        "mosaic": "forecasts/eu-eurostat-ict-ai-2026/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "eu-eurostat-ict-ai-2026__anchored3__20261216T051237124251Z__s7690",
+          "locked_at": "2026-12-16T05:12:37Z",
+          "entries": 54,
+          "merkle_root": "a14e3ee1cec9e29861a359eb4363b445215b2628b881f876da33ae7875df35f6",
+          "manifest": "proofs/batches/eu-eurostat-ict-ai-2026__anchored3__20261216T051237124251Z__s7690.json",
+          "manifest_sha256": "7fa7e82bb52ff376cd5495c4e8c2f23e9fcbd1c63ffa3ebc2d094c1fb0941073",
+          "ots_proof": "proofs/batches/eu-eurostat-ict-ai-2026__anchored3__20261216T051237124251Z__s7690.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "eu-eurostat-ict-ai-2026__20261216T051702576694Z__s7744",
+          "locked_at": "2026-12-16T05:17:02Z",
+          "entries": 54,
+          "merkle_root": "434ffed3e1cc89af6682e7e7d5a0ce4ab5aa7e4243eac38bf021581a65106dd2",
+          "manifest": "proofs/batches/eu-eurostat-ict-ai-2026__20261216T051702576694Z__s7744.json",
+          "manifest_sha256": "30de0eefc6595035e41ad2af389a51b7ed86d66c45e7c22e2fea3c27e10fee2e",
+          "ots_proof": "proofs/batches/eu-eurostat-ict-ai-2026__20261216T051702576694Z__s7744.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
