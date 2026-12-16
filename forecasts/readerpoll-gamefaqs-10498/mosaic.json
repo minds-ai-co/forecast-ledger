@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "GameFAQs Poll of the Day voters (self-selected one-click online poll; no published composition)",
     "n": null,
@@ -19,7 +19,39 @@
       "entry_sha256": "a88cf58368fd71600c3f5bf2f164f8887f90920f1bf842d4a3b26b0f88f34070",
       "seq": 7682,
       "batch_id": "readerpoll-gamefaqs-10498__20261215T050726775473Z__s7682",
-      "locked_at": "2026-12-15T05:07:26Z"
+      "locked_at": "2026-12-15T05:07:26Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "What's the latest you've ever gone shopping for a Christmas present?",
+        "type": "categorical",
+        "options": [
+          "Oh, I've always been finished before the end of November",
+          "Sometime in the first half December, I never wait until the last moment",
+          "The week before Christmas, I get things finished up a little late",
+          "Christmas Eve, I've waited until the last day to pick up a present",
+          "Christmas Day, I've had to buy a gift at whatever store happened to be open",
+          "I've never done any Christmas shopping at all"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.04,
+        0.125,
+        0.28,
+        0.35250000000000004,
+        0.052500000000000005,
+        0.15000000000000002
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
