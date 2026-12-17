@@ -1,20 +1,20 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-17T06:14:12Z",
+  "as_of": "2026-12-17T08:07:38Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-17T06:08:05Z",
+  "latest_event_at": "2026-12-17T08:07:33Z",
   "chain_head_sha256": "545814248c26b1d0e0163c3af35c1b5037e7d29796393215628e9a6ec07d1e4b",
   "proof_only_entries": 350,
   "counts": {
     "targets": 429,
     "targets_scored": 100,
-    "targets_pending": 270,
-    "targets_not_scoreable": 59,
+    "targets_pending": 269,
+    "targets_not_scoreable": 60,
     "entries": 7637,
     "batches": 830,
     "entries_scored": 2457,
-    "entries_pending": 4851,
-    "entries_not_scoreable": 329,
+    "entries_pending": 4850,
+    "entries_not_scoreable": 330,
     "entries_refused": 0,
     "entries_superseded": 0
   },
@@ -46065,9 +46065,9 @@
         "label": "Android Authority readers"
       },
       "wave": "Poll 3739463, opened 2026-11-26",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "not_scoreable",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -46075,7 +46075,7 @@
       ],
       "cutoff_utc": "2026-12-17T07:57:58Z",
       "first_lock_utc": "2026-11-26T08:09:33Z",
-      "released_at": null,
+      "released_at": "2026-12-17T08:07:26Z",
       "publication_url": "https://www.androidauthority.com/android-text-selection-poll-3739460/",
       "forecasts_count": 1,
       "variants": [
@@ -46084,7 +46084,7 @@
       "forecasts": {
         "mosaic": "forecasts/readerpoll-androidauthority-3739463/mosaic.json"
       },
-      "results": null,
+      "results": "results/readerpoll-androidauthority-3739463.json",
       "batches": [
         {
           "batch_id": "readerpoll-androidauthority-3739463__20261126T080933537978Z__s2971",
@@ -46100,7 +46100,8 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "series": "readerpoll-androidauthority"
     },
     {
       "target_id": "readerpoll-yahoo-jp-78982",
@@ -50629,7 +50630,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-17T05:52:55+00:00",
-    "checked_at": "2026-12-17T06:05:26.159633+00:00",
+    "checked_at": "2026-12-17T08:05:20.912760+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,
