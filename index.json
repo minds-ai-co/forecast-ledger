@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-17T17:28:03Z",
+  "as_of": "2026-12-17T17:40:14Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-17T17:27:38Z",
-  "chain_head_sha256": "98907c4defc0e628025f4e987808aa9ebfc87d5e0c56dc0c94e4502dfb7f7a50",
+  "latest_event_at": "2026-12-17T17:40:03Z",
+  "chain_head_sha256": "0b3df1604b147309b55b851a46d1e202624f1e641e9c4d28bb2b406dc28a0f5f",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 452,
+    "targets": 469,
     "targets_scored": 103,
-    "targets_pending": 286,
+    "targets_pending": 303,
     "targets_not_scoreable": 63,
-    "entries": 7681,
-    "batches": 874,
+    "entries": 7715,
+    "batches": 908,
     "entries_scored": 2716,
-    "entries_pending": 4632,
+    "entries_pending": 4666,
     "entries_not_scoreable": 333,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2873,
+    "forecasts_locked": 2890,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 2234,
+        "forecasts_locked": 2251,
         "scored": {
           "surveys": 49,
           "questions": 190,
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 6021,
+    "attitude": 6055,
     "stated_intent": 850,
     "behaviour": 810
   },
@@ -49354,11 +49354,13 @@
       "first_lock_utc": "2026-12-17T17:27:38Z",
       "released_at": null,
       "publication_url": "https://www.ipsos.com/en/what-worries-world",
-      "forecasts_count": 1,
+      "forecasts_count": 2,
       "variants": [
+        "research-1",
         "mosaic"
       ],
       "forecasts": {
+        "research-1": "forecasts/gb-ipsos-www-economy-2026-12/research-1.json",
         "mosaic": "forecasts/gb-ipsos-www-economy-2026-12/mosaic.json"
       },
       "results": null,
@@ -49371,6 +49373,1959 @@
           "manifest": "proofs/batches/gb-ipsos-www-economy-2026-12__anchored3__20261217T172738445645Z__s8030.json",
           "manifest_sha256": "e0f8c296ac987910fa6eb3bf089601edad092d59a3bea14db8407622998080a0",
           "ots_proof": "proofs/batches/gb-ipsos-www-economy-2026-12__anchored3__20261217T172738445645Z__s8030.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "gb-ipsos-www-economy-2026-12__20261217T172758244857Z__s8031",
+          "locked_at": "2026-12-17T17:27:58Z",
+          "entries": 1,
+          "merkle_root": "dcaa0b8160adf984fc9d04a7ef5bfc2e79e6a49b30e6d8c7709a8172e91f0c6e",
+          "manifest": "proofs/batches/gb-ipsos-www-economy-2026-12__20261217T172758244857Z__s8031.json",
+          "manifest_sha256": "fbc769c96c5c4c0ff863ebabb2139d4ccbb5504371bdb1943963d325576331d2",
+          "ots_proof": "proofs/batches/gb-ipsos-www-economy-2026-12__20261217T172758244857Z__s8031.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "hu-ipsos-www-direction-2026-12",
+      "survey": "Ipsos What Worries the World (Global Advisor), Hungary: state of the country (right direction or wrong track)",
+      "publisher": "Ipsos (Global Advisor; What Worries the World, Ipsos Knowledge Centre)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/ipsos.png",
+          "alt": "Ipsos",
+          "width": 112,
+          "height": 112
+        }
+      ],
+      "display": {
+        "label": "Country Direction",
+        "country": "Hungary",
+        "country_code": "hu",
+        "topic": "Politics",
+        "source": "Ipsos",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Ipsos Global Advisor monthly online survey (What Worries the World), Hungary: about 500 adults aged 16-74 interviewed on the Ipsos online panel each month.",
+        "n": 500,
+        "field_period": "20 November to 4 December 2026",
+        "composition": [
+          {
+            "label": "Sex (APPROXIMATION)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.5
+              },
+              {
+                "label": "Female",
+                "share": 0.5
+              }
+            ]
+          },
+          {
+            "label": "Age (APPROXIMATION, ages 16-74)",
+            "values": [
+              {
+                "label": "16-35",
+                "share": 0.28
+              },
+              {
+                "label": "36-54",
+                "share": 0.37
+              },
+              {
+                "label": "55-74",
+                "share": 0.35
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "Hungary adults"
+      },
+      "wave": "December 2026 edition, Global Advisor fieldwork 20 November to 4 December 2026 (expected)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-17T23:00:00Z",
+      "first_lock_utc": "2026-12-17T17:28:38Z",
+      "released_at": null,
+      "publication_url": "https://www.ipsos.com/en/what-worries-world",
+      "forecasts_count": 2,
+      "variants": [
+        "research-1",
+        "mosaic"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/hu-ipsos-www-direction-2026-12/research-1.json",
+        "mosaic": "forecasts/hu-ipsos-www-direction-2026-12/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "hu-ipsos-www-direction-2026-12__anchored3__20261217T172838667992Z__s8032",
+          "locked_at": "2026-12-17T17:28:38Z",
+          "entries": 1,
+          "merkle_root": "5d084d71b188aa3f4275308703384ea71ce96f423d44f774d70d2140c444c829",
+          "manifest": "proofs/batches/hu-ipsos-www-direction-2026-12__anchored3__20261217T172838667992Z__s8032.json",
+          "manifest_sha256": "6d2b5663ab8d243ae4919f931a03e81d0be18f03bdffff1c028f5d7b1a582e2f",
+          "ots_proof": "proofs/batches/hu-ipsos-www-direction-2026-12__anchored3__20261217T172838667992Z__s8032.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "hu-ipsos-www-direction-2026-12__20261217T172911689303Z__s8033",
+          "locked_at": "2026-12-17T17:29:11Z",
+          "entries": 1,
+          "merkle_root": "1dc1e4b6ea232ff3c273c3ffefcead770c201e13db5d1dfe6cf1dd2dec45e99e",
+          "manifest": "proofs/batches/hu-ipsos-www-direction-2026-12__20261217T172911689303Z__s8033.json",
+          "manifest_sha256": "7b1e048e6aca267eee7ce15a92545a1f6b1f0e81457a4eb63f46ed9654155431",
+          "ots_proof": "proofs/batches/hu-ipsos-www-direction-2026-12__20261217T172911689303Z__s8033.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "hu-ipsos-www-economy-2026-12",
+      "survey": "Ipsos What Worries the World (Global Advisor), Hungary: current economic situation (good or bad)",
+      "publisher": "Ipsos (Global Advisor; What Worries the World, Ipsos Knowledge Centre)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/ipsos.png",
+          "alt": "Ipsos",
+          "width": 112,
+          "height": 112
+        }
+      ],
+      "display": {
+        "label": "Economic Situation",
+        "country": "Hungary",
+        "country_code": "hu",
+        "topic": "Economy",
+        "source": "Ipsos",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Ipsos Global Advisor monthly online survey (What Worries the World), Hungary: about 500 adults aged 16-74 interviewed on the Ipsos online panel each month.",
+        "n": 500,
+        "field_period": "20 November to 4 December 2026",
+        "composition": [
+          {
+            "label": "Sex (APPROXIMATION)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.5
+              },
+              {
+                "label": "Female",
+                "share": 0.5
+              }
+            ]
+          },
+          {
+            "label": "Age (APPROXIMATION, ages 16-74)",
+            "values": [
+              {
+                "label": "16-35",
+                "share": 0.28
+              },
+              {
+                "label": "36-54",
+                "share": 0.37
+              },
+              {
+                "label": "55-74",
+                "share": 0.35
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "Hungary adults"
+      },
+      "wave": "December 2026 edition, Global Advisor fieldwork 20 November to 4 December 2026 (expected)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-17T23:00:00Z",
+      "first_lock_utc": "2026-12-17T17:29:34Z",
+      "released_at": null,
+      "publication_url": "https://www.ipsos.com/en/what-worries-world",
+      "forecasts_count": 2,
+      "variants": [
+        "research-1",
+        "mosaic"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/hu-ipsos-www-economy-2026-12/research-1.json",
+        "mosaic": "forecasts/hu-ipsos-www-economy-2026-12/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "hu-ipsos-www-economy-2026-12__anchored3__20261217T172934448810Z__s8034",
+          "locked_at": "2026-12-17T17:29:34Z",
+          "entries": 1,
+          "merkle_root": "5586a7ef6b06486cbdb42bc8ae66208883ec17b1d44f7a3be9ec0711cc18fdbc",
+          "manifest": "proofs/batches/hu-ipsos-www-economy-2026-12__anchored3__20261217T172934448810Z__s8034.json",
+          "manifest_sha256": "536b5abcd3aa5d6cacdb8198c4d9820d2d85f7dabe8a34087cbcf0e57b487f0e",
+          "ots_proof": "proofs/batches/hu-ipsos-www-economy-2026-12__anchored3__20261217T172934448810Z__s8034.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "hu-ipsos-www-economy-2026-12__20261217T172953622848Z__s8035",
+          "locked_at": "2026-12-17T17:29:53Z",
+          "entries": 1,
+          "merkle_root": "42ad9be12fde362226fd4d5c85d8324d77cd355ae6cdcc1890a3e7d477bd069a",
+          "manifest": "proofs/batches/hu-ipsos-www-economy-2026-12__20261217T172953622848Z__s8035.json",
+          "manifest_sha256": "fdf5360c5f26f92c7dc2761e6f5042ea5962ae914f0cfebfb16a33dd1bc5a388",
+          "ots_proof": "proofs/batches/hu-ipsos-www-economy-2026-12__20261217T172953622848Z__s8035.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "id-ipsos-www-direction-2026-12",
+      "survey": "Ipsos What Worries the World (Global Advisor), Indonesia: state of the country (right direction or wrong track)",
+      "publisher": "Ipsos (Global Advisor; What Worries the World, Ipsos Knowledge Centre)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/ipsos.png",
+          "alt": "Ipsos",
+          "width": 112,
+          "height": 112
+        }
+      ],
+      "display": {
+        "label": "Country Direction",
+        "country": "Indonesia",
+        "country_code": "id",
+        "topic": "Politics",
+        "source": "Ipsos",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Ipsos Global Advisor monthly online survey (What Worries the World), Indonesia: about 500 adults aged 21-74 interviewed on the Ipsos online panel each month. Ipsos notes the sample in this country is more urban, more educated and/or more affluent than the general population (the more \"connected\" segment).",
+        "n": 500,
+        "field_period": "20 November to 4 December 2026",
+        "composition": [
+          {
+            "label": "Sex (APPROXIMATION)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.5
+              },
+              {
+                "label": "Female",
+                "share": 0.5
+              }
+            ]
+          },
+          {
+            "label": "Age (APPROXIMATION, ages 21-74)",
+            "values": [
+              {
+                "label": "21-38",
+                "share": 0.4
+              },
+              {
+                "label": "39-56",
+                "share": 0.39
+              },
+              {
+                "label": "57-74",
+                "share": 0.21
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "Indonesia adults"
+      },
+      "wave": "December 2026 edition, Global Advisor fieldwork 20 November to 4 December 2026 (expected)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-17T23:00:00Z",
+      "first_lock_utc": "2026-12-17T17:30:18Z",
+      "released_at": null,
+      "publication_url": "https://www.ipsos.com/en/what-worries-world",
+      "forecasts_count": 2,
+      "variants": [
+        "research-1",
+        "mosaic"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/id-ipsos-www-direction-2026-12/research-1.json",
+        "mosaic": "forecasts/id-ipsos-www-direction-2026-12/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "id-ipsos-www-direction-2026-12__anchored3__20261217T173018490618Z__s8036",
+          "locked_at": "2026-12-17T17:30:18Z",
+          "entries": 1,
+          "merkle_root": "ee4da49f719f0b37465aa3c13cfbd557915903227077a7ed586ab02e39ec161c",
+          "manifest": "proofs/batches/id-ipsos-www-direction-2026-12__anchored3__20261217T173018490618Z__s8036.json",
+          "manifest_sha256": "0458d3c133cbb04b76ee0db1ad72788468545c770c74db93bcbea78163b575c0",
+          "ots_proof": "proofs/batches/id-ipsos-www-direction-2026-12__anchored3__20261217T173018490618Z__s8036.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "id-ipsos-www-direction-2026-12__20261217T173040590840Z__s8037",
+          "locked_at": "2026-12-17T17:30:40Z",
+          "entries": 1,
+          "merkle_root": "35c46ce2f54ed1b2f2fa02e9dfcdfb0f73a96ff4b90195b6f8c2bf7201d82a53",
+          "manifest": "proofs/batches/id-ipsos-www-direction-2026-12__20261217T173040590840Z__s8037.json",
+          "manifest_sha256": "5f35589b4b70c5fcb43527071bef7e68c0f376d6a774aa758bd6918c456cd6f4",
+          "ots_proof": "proofs/batches/id-ipsos-www-direction-2026-12__20261217T173040590840Z__s8037.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "id-ipsos-www-economy-2026-12",
+      "survey": "Ipsos What Worries the World (Global Advisor), Indonesia: current economic situation (good or bad)",
+      "publisher": "Ipsos (Global Advisor; What Worries the World, Ipsos Knowledge Centre)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/ipsos.png",
+          "alt": "Ipsos",
+          "width": 112,
+          "height": 112
+        }
+      ],
+      "display": {
+        "label": "Economic Situation",
+        "country": "Indonesia",
+        "country_code": "id",
+        "topic": "Economy",
+        "source": "Ipsos",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Ipsos Global Advisor monthly online survey (What Worries the World), Indonesia: about 500 adults aged 21-74 interviewed on the Ipsos online panel each month. Ipsos notes the sample in this country is more urban, more educated and/or more affluent than the general population (the more \"connected\" segment).",
+        "n": 500,
+        "field_period": "20 November to 4 December 2026",
+        "composition": [
+          {
+            "label": "Sex (APPROXIMATION)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.5
+              },
+              {
+                "label": "Female",
+                "share": 0.5
+              }
+            ]
+          },
+          {
+            "label": "Age (APPROXIMATION, ages 21-74)",
+            "values": [
+              {
+                "label": "21-38",
+                "share": 0.4
+              },
+              {
+                "label": "39-56",
+                "share": 0.39
+              },
+              {
+                "label": "57-74",
+                "share": 0.21
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "Indonesia adults"
+      },
+      "wave": "December 2026 edition, Global Advisor fieldwork 20 November to 4 December 2026 (expected)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-17T23:00:00Z",
+      "first_lock_utc": "2026-12-17T17:31:01Z",
+      "released_at": null,
+      "publication_url": "https://www.ipsos.com/en/what-worries-world",
+      "forecasts_count": 2,
+      "variants": [
+        "research-1",
+        "mosaic"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/id-ipsos-www-economy-2026-12/research-1.json",
+        "mosaic": "forecasts/id-ipsos-www-economy-2026-12/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "id-ipsos-www-economy-2026-12__anchored3__20261217T173101186537Z__s8038",
+          "locked_at": "2026-12-17T17:31:01Z",
+          "entries": 1,
+          "merkle_root": "6a8f2065e3638069ca0f928757267474b3c19a07ff65fd83f26889017fc6faed",
+          "manifest": "proofs/batches/id-ipsos-www-economy-2026-12__anchored3__20261217T173101186537Z__s8038.json",
+          "manifest_sha256": "90c1979eed7ca3a4a897bef760edbc887f76dac7666a503ac38d0eff5ac670f8",
+          "ots_proof": "proofs/batches/id-ipsos-www-economy-2026-12__anchored3__20261217T173101186537Z__s8038.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "id-ipsos-www-economy-2026-12__20261217T173119985332Z__s8039",
+          "locked_at": "2026-12-17T17:31:19Z",
+          "entries": 1,
+          "merkle_root": "8717f39d0609a23f5fd8f0712400a40f146280de2f9d22ea37542093426bdb06",
+          "manifest": "proofs/batches/id-ipsos-www-economy-2026-12__20261217T173119985332Z__s8039.json",
+          "manifest_sha256": "0f17881d7b9150c3201ac847355c0581a308c81b493e5e3737cbe09ea632ccd1",
+          "ots_proof": "proofs/batches/id-ipsos-www-economy-2026-12__20261217T173119985332Z__s8039.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "ie-ipsos-www-direction-2026-12",
+      "survey": "Ipsos What Worries the World (Global Advisor), Ireland: state of the country (right direction or wrong track)",
+      "publisher": "Ipsos (Global Advisor; What Worries the World, Ipsos Knowledge Centre)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/ipsos.png",
+          "alt": "Ipsos",
+          "width": 112,
+          "height": 112
+        }
+      ],
+      "display": {
+        "label": "Country Direction",
+        "country": "Ireland",
+        "country_code": "ie",
+        "topic": "Politics",
+        "source": "Ipsos",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Ipsos Global Advisor monthly online survey (What Worries the World), Ireland: about 500 adults aged 18-74 interviewed on the Ipsos online panel each month. Ipsos notes the sample in this country is more urban, more educated and/or more affluent than the general population (the more \"connected\" segment).",
+        "n": 500,
+        "field_period": "20 November to 4 December 2026",
+        "composition": [
+          {
+            "label": "Sex (APPROXIMATION)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.5
+              },
+              {
+                "label": "Female",
+                "share": 0.5
+              }
+            ]
+          },
+          {
+            "label": "Age (APPROXIMATION, ages 18-74)",
+            "values": [
+              {
+                "label": "18-36",
+                "share": 0.31
+              },
+              {
+                "label": "37-55",
+                "share": 0.39
+              },
+              {
+                "label": "56-74",
+                "share": 0.3
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "Ireland adults"
+      },
+      "wave": "December 2026 edition, Global Advisor fieldwork 20 November to 4 December 2026 (expected)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-17T23:00:00Z",
+      "first_lock_utc": "2026-12-17T17:31:42Z",
+      "released_at": null,
+      "publication_url": "https://www.ipsos.com/en/what-worries-world",
+      "forecasts_count": 2,
+      "variants": [
+        "research-1",
+        "mosaic"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/ie-ipsos-www-direction-2026-12/research-1.json",
+        "mosaic": "forecasts/ie-ipsos-www-direction-2026-12/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "ie-ipsos-www-direction-2026-12__anchored3__20261217T173142902814Z__s8040",
+          "locked_at": "2026-12-17T17:31:42Z",
+          "entries": 1,
+          "merkle_root": "bd56e6bd33374b5ccd37b299751b01512f6ef81176b2afb560768643ef1bfe8d",
+          "manifest": "proofs/batches/ie-ipsos-www-direction-2026-12__anchored3__20261217T173142902814Z__s8040.json",
+          "manifest_sha256": "0ee949ede1ac546cac7c7d9f7a99a701d2458345cdac58e818e5ee857fe32fee",
+          "ots_proof": "proofs/batches/ie-ipsos-www-direction-2026-12__anchored3__20261217T173142902814Z__s8040.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "ie-ipsos-www-direction-2026-12__20261217T173200770350Z__s8041",
+          "locked_at": "2026-12-17T17:32:00Z",
+          "entries": 1,
+          "merkle_root": "f615e90cf131219510ae71585441f94a2533e6503eb1644d7de6117c386028a2",
+          "manifest": "proofs/batches/ie-ipsos-www-direction-2026-12__20261217T173200770350Z__s8041.json",
+          "manifest_sha256": "548eaa9748c6f723e4096c409f0b4b3656c8621591fb77ea5de8beb26fc3a61b",
+          "ots_proof": "proofs/batches/ie-ipsos-www-direction-2026-12__20261217T173200770350Z__s8041.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "ie-ipsos-www-economy-2026-12",
+      "survey": "Ipsos What Worries the World (Global Advisor), Ireland: current economic situation (good or bad)",
+      "publisher": "Ipsos (Global Advisor; What Worries the World, Ipsos Knowledge Centre)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/ipsos.png",
+          "alt": "Ipsos",
+          "width": 112,
+          "height": 112
+        }
+      ],
+      "display": {
+        "label": "Economic Situation",
+        "country": "Ireland",
+        "country_code": "ie",
+        "topic": "Economy",
+        "source": "Ipsos",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Ipsos Global Advisor monthly online survey (What Worries the World), Ireland: about 500 adults aged 18-74 interviewed on the Ipsos online panel each month. Ipsos notes the sample in this country is more urban, more educated and/or more affluent than the general population (the more \"connected\" segment).",
+        "n": 500,
+        "field_period": "20 November to 4 December 2026",
+        "composition": [
+          {
+            "label": "Sex (APPROXIMATION)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.5
+              },
+              {
+                "label": "Female",
+                "share": 0.5
+              }
+            ]
+          },
+          {
+            "label": "Age (APPROXIMATION, ages 18-74)",
+            "values": [
+              {
+                "label": "18-36",
+                "share": 0.31
+              },
+              {
+                "label": "37-55",
+                "share": 0.39
+              },
+              {
+                "label": "56-74",
+                "share": 0.3
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "Ireland adults"
+      },
+      "wave": "December 2026 edition, Global Advisor fieldwork 20 November to 4 December 2026 (expected)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-17T23:00:00Z",
+      "first_lock_utc": "2026-12-17T17:32:21Z",
+      "released_at": null,
+      "publication_url": "https://www.ipsos.com/en/what-worries-world",
+      "forecasts_count": 2,
+      "variants": [
+        "research-1",
+        "mosaic"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/ie-ipsos-www-economy-2026-12/research-1.json",
+        "mosaic": "forecasts/ie-ipsos-www-economy-2026-12/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "ie-ipsos-www-economy-2026-12__anchored3__20261217T173221744164Z__s8042",
+          "locked_at": "2026-12-17T17:32:21Z",
+          "entries": 1,
+          "merkle_root": "191cf49b08dcfd96b5e3c11c8ce3c2529c5cea12e66c24cf23aeece418b1e0dd",
+          "manifest": "proofs/batches/ie-ipsos-www-economy-2026-12__anchored3__20261217T173221744164Z__s8042.json",
+          "manifest_sha256": "e7f5d4f881db8d0fb60294607026cd6412901187247b9ca469c4f7bd909dec81",
+          "ots_proof": "proofs/batches/ie-ipsos-www-economy-2026-12__anchored3__20261217T173221744164Z__s8042.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "ie-ipsos-www-economy-2026-12__20261217T173238878942Z__s8043",
+          "locked_at": "2026-12-17T17:32:38Z",
+          "entries": 1,
+          "merkle_root": "b8b63b0bae5dd322080ccd466d9051a707d479df521299fd0bf97cf597c9fc23",
+          "manifest": "proofs/batches/ie-ipsos-www-economy-2026-12__20261217T173238878942Z__s8043.json",
+          "manifest_sha256": "0620aa4e66c0e590a6d97da3d901b012ca68db1541ad91c3e667df0bfb14fe10",
+          "ots_proof": "proofs/batches/ie-ipsos-www-economy-2026-12__20261217T173238878942Z__s8043.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "il-ipsos-www-direction-2026-12",
+      "survey": "Ipsos What Worries the World (Global Advisor), Israel: state of the country (right direction or wrong track)",
+      "publisher": "Ipsos (Global Advisor; What Worries the World, Ipsos Knowledge Centre)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/ipsos.png",
+          "alt": "Ipsos",
+          "width": 112,
+          "height": 112
+        }
+      ],
+      "display": {
+        "label": "Country Direction",
+        "country": "Israel",
+        "country_code": "il",
+        "topic": "Politics",
+        "source": "Ipsos",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Ipsos Global Advisor monthly online survey (What Worries the World), Israel: about 500 adults aged 18-74 interviewed on the Ipsos online panel each month. Ipsos notes the sample in this country is more urban, more educated and/or more affluent than the general population (the more \"connected\" segment).",
+        "n": 500,
+        "field_period": "20 November to 4 December 2026",
+        "composition": [
+          {
+            "label": "Sex (APPROXIMATION)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.5
+              },
+              {
+                "label": "Female",
+                "share": 0.5
+              }
+            ]
+          },
+          {
+            "label": "Age (APPROXIMATION, ages 18-74)",
+            "values": [
+              {
+                "label": "18-36",
+                "share": 0.42
+              },
+              {
+                "label": "37-55",
+                "share": 0.34
+              },
+              {
+                "label": "56-74",
+                "share": 0.24
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "Israel adults"
+      },
+      "wave": "December 2026 edition, Global Advisor fieldwork 20 November to 4 December 2026 (expected)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-17T23:00:00Z",
+      "first_lock_utc": "2026-12-17T17:33:00Z",
+      "released_at": null,
+      "publication_url": "https://www.ipsos.com/en/what-worries-world",
+      "forecasts_count": 2,
+      "variants": [
+        "research-1",
+        "mosaic"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/il-ipsos-www-direction-2026-12/research-1.json",
+        "mosaic": "forecasts/il-ipsos-www-direction-2026-12/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "il-ipsos-www-direction-2026-12__anchored3__20261217T173300073608Z__s8044",
+          "locked_at": "2026-12-17T17:33:00Z",
+          "entries": 1,
+          "merkle_root": "e05dad77541e20b0ede4313795b675db446a907500d2b957f088d4dfb4f3a613",
+          "manifest": "proofs/batches/il-ipsos-www-direction-2026-12__anchored3__20261217T173300073608Z__s8044.json",
+          "manifest_sha256": "8465dde9ea9077316a785705751dde243e973e380c6cc01cf23b969f1d75e0e5",
+          "ots_proof": "proofs/batches/il-ipsos-www-direction-2026-12__anchored3__20261217T173300073608Z__s8044.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "il-ipsos-www-direction-2026-12__20261217T173316853940Z__s8045",
+          "locked_at": "2026-12-17T17:33:16Z",
+          "entries": 1,
+          "merkle_root": "926aa24bd63710ac807436c035d885e2a0b319e9aa4e353a7664849767a7fe28",
+          "manifest": "proofs/batches/il-ipsos-www-direction-2026-12__20261217T173316853940Z__s8045.json",
+          "manifest_sha256": "2bbb4182c33aec4f5a0f34a3c404c4a812457db0bc523e55649bd86155489d7a",
+          "ots_proof": "proofs/batches/il-ipsos-www-direction-2026-12__20261217T173316853940Z__s8045.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "il-ipsos-www-economy-2026-12",
+      "survey": "Ipsos What Worries the World (Global Advisor), Israel: current economic situation (good or bad)",
+      "publisher": "Ipsos (Global Advisor; What Worries the World, Ipsos Knowledge Centre)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/ipsos.png",
+          "alt": "Ipsos",
+          "width": 112,
+          "height": 112
+        }
+      ],
+      "display": {
+        "label": "Economic Situation",
+        "country": "Israel",
+        "country_code": "il",
+        "topic": "Economy",
+        "source": "Ipsos",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Ipsos Global Advisor monthly online survey (What Worries the World), Israel: about 500 adults aged 18-74 interviewed on the Ipsos online panel each month. Ipsos notes the sample in this country is more urban, more educated and/or more affluent than the general population (the more \"connected\" segment).",
+        "n": 500,
+        "field_period": "20 November to 4 December 2026",
+        "composition": [
+          {
+            "label": "Sex (APPROXIMATION)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.5
+              },
+              {
+                "label": "Female",
+                "share": 0.5
+              }
+            ]
+          },
+          {
+            "label": "Age (APPROXIMATION, ages 18-74)",
+            "values": [
+              {
+                "label": "18-36",
+                "share": 0.42
+              },
+              {
+                "label": "37-55",
+                "share": 0.34
+              },
+              {
+                "label": "56-74",
+                "share": 0.24
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "Israel adults"
+      },
+      "wave": "December 2026 edition, Global Advisor fieldwork 20 November to 4 December 2026 (expected)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-17T23:00:00Z",
+      "first_lock_utc": "2026-12-17T17:33:35Z",
+      "released_at": null,
+      "publication_url": "https://www.ipsos.com/en/what-worries-world",
+      "forecasts_count": 2,
+      "variants": [
+        "research-1",
+        "mosaic"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/il-ipsos-www-economy-2026-12/research-1.json",
+        "mosaic": "forecasts/il-ipsos-www-economy-2026-12/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "il-ipsos-www-economy-2026-12__anchored3__20261217T173335923331Z__s8046",
+          "locked_at": "2026-12-17T17:33:35Z",
+          "entries": 1,
+          "merkle_root": "ffad3d9ba98227e317388d59e6126209d6b7a02005834c4e10d094220e317a0f",
+          "manifest": "proofs/batches/il-ipsos-www-economy-2026-12__anchored3__20261217T173335923331Z__s8046.json",
+          "manifest_sha256": "d768bc460aa1bfa0a5ea466b8e5f6161d7b04d08544527ffbdf104327f290609",
+          "ots_proof": "proofs/batches/il-ipsos-www-economy-2026-12__anchored3__20261217T173335923331Z__s8046.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "il-ipsos-www-economy-2026-12__20261217T173354645740Z__s8047",
+          "locked_at": "2026-12-17T17:33:54Z",
+          "entries": 1,
+          "merkle_root": "b0ffdd17b008ca015e8838be757d6f6029dd110e43c5a95ee90ea7d4238c0ca7",
+          "manifest": "proofs/batches/il-ipsos-www-economy-2026-12__20261217T173354645740Z__s8047.json",
+          "manifest_sha256": "fd8d7be1dc84fe28c77e0549deb70c417efa2c09311731a86e008d1026f00d8f",
+          "ots_proof": "proofs/batches/il-ipsos-www-economy-2026-12__20261217T173354645740Z__s8047.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "in-ipsos-www-direction-2026-12",
+      "survey": "Ipsos What Worries the World (Global Advisor), India: state of the country (right direction or wrong track)",
+      "publisher": "Ipsos (Global Advisor; What Worries the World, Ipsos Knowledge Centre)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/ipsos.png",
+          "alt": "Ipsos",
+          "width": 112,
+          "height": 112
+        }
+      ],
+      "display": {
+        "label": "Country Direction",
+        "country": "India",
+        "country_code": "in",
+        "topic": "Politics",
+        "source": "Ipsos",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Ipsos Global Advisor monthly online survey (What Worries the World), India: about 1,000 adults aged 18+ interviewed on the Ipsos online panel each month. Ipsos notes the sample in this country is more urban, more educated and/or more affluent than the general population (the more \"connected\" segment).",
+        "n": 1000,
+        "field_period": "20 November to 4 December 2026",
+        "composition": [
+          {
+            "label": "Sex (APPROXIMATION)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.5
+              },
+              {
+                "label": "Female",
+                "share": 0.5
+              }
+            ]
+          },
+          {
+            "label": "Age (APPROXIMATION, ages 18+)",
+            "values": [
+              {
+                "label": "18-34",
+                "share": 0.45
+              },
+              {
+                "label": "35-54",
+                "share": 0.36
+              },
+              {
+                "label": "55+",
+                "share": 0.19
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "India adults"
+      },
+      "wave": "December 2026 edition, Global Advisor fieldwork 20 November to 4 December 2026 (expected)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-17T23:00:00Z",
+      "first_lock_utc": "2026-12-17T17:34:14Z",
+      "released_at": null,
+      "publication_url": "https://www.ipsos.com/en/what-worries-world",
+      "forecasts_count": 2,
+      "variants": [
+        "research-1",
+        "mosaic"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/in-ipsos-www-direction-2026-12/research-1.json",
+        "mosaic": "forecasts/in-ipsos-www-direction-2026-12/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "in-ipsos-www-direction-2026-12__anchored3__20261217T173414303561Z__s8048",
+          "locked_at": "2026-12-17T17:34:14Z",
+          "entries": 1,
+          "merkle_root": "6026b7b052120871e4e781f0a71169249da5d17bd1d3daf2f03f14be15456de5",
+          "manifest": "proofs/batches/in-ipsos-www-direction-2026-12__anchored3__20261217T173414303561Z__s8048.json",
+          "manifest_sha256": "27d282ca8e3bd1141ae3214e2a125e0f577bc708b09880c49e9b58b4b751b0e2",
+          "ots_proof": "proofs/batches/in-ipsos-www-direction-2026-12__anchored3__20261217T173414303561Z__s8048.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "in-ipsos-www-direction-2026-12__20261217T173432491919Z__s8049",
+          "locked_at": "2026-12-17T17:34:32Z",
+          "entries": 1,
+          "merkle_root": "f711d90f3ed26081b0d938e36cfa2f247c9c0a6109412fae4ad78491a6265c5d",
+          "manifest": "proofs/batches/in-ipsos-www-direction-2026-12__20261217T173432491919Z__s8049.json",
+          "manifest_sha256": "e3014b650f9aef1c310a53fa94696ccf079d0e2b37ae081c9165e758dfd90fb4",
+          "ots_proof": "proofs/batches/in-ipsos-www-direction-2026-12__20261217T173432491919Z__s8049.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "in-ipsos-www-economy-2026-12",
+      "survey": "Ipsos What Worries the World (Global Advisor), India: current economic situation (good or bad)",
+      "publisher": "Ipsos (Global Advisor; What Worries the World, Ipsos Knowledge Centre)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/ipsos.png",
+          "alt": "Ipsos",
+          "width": 112,
+          "height": 112
+        }
+      ],
+      "display": {
+        "label": "Economic Situation",
+        "country": "India",
+        "country_code": "in",
+        "topic": "Economy",
+        "source": "Ipsos",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Ipsos Global Advisor monthly online survey (What Worries the World), India: about 1,000 adults aged 18+ interviewed on the Ipsos online panel each month. Ipsos notes the sample in this country is more urban, more educated and/or more affluent than the general population (the more \"connected\" segment).",
+        "n": 1000,
+        "field_period": "20 November to 4 December 2026",
+        "composition": [
+          {
+            "label": "Sex (APPROXIMATION)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.5
+              },
+              {
+                "label": "Female",
+                "share": 0.5
+              }
+            ]
+          },
+          {
+            "label": "Age (APPROXIMATION, ages 18+)",
+            "values": [
+              {
+                "label": "18-34",
+                "share": 0.45
+              },
+              {
+                "label": "35-54",
+                "share": 0.36
+              },
+              {
+                "label": "55+",
+                "share": 0.19
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "India adults"
+      },
+      "wave": "December 2026 edition, Global Advisor fieldwork 20 November to 4 December 2026 (expected)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-17T23:00:00Z",
+      "first_lock_utc": "2026-12-17T17:34:52Z",
+      "released_at": null,
+      "publication_url": "https://www.ipsos.com/en/what-worries-world",
+      "forecasts_count": 2,
+      "variants": [
+        "research-1",
+        "mosaic"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/in-ipsos-www-economy-2026-12/research-1.json",
+        "mosaic": "forecasts/in-ipsos-www-economy-2026-12/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "in-ipsos-www-economy-2026-12__anchored3__20261217T173452839819Z__s8050",
+          "locked_at": "2026-12-17T17:34:52Z",
+          "entries": 1,
+          "merkle_root": "71244ff7eefb76c3ab7c26e55b606dec3efdf7d9f58a1d0db96ccfb4b96a2f81",
+          "manifest": "proofs/batches/in-ipsos-www-economy-2026-12__anchored3__20261217T173452839819Z__s8050.json",
+          "manifest_sha256": "2b4f44f38033efbd5494c4df1e90be3031304063d2c8840c5dabed8c2087ca0d",
+          "ots_proof": "proofs/batches/in-ipsos-www-economy-2026-12__anchored3__20261217T173452839819Z__s8050.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "in-ipsos-www-economy-2026-12__20261217T173519414822Z__s8051",
+          "locked_at": "2026-12-17T17:35:19Z",
+          "entries": 1,
+          "merkle_root": "5a685d60d31e97d38f2b271927eebb8e4d4d13609c6cf1fde564d67d8c980e9b",
+          "manifest": "proofs/batches/in-ipsos-www-economy-2026-12__20261217T173519414822Z__s8051.json",
+          "manifest_sha256": "f546bd28d8c08ede194d0e203b49ebc761a13920d8eb6bba724010d8f52cadea",
+          "ots_proof": "proofs/batches/in-ipsos-www-economy-2026-12__20261217T173519414822Z__s8051.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "it-ipsos-www-direction-2026-12",
+      "survey": "Ipsos What Worries the World (Global Advisor), Italy: state of the country (right direction or wrong track)",
+      "publisher": "Ipsos (Global Advisor; What Worries the World, Ipsos Knowledge Centre)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/ipsos.png",
+          "alt": "Ipsos",
+          "width": 112,
+          "height": 112
+        }
+      ],
+      "display": {
+        "label": "Country Direction",
+        "country": "Italy",
+        "country_code": "it",
+        "topic": "Politics",
+        "source": "Ipsos",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Ipsos Global Advisor monthly online survey (What Worries the World), Italy: about 1,000 adults aged 16-74 interviewed on the Ipsos online panel each month.",
+        "n": 1000,
+        "field_period": "20 November to 4 December 2026",
+        "composition": [
+          {
+            "label": "Sex (APPROXIMATION)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.5
+              },
+              {
+                "label": "Female",
+                "share": 0.5
+              }
+            ]
+          },
+          {
+            "label": "Age (APPROXIMATION, ages 16-74)",
+            "values": [
+              {
+                "label": "16-35",
+                "share": 0.25
+              },
+              {
+                "label": "36-54",
+                "share": 0.36
+              },
+              {
+                "label": "55-74",
+                "share": 0.39
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "Italian adults"
+      },
+      "wave": "December 2026 edition, Global Advisor fieldwork 20 November to 4 December 2026 (expected)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-17T23:00:00Z",
+      "first_lock_utc": "2026-12-17T17:35:42Z",
+      "released_at": null,
+      "publication_url": "https://www.ipsos.com/en/what-worries-world",
+      "forecasts_count": 2,
+      "variants": [
+        "research-1",
+        "mosaic"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/it-ipsos-www-direction-2026-12/research-1.json",
+        "mosaic": "forecasts/it-ipsos-www-direction-2026-12/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "it-ipsos-www-direction-2026-12__anchored3__20261217T173542293065Z__s8052",
+          "locked_at": "2026-12-17T17:35:42Z",
+          "entries": 1,
+          "merkle_root": "cffa5e0d7bb823e0165d7e13e716cb0a11c3e1f511a224eb2c3916fbe1db73a4",
+          "manifest": "proofs/batches/it-ipsos-www-direction-2026-12__anchored3__20261217T173542293065Z__s8052.json",
+          "manifest_sha256": "1692d6bc60e334918083376cde5ccade09f56b8390e3cad9f7c0b7a11c269486",
+          "ots_proof": "proofs/batches/it-ipsos-www-direction-2026-12__anchored3__20261217T173542293065Z__s8052.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "it-ipsos-www-direction-2026-12__20261217T173559826293Z__s8053",
+          "locked_at": "2026-12-17T17:35:59Z",
+          "entries": 1,
+          "merkle_root": "eb966728dab50a954a0b16cc69c26a9b3ebe84552d2d160a4a0f26a98582b87e",
+          "manifest": "proofs/batches/it-ipsos-www-direction-2026-12__20261217T173559826293Z__s8053.json",
+          "manifest_sha256": "a15064d8619089b67906e08f6c416b804f706363eb108821f32b240062bafe5f",
+          "ots_proof": "proofs/batches/it-ipsos-www-direction-2026-12__20261217T173559826293Z__s8053.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "it-ipsos-www-economy-2026-12",
+      "survey": "Ipsos What Worries the World (Global Advisor), Italy: current economic situation (good or bad)",
+      "publisher": "Ipsos (Global Advisor; What Worries the World, Ipsos Knowledge Centre)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/ipsos.png",
+          "alt": "Ipsos",
+          "width": 112,
+          "height": 112
+        }
+      ],
+      "display": {
+        "label": "Economic Situation",
+        "country": "Italy",
+        "country_code": "it",
+        "topic": "Economy",
+        "source": "Ipsos",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Ipsos Global Advisor monthly online survey (What Worries the World), Italy: about 1,000 adults aged 16-74 interviewed on the Ipsos online panel each month.",
+        "n": 1000,
+        "field_period": "20 November to 4 December 2026",
+        "composition": [
+          {
+            "label": "Sex (APPROXIMATION)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.5
+              },
+              {
+                "label": "Female",
+                "share": 0.5
+              }
+            ]
+          },
+          {
+            "label": "Age (APPROXIMATION, ages 16-74)",
+            "values": [
+              {
+                "label": "16-35",
+                "share": 0.25
+              },
+              {
+                "label": "36-54",
+                "share": 0.36
+              },
+              {
+                "label": "55-74",
+                "share": 0.39
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "Italian adults"
+      },
+      "wave": "December 2026 edition, Global Advisor fieldwork 20 November to 4 December 2026 (expected)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-17T23:00:00Z",
+      "first_lock_utc": "2026-12-17T17:36:22Z",
+      "released_at": null,
+      "publication_url": "https://www.ipsos.com/en/what-worries-world",
+      "forecasts_count": 2,
+      "variants": [
+        "research-1",
+        "mosaic"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/it-ipsos-www-economy-2026-12/research-1.json",
+        "mosaic": "forecasts/it-ipsos-www-economy-2026-12/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "it-ipsos-www-economy-2026-12__anchored3__20261217T173622638931Z__s8054",
+          "locked_at": "2026-12-17T17:36:22Z",
+          "entries": 1,
+          "merkle_root": "6fe2eefaecd459a71eccc7e4aec4664365c8edf0b6b6fc127f2128a924597614",
+          "manifest": "proofs/batches/it-ipsos-www-economy-2026-12__anchored3__20261217T173622638931Z__s8054.json",
+          "manifest_sha256": "4732338f92925b742f4816ebd2083c4dca47c8cc294b7e3fedd364d2a1378c76",
+          "ots_proof": "proofs/batches/it-ipsos-www-economy-2026-12__anchored3__20261217T173622638931Z__s8054.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "it-ipsos-www-economy-2026-12__20261217T173641538529Z__s8055",
+          "locked_at": "2026-12-17T17:36:41Z",
+          "entries": 1,
+          "merkle_root": "e137b663c6eec3281ad00cff1059a8094c99f83c58e51a0694619712f937d6a4",
+          "manifest": "proofs/batches/it-ipsos-www-economy-2026-12__20261217T173641538529Z__s8055.json",
+          "manifest_sha256": "b68862b3b1d53bb4619c692e5fb4cb9d07c2924a20dbdc5b80a1aca9a389a364",
+          "ots_proof": "proofs/batches/it-ipsos-www-economy-2026-12__20261217T173641538529Z__s8055.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "jp-ipsos-www-direction-2026-12",
+      "survey": "Ipsos What Worries the World (Global Advisor), Japan: state of the country (right direction or wrong track)",
+      "publisher": "Ipsos (Global Advisor; What Worries the World, Ipsos Knowledge Centre)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/ipsos.png",
+          "alt": "Ipsos",
+          "width": 112,
+          "height": 112
+        }
+      ],
+      "display": {
+        "label": "Country Direction",
+        "country": "Japan",
+        "country_code": "jp",
+        "topic": "Politics",
+        "source": "Ipsos",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Ipsos Global Advisor monthly online survey (What Worries the World), Japan: about 1,000 adults aged 16-74 interviewed on the Ipsos online panel each month.",
+        "n": 1000,
+        "field_period": "20 November to 4 December 2026",
+        "composition": [
+          {
+            "label": "Sex (APPROXIMATION)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.5
+              },
+              {
+                "label": "Female",
+                "share": 0.5
+              }
+            ]
+          },
+          {
+            "label": "Age (APPROXIMATION, ages 16-74)",
+            "values": [
+              {
+                "label": "16-35",
+                "share": 0.27
+              },
+              {
+                "label": "36-54",
+                "share": 0.36
+              },
+              {
+                "label": "55-74",
+                "share": 0.37
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "Japanese adults"
+      },
+      "wave": "December 2026 edition, Global Advisor fieldwork 20 November to 4 December 2026 (expected)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-17T23:00:00Z",
+      "first_lock_utc": "2026-12-17T17:37:06Z",
+      "released_at": null,
+      "publication_url": "https://www.ipsos.com/en/what-worries-world",
+      "forecasts_count": 2,
+      "variants": [
+        "research-1",
+        "mosaic"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/jp-ipsos-www-direction-2026-12/research-1.json",
+        "mosaic": "forecasts/jp-ipsos-www-direction-2026-12/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "jp-ipsos-www-direction-2026-12__anchored3__20261217T173706691983Z__s8056",
+          "locked_at": "2026-12-17T17:37:06Z",
+          "entries": 1,
+          "merkle_root": "a13c3a0fa37dce4f27045f2ab1c8fa17fad32e8383584e305eccb8200f65e7a8",
+          "manifest": "proofs/batches/jp-ipsos-www-direction-2026-12__anchored3__20261217T173706691983Z__s8056.json",
+          "manifest_sha256": "6ca41f4a736c26fc2095ab41795266eb1116b204bde26c41ce99887196491c63",
+          "ots_proof": "proofs/batches/jp-ipsos-www-direction-2026-12__anchored3__20261217T173706691983Z__s8056.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "jp-ipsos-www-direction-2026-12__20261217T173724473649Z__s8057",
+          "locked_at": "2026-12-17T17:37:24Z",
+          "entries": 1,
+          "merkle_root": "e0a10293c865fb8d7a739a1b52021170a1d91e0f639b54b1bdbb4e84bbd0fe13",
+          "manifest": "proofs/batches/jp-ipsos-www-direction-2026-12__20261217T173724473649Z__s8057.json",
+          "manifest_sha256": "eb89d0c4eb471465ce75ef38f5c9e26514797137873340bc3af45053363eba83",
+          "ots_proof": "proofs/batches/jp-ipsos-www-direction-2026-12__20261217T173724473649Z__s8057.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "jp-ipsos-www-economy-2026-12",
+      "survey": "Ipsos What Worries the World (Global Advisor), Japan: current economic situation (good or bad)",
+      "publisher": "Ipsos (Global Advisor; What Worries the World, Ipsos Knowledge Centre)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/ipsos.png",
+          "alt": "Ipsos",
+          "width": 112,
+          "height": 112
+        }
+      ],
+      "display": {
+        "label": "Economic Situation",
+        "country": "Japan",
+        "country_code": "jp",
+        "topic": "Economy",
+        "source": "Ipsos",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Ipsos Global Advisor monthly online survey (What Worries the World), Japan: about 1,000 adults aged 16-74 interviewed on the Ipsos online panel each month.",
+        "n": 1000,
+        "field_period": "20 November to 4 December 2026",
+        "composition": [
+          {
+            "label": "Sex (APPROXIMATION)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.5
+              },
+              {
+                "label": "Female",
+                "share": 0.5
+              }
+            ]
+          },
+          {
+            "label": "Age (APPROXIMATION, ages 16-74)",
+            "values": [
+              {
+                "label": "16-35",
+                "share": 0.27
+              },
+              {
+                "label": "36-54",
+                "share": 0.36
+              },
+              {
+                "label": "55-74",
+                "share": 0.37
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "Japanese adults"
+      },
+      "wave": "December 2026 edition, Global Advisor fieldwork 20 November to 4 December 2026 (expected)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-17T23:00:00Z",
+      "first_lock_utc": "2026-12-17T17:37:44Z",
+      "released_at": null,
+      "publication_url": "https://www.ipsos.com/en/what-worries-world",
+      "forecasts_count": 2,
+      "variants": [
+        "research-1",
+        "mosaic"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/jp-ipsos-www-economy-2026-12/research-1.json",
+        "mosaic": "forecasts/jp-ipsos-www-economy-2026-12/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "jp-ipsos-www-economy-2026-12__anchored3__20261217T173744517588Z__s8058",
+          "locked_at": "2026-12-17T17:37:44Z",
+          "entries": 1,
+          "merkle_root": "b458a7dadd2c94c6adeca84aec4aa805adcfe8ba1db756658ce42dd599c5f611",
+          "manifest": "proofs/batches/jp-ipsos-www-economy-2026-12__anchored3__20261217T173744517588Z__s8058.json",
+          "manifest_sha256": "f767809fb66e954fdb4e33067960c9901ad27475e841eb4ef0cb8c551f20e896",
+          "ots_proof": "proofs/batches/jp-ipsos-www-economy-2026-12__anchored3__20261217T173744517588Z__s8058.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "jp-ipsos-www-economy-2026-12__20261217T173800850536Z__s8059",
+          "locked_at": "2026-12-17T17:38:00Z",
+          "entries": 1,
+          "merkle_root": "696e1d0900737b18cbc73100bd87bc4aff36f1ee8d1f86ee0adaf95bb9cad2af",
+          "manifest": "proofs/batches/jp-ipsos-www-economy-2026-12__20261217T173800850536Z__s8059.json",
+          "manifest_sha256": "382173e190f276af95ed8a4c9b63daae891f6e5d5db29adc86c0c22556b84389",
+          "ots_proof": "proofs/batches/jp-ipsos-www-economy-2026-12__20261217T173800850536Z__s8059.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "kr-ipsos-www-direction-2026-12",
+      "survey": "Ipsos What Worries the World (Global Advisor), South Korea: state of the country (right direction or wrong track)",
+      "publisher": "Ipsos (Global Advisor; What Worries the World, Ipsos Knowledge Centre)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/ipsos.png",
+          "alt": "Ipsos",
+          "width": 112,
+          "height": 112
+        }
+      ],
+      "display": {
+        "label": "Country Direction",
+        "country": "South Korea",
+        "country_code": "kr",
+        "topic": "Politics",
+        "source": "Ipsos",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Ipsos Global Advisor monthly online survey (What Worries the World), South Korea: about 500 adults aged 16-74 interviewed on the Ipsos online panel each month.",
+        "n": 500,
+        "field_period": "20 November to 4 December 2026",
+        "composition": [
+          {
+            "label": "Sex (APPROXIMATION)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.5
+              },
+              {
+                "label": "Female",
+                "share": 0.5
+              }
+            ]
+          },
+          {
+            "label": "Age (APPROXIMATION, ages 16-74)",
+            "values": [
+              {
+                "label": "16-35",
+                "share": 0.28
+              },
+              {
+                "label": "36-54",
+                "share": 0.37
+              },
+              {
+                "label": "55-74",
+                "share": 0.35
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "South Korea adults"
+      },
+      "wave": "December 2026 edition, Global Advisor fieldwork 20 November to 4 December 2026 (expected)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-17T23:00:00Z",
+      "first_lock_utc": "2026-12-17T17:38:21Z",
+      "released_at": null,
+      "publication_url": "https://www.ipsos.com/en/what-worries-world",
+      "forecasts_count": 2,
+      "variants": [
+        "research-1",
+        "mosaic"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/kr-ipsos-www-direction-2026-12/research-1.json",
+        "mosaic": "forecasts/kr-ipsos-www-direction-2026-12/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "kr-ipsos-www-direction-2026-12__anchored3__20261217T173821178149Z__s8060",
+          "locked_at": "2026-12-17T17:38:21Z",
+          "entries": 1,
+          "merkle_root": "f766d8ef07d12c104747a6d44d26283439868aa7e275b50d3701e97f0382b5a3",
+          "manifest": "proofs/batches/kr-ipsos-www-direction-2026-12__anchored3__20261217T173821178149Z__s8060.json",
+          "manifest_sha256": "c607ce352242f948a2c0b4cbe3767d3d9a7950ba46229a4e82dc5e6be08acf61",
+          "ots_proof": "proofs/batches/kr-ipsos-www-direction-2026-12__anchored3__20261217T173821178149Z__s8060.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "kr-ipsos-www-direction-2026-12__20261217T173854116132Z__s8061",
+          "locked_at": "2026-12-17T17:38:54Z",
+          "entries": 1,
+          "merkle_root": "2f4b016f1c8853d8037686be0c6566bcaf9d3bb657cc944aa13bc6d81227e855",
+          "manifest": "proofs/batches/kr-ipsos-www-direction-2026-12__20261217T173854116132Z__s8061.json",
+          "manifest_sha256": "ad409f930fb0ed6ffad680e60f54413e80644e7a0f36b36f34f49483999fee18",
+          "ots_proof": "proofs/batches/kr-ipsos-www-direction-2026-12__20261217T173854116132Z__s8061.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "kr-ipsos-www-economy-2026-12",
+      "survey": "Ipsos What Worries the World (Global Advisor), South Korea: current economic situation (good or bad)",
+      "publisher": "Ipsos (Global Advisor; What Worries the World, Ipsos Knowledge Centre)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/ipsos.png",
+          "alt": "Ipsos",
+          "width": 112,
+          "height": 112
+        }
+      ],
+      "display": {
+        "label": "Economic Situation",
+        "country": "South Korea",
+        "country_code": "kr",
+        "topic": "Economy",
+        "source": "Ipsos",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Ipsos Global Advisor monthly online survey (What Worries the World), South Korea: about 500 adults aged 16-74 interviewed on the Ipsos online panel each month.",
+        "n": 500,
+        "field_period": "20 November to 4 December 2026",
+        "composition": [
+          {
+            "label": "Sex (APPROXIMATION)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.5
+              },
+              {
+                "label": "Female",
+                "share": 0.5
+              }
+            ]
+          },
+          {
+            "label": "Age (APPROXIMATION, ages 16-74)",
+            "values": [
+              {
+                "label": "16-35",
+                "share": 0.28
+              },
+              {
+                "label": "36-54",
+                "share": 0.37
+              },
+              {
+                "label": "55-74",
+                "share": 0.35
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "South Korea adults"
+      },
+      "wave": "December 2026 edition, Global Advisor fieldwork 20 November to 4 December 2026 (expected)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-17T23:00:00Z",
+      "first_lock_utc": "2026-12-17T17:39:16Z",
+      "released_at": null,
+      "publication_url": "https://www.ipsos.com/en/what-worries-world",
+      "forecasts_count": 2,
+      "variants": [
+        "research-1",
+        "mosaic"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/kr-ipsos-www-economy-2026-12/research-1.json",
+        "mosaic": "forecasts/kr-ipsos-www-economy-2026-12/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "kr-ipsos-www-economy-2026-12__anchored3__20261217T173916985753Z__s8062",
+          "locked_at": "2026-12-17T17:39:16Z",
+          "entries": 1,
+          "merkle_root": "119891f5c26ebabe17912773973aaa6fd4253c042d176c85a61140dc46156e52",
+          "manifest": "proofs/batches/kr-ipsos-www-economy-2026-12__anchored3__20261217T173916985753Z__s8062.json",
+          "manifest_sha256": "8a1f24b9260f8a41659f5c3a558147322f6c5af96f488a427013caa8a9609b90",
+          "ots_proof": "proofs/batches/kr-ipsos-www-economy-2026-12__anchored3__20261217T173916985753Z__s8062.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "kr-ipsos-www-economy-2026-12__20261217T173935949319Z__s8063",
+          "locked_at": "2026-12-17T17:39:35Z",
+          "entries": 1,
+          "merkle_root": "46023c1496769c8d00ad5500cd9ec87bbf4664563947e7b9270454950afaf801",
+          "manifest": "proofs/batches/kr-ipsos-www-economy-2026-12__20261217T173935949319Z__s8063.json",
+          "manifest_sha256": "98b0275797c7d64ad635e3147bad57b3a64e053e7d6c491907abc10a4caa0f6d",
+          "ots_proof": "proofs/batches/kr-ipsos-www-economy-2026-12__20261217T173935949319Z__s8063.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "mx-ipsos-www-direction-2026-12",
+      "survey": "Ipsos What Worries the World (Global Advisor), Mexico: state of the country (right direction or wrong track)",
+      "publisher": "Ipsos (Global Advisor; What Worries the World, Ipsos Knowledge Centre)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/ipsos.png",
+          "alt": "Ipsos",
+          "width": 112,
+          "height": 112
+        }
+      ],
+      "display": {
+        "label": "Country Direction",
+        "country": "Mexico",
+        "country_code": "mx",
+        "topic": "Politics",
+        "source": "Ipsos",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Ipsos Global Advisor monthly online survey (What Worries the World), Mexico: about 500 adults aged 16-74 interviewed on the Ipsos online panel each month. Ipsos notes the sample in this country is more urban, more educated and/or more affluent than the general population (the more \"connected\" segment).",
+        "n": 500,
+        "field_period": "20 November to 4 December 2026",
+        "composition": [
+          {
+            "label": "Sex (APPROXIMATION)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.5
+              },
+              {
+                "label": "Female",
+                "share": 0.5
+              }
+            ]
+          },
+          {
+            "label": "Age (APPROXIMATION, ages 16-74)",
+            "values": [
+              {
+                "label": "16-35",
+                "share": 0.42
+              },
+              {
+                "label": "36-54",
+                "share": 0.36
+              },
+              {
+                "label": "55-74",
+                "share": 0.22
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "Mexico adults"
+      },
+      "wave": "December 2026 edition, Global Advisor fieldwork 20 November to 4 December 2026 (expected)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-17T23:00:00Z",
+      "first_lock_utc": "2026-12-17T17:40:03Z",
+      "released_at": null,
+      "publication_url": "https://www.ipsos.com/en/what-worries-world",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/mx-ipsos-www-direction-2026-12/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "mx-ipsos-www-direction-2026-12__anchored3__20261217T174003366126Z__s8064",
+          "locked_at": "2026-12-17T17:40:03Z",
+          "entries": 1,
+          "merkle_root": "1f80d69384345f103eadd25fa156981935f58c04d5efb93293a67b7bf0b07c97",
+          "manifest": "proofs/batches/mx-ipsos-www-direction-2026-12__anchored3__20261217T174003366126Z__s8064.json",
+          "manifest_sha256": "77c9f6b8868d98153f066b4fc2b06ce0c483f5fa081b72cf8d8c656fcd68f650",
+          "ots_proof": "proofs/batches/mx-ipsos-www-direction-2026-12__anchored3__20261217T174003366126Z__s8064.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
