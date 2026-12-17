@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-17T09:14:40Z",
+  "as_of": "2026-12-17T11:07:38Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-17T09:08:00Z",
+  "latest_event_at": "2026-12-17T11:07:32Z",
   "chain_head_sha256": "5ad978e377d3e51bd9e897b410eed0de926ac6a151b3f51069785161a3bd2d3a",
   "proof_only_entries": 350,
   "counts": {
     "targets": 430,
-    "targets_scored": 100,
-    "targets_pending": 270,
+    "targets_scored": 101,
+    "targets_pending": 269,
     "targets_not_scoreable": 60,
     "entries": 7638,
     "batches": 831,
-    "entries_scored": 2457,
-    "entries_pending": 4851,
+    "entries_scored": 2458,
+    "entries_pending": 4850,
     "entries_not_scoreable": 330,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -62,11 +62,11 @@
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
-      "surveys": 91,
-      "questions": 234,
-      "tvd": 0.06331,
-      "mae_pp": 1.997256,
-      "pearson_r": 0.958547,
+      "surveys": 92,
+      "questions": 235,
+      "tvd": 0.063057,
+      "mae_pp": 1.989892,
+      "pearson_r": 0.958635,
       "ordinal_questions": 103,
       "wasserstein": 0.017652
     },
@@ -94,11 +94,11 @@
     },
     "by_evidence_type": {
       "attitude": {
-        "surveys": 63,
-        "questions": 169,
-        "tvd": 0.045383,
-        "mae_pp": 1.936979,
-        "pearson_r": 0.983314,
+        "surveys": 64,
+        "questions": 170,
+        "tvd": 0.04514,
+        "mae_pp": 1.927154,
+        "pearson_r": 0.983354,
         "ordinal_questions": 92,
         "wasserstein": 0.016924
       },
@@ -246,10 +246,10 @@
       }
     },
     "approximation": {
-      "value": 0.956253,
+      "value": 0.956556,
       "series": 62,
-      "surveys": 100,
-      "questions": 243,
+      "surveys": 101,
+      "questions": 244,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
@@ -278,10 +278,10 @@
     "attitude": {
       "research-1": {
         "overall": {
-          "n": 173,
-          "n_distribution": 173,
-          "tvd": 0.13194,
-          "mae_pp": 5.139012,
+          "n": 174,
+          "n_distribution": 174,
+          "tvd": 0.131205,
+          "mae_pp": 5.11101,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -295,10 +295,10 @@
           "mae_pp": 7.239019
         },
         "all": {
-          "n": 573,
-          "n_distribution": 573,
-          "tvd": 0.112655,
-          "mae_pp": 6.604986,
+          "n": 574,
+          "n_distribution": 574,
+          "tvd": 0.112466,
+          "mae_pp": 6.593943,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -45903,9 +45903,9 @@
         "label": "AAII members"
       },
       "wave": "Week ending 2026-12-16, opened 2026-12-10",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -45913,8 +45913,8 @@
       ],
       "cutoff_utc": "2026-12-17T04:59:00Z",
       "first_lock_utc": "2026-12-10T06:07:21Z",
-      "released_at": null,
-      "publication_url": "https://www.aaii.com/sentimentsurvey",
+      "released_at": "2026-12-17T04:59:00Z",
+      "publication_url": "https://www.aaii.com/sentimentsurvey/sent_results",
       "forecasts_count": 1,
       "variants": [
         "mosaic"
@@ -45922,7 +45922,7 @@
       "forecasts": {
         "mosaic": "forecasts/readerpoll-aaii-2026-12-16/mosaic.json"
       },
-      "results": null,
+      "results": "results/readerpoll-aaii-2026-12-16.json",
       "batches": [
         {
           "batch_id": "readerpoll-aaii-2026-12-16__20261210T060721761216Z__s6470",
@@ -45938,7 +45938,33 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "attitude",
+          "scope": "overall",
+          "bucket": "2-3",
+          "questions": 1,
+          "accuracy_sum": 0.997333333,
+          "sums": {
+            "tvd": 0.004
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 3,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.3562,
+            "syy": 0.357704,
+            "sxy": 0.35694
+          }
+        }
+      ],
+      "series": "readerpoll-aaii"
     },
     {
       "target_id": "readerpoll-gamefaqs-10499",
@@ -50698,7 +50724,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-17T05:52:55+00:00",
-    "checked_at": "2026-12-17T09:05:07.167951+00:00",
+    "checked_at": "2026-12-17T11:05:04.906124+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,
