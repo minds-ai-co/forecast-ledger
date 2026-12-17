@@ -1,0 +1,1990 @@
+{
+  "target_id": "eu-eurostat-ict-ai-2026",
+  "survey": "Eurostat ICT usage in households and by individuals: generative AI use, internet use and online purchases (EU27)",
+  "status": "scored",
+  "released_at": "2026-12-17T11:00:00Z",
+  "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ai_iaiu?indic_is=I_IUAI&indic_is=I_IUAIPR&indic_is=I_IUAIWP&indic_is=I_IUAIFE&geo=EU27_2020&unit=PC_IND&ind_type=IND_TOTAL&ind_type=Y16_24&ind_type=Y25_34&ind_type=Y35_44&ind_type=Y45_54&ind_type=Y55_64&ind_type=Y65_74&ind_type=M_Y16_74&ind_type=F_Y16_74&sinceTimePeriod=2021&format=JSON&lang=EN",
+  "scored_at": "2026-12-17T12:21:20Z",
+  "results_sha256": "cb78d0d319da42368470721eb22bbffe4a07bb428b3b09f13126f0b13f3c6900",
+  "released_values_public": true,
+  "licence_note": "Recurring poll source (fc-wave2 reader). Owner decision 21 Nov 2026 covers every wave of this source; a release-specific record still overrides it.",
+  "publication": {
+    "status": "cleared",
+    "reviewed_on": "2026-11-21",
+    "source_url": "https://ec.europa.eu/eurostat/cache/metadata/en/isoc_i_esms.htm",
+    "terms": [
+      {
+        "label": "Eurostat copyright notice: reuse of Eurostat data authorised provided the source is acknowledged (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/web/main/help/copyright-notice"
+      }
+    ],
+    "note": "Recurring poll source (fc-wave2 reader). Owner decision 21 Nov 2026 covers every wave of this source; a release-specific record still overrides it.",
+    "decision_basis": "Eurostat statistics published for reuse with attribution; shown by the site owner's decision of 21 Nov 2026 for this recurring source."
+  },
+  "summary": {
+    "research-1": {
+      "items": 54,
+      "tvd": 0.067377,
+      "mae_pp": 6.308865
+    },
+    "mosaic": {
+      "items": 54,
+      "tvd": 0.027884,
+      "mae_pp": 2.656043
+    }
+  },
+  "summary_by_evidence_type": {
+    "behaviour": {
+      "research-1": {
+        "overall": {
+          "n": 6,
+          "n_distribution": 6,
+          "tvd": 0.054681,
+          "mae_pp": 5.2299
+        },
+        "subgroups": {
+          "n": 48,
+          "n_distribution": 48,
+          "tvd": 0.068964,
+          "mae_pp": 6.443735
+        },
+        "all": {
+          "n": 54,
+          "n_distribution": 54,
+          "tvd": 0.067377,
+          "mae_pp": 6.308865
+        }
+      },
+      "mosaic": {
+        "overall": {
+          "n": 6,
+          "n_distribution": 6,
+          "tvd": 0.022933,
+          "mae_pp": 2.175834
+        },
+        "subgroups": {
+          "n": 48,
+          "n_distribution": 48,
+          "tvd": 0.028503,
+          "mae_pp": 2.716069
+        },
+        "all": {
+          "n": 54,
+          "n_distribution": 54,
+          "tvd": 0.027884,
+          "mae_pp": 2.656043
+        }
+      }
+    }
+  },
+  "items": [
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__internet_last_use__overall__r1",
+      "entry_sha256": "cdf6a14f797669222bd6fb9f6a703b1938e2dc043695a851fa8133a93e1263b2",
+      "variant": "mosaic",
+      "question_id": "internet_last_use",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.004094,
+      "mae_pp": 0.204702,
+      "released": [
+        0.9500940499059501,
+        0.006000993999006002,
+        0.008300991699008302,
+        0.0356039643960356
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__internet_last_use__age_16_24__r1",
+      "entry_sha256": "52be898945e30c851c4b3de7ade624ee425041b5ffc2cffc8f26da10dfe0558b",
+      "variant": "mosaic",
+      "question_id": "internet_last_use",
+      "group_id": "age_16_24",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.004701,
+      "mae_pp": 0.23505,
+      "released": [
+        0.985299,
+        0.0032,
+        0.0033,
+        0.008201
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__internet_last_use__age_25_34__r1",
+      "entry_sha256": "7af3edd6f26c3d95cf915c491b3e920fa1b23a096f3db92eea217f89deb2e147",
+      "variant": "mosaic",
+      "question_id": "internet_last_use",
+      "group_id": "age_25_34",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0012,
+      "mae_pp": 0.06,
+      "released": [
+        0.9867,
+        0.0027,
+        0.0026,
+        0.008
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__internet_last_use__age_35_44__r1",
+      "entry_sha256": "b907aecf6436a9ff44de32d14d739ae91ae51639fce9328200e102770e79a598",
+      "variant": "mosaic",
+      "question_id": "internet_last_use",
+      "group_id": "age_35_44",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0012,
+      "mae_pp": 0.06,
+      "released": [
+        0.9837,
+        0.0037,
+        0.0034,
+        0.0092
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__internet_last_use__age_45_54__r1",
+      "entry_sha256": "1ba62122f33d19bb4f63374a76c83562b640c6160f439b0afe2144c3fb5680cc",
+      "variant": "mosaic",
+      "question_id": "internet_last_use",
+      "group_id": "age_45_54",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.004698,
+      "mae_pp": 0.2349,
+      "released": [
+        0.975698,
+        0.0043,
+        0.0047,
+        0.015302
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__internet_last_use__age_55_64__r1",
+      "entry_sha256": "88e5a56946b5a882aa671525fb13d9f552cc85ead94a3cd7de40e0926f376232",
+      "variant": "mosaic",
+      "question_id": "internet_last_use",
+      "group_id": "age_55_64",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0072,
+      "mae_pp": 0.36,
+      "released": [
+        0.9382,
+        0.009,
+        0.0115,
+        0.0413
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__internet_last_use__age_65_74__r1",
+      "entry_sha256": "c3cb6f9087f48f77dfe02de84039ff31c8bd192b1499488a14aa086ae5ba0128",
+      "variant": "mosaic",
+      "question_id": "internet_last_use",
+      "group_id": "age_65_74",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0148,
+      "mae_pp": 0.74,
+      "released": [
+        0.8303,
+        0.0128,
+        0.0242,
+        0.1327
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__internet_last_use__men__r1",
+      "entry_sha256": "4ebbe548ad1b806a765e96aa2bcc7c91652b77faa203f7480d29305cece71aed",
+      "variant": "mosaic",
+      "question_id": "internet_last_use",
+      "group_id": "men",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.005495,
+      "mae_pp": 0.27475,
+      "released": [
+        0.950995,
+        0.006401,
+        0.008401,
+        0.034203
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__internet_last_use__women__r1",
+      "entry_sha256": "6c7efb9604253c506ed355a003c4ff90fc393ef9bb9f683155059953bbe78a89",
+      "variant": "mosaic",
+      "question_id": "internet_last_use",
+      "group_id": "women",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.003194,
+      "mae_pp": 0.159703,
+      "released": [
+        0.9491940508059493,
+        0.005600994399005602,
+        0.008300991699008302,
+        0.036903963096036906
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_use_3m__overall__r1",
+      "entry_sha256": "333b0b6b263b79c92a058cd7df96a6a1e286e6c66753bc737b17d5bbeae449d8",
+      "variant": "mosaic",
+      "question_id": "genai_use_3m",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0435,
+      "mae_pp": 4.35,
+      "released": [
+        0.4785,
+        0.5215
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_use_3m__age_16_24__r1",
+      "entry_sha256": "9dc97ff7525cf51292ed44408c34e4969eb629f413652e08c3348c025c2c1414",
+      "variant": "mosaic",
+      "question_id": "genai_use_3m",
+      "group_id": "age_16_24",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0125,
+      "mae_pp": 1.25,
+      "released": [
+        0.7525,
+        0.2475
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_use_3m__age_25_34__r1",
+      "entry_sha256": "9bb2ef9f4f12d9c7653d55f550f0a0223292c83d4d7c4efb45869ecc5c3d304e",
+      "variant": "mosaic",
+      "question_id": "genai_use_3m",
+      "group_id": "age_25_34",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0621,
+      "mae_pp": 6.21,
+      "released": [
+        0.6821,
+        0.3179
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_use_3m__age_35_44__r1",
+      "entry_sha256": "e9dd248f0c0c2e7f8bfee81542f212e3bb8b723e1e88ee3721d2456d874a35ba",
+      "variant": "mosaic",
+      "question_id": "genai_use_3m",
+      "group_id": "age_35_44",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.076,
+      "mae_pp": 7.6,
+      "released": [
+        0.581,
+        0.419
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_use_3m__age_45_54__r1",
+      "entry_sha256": "14f2141d70103fd178f3e16fcdfeb91b668594d6191473c78660b8c23d5e3b4b",
+      "variant": "mosaic",
+      "question_id": "genai_use_3m",
+      "group_id": "age_45_54",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0797,
+      "mae_pp": 7.97,
+      "released": [
+        0.4722,
+        0.5278
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_use_3m__age_55_64__r1",
+      "entry_sha256": "0d7088ab83c14605724964f727e71fae6ab90eebf365977797054f5f5bc0af40",
+      "variant": "mosaic",
+      "question_id": "genai_use_3m",
+      "group_id": "age_55_64",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0726,
+      "mae_pp": 7.26,
+      "released": [
+        0.3076,
+        0.6924
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_use_3m__age_65_74__r1",
+      "entry_sha256": "aab6faadd6724286d07835f6c25ea7b1993c303c7fcf432ee5e0f06c7d367036",
+      "variant": "mosaic",
+      "question_id": "genai_use_3m",
+      "group_id": "age_65_74",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0336,
+      "mae_pp": 3.36,
+      "released": [
+        0.1486,
+        0.8514
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_use_3m__men__r1",
+      "entry_sha256": "f5b500fabe0e3d2a0450853a5bfc692aa8317827c232553f543e3c4ceabe7f10",
+      "variant": "mosaic",
+      "question_id": "genai_use_3m",
+      "group_id": "men",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0397,
+      "mae_pp": 3.97,
+      "released": [
+        0.4897,
+        0.5103
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_use_3m__women__r1",
+      "entry_sha256": "b665197becd05d669c37779917678c97c94874de1aa59faabe28f87c1a58a544",
+      "variant": "mosaic",
+      "question_id": "genai_use_3m",
+      "group_id": "women",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0524,
+      "mae_pp": 5.24,
+      "released": [
+        0.4674,
+        0.5326
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_purpose_private__overall__r1",
+      "entry_sha256": "8cfd85707b5e25256585dfbd94749263ce5268a902fcec34b1f5cb450be0a3a8",
+      "variant": "mosaic",
+      "question_id": "genai_purpose_private",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0632,
+      "mae_pp": 6.32,
+      "released": [
+        0.4097,
+        0.5903
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_purpose_private__age_16_24__r1",
+      "entry_sha256": "a26b0d5163d1247847e2f235e53166def20bae5d239aaf7d1cb57865d0f7c5d7",
+      "variant": "mosaic",
+      "question_id": "genai_purpose_private",
+      "group_id": "age_16_24",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0451,
+      "mae_pp": 4.51,
+      "released": [
+        0.5901,
+        0.4099
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_purpose_private__age_25_34__r1",
+      "entry_sha256": "ae1b25e98f019045bd1b372fb3731c1edf85580cf9d3e2b86acb0f8e1c38f455",
+      "variant": "mosaic",
+      "question_id": "genai_purpose_private",
+      "group_id": "age_25_34",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0768,
+      "mae_pp": 7.68,
+      "released": [
+        0.6068,
+        0.3932
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_purpose_private__age_35_44__r1",
+      "entry_sha256": "d03b8170765f61187314b75113ba9e2044b10bfabbb7c00a509ddb996eb054a0",
+      "variant": "mosaic",
+      "question_id": "genai_purpose_private",
+      "group_id": "age_35_44",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0966,
+      "mae_pp": 9.66,
+      "released": [
+        0.5101,
+        0.4899
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_purpose_private__age_45_54__r1",
+      "entry_sha256": "76e2637a5f478e66cee54fceb277d19ae6eb63f8fea0091f27a6b0480b17f00c",
+      "variant": "mosaic",
+      "question_id": "genai_purpose_private",
+      "group_id": "age_45_54",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0988,
+      "mae_pp": 9.88,
+      "released": [
+        0.4053,
+        0.5947
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_purpose_private__age_55_64__r1",
+      "entry_sha256": "d905bd2be520fa42a337c64afbbbb2e989846365169e5d036510db3e753939aa",
+      "variant": "mosaic",
+      "question_id": "genai_purpose_private",
+      "group_id": "age_55_64",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0788,
+      "mae_pp": 7.88,
+      "released": [
+        0.2618,
+        0.7382
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_purpose_private__age_65_74__r1",
+      "entry_sha256": "820f23dee104f1c95a0edbefb1ca5b95e7673323fe4742f12f319d5f3a12dbfd",
+      "variant": "mosaic",
+      "question_id": "genai_purpose_private",
+      "group_id": "age_65_74",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0336,
+      "mae_pp": 3.36,
+      "released": [
+        0.1356,
+        0.8644
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_purpose_private__men__r1",
+      "entry_sha256": "6fdc529a378239c56b864e4b214da32fbe2f70a1a0cd9bc95ad2d5be928acf3f",
+      "variant": "mosaic",
+      "question_id": "genai_purpose_private",
+      "group_id": "men",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0589,
+      "mae_pp": 5.89,
+      "released": [
+        0.4274,
+        0.5726
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_purpose_private__women__r1",
+      "entry_sha256": "3655039fa12172273164eb3d00ecb9f8bac14eda40bb4ad32bc9bc1d1a98a12b",
+      "variant": "mosaic",
+      "question_id": "genai_purpose_private",
+      "group_id": "women",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0759,
+      "mae_pp": 7.59,
+      "released": [
+        0.3924,
+        0.6076
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_purpose_work__overall__r1",
+      "entry_sha256": "4f4fe2196da0bc6b0c9c9be0f9e61218027377f8e95a5632278ce4b28b4fa96d",
+      "variant": "mosaic",
+      "question_id": "genai_purpose_work",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0113,
+      "mae_pp": 1.13,
+      "released": [
+        0.2263,
+        0.7737
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_purpose_work__age_16_24__r1",
+      "entry_sha256": "700e09acd1b44e7659e2c99142c09d18516d60c8e1dbc4c2cd817bfca9d4aa45",
+      "variant": "mosaic",
+      "question_id": "genai_purpose_work",
+      "group_id": "age_16_24",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0113,
+      "mae_pp": 1.13,
+      "released": [
+        0.1962,
+        0.8038
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_purpose_work__age_25_34__r1",
+      "entry_sha256": "ccb2c4768f0c322ee16234aa34d61c1787e3fc93936b31f64b7e25b12ca89c66",
+      "variant": "mosaic",
+      "question_id": "genai_purpose_work",
+      "group_id": "age_25_34",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0246,
+      "mae_pp": 2.46,
+      "released": [
+        0.3746,
+        0.6254
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_purpose_work__age_35_44__r1",
+      "entry_sha256": "47213e1edea81b732fde29ef3001c125c02b7aa5bb713538824364d4f72745e2",
+      "variant": "mosaic",
+      "question_id": "genai_purpose_work",
+      "group_id": "age_35_44",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0403,
+      "mae_pp": 4.03,
+      "released": [
+        0.3333,
+        0.6667
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_purpose_work__age_45_54__r1",
+      "entry_sha256": "be21429edf02de7726ac27a7e540b05ddfc589c7e12eab4a9ef06f710264c80f",
+      "variant": "mosaic",
+      "question_id": "genai_purpose_work",
+      "group_id": "age_45_54",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0316,
+      "mae_pp": 3.16,
+      "released": [
+        0.2626,
+        0.7374
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_purpose_work__age_55_64__r1",
+      "entry_sha256": "1d59b68619ba8efabd2e7552ed8bfc0700d2912c6a1aaf85f91d97f5a9828e1d",
+      "variant": "mosaic",
+      "question_id": "genai_purpose_work",
+      "group_id": "age_55_64",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0262,
+      "mae_pp": 2.62,
+      "released": [
+        0.1512,
+        0.8488
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_purpose_work__age_65_74__r1",
+      "entry_sha256": "c0b03fd4f204abd8ab83a562b6a1936daea0251d4d09718ed7d452a90e8968f4",
+      "variant": "mosaic",
+      "question_id": "genai_purpose_work",
+      "group_id": "age_65_74",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0041,
+      "mae_pp": 0.41,
+      "released": [
+        0.0296,
+        0.9704
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_purpose_work__men__r1",
+      "entry_sha256": "55187e834d160910ffd66dc56224b7440b7f53f54c6aecbfb8c173611fbb9757",
+      "variant": "mosaic",
+      "question_id": "genai_purpose_work",
+      "group_id": "men",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0171,
+      "mae_pp": 1.71,
+      "released": [
+        0.2406,
+        0.7594
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_purpose_work__women__r1",
+      "entry_sha256": "7fb230f5c636637794a69fef2220dacfae88ff5745e8adc4fab9d854ff7bda34",
+      "variant": "mosaic",
+      "question_id": "genai_purpose_work",
+      "group_id": "women",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0172,
+      "mae_pp": 1.72,
+      "released": [
+        0.2122,
+        0.7878
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_purpose_education__overall__r1",
+      "entry_sha256": "c26a1637c40832e510b2c35df0f0810edea81de08ce0b1683ba44671b07a4477",
+      "variant": "mosaic",
+      "question_id": "genai_purpose_education",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0055,
+      "mae_pp": 0.55,
+      "released": [
+        0.116,
+        0.884
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_purpose_education__age_16_24__r1",
+      "entry_sha256": "1faac00b93a125810b12810b520513ef3b980603ffa036c2ef6e57e9c35daea4",
+      "variant": "mosaic",
+      "question_id": "genai_purpose_education",
+      "group_id": "age_16_24",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0345,
+      "mae_pp": 3.45,
+      "released": [
+        0.448,
+        0.552
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_purpose_education__age_25_34__r1",
+      "entry_sha256": "5aa36a4cd4ffed0b4df64e1492ef6c9e9f937cc396ad67e884b2e78ba8e97937",
+      "variant": "mosaic",
+      "question_id": "genai_purpose_education",
+      "group_id": "age_25_34",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0131,
+      "mae_pp": 1.31,
+      "released": [
+        0.1331,
+        0.8669
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_purpose_education__age_35_44__r1",
+      "entry_sha256": "5abf62d76f9e1757b4057dbff73b8a3d3df419b7193036ca773e9f9dbdd58b6f",
+      "variant": "mosaic",
+      "question_id": "genai_purpose_education",
+      "group_id": "age_35_44",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.012,
+      "mae_pp": 1.2,
+      "released": [
+        0.092,
+        0.908
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_purpose_education__age_45_54__r1",
+      "entry_sha256": "2ffda22ea49418ad3bbabf1f88f3d014a90a7d42b5511b507f487d7113f81e5e",
+      "variant": "mosaic",
+      "question_id": "genai_purpose_education",
+      "group_id": "age_45_54",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0051,
+      "mae_pp": 0.51,
+      "released": [
+        0.0731,
+        0.9269
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_purpose_education__age_55_64__r1",
+      "entry_sha256": "ec626fade0dc7541b27b9e74ae1f408b0f39e25a5161b6f26c4143fb6dd34a15",
+      "variant": "mosaic",
+      "question_id": "genai_purpose_education",
+      "group_id": "age_55_64",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0013,
+      "mae_pp": 0.13,
+      "released": [
+        0.0298,
+        0.9702
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_purpose_education__age_65_74__r1",
+      "entry_sha256": "9bff6afd46389c23933fed39a36f3eeb9cddb4114aad0f5088921e0fcfcd15f3",
+      "variant": "mosaic",
+      "question_id": "genai_purpose_education",
+      "group_id": "age_65_74",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0031,
+      "mae_pp": 0.31,
+      "released": [
+        0.0084,
+        0.9916
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_purpose_education__men__r1",
+      "entry_sha256": "6e5f24c21d45c68a1b25bb11ec2e8a816499689d940daf55bbffe76b198f7535",
+      "variant": "mosaic",
+      "question_id": "genai_purpose_education",
+      "group_id": "men",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0034,
+      "mae_pp": 0.34,
+      "released": [
+        0.1116,
+        0.8884
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__genai_purpose_education__women__r1",
+      "entry_sha256": "5f8f080d25214f6ba19497c315f0693e8346bdd8c00b635bce044ac5dadf087e",
+      "variant": "mosaic",
+      "question_id": "genai_purpose_education",
+      "group_id": "women",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0013,
+      "mae_pp": 0.13,
+      "released": [
+        0.1203,
+        0.8797
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__online_purchase_last__overall__r1",
+      "entry_sha256": "04c39823c52457e9b1558b7f7139256aadcd445063385e7f32d6c7cc6ee599cd",
+      "variant": "mosaic",
+      "question_id": "online_purchase_last",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.010006,
+      "mae_pp": 0.5003,
+      "released": [
+        0.683891,
+        0.107636,
+        0.055858,
+        0.152615
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__online_purchase_last__age_16_24__r1",
+      "entry_sha256": "1745688be27f98022d2ab53bb12c36ed5165ac3a609b618ef361f31c8b041b29",
+      "variant": "mosaic",
+      "question_id": "online_purchase_last",
+      "group_id": "age_16_24",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.021224,
+      "mae_pp": 1.0612,
+      "released": [
+        0.735074,
+        0.119207,
+        0.03815,
+        0.107569
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__online_purchase_last__age_25_34__r1",
+      "entry_sha256": "4c88f0a8c902401bef92f010db357f4e412f36c18f47af5ceb946c14211cc04c",
+      "variant": "mosaic",
+      "question_id": "online_purchase_last",
+      "group_id": "age_25_34",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.013435,
+      "mae_pp": 0.67175,
+      "released": [
+        0.817649,
+        0.091378,
+        0.036187,
+        0.054786
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__online_purchase_last__age_35_44__r1",
+      "entry_sha256": "bfb77d7701b5a528213b54cc386e30c9fc75203a8235e32c6bb5578ae26fd61b",
+      "variant": "mosaic",
+      "question_id": "online_purchase_last",
+      "group_id": "age_35_44",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.004193,
+      "mae_pp": 0.20965,
+      "released": [
+        0.785193,
+        0.093883,
+        0.043549,
+        0.077375
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__online_purchase_last__age_45_54__r1",
+      "entry_sha256": "613ae79c8d075472b31b0853f5b677b3cdd2d56faa22b5f860874c616a3cfe49",
+      "variant": "mosaic",
+      "question_id": "online_purchase_last",
+      "group_id": "age_45_54",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.014277,
+      "mae_pp": 0.71385,
+      "released": [
+        0.706777,
+        0.110737,
+        0.057052,
+        0.125434
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__online_purchase_last__age_55_64__r1",
+      "entry_sha256": "c8599df6374dfb51df1bea144eb1e255190976a7d16fc8a65c8a7ba442f534c6",
+      "variant": "mosaic",
+      "question_id": "online_purchase_last",
+      "group_id": "age_55_64",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.007722,
+      "mae_pp": 0.38609,
+      "released": [
+        0.5825595825595825,
+        0.11898211898211898,
+        0.0737960737960738,
+        0.22466222466222466
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__online_purchase_last__age_65_74__r1",
+      "entry_sha256": "97dc22f9ef8735e57e05c8c347a439c8440c5a17b9debe81ac0726fe7c7017a0",
+      "variant": "mosaic",
+      "question_id": "online_purchase_last",
+      "group_id": "age_65_74",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.003113,
+      "mae_pp": 0.155672,
+      "released": [
+        0.4502314502314502,
+        0.11365511365511366,
+        0.0858940858940859,
+        0.35021935021935025
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__online_purchase_last__men__r1",
+      "entry_sha256": "fd0a6ef4a58a9939c991d78a4da2f358435a3134b1b93f9eda01a8de203aa46e",
+      "variant": "mosaic",
+      "question_id": "online_purchase_last",
+      "group_id": "men",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.01001,
+      "mae_pp": 0.5005,
+      "released": [
+        0.675407,
+        0.113247,
+        0.061743,
+        0.149603
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__anchored3__online_purchase_last__women__r1",
+      "entry_sha256": "9ebd95c8783f7179da3a468849ab29378ae1c3050af58d5844d4ef80bf969ca5",
+      "variant": "mosaic",
+      "question_id": "online_purchase_last",
+      "group_id": "women",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.012364,
+      "mae_pp": 0.6182,
+      "released": [
+        0.692364,
+        0.102022,
+        0.049963,
+        0.155651
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__internet_last_use__overall__r1",
+      "entry_sha256": "3213789eef4dbea844a71a1a7e6faa59395bc74c9086f1144256cc78a540cf1e",
+      "variant": "research-1",
+      "question_id": "internet_last_use",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.012094,
+      "mae_pp": 0.604702,
+      "released": [
+        0.9500940499059501,
+        0.006000993999006002,
+        0.008300991699008302,
+        0.0356039643960356
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__internet_last_use__age_16_24__r1",
+      "entry_sha256": "3feb18cf53c818cf6ef69a93f6045b3b528f5ce49751f51e411f99635bf97b8d",
+      "variant": "research-1",
+      "question_id": "internet_last_use",
+      "group_id": "age_16_24",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.003001,
+      "mae_pp": 0.15005,
+      "released": [
+        0.985299,
+        0.0032,
+        0.0033,
+        0.008201
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__internet_last_use__age_25_34__r1",
+      "entry_sha256": "38826c20655b507b4e42e0dbdaa454f0b5949cac0eae40c080e31e084272e2fa",
+      "variant": "research-1",
+      "question_id": "internet_last_use",
+      "group_id": "age_25_34",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0017,
+      "mae_pp": 0.085,
+      "released": [
+        0.9867,
+        0.0027,
+        0.0026,
+        0.008
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__internet_last_use__age_35_44__r1",
+      "entry_sha256": "9d711915e63d6a298517863d46d7aa257950392f9593f5038932d55012da35ca",
+      "variant": "research-1",
+      "question_id": "internet_last_use",
+      "group_id": "age_35_44",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0044,
+      "mae_pp": 0.22,
+      "released": [
+        0.9837,
+        0.0037,
+        0.0034,
+        0.0092
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__internet_last_use__age_45_54__r1",
+      "entry_sha256": "7c42850359865402b6562f0242bab29f2f76fa32a6cdbba5413beadb3185ea99",
+      "variant": "research-1",
+      "question_id": "internet_last_use",
+      "group_id": "age_45_54",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.013198,
+      "mae_pp": 0.6599,
+      "released": [
+        0.975698,
+        0.0043,
+        0.0047,
+        0.015302
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__internet_last_use__age_55_64__r1",
+      "entry_sha256": "7da21a7f604ed63760420c87f3c572fb8a57e806080c56627a2a948e6b7ad515",
+      "variant": "research-1",
+      "question_id": "internet_last_use",
+      "group_id": "age_55_64",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0337,
+      "mae_pp": 1.685,
+      "released": [
+        0.9382,
+        0.009,
+        0.0115,
+        0.0413
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__internet_last_use__age_65_74__r1",
+      "entry_sha256": "706eb4ff911b2a5bf1e9b4905684204d4a33173475a0c5e1fd256c30f6467c85",
+      "variant": "research-1",
+      "question_id": "internet_last_use",
+      "group_id": "age_65_74",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0678,
+      "mae_pp": 3.39,
+      "released": [
+        0.8303,
+        0.0128,
+        0.0242,
+        0.1327
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__internet_last_use__men__r1",
+      "entry_sha256": "926ecda1ebd460a0eb1d0319479bad0649a8f35a10ba996ded2300cabe2a18e9",
+      "variant": "research-1",
+      "question_id": "internet_last_use",
+      "group_id": "men",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.009495,
+      "mae_pp": 0.47475,
+      "released": [
+        0.950995,
+        0.006401,
+        0.008401,
+        0.034203
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__internet_last_use__women__r1",
+      "entry_sha256": "603391ac3ce7a0b45a6146132df418e472ace1100709c3e86104fffaee089a31",
+      "variant": "research-1",
+      "question_id": "internet_last_use",
+      "group_id": "women",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.012694,
+      "mae_pp": 0.634703,
+      "released": [
+        0.9491940508059493,
+        0.005600994399005602,
+        0.008300991699008302,
+        0.036903963096036906
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_use_3m__overall__r1",
+      "entry_sha256": "c01000ceb42398d7ac1d89b701246ca7a644bdf58b36e056447db57431ff60e4",
+      "variant": "research-1",
+      "question_id": "genai_use_3m",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.145,
+      "mae_pp": 14.5,
+      "released": [
+        0.4785,
+        0.5215
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_use_3m__age_16_24__r1",
+      "entry_sha256": "57240ece1f088887f33bd59de782b090d8f56b7bf123277bdf5d5ede525aee64",
+      "variant": "research-1",
+      "question_id": "genai_use_3m",
+      "group_id": "age_16_24",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.1105,
+      "mae_pp": 11.05,
+      "released": [
+        0.7525,
+        0.2475
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_use_3m__age_25_34__r1",
+      "entry_sha256": "1881202239afe910480b2eb83dc0f5967b8afc0595d0bb79f0715c4e972c0e93",
+      "variant": "research-1",
+      "question_id": "genai_use_3m",
+      "group_id": "age_25_34",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.1871,
+      "mae_pp": 18.71,
+      "released": [
+        0.6821,
+        0.3179
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_use_3m__age_35_44__r1",
+      "entry_sha256": "96fad230d3e29d4a26a1941dcdedeb7ca9d2364becab04c68629738161c2af5e",
+      "variant": "research-1",
+      "question_id": "genai_use_3m",
+      "group_id": "age_35_44",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.186,
+      "mae_pp": 18.6,
+      "released": [
+        0.581,
+        0.419
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_use_3m__age_45_54__r1",
+      "entry_sha256": "17bb74b2e0301816a9630780376ecbd7d4f04618168fb7edb90698fec4df6f6c",
+      "variant": "research-1",
+      "question_id": "genai_use_3m",
+      "group_id": "age_45_54",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.1512,
+      "mae_pp": 15.12,
+      "released": [
+        0.4722,
+        0.5278
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_use_3m__age_55_64__r1",
+      "entry_sha256": "c044df3a4d25c71d9df4ad05dee910ceee317b2363fc94ba83b502e605a85c0f",
+      "variant": "research-1",
+      "question_id": "genai_use_3m",
+      "group_id": "age_55_64",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0876,
+      "mae_pp": 8.76,
+      "released": [
+        0.3076,
+        0.6924
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_use_3m__age_65_74__r1",
+      "entry_sha256": "6ebd4a80c2ca27be6ef83a26216b3cd338442c72b1c1f6b2ab3f73a7b12f1a9a",
+      "variant": "research-1",
+      "question_id": "genai_use_3m",
+      "group_id": "age_65_74",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0321,
+      "mae_pp": 3.21,
+      "released": [
+        0.1486,
+        0.8514
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_use_3m__men__r1",
+      "entry_sha256": "6f3efcdab93db641bd01b4a3238f9158b8caed9be98bbb3e5851c246474d97b8",
+      "variant": "research-1",
+      "question_id": "genai_use_3m",
+      "group_id": "men",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0997,
+      "mae_pp": 9.97,
+      "released": [
+        0.4897,
+        0.5103
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_use_3m__women__r1",
+      "entry_sha256": "9a5a1ad3f2bdf89c8849bf12bbafc89b1ee52016296241532e752791658bebb7",
+      "variant": "research-1",
+      "question_id": "genai_use_3m",
+      "group_id": "women",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.1439,
+      "mae_pp": 14.39,
+      "released": [
+        0.4674,
+        0.5326
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_purpose_private__overall__r1",
+      "entry_sha256": "8420d1fda3d081f54b876bf890066ae63d988048f8f6f5195711d0d1e8d86460",
+      "variant": "research-1",
+      "question_id": "genai_purpose_private",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0822,
+      "mae_pp": 8.22,
+      "released": [
+        0.4097,
+        0.5903
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_purpose_private__age_16_24__r1",
+      "entry_sha256": "6868d3dc8ac4149f5a2987382f720ceda43b47e4c59526acb27a606ed7102dbc",
+      "variant": "research-1",
+      "question_id": "genai_purpose_private",
+      "group_id": "age_16_24",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.1096,
+      "mae_pp": 10.96,
+      "released": [
+        0.5901,
+        0.4099
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_purpose_private__age_25_34__r1",
+      "entry_sha256": "e0a8c3b60ee995f6652e9c51494e2048731311bbf35ac7447015a61b6b2a13b4",
+      "variant": "research-1",
+      "question_id": "genai_purpose_private",
+      "group_id": "age_25_34",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.2018,
+      "mae_pp": 20.18,
+      "released": [
+        0.6068,
+        0.3932
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_purpose_private__age_35_44__r1",
+      "entry_sha256": "cd28f0c184b8334276091243b8b2d6f81bf4aa8d696db0b32e56e4eb17deedca",
+      "variant": "research-1",
+      "question_id": "genai_purpose_private",
+      "group_id": "age_35_44",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.2066,
+      "mae_pp": 20.66,
+      "released": [
+        0.5101,
+        0.4899
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_purpose_private__age_45_54__r1",
+      "entry_sha256": "e6edeb2b5f6e632dc571345e7bf2a9d244735078290015a4cef5532eaee932de",
+      "variant": "research-1",
+      "question_id": "genai_purpose_private",
+      "group_id": "age_45_54",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.1703,
+      "mae_pp": 17.03,
+      "released": [
+        0.4053,
+        0.5947
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_purpose_private__age_55_64__r1",
+      "entry_sha256": "1b907e3c778cdcb1df416b8e1d1db42f0bf2430c376d806db82230895534830d",
+      "variant": "research-1",
+      "question_id": "genai_purpose_private",
+      "group_id": "age_55_64",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0993,
+      "mae_pp": 9.93,
+      "released": [
+        0.2618,
+        0.7382
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_purpose_private__age_65_74__r1",
+      "entry_sha256": "ced49b2dbffd26732696d48e0baa8abc9fde5346c0bb855c3af25e08181b1293",
+      "variant": "research-1",
+      "question_id": "genai_purpose_private",
+      "group_id": "age_65_74",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0406,
+      "mae_pp": 4.06,
+      "released": [
+        0.1356,
+        0.8644
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_purpose_private__men__r1",
+      "entry_sha256": "9d5beba2c4c0003eb2a21986c106367999eef5ede7a8624cf4d3c3983c777e89",
+      "variant": "research-1",
+      "question_id": "genai_purpose_private",
+      "group_id": "men",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0884,
+      "mae_pp": 8.84,
+      "released": [
+        0.4274,
+        0.5726
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_purpose_private__women__r1",
+      "entry_sha256": "3c410e5de01b59690d8a9ea6e2297818123d2cedac8e101c3e3d1eb44c86baa4",
+      "variant": "research-1",
+      "question_id": "genai_purpose_private",
+      "group_id": "women",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.1584,
+      "mae_pp": 15.84,
+      "released": [
+        0.3924,
+        0.6076
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_purpose_work__overall__r1",
+      "entry_sha256": "5f9c533cb90a7b62b2ba88872d64487b561dd92289fb4d708019750e686c569d",
+      "variant": "research-1",
+      "question_id": "genai_purpose_work",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0513,
+      "mae_pp": 5.13,
+      "released": [
+        0.2263,
+        0.7737
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_purpose_work__age_16_24__r1",
+      "entry_sha256": "9101bcca0d225977575d4c6e104e85c335da38b63c2059cb06103c3b1e3ee484",
+      "variant": "research-1",
+      "question_id": "genai_purpose_work",
+      "group_id": "age_16_24",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0357,
+      "mae_pp": 3.57,
+      "released": [
+        0.1962,
+        0.8038
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_purpose_work__age_25_34__r1",
+      "entry_sha256": "e2328249b97623bfb71d47ed842e442b1b4fba09f9875fd5ef8e30087a59e0e3",
+      "variant": "research-1",
+      "question_id": "genai_purpose_work",
+      "group_id": "age_25_34",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.1396,
+      "mae_pp": 13.96,
+      "released": [
+        0.3746,
+        0.6254
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_purpose_work__age_35_44__r1",
+      "entry_sha256": "0a4fccda37e0d1a7ce50e3cce6808fd550102c0ee8f401171547ecb405ef0cff",
+      "variant": "research-1",
+      "question_id": "genai_purpose_work",
+      "group_id": "age_35_44",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.1088,
+      "mae_pp": 10.88,
+      "released": [
+        0.3333,
+        0.6667
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_purpose_work__age_45_54__r1",
+      "entry_sha256": "3002470bc142c10bd1f5ff2076d1ea0c50824553e229681e8f59ba9151474e6e",
+      "variant": "research-1",
+      "question_id": "genai_purpose_work",
+      "group_id": "age_45_54",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0876,
+      "mae_pp": 8.76,
+      "released": [
+        0.2626,
+        0.7374
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_purpose_work__age_55_64__r1",
+      "entry_sha256": "a1e0fe52c6eabd46f83c062d17655011922407e7fc663f0cb47c0c77f96e1b60",
+      "variant": "research-1",
+      "question_id": "genai_purpose_work",
+      "group_id": "age_55_64",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0612,
+      "mae_pp": 6.12,
+      "released": [
+        0.1512,
+        0.8488
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_purpose_work__age_65_74__r1",
+      "entry_sha256": "56cb298904c8b2c9c42c56d8150f072773697b421d73396193d52a3843f4feb1",
+      "variant": "research-1",
+      "question_id": "genai_purpose_work",
+      "group_id": "age_65_74",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0136,
+      "mae_pp": 1.36,
+      "released": [
+        0.0296,
+        0.9704
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_purpose_work__men__r1",
+      "entry_sha256": "08fb1420c456bfa04fab2ecbc1481ef195c348b73e325972ac6f6880ef123dba",
+      "variant": "research-1",
+      "question_id": "genai_purpose_work",
+      "group_id": "men",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0741,
+      "mae_pp": 7.41,
+      "released": [
+        0.2406,
+        0.7594
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_purpose_work__women__r1",
+      "entry_sha256": "8c12299f97a45194a349c4d5369e021ebe81709178762e5ff62dd871b53f541a",
+      "variant": "research-1",
+      "question_id": "genai_purpose_work",
+      "group_id": "women",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0757,
+      "mae_pp": 7.57,
+      "released": [
+        0.2122,
+        0.7878
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_purpose_education__overall__r1",
+      "entry_sha256": "302118de3c9c1b9c7b8cfa281face076bcc3935e1aa50da5e0ea7c314d180735",
+      "variant": "research-1",
+      "question_id": "genai_purpose_education",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.021,
+      "mae_pp": 2.1,
+      "released": [
+        0.116,
+        0.884
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_purpose_education__age_16_24__r1",
+      "entry_sha256": "589599cb4a8e04552c7d276df65c17b6e6a80414d5af0bf6a0c98cadd076c023",
+      "variant": "research-1",
+      "question_id": "genai_purpose_education",
+      "group_id": "age_16_24",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.033,
+      "mae_pp": 3.3,
+      "released": [
+        0.448,
+        0.552
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_purpose_education__age_25_34__r1",
+      "entry_sha256": "99fd0383556c963c8c6cc441820739aee109b77cfc94643f1ce93f4130502a27",
+      "variant": "research-1",
+      "question_id": "genai_purpose_education",
+      "group_id": "age_25_34",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0281,
+      "mae_pp": 2.81,
+      "released": [
+        0.1331,
+        0.8669
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_purpose_education__age_35_44__r1",
+      "entry_sha256": "9455072d6ea654118f2bd577721f43ae4508745f0c89f3e3a1c83a634ac00ad6",
+      "variant": "research-1",
+      "question_id": "genai_purpose_education",
+      "group_id": "age_35_44",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.04,
+      "mae_pp": 4.0,
+      "released": [
+        0.092,
+        0.908
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_purpose_education__age_45_54__r1",
+      "entry_sha256": "e165ed36a1ed3d0245d95a8341d4a6e23ccc3b2d2644b7a017e0d124e64df150",
+      "variant": "research-1",
+      "question_id": "genai_purpose_education",
+      "group_id": "age_45_54",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0416,
+      "mae_pp": 4.16,
+      "released": [
+        0.0731,
+        0.9269
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_purpose_education__age_55_64__r1",
+      "entry_sha256": "55123c4333a4de4a47eab685c0813db2d229792a9baadb1ce4d39f8db9dad65b",
+      "variant": "research-1",
+      "question_id": "genai_purpose_education",
+      "group_id": "age_55_64",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0198,
+      "mae_pp": 1.98,
+      "released": [
+        0.0298,
+        0.9702
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_purpose_education__age_65_74__r1",
+      "entry_sha256": "0be601817058a8f838ae34a004930e623721d65247ded278e44e9a8e2f123f3e",
+      "variant": "research-1",
+      "question_id": "genai_purpose_education",
+      "group_id": "age_65_74",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0034,
+      "mae_pp": 0.34,
+      "released": [
+        0.0084,
+        0.9916
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_purpose_education__men__r1",
+      "entry_sha256": "4ff55ad58f1bb2476f01b0c9a8dd1afc63f93227ed183b6c07c9d8019ca923a7",
+      "variant": "research-1",
+      "question_id": "genai_purpose_education",
+      "group_id": "men",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0131,
+      "mae_pp": 1.31,
+      "released": [
+        0.1116,
+        0.8884
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__genai_purpose_education__women__r1",
+      "entry_sha256": "5fa0ee7408302a0f7a965192570b53963364467e11de486c418747f2c8648257",
+      "variant": "research-1",
+      "question_id": "genai_purpose_education",
+      "group_id": "women",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.0273,
+      "mae_pp": 2.73,
+      "released": [
+        0.1203,
+        0.8797
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__online_purchase_last__overall__r1",
+      "entry_sha256": "eb698c147d28f9845a13f38ab63a8b4323a6d482f8f71b5f813dd33539de5996",
+      "variant": "research-1",
+      "question_id": "online_purchase_last",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.016494,
+      "mae_pp": 0.8247,
+      "released": [
+        0.683891,
+        0.107636,
+        0.055858,
+        0.152615
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__online_purchase_last__age_16_24__r1",
+      "entry_sha256": "c152a9a2c6c66bbdb6cb16fb0fec50ede826098825260b2e477bd5eb6ab3451c",
+      "variant": "research-1",
+      "question_id": "online_purchase_last",
+      "group_id": "age_16_24",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.028224,
+      "mae_pp": 1.4112,
+      "released": [
+        0.735074,
+        0.119207,
+        0.03815,
+        0.107569
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__online_purchase_last__age_25_34__r1",
+      "entry_sha256": "2f0cd72b0c8cd16497b81ff71f05d12c51b430fef35c0a2062a8266ecea4eb5c",
+      "variant": "research-1",
+      "question_id": "online_purchase_last",
+      "group_id": "age_25_34",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.030336,
+      "mae_pp": 1.5168,
+      "released": [
+        0.817649,
+        0.091378,
+        0.036187,
+        0.054786
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__online_purchase_last__age_35_44__r1",
+      "entry_sha256": "40902779459fecab06b1788504a6f6253ea4d1a0cbcfb2f17e1714fcee082b81",
+      "variant": "research-1",
+      "question_id": "online_purchase_last",
+      "group_id": "age_35_44",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.028742,
+      "mae_pp": 1.4371,
+      "released": [
+        0.785193,
+        0.093883,
+        0.043549,
+        0.077375
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__online_purchase_last__age_45_54__r1",
+      "entry_sha256": "00e5fafa2375fd6c35bb80bc62ce7c35e8b6853d3dec1636b2201fa4d011b1cc",
+      "variant": "research-1",
+      "question_id": "online_purchase_last",
+      "group_id": "age_45_54",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.041777,
+      "mae_pp": 2.08885,
+      "released": [
+        0.706777,
+        0.110737,
+        0.057052,
+        0.125434
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__online_purchase_last__age_55_64__r1",
+      "entry_sha256": "751864c085696f9210c6dd1424054751b747d0bef2b4c9a98b2cffd57c5d3597",
+      "variant": "research-1",
+      "question_id": "online_purchase_last",
+      "group_id": "age_55_64",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.040644,
+      "mae_pp": 2.032217,
+      "released": [
+        0.5825595825595825,
+        0.11898211898211898,
+        0.0737960737960738,
+        0.22466222466222466
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__online_purchase_last__age_65_74__r1",
+      "entry_sha256": "a1ddc4c3a47d1c0aecb63db9786e9cd951eb30ea79093f19284e7bb04a13bb1b",
+      "variant": "research-1",
+      "question_id": "online_purchase_last",
+      "group_id": "age_65_74",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.081113,
+      "mae_pp": 4.055672,
+      "released": [
+        0.4502314502314502,
+        0.11365511365511366,
+        0.0858940858940859,
+        0.35021935021935025
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__online_purchase_last__men__r1",
+      "entry_sha256": "7e5e035da9d6322a3d3ea6862739e485b627ef6cbefcf1ef746da42db5a1008b",
+      "variant": "research-1",
+      "question_id": "online_purchase_last",
+      "group_id": "men",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.015397,
+      "mae_pp": 0.76985,
+      "released": [
+        0.675407,
+        0.113247,
+        0.061743,
+        0.149603
+      ],
+      "released_values_public": true
+    },
+    {
+      "entry_id": "eu-eurostat-ict-ai-2026__online_purchase_last__women__r1",
+      "entry_sha256": "fddf3757bff6f474cd598e3c97e3548eca9554ab12be37c64e0ea7fc054ef863",
+      "variant": "research-1",
+      "question_id": "online_purchase_last",
+      "group_id": "women",
+      "counted": true,
+      "status": "scored",
+      "evidence_type": "behaviour",
+      "tvd": 0.022364,
+      "mae_pp": 1.1182,
+      "released": [
+        0.692364,
+        0.102022,
+        0.049963,
+        0.155651
+      ],
+      "released_values_public": true
+    }
+  ]
+}

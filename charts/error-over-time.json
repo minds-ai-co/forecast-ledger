@@ -40,12 +40,16 @@
     {
       "id": "Society",
       "label": "Society"
+    },
+    {
+      "id": "Technology",
+      "label": "Technology"
     }
   ],
   "charts": {
     "all": {
       "label": "All topics",
-      "surveys": 92,
+      "surveys": 93,
       "target_ids": [
         "at-ec-ipsos-consumer-survey-2026-10",
         "ch-gfsbern-srgtrend-2026-11-04",
@@ -60,6 +64,7 @@
         "de-verian-bams-2026-11",
         "de-zdf-politbarometer-2026-11-13",
         "es-ec-gfk-consumer-survey-2026-10",
+        "eu-eurostat-ict-ai-2026",
         "fr-ec-insee-consumer-survey-2026-10",
         "fr-elabe-observatoire-2026-10-27",
         "fr-ifop-popularite-2026-11-04",
@@ -140,7 +145,7 @@
         "us-reuters-ipsos-2026-10-26",
         "us-voter-poll-ssrs-2026"
       ],
-      "counts": "92 surveys; Behaviour 20, Attitude 64, Stated intent 28",
+      "counts": "93 surveys; Behaviour 21, Attitude 64, Stated intent 28",
       "props": {
         "locale": "en-GB",
         "missingValueLabel": "no surveys yet",
@@ -402,7 +407,7 @@
                   "id": "2026-12-17",
                   "x": 20804,
                   "label": "17 Dec",
-                  "value": 0.100621
+                  "value": 0.099785
                 }
               ],
               "emphasis": "primary"
@@ -625,7 +630,7 @@
                   "id": "2026-12-17",
                   "x": 20804,
                   "label": "17 Dec",
-                  "value": 0.24489
+                  "value": 0.234321
                 }
               ]
             },
@@ -2725,6 +2730,58 @@
                   "x": 20802,
                   "label": "15 Dec",
                   "value": 0.101479
+                }
+              ]
+            }
+          ],
+          "highlightedSeriesId": "combined",
+          "xLabel": "Result release date (UTC)",
+          "yLabel": "Average error so far (TVD)"
+        }
+      }
+    },
+    "Technology": {
+      "label": "Technology",
+      "surveys": 1,
+      "target_ids": [
+        "eu-eurostat-ict-ai-2026"
+      ],
+      "counts": "1 survey; Behaviour 1",
+      "props": {
+        "locale": "en-GB",
+        "missingValueLabel": "no surveys yet",
+        "chart": {
+          "kind": "line",
+          "label": "",
+          "unit": "number",
+          "scaleRange": [
+            0,
+            0.04
+          ],
+          "data": [],
+          "series": [
+            {
+              "id": "combined",
+              "label": "Combined",
+              "data": [
+                {
+                  "id": "2026-12-17",
+                  "x": 20804,
+                  "label": "17 Dec",
+                  "value": 0.022933
+                }
+              ],
+              "emphasis": "primary"
+            },
+            {
+              "id": "behaviour",
+              "label": "Behaviour",
+              "data": [
+                {
+                  "id": "2026-12-17",
+                  "x": 20804,
+                  "label": "17 Dec",
+                  "value": 0.022933
                 }
               ]
             }

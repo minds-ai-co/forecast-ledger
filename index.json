@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-17T11:13:55Z",
+  "as_of": "2026-12-17T12:22:46Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-17T11:07:32Z",
+  "latest_event_at": "2026-12-17T12:21:20Z",
   "chain_head_sha256": "5ad978e377d3e51bd9e897b410eed0de926ac6a151b3f51069785161a3bd2d3a",
   "proof_only_entries": 350,
   "counts": {
     "targets": 430,
-    "targets_scored": 101,
-    "targets_pending": 269,
+    "targets_scored": 102,
+    "targets_pending": 268,
     "targets_not_scoreable": 60,
     "entries": 7638,
     "batches": 831,
-    "entries_scored": 2458,
-    "entries_pending": 4850,
+    "entries_scored": 2566,
+    "entries_pending": 4742,
     "entries_not_scoreable": 330,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -62,13 +62,13 @@
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
-      "surveys": 92,
-      "questions": 235,
-      "tvd": 0.063057,
-      "mae_pp": 1.989892,
-      "pearson_r": 0.958635,
-      "ordinal_questions": 103,
-      "wasserstein": 0.017652
+      "surveys": 93,
+      "questions": 241,
+      "tvd": 0.062058,
+      "mae_pp": 1.994522,
+      "pearson_r": 0.960462,
+      "ordinal_questions": 105,
+      "wasserstein": 0.017381
     },
     "ratings": {
       "surveys": 8,
@@ -112,13 +112,13 @@
         "wasserstein": 0.02374
       },
       "behaviour": {
-        "surveys": 20,
-        "questions": 26,
-        "tvd": 0.234417,
-        "mae_pp": 3.998962,
-        "pearson_r": 0.861957,
-        "ordinal_questions": 0,
-        "wasserstein": null
+        "surveys": 21,
+        "questions": 32,
+        "tvd": 0.194764,
+        "mae_pp": 3.657126,
+        "pearson_r": 0.892126,
+        "ordinal_questions": 2,
+        "wasserstein": 0.003436
       }
     },
     "additional_research": {
@@ -126,13 +126,13 @@
         "label": "Additional research forecast 1",
         "forecasts_locked": 2213,
         "scored": {
-          "surveys": 47,
-          "questions": 182,
-          "tvd": 0.101496,
-          "mae_pp": 4.208035,
-          "pearson_r": 0.941711,
-          "ordinal_questions": 104,
-          "wasserstein": 0.048579
+          "surveys": 48,
+          "questions": 188,
+          "tvd": 0.100002,
+          "mae_pp": 4.240647,
+          "pearson_r": 0.944864,
+          "ordinal_questions": 106,
+          "wasserstein": 0.047847
         }
       },
       "research-4": {
@@ -246,17 +246,17 @@
       }
     },
     "approximation": {
-      "value": 0.956556,
-      "series": 62,
-      "surveys": 101,
-      "questions": 244,
+      "value": 0.9569,
+      "series": 63,
+      "surveys": 102,
+      "questions": 250,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
-      "value": 0.979826,
-      "series": 9,
-      "surveys": 16,
-      "questions": 638,
+      "value": 0.979127,
+      "series": 10,
+      "surveys": 17,
+      "questions": 686,
       "weighting": "each series weighted equally; questions averaged within a series"
     }
   },
@@ -662,10 +662,10 @@
     "behaviour": {
       "research-1": {
         "overall": {
-          "n": 23,
-          "n_distribution": 22,
-          "tvd": 0.311895,
-          "mae_pp": 5.51501,
+          "n": 29,
+          "n_distribution": 28,
+          "tvd": 0.256777,
+          "mae_pp": 5.453915,
           "numeric": {
             "n": 1,
             "abs_error": 1445061.0,
@@ -673,16 +673,16 @@
           }
         },
         "subgroups": {
-          "n": 24,
-          "n_distribution": 24,
-          "tvd": 0.2208,
-          "mae_pp": 14.720017
+          "n": 72,
+          "n_distribution": 72,
+          "tvd": 0.119576,
+          "mae_pp": 9.202496
         },
         "all": {
-          "n": 47,
-          "n_distribution": 46,
-          "tvd": 0.264367,
-          "mae_pp": 10.317622,
+          "n": 101,
+          "n_distribution": 100,
+          "tvd": 0.157993,
+          "mae_pp": 8.152893,
           "numeric": {
             "n": 1,
             "abs_error": 1445061.0,
@@ -692,22 +692,22 @@
       },
       "mosaic": {
         "overall": {
-          "n": 15,
-          "n_distribution": 15,
-          "tvd": 0.194726,
-          "mae_pp": 3.084313
+          "n": 21,
+          "n_distribution": 21,
+          "tvd": 0.145643,
+          "mae_pp": 2.824748
         },
         "subgroups": {
-          "n": 40,
-          "n_distribution": 40,
-          "tvd": 0.029259,
-          "mae_pp": 1.755074
+          "n": 88,
+          "n_distribution": 88,
+          "tvd": 0.028846,
+          "mae_pp": 2.279253
         },
         "all": {
-          "n": 55,
-          "n_distribution": 55,
-          "tvd": 0.074386,
-          "mae_pp": 2.117594
+          "n": 109,
+          "n_distribution": 109,
+          "tvd": 0.051348,
+          "mae_pp": 2.384348
         }
       },
       "research-4e71fe": {
@@ -37619,9 +37619,9 @@
         "label": "EU households"
       },
       "wave": "2026 survey (Eurostat release 2026-12-17)",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -37629,7 +37629,7 @@
       ],
       "cutoff_utc": "2026-12-16T11:00:00Z",
       "first_lock_utc": "2026-12-16T05:12:37Z",
-      "released_at": null,
+      "released_at": "2026-12-17T11:00:00Z",
       "publication_url": "https://ec.europa.eu/eurostat/cache/metadata/en/isoc_i_esms.htm",
       "forecasts_count": 108,
       "variants": [
@@ -37640,7 +37640,7 @@
         "research-1": "forecasts/eu-eurostat-ict-ai-2026/research-1.json",
         "mosaic": "forecasts/eu-eurostat-ict-ai-2026/mosaic.json"
       },
-      "results": null,
+      "results": "results/eu-eurostat-ict-ai-2026.json",
       "batches": [
         {
           "batch_id": "eu-eurostat-ict-ai-2026__anchored3__20261216T051237124251Z__s7690",
@@ -37670,7 +37670,106 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "ordinal",
+          "family": "shares",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "4-6",
+          "questions": 2,
+          "accuracy_sum": 1.992949975,
+          "sums": {
+            "tvd": 0.01410005,
+            "wasserstein": 0.00687271
+          },
+          "counts": {
+            "tvd": 2,
+            "wasserstein": 2
+          },
+          "pearson": {
+            "n": 8,
+            "sx": 2.0,
+            "sy": 2.0,
+            "sxx": 1.3917715,
+            "syy": 1.409755127,
+            "sxy": 1.400677957
+          }
+        },
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "2-3",
+          "questions": 4,
+          "accuracy_sum": 3.8765,
+          "sums": {
+            "tvd": 0.1235
+          },
+          "counts": {
+            "tvd": 4
+          },
+          "pearson": {
+            "n": 8,
+            "sx": 4.0,
+            "sy": 4.0,
+            "sxx": 2.504549,
+            "syy": 2.46196806,
+            "sxy": 2.4772141
+          }
+        },
+        {
+          "type": "ordinal",
+          "family": "shares",
+          "evidence_type": "behaviour",
+          "scope": "subgroup",
+          "bucket": "4-6",
+          "questions": 16,
+          "accuracy_sum": 15.935586853,
+          "sums": {
+            "tvd": 0.128826294,
+            "wasserstein": 0.076196326
+          },
+          "counts": {
+            "tvd": 16,
+            "wasserstein": 16
+          },
+          "pearson": {
+            "n": 64,
+            "sx": 16.0,
+            "sy": 16.0,
+            "sxx": 11.2998935,
+            "syy": 11.442187039,
+            "sxy": 11.369835287
+          }
+        },
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "behaviour",
+          "scope": "subgroup",
+          "bucket": "2-3",
+          "questions": 32,
+          "accuracy_sum": 30.7607,
+          "sums": {
+            "tvd": 1.2393
+          },
+          "counts": {
+            "tvd": 32
+          },
+          "pearson": {
+            "n": 64,
+            "sx": 32.0,
+            "sy": 32.0,
+            "sxx": 21.3800855,
+            "syy": 20.85984612,
+            "sxy": 21.0433064
+          }
+        }
+      ],
+      "series": "eu-eurostat-ict-ai-2026"
     },
     {
       "target_id": "ar-ipsos-www-direction-2027-01",
@@ -50724,7 +50823,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-17T05:52:55+00:00",
-    "checked_at": "2026-12-17T11:05:04.906124+00:00",
+    "checked_at": "2026-12-17T12:05:13.162005+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,
