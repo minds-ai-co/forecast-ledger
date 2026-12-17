@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-17T08:14:19Z",
+  "as_of": "2026-12-17T09:08:12Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-17T08:07:33Z",
-  "chain_head_sha256": "545814248c26b1d0e0163c3af35c1b5037e7d29796393215628e9a6ec07d1e4b",
+  "latest_event_at": "2026-12-17T09:08:00Z",
+  "chain_head_sha256": "5ad978e377d3e51bd9e897b410eed0de926ac6a151b3f51069785161a3bd2d3a",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 429,
+    "targets": 430,
     "targets_scored": 100,
-    "targets_pending": 269,
+    "targets_pending": 270,
     "targets_not_scoreable": 60,
-    "entries": 7637,
-    "batches": 830,
+    "entries": 7638,
+    "batches": 831,
     "entries_scored": 2457,
-    "entries_pending": 4850,
+    "entries_pending": 4851,
     "entries_not_scoreable": 330,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2850,
+    "forecasts_locked": 2851,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 5977,
+    "attitude": 5978,
     "stated_intent": 850,
     "behaviour": 810
   },
@@ -50472,6 +50472,74 @@
           "bitcoin_block_merkle_root": null
         }
       ]
+    },
+    {
+      "target_id": "readerpoll-androidauthority-3747583",
+      "survey": "Android Authority reader poll",
+      "publisher": "Android Authority",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/android-authority.png",
+          "alt": "Android Authority",
+          "width": 48,
+          "height": 48
+        }
+      ],
+      "display": {
+        "label": "Android Authority Reader Poll",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Technology",
+        "source": "Android Authority",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Android Authority readers voting in its reader polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-12-17",
+        "composition": [],
+        "subgroups": [],
+        "label": "Android Authority readers"
+      },
+      "wave": "Poll 3747583, opened 2026-12-17",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2027-01-07T08:15:36Z",
+      "first_lock_utc": "2026-12-17T09:08:00Z",
+      "released_at": null,
+      "publication_url": "https://www.androidauthority.com/google-discover-third-party-launchers-3747198/",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-androidauthority-3747583/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-androidauthority-3747583__20261217T090800311965Z__s7987",
+          "locked_at": "2026-12-17T09:08:00Z",
+          "entries": 1,
+          "merkle_root": "75789583bf1de33ad5b24157aa5f214f0c4a433c22d601556823f73511459e15",
+          "manifest": "proofs/batches/readerpoll-androidauthority-3747583__20261217T090800311965Z__s7987.json",
+          "manifest_sha256": "a67ea2e2db4753584af7145453b20e42354be8b690a86ab4fc30e1edd278d035",
+          "ots_proof": "proofs/batches/readerpoll-androidauthority-3747583__20261217T090800311965Z__s7987.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
     }
   ],
   "missed": [
@@ -50630,7 +50698,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-17T05:52:55+00:00",
-    "checked_at": "2026-12-17T08:05:20.912760+00:00",
+    "checked_at": "2026-12-17T09:05:07.167951+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,
