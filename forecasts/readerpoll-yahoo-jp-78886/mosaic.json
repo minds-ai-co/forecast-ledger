@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "56edf1c8eb796106271aec5b6419cbe6450ee27dc08cca275ea661b9e0a57f0d",
       "seq": 6468,
       "batch_id": "readerpoll-yahoo-jp-78886__20261210T020832904056Z__s6468",
-      "locked_at": "2026-12-10T02:08:32Z"
+      "locked_at": "2026-12-10T02:08:32Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "プロボクシングの試合、どんな対戦を最も見たいですか？",
+        "type": "categorical",
+        "options": [
+          "世界の強豪同士の頂上決戦",
+          "高い技術がぶつかる接戦",
+          "日本人選手同士の注目対決",
+          "KO決着が多い激しい打ち合い",
+          "その他/分からない"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.44999999999999996,
+        0.15000000000000002,
+        0.20500000000000002,
+        0.14,
+        0.055
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

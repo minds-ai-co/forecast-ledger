@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "b63f96963d7f0582d26db088f7d7c788460ce38bae4f54d819b0ce1df39c39bf",
       "seq": 6466,
       "batch_id": "readerpoll-yahoo-jp-78880__20261210T020750720457Z__s6466",
-      "locked_at": "2026-12-10T02:07:50Z"
+      "locked_at": "2026-12-10T02:07:50Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "宇宙探査のどんな点に最も魅力を感じますか？",
+        "type": "categorical",
+        "options": [
+          "未知の世界が分かること",
+          "科学や技術が進歩すること",
+          "夢やロマンを感じること",
+          "その他/分からない",
+          "多くの人が協力する姿"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.395,
+        0.24,
+        0.22999999999999998,
+        0.07500000000000001,
+        0.060000000000000005
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

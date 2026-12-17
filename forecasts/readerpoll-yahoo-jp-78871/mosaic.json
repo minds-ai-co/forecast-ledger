@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "0fe37469f5a736c8435ddc85fd4cde7623798de8e2f71734c9423189cd1c36af",
       "seq": 6464,
       "batch_id": "readerpoll-yahoo-jp-78871__20261210T010749741939Z__s6464",
-      "locked_at": "2026-12-10T01:07:49Z"
+      "locked_at": "2026-12-10T01:07:49Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "清原翔さんにどんな思いを伝えたいですか？",
+        "type": "categorical",
+        "options": [
+          "これからも応援したい",
+          "その他/分からない",
+          "感謝の気持ちを伝えたい",
+          "ゆっくり休んでほしい",
+          "これまでの活躍をたたえたい"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.58,
+        0.04,
+        0.065,
+        0.22,
+        0.095
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
