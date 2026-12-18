@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-18T16:15:18Z",
+  "as_of": "2026-12-18T20:15:00Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-18T16:08:02Z",
+  "latest_event_at": "2026-12-18T20:03:19Z",
   "chain_head_sha256": "e0101f5484bcb4df3d4feedcb5d7958a83687822ef30529bc731d43cd7a84ed5",
   "proof_only_entries": 350,
   "counts": {
     "targets": 499,
-    "targets_scored": 105,
-    "targets_pending": 328,
+    "targets_scored": 106,
+    "targets_pending": 327,
     "targets_not_scoreable": 66,
     "entries": 7877,
     "batches": 962,
-    "entries_scored": 2718,
-    "entries_pending": 4823,
+    "entries_scored": 2719,
+    "entries_pending": 4822,
     "entries_not_scoreable": 336,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -62,11 +62,11 @@
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
-      "surveys": 96,
-      "questions": 245,
-      "tvd": 0.061954,
-      "mae_pp": 2.000316,
-      "pearson_r": 0.960452,
+      "surveys": 97,
+      "questions": 246,
+      "tvd": 0.061961,
+      "mae_pp": 1.996901,
+      "pearson_r": 0.960915,
       "ordinal_questions": 105,
       "wasserstein": 0.017381
     },
@@ -84,11 +84,11 @@
       "pairs_total": 19
     },
     "locked_before_fieldwork": {
-      "surveys": 40,
-      "questions": 108,
-      "tvd": 0.058839,
-      "mae_pp": 1.75393,
-      "pearson_r": 0.952759,
+      "surveys": 41,
+      "questions": 109,
+      "tvd": 0.058885,
+      "mae_pp": 1.748483,
+      "pearson_r": 0.953834,
       "ordinal_questions": 27,
       "wasserstein": 0.020743
     },
@@ -112,11 +112,11 @@
         "wasserstein": 0.02374
       },
       "behaviour": {
-        "surveys": 22,
-        "questions": 33,
-        "tvd": 0.189256,
-        "mae_pp": 3.572566,
-        "pearson_r": 0.894355,
+        "surveys": 23,
+        "questions": 34,
+        "tvd": 0.185567,
+        "mae_pp": 3.501614,
+        "pearson_r": 0.898401,
         "ordinal_questions": 2,
         "wasserstein": 0.003436
       }
@@ -246,10 +246,10 @@
       }
     },
     "approximation": {
-      "value": 0.957401,
-      "series": 64,
-      "surveys": 105,
-      "questions": 254,
+      "value": 0.957878,
+      "series": 65,
+      "surveys": 106,
+      "questions": 255,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
@@ -662,10 +662,10 @@
     "behaviour": {
       "research-1": {
         "overall": {
-          "n": 30,
-          "n_distribution": 29,
-          "tvd": 0.254889,
-          "mae_pp": 5.730217,
+          "n": 31,
+          "n_distribution": 30,
+          "tvd": 0.248519,
+          "mae_pp": 5.577882,
           "numeric": {
             "n": 1,
             "abs_error": 1445061.0,
@@ -679,10 +679,10 @@
           "mae_pp": 10.647276
         },
         "all": {
-          "n": 126,
-          "n_distribution": 125,
-          "tvd": 0.171157,
-          "mae_pp": 9.506519,
+          "n": 127,
+          "n_distribution": 126,
+          "tvd": 0.170305,
+          "mae_pp": 9.440278,
           "numeric": {
             "n": 1,
             "abs_error": 1445061.0,
@@ -33346,9 +33346,9 @@
         "label": "US Spotify listeners"
       },
       "wave": "2026-12-17",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -33356,7 +33356,7 @@
       ],
       "cutoff_utc": "2026-12-10T23:00:00Z",
       "first_lock_utc": "2026-11-27T07:50:08Z",
-      "released_at": null,
+      "released_at": "2026-12-18T20:03:11Z",
       "publication_url": "https://kworb.net/spotify/country/us_weekly.html",
       "forecasts_count": 1,
       "variants": [
@@ -33365,7 +33365,7 @@
       "forecasts": {
         "mosaic": "forecasts/spotify-us-weekly-2026-12-17-rolling-v3/mosaic.json"
       },
-      "results": null,
+      "results": "results/spotify-us-weekly-2026-12-17-rolling-v3.json",
       "batches": [
         {
           "batch_id": "spotify-us-weekly-2026-12-17-rolling-v3__20261127T075008531844Z__s2983",
@@ -33381,7 +33381,33 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "7+",
+          "questions": 1,
+          "accuracy_sum": 0.988398306,
+          "sums": {
+            "tvd": 0.063809318
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 11,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.5380635,
+            "syy": 0.619981813,
+            "sxy": 0.577158446
+          }
+        }
+      ],
+      "series": "spotify-us-weekly-2026-12-17-rolling-v3"
     },
     {
       "target_id": "us-economist-yougov-2026-12-11",
@@ -58602,7 +58628,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-18T12:42:59+00:00",
-    "checked_at": "2026-12-18T16:05:55.165917+00:00",
+    "checked_at": "2026-12-18T20:05:38.413168+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,

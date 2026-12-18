@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Spotify chart-eligible streams in US",
     "n": null,
@@ -19,7 +19,49 @@
       "entry_sha256": "2e127288be28c1308f3cb3d02ab12ba6a01faa525dc31b6347e88d5d3026feb3",
       "seq": 2983,
       "batch_id": "spotify-us-weekly-2026-12-17-rolling-v3__20261127T075008531844Z__s2983",
-      "locked_at": "2026-11-27T07:50:08Z"
+      "locked_at": "2026-11-27T07:50:08Z",
+      "state": "scored",
+      "question": {
+        "id": "top10_volume_share",
+        "text": "Share of the top ten's chart streams",
+        "type": "categorical",
+        "options": [
+          "Ella Langley - Choosin' Texas",
+          "Ashe - Stop The Wedding!",
+          "Tate McRae - Housewife",
+          "Wham! - Last Christmas",
+          "ADÉLA - Nicole Kidman",
+          "Mariah Carey - All I Want for Christmas Is You",
+          "Malcolm Todd - Earrings",
+          "Olivia Rodrigo - the cure",
+          "Olivia Rodrigo - stupid song",
+          "The Killers - Mr. Brightside",
+          "All other titles in the published top ten"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.0085,
+        0.0035,
+        0.007,
+        0.1075,
+        0.0035,
+        0.1215,
+        0.004,
+        0.015000000000000001,
+        0.011000000000000001,
+        0.0035,
+        0.7150000000000001
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
