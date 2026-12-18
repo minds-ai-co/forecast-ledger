@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "GameFAQs Poll of the Day voters (self-selected one-click online poll; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "66a67eacd856e8c441c3dcc4074197bb9a90a9d9d1af7360e9c54bf99a59ef44",
       "seq": 7985,
       "batch_id": "readerpoll-gamefaqs-10500__20261217T050729528558Z__s7985",
-      "locked_at": "2026-12-17T05:07:29Z"
+      "locked_at": "2026-12-17T05:07:29Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "Do you still own a PlayStation Vita?",
+        "type": "categorical",
+        "options": [
+          "Yes, 15 years later, I still play it regularly",
+          "Yes, I still have one, but I haven't touched it in a while",
+          "No, I used to have one, but I no longer do",
+          "No, I had a PSP, but I never got a Vita",
+          "No, I've never owned either portable Sony system"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.0485,
+        0.23149999999999998,
+        0.052500000000000005,
+        0.2685,
+        0.399
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
