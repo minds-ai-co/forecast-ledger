@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,49 @@
       "entry_sha256": "045617c6362ed0a279af65d5055b03f62e8d5859cbba643210b521bbd5daaefd",
       "seq": 6592,
       "batch_id": "readerpoll-yahoo-jp-78988__20261211T010917767841Z__s6592",
-      "locked_at": "2026-12-11T01:09:17Z"
+      "locked_at": "2026-12-11T01:09:17Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "女性アナウンサーランキングTOP10、あなたが選ぶのは？",
+        "type": "categorical",
+        "options": [
+          "江藤愛（TBS）",
+          "南後杏子（TBS）",
+          "田村真子（TBS）",
+          "その他/分からない",
+          "井上清華（フジテレビ）",
+          "有働由美子（フリー）",
+          "宇賀神メグ（TBS）",
+          "田中瞳（テレビ東京）",
+          "鈴木奈穂子（NHK）",
+          "岩田絵里奈（フリー）",
+          "神田愛花（フリー）"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.16,
+        0.04,
+        0.22,
+        0.14,
+        0.06,
+        0.07500000000000001,
+        0.035,
+        0.095,
+        0.095,
+        0.045,
+        0.035
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
