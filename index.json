@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-17T22:49:44Z",
+  "as_of": "2026-12-18T00:13:43Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-17T22:49:06Z",
-  "chain_head_sha256": "e40693b327581ce53f487ebc1aa761cb4ce0335a70b21ab5cf07d4a5d529b466",
+  "latest_event_at": "2026-12-18T00:13:01Z",
+  "chain_head_sha256": "064843fe0ef6b260d938635927a477ddee8c6778d779e6774b3884b9f497b42a",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 491,
+    "targets": 492,
     "targets_scored": 103,
-    "targets_pending": 325,
+    "targets_pending": 326,
     "targets_not_scoreable": 63,
-    "entries": 7866,
-    "batches": 954,
+    "entries": 7870,
+    "batches": 955,
     "entries_scored": 2716,
-    "entries_pending": 4817,
+    "entries_pending": 4821,
     "entries_not_scoreable": 333,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2947,
+    "forecasts_locked": 2951,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 6206,
     "stated_intent": 850,
-    "behaviour": 810
+    "behaviour": 814
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -54064,6 +54064,74 @@
       ]
     },
     {
+      "target_id": "mkt-billboard-weekly-2026-12-18",
+      "survey": "Billboard Hot 100 and Billboard 200 dated 2027-01-02, market-open forecast",
+      "publisher": "Billboard (billboard.com chart pages); data Luminate",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/billboard.png",
+          "alt": "Billboard",
+          "width": 192,
+          "height": 192
+        }
+      ],
+      "display": {
+        "label": "Billboard #1 and #2, tracking 18 Dec",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Music",
+        "source": "Billboard",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "US music consumption measured by Luminate for Billboard (streams, sales, radio airplay for songs; album units)",
+        "n": null,
+        "field_period": "tracking week 2026-12-18 to 2026-12-24 (Friday to Thursday)",
+        "composition": [],
+        "subgroups": [],
+        "label": "US music listeners"
+      },
+      "wave": "2027-01-02",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-18T12:00:00Z",
+      "first_lock_utc": "2026-12-18T00:13:01Z",
+      "released_at": null,
+      "publication_url": "https://www.billboard.com/charts/",
+      "forecasts_count": 4,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/mkt-billboard-weekly-2026-12-18/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "mkt-billboard-weekly-2026-12-18__20261218T001301332540Z__s8216",
+          "locked_at": "2026-12-18T00:13:01Z",
+          "entries": 4,
+          "merkle_root": "ab6ef4d5044ca0f724e52d91bf61da23aae7242de34d5eba5913267a86e70d0d",
+          "manifest": "proofs/batches/mkt-billboard-weekly-2026-12-18__20261218T001301332540Z__s8216.json",
+          "manifest_sha256": "cd6f6c39d4a7b0703acc84a867403d525415fad14d1b27e0f9aeae3771169c21",
+          "ots_proof": "proofs/batches/mkt-billboard-weekly-2026-12-18__20261218T001301332540Z__s8216.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-yahoo-jp-79084",
       "survey": "Yahoo! News Japan poll",
       "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
@@ -58002,8 +58070,8 @@
   "arena": {
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
-    "source_generated_at": "2026-12-17T13:04:13+00:00",
-    "checked_at": "2026-12-17T22:05:32.419568+00:00",
+    "source_generated_at": "2026-12-17T22:06:17+00:00",
+    "checked_at": "2026-12-18T00:05:50.171088+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,
