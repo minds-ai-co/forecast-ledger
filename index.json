@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-19T03:15:05Z",
+  "as_of": "2026-12-19T04:07:49Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-19T03:07:58Z",
-  "chain_head_sha256": "68a491b1ffc40d8be66d4eeb5cba217e9e8dcd23d1ab87694858e2770f27f3dd",
+  "latest_event_at": "2026-12-19T04:07:34Z",
+  "chain_head_sha256": "83342d699026778362440047b52b7bf19f6e01f4bdaaa8295624eda821151cfa",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 503,
+    "targets": 504,
     "targets_scored": 106,
-    "targets_pending": 331,
+    "targets_pending": 332,
     "targets_not_scoreable": 66,
-    "entries": 7881,
-    "batches": 966,
+    "entries": 7882,
+    "batches": 967,
     "entries_scored": 2719,
-    "entries_pending": 4826,
+    "entries_pending": 4827,
     "entries_not_scoreable": 336,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2962,
+    "forecasts_locked": 2963,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 6217,
+    "attitude": 6218,
     "stated_intent": 850,
     "behaviour": 814
   },
@@ -58132,6 +58132,74 @@
       ]
     },
     {
+      "target_id": "readerpoll-yahoo-jp-79765",
+      "survey": "Yahoo! News Japan poll",
+      "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yahoo-news-japan.png",
+          "alt": "Yahoo! News Japan",
+          "width": 412,
+          "height": 68
+        }
+      ],
+      "display": {
+        "label": "Yahoo! News Japan Poll",
+        "country": "Japan",
+        "country_code": "jp",
+        "topic": "Society",
+        "source": "Yahoo! News Japan",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-12-19",
+        "composition": [],
+        "subgroups": [],
+        "label": "Yahoo! News Japan readers"
+      },
+      "wave": "Poll 79765, opened 2026-12-19",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-25T15:00:00Z",
+      "first_lock_utc": "2026-12-19T04:07:34Z",
+      "released_at": null,
+      "publication_url": "https://news.yahoo.co.jp/polls/79765",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-yahoo-jp-79765/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-yahoo-jp-79765__20261219T040734988544Z__s8231",
+          "locked_at": "2026-12-19T04:07:34Z",
+          "entries": 1,
+          "merkle_root": "0707618f3f0d5a3986a84e93106f217a0feffcd3503e19b8ee1ad9cca6435514",
+          "manifest": "proofs/batches/readerpoll-yahoo-jp-79765__20261219T040734988544Z__s8231.json",
+          "manifest_sha256": "4932a6c48d14154b45deebfd1ad10994a286bbb05792a2b89ae9266f50668983",
+          "ots_proof": "proofs/batches/readerpoll-yahoo-jp-79765__20261219T040734988544Z__s8231.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "netflix-global-english-films-2027-01-03-rolling-v3",
       "survey": "Netflix global English films (volume shares; measurement v2)",
       "publisher": "Netflix Tudum",
@@ -58900,7 +58968,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-18T22:01:41+00:00",
-    "checked_at": "2026-12-19T03:05:28.661765+00:00",
+    "checked_at": "2026-12-19T04:05:57.917033+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,
