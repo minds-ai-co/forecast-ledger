@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "GameFAQs Poll of the Day voters (self-selected one-click online poll; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "d671b648cf2deb5df5d160acb14d03f231a373c51c9629d4e9b4c6b13a668afd",
       "seq": 8225,
       "batch_id": "readerpoll-gamefaqs-10501__20261218T050729042023Z__s8225",
-      "locked_at": "2026-12-18T05:07:29Z"
+      "locked_at": "2026-12-18T05:07:29Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "What's your favorite thing about this time of year?",
+        "type": "categorical",
+        "options": [
+          "Having time off from school or work",
+          "Presents, either giving or receiving",
+          "Spending time with friends and family",
+          "The weather, I love the winter (or summer)",
+          "Nothing, I can't stand the holidays"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.34750000000000003,
+        0.0975,
+        0.29500000000000004,
+        0.1,
+        0.16
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
