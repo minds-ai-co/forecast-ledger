@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-19T08:51:31Z",
+  "as_of": "2026-12-19T12:31:52Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-19T08:50:16Z",
-  "chain_head_sha256": "4a0079f2e28a04ebe6cdac625975723c3fcddf8fcd88302972b7da3ae68a553b",
+  "latest_event_at": "2026-12-19T12:28:00Z",
+  "chain_head_sha256": "1f045467a95ddb4fbe6ad9ca88261900784701908fb5a2f6d519050cec2df6ba",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 505,
+    "targets": 506,
     "targets_scored": 109,
-    "targets_pending": 330,
+    "targets_pending": 331,
     "targets_not_scoreable": 66,
-    "entries": 7883,
-    "batches": 968,
+    "entries": 8243,
+    "batches": 971,
     "entries_scored": 2722,
-    "entries_pending": 4825,
+    "entries_pending": 5185,
     "entries_not_scoreable": 336,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 2964,
+    "forecasts_locked": 3084,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 2309,
+        "forecasts_locked": 2429,
         "scored": {
           "surveys": 49,
           "questions": 190,
@@ -176,7 +176,7 @@
       },
       "research-3": {
         "label": "Additional research forecast 3",
-        "forecasts_locked": 858,
+        "forecasts_locked": 978,
         "scored": {
           "surveys": 10,
           "questions": 65,
@@ -270,8 +270,8 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 6219,
-    "stated_intent": 850,
+    "attitude": 6519,
+    "stated_intent": 910,
     "behaviour": 814
   },
   "results_by_evidence_type": {
@@ -55039,6 +55039,192 @@
       ]
     },
     {
+      "target_id": "gb-yougov-trackers-2026-12-20",
+      "survey": "YouGov GB weekly trackers (government approval, most important issues, Westminster voting intention)",
+      "publisher": "YouGov (voting intention commissioned by The Times and Sky News)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yougov.png",
+          "alt": "YouGov",
+          "width": 128,
+          "height": 128
+        }
+      ],
+      "display": {
+        "label": "Political Opinions",
+        "country": "United Kingdom",
+        "country_code": "gb",
+        "topic": "Politics",
+        "source": "YouGov",
+        "categories": [
+          "Attitude",
+          "Stated intent"
+        ]
+      },
+      "audience": {
+        "sample": "YouGov, an online opt-in panel of GB adults aged 18+, sampled and weighted to be representative of GB adults (age, sex, region, social grade, 2024 general election vote, EU referendum vote); YouGov weekly tracker survey, December 2026",
+        "n": 1784,
+        "field_period": "20-21 December 2026",
+        "composition": [
+          {
+            "label": "Age",
+            "values": [
+              {
+                "label": "18-24",
+                "share": 0.109
+              },
+              {
+                "label": "25-49",
+                "share": 0.417
+              },
+              {
+                "label": "50-64",
+                "share": 0.241
+              },
+              {
+                "label": "65+",
+                "share": 0.233
+              }
+            ]
+          },
+          {
+            "label": "Sex",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.486
+              },
+              {
+                "label": "Female",
+                "share": 0.514
+              }
+            ]
+          },
+          {
+            "label": "Region",
+            "values": [
+              {
+                "label": "London",
+                "share": 0.121
+              },
+              {
+                "label": "Rest of South",
+                "share": 0.343
+              },
+              {
+                "label": "Midlands",
+                "share": 0.164
+              },
+              {
+                "label": "North",
+                "share": 0.237
+              },
+              {
+                "label": "Scotland",
+                "share": 0.087
+              },
+              {
+                "label": "Wales",
+                "share": 0.048
+              }
+            ]
+          }
+        ],
+        "subgroups": [
+          "Age 18-24",
+          "Age 25-49",
+          "Age 50-64",
+          "Age 65+",
+          "Men",
+          "Women",
+          "London",
+          "Rest of South",
+          "Midlands",
+          "North",
+          "Scotland",
+          "Wales",
+          "2024 Conservative voters",
+          "2024 Labour voters",
+          "2024 Liberal Democrat voters",
+          "2016 Remain voters",
+          "2016 Leave voters",
+          "Social grade ABC1",
+          "Social grade C2DE"
+        ],
+        "label": "GB adults"
+      },
+      "wave": "Weekly wave expected 20-21 December 2026 (B0: 13-14 December 2026, the latest published wave at build time)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude",
+        "stated_intent"
+      ],
+      "cutoff_utc": "2026-12-19T18:00:00Z",
+      "first_lock_utc": "2026-12-19T12:15:11Z",
+      "released_at": null,
+      "publication_url": "https://yougov.com/en-gb/trackers/government-approval",
+      "forecasts_count": 360,
+      "variants": [
+        "research-1",
+        "mosaic",
+        "research-3"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/gb-yougov-trackers-2026-12-20/research-1.json",
+        "mosaic": "forecasts/gb-yougov-trackers-2026-12-20/mosaic.json",
+        "research-3": "forecasts/gb-yougov-trackers-2026-12-20/research-3.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "gb-yougov-trackers-2026-12-20__anchored3__20261219T121511943797Z__s8233",
+          "locked_at": "2026-12-19T12:15:11Z",
+          "entries": 120,
+          "merkle_root": "ef24d6b733af352538ed9a3c3e22198dce6900c996d2ee89c3391d484f0c2f43",
+          "manifest": "proofs/batches/gb-yougov-trackers-2026-12-20__anchored3__20261219T121511943797Z__s8233.json",
+          "manifest_sha256": "4fedba826260a6307d7dea80b78be0161d5cf8c20214948c72cf4d14f5c21fb5",
+          "ots_proof": "proofs/batches/gb-yougov-trackers-2026-12-20__anchored3__20261219T121511943797Z__s8233.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "gb-yougov-trackers-2026-12-20__20261219T122745987191Z__s8353",
+          "locked_at": "2026-12-19T12:27:45Z",
+          "entries": 120,
+          "merkle_root": "f8faa088ae888838e7de6a87941f8e7e706918c627bdbc5922577e9e6817c673",
+          "manifest": "proofs/batches/gb-yougov-trackers-2026-12-20__20261219T122745987191Z__s8353.json",
+          "manifest_sha256": "fe825af8785a0fd85d3a6f16d08c62a3c4feb07e901ab92767f715f9fe202417",
+          "ots_proof": "proofs/batches/gb-yougov-trackers-2026-12-20__20261219T122745987191Z__s8353.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "gb-yougov-trackers-2026-12-20__blend__20261219T122800195122Z__s8473",
+          "locked_at": "2026-12-19T12:28:00Z",
+          "entries": 120,
+          "merkle_root": "e99df0c3e1318d859d34e3bec794d4cf5bfdd203f9a536e4a959d2669e3c86ea",
+          "manifest": "proofs/batches/gb-yougov-trackers-2026-12-20__blend__20261219T122800195122Z__s8473.json",
+          "manifest_sha256": "6d58ad4cb7394b035fdc47092a14aa73998d4804c6603e10376cfd74dfaf87e7",
+          "ots_proof": "proofs/batches/gb-yougov-trackers-2026-12-20__blend__20261219T122800195122Z__s8473.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "global-worldwide-gross-wikipedia-the-angry-birds-movie-3-2027-01-11",
       "survey": "Worldwide box office of The Angry Birds Movie 3 as stated on English Wikipedia on 11 Jan 2027",
       "publisher": "English Wikipedia (worldwide box office as stated in the film article)",
@@ -59114,7 +59300,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-19T05:15:04+00:00",
-    "checked_at": "2026-12-19T08:05:36.657997+00:00",
+    "checked_at": "2026-12-19T12:05:14.649635+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,
