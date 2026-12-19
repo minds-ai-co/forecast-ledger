@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Spotify chart-eligible streams in DE",
     "n": null,
@@ -19,7 +19,49 @@
       "entry_sha256": "780be432d06d1061a3c9cb840debcdc785ce3a05ee5fdb5646f59752edf1484e",
       "seq": 2982,
       "batch_id": "spotify-de-weekly-2026-12-17-rolling-v3__20261127T074716536577Z__s2982",
-      "locked_at": "2026-11-27T07:47:16Z"
+      "locked_at": "2026-11-27T07:47:16Z",
+      "state": "scored",
+      "question": {
+        "id": "top10_volume_share",
+        "text": "Share of the top ten's chart streams",
+        "type": "categorical",
+        "options": [
+          "Bantu Nation - BLACK (w/ Nu51, G-Mac, Des, Jazeek, Luciano, reezy, THIZZY52)",
+          "Tate McRae - Housewife",
+          "Season 25 - Shotta's.",
+          "Ashe - Stop The Wedding!",
+          "The Killers - Mr. Brightside",
+          "Wham! - Last Christmas",
+          "Justice - Flower In A Hurricane (w/ Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard)",
+          "Jamie Miller - Babydoll",
+          "Mariah Carey - All I Want for Christmas Is You",
+          "ADÉLA - Ain't In LA",
+          "All other titles in the published top ten"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.008,
+        0.0045000000000000005,
+        0.002,
+        0.0015,
+        0.0035,
+        0.145,
+        0.004,
+        0.0015,
+        0.135,
+        0.0015,
+        0.6935
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
