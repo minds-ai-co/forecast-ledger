@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "164918a338fca606ac2a893cb95791bc4e8e6dfdf46057b38d5fc83b52ae5c5f",
       "seq": 6618,
       "batch_id": "readerpoll-yahoo-jp-79099__20261212T040816778316Z__s6618",
-      "locked_at": "2026-12-12T04:08:16Z"
+      "locked_at": "2026-12-12T04:08:16Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "武豊騎手が57歳でJRA通算4700勝を達成した快挙について、どのような点に注目しますか？",
+        "type": "categorical",
+        "options": [
+          "57歳を迎えてもなお第一線で勝ち続ける技術と体力",
+          "長年にわたり積み重ねてきた4700勝という圧倒的な実績",
+          "レースでの落ち着いた判断力や勝負強さ",
+          "さらなる記録更新や今後の活躍への期待",
+          "その他／分からない"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.4675,
+        0.2875,
+        0.08,
+        0.125,
+        0.04
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

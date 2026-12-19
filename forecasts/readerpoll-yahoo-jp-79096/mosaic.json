@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "1c20eeaabd1a9e784c8a2d9a3cff007464d1b05296ea35c6aa30ea06dd95d4dd",
       "seq": 6617,
       "batch_id": "readerpoll-yahoo-jp-79096__20261212T040753304418Z__s6617",
-      "locked_at": "2026-12-12T04:07:53Z"
+      "locked_at": "2026-12-12T04:07:53Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "ココイチの売却、どのような変化が気になりますか？",
+        "type": "categorical",
+        "options": [
+          "その他／分からない",
+          "価格やコスパへの影響",
+          "味やメニューが変わるか",
+          "店舗数や利用のしやすさ",
+          "新体制でさらに成長するか"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.045,
+        0.69,
+        0.14500000000000002,
+        0.055,
+        0.065
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

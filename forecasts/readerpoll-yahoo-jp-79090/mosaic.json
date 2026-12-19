@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "05d8fba73e21205dc5d971efe0856bcc59749f35e936c5f91f90afdb3d0c4e7e",
       "seq": 6616,
       "batch_id": "readerpoll-yahoo-jp-79090__20261212T030739010154Z__s6616",
-      "locked_at": "2026-12-12T03:07:39Z"
+      "locked_at": "2026-12-12T03:07:39Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "ももクロ佐々木さんにどんな言葉をかけたいですか？",
+        "type": "categorical",
+        "options": [
+          "無理をせず体調を優先してほしい",
+          "これからもずっと応援している",
+          "その他／分からない",
+          "一日も早い回復を願っている",
+          "喉を労わりながら過ごしてほしい"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.58,
+        0.055,
+        0.065,
+        0.175,
+        0.125
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
