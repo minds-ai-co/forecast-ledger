@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "f1a3f807bfd6e4153440a7242a0d32662e6ff5109a77e60b5311f03cee136883",
       "seq": 7149,
       "batch_id": "readerpoll-yahoo-jp-79135__20261213T020805890736Z__s7149",
-      "locked_at": "2026-12-13T02:08:05Z"
+      "locked_at": "2026-12-13T02:08:05Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "日本フィギュア勢の表彰台独占について、どんな点に強さや魅力を感じますか？",
+        "type": "categorical",
+        "options": [
+          "大舞台でも力を発揮する勝負強さ",
+          "選手層の厚さや育成環境の充実",
+          "選手同士が競い合い高め合う姿勢",
+          "技術面と表現力のバランスの良さ",
+          "その他／分からない"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.21,
+        0.34,
+        0.195,
+        0.2,
+        0.055
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

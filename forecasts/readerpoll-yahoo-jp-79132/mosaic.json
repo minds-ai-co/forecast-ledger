@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "b2f1d6e1b3279b6e26e80f3d89e67ad401484ac1c0ac360924eec40ef70362af",
       "seq": 7148,
       "batch_id": "readerpoll-yahoo-jp-79132__20261213T020741986315Z__s7148",
-      "locked_at": "2026-12-13T02:07:41Z"
+      "locked_at": "2026-12-13T02:07:41Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "墓じまいを考えるとき、何が気になりますか？",
+        "type": "categorical",
+        "options": [
+          "費用がどのくらいかかるか",
+          "お墓を継ぐ人がいない将来のこと",
+          "手続きや段取りをうまく進められるか",
+          "親族や家族との話し合いがまとまるか",
+          "その他／分からない"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.44,
+        0.24,
+        0.16,
+        0.13,
+        0.03
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
