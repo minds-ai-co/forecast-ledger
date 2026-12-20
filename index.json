@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-20T05:15:45Z",
+  "as_of": "2026-12-20T06:07:35Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-20T05:07:23Z",
+  "latest_event_at": "2026-12-20T06:07:30Z",
   "chain_head_sha256": "f010422dd384ea6ee1151b951e9af7b5fdaf4dc6fb15b84f9ef737fc60ca4ebc",
   "proof_only_entries": 350,
   "counts": {
     "targets": 512,
-    "targets_scored": 109,
-    "targets_pending": 332,
+    "targets_scored": 110,
+    "targets_pending": 331,
     "targets_not_scoreable": 71,
     "entries": 8249,
     "batches": 977,
-    "entries_scored": 2722,
-    "entries_pending": 5186,
+    "entries_scored": 2723,
+    "entries_pending": 5185,
     "entries_not_scoreable": 341,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -62,11 +62,11 @@
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
-      "surveys": 100,
-      "questions": 249,
-      "tvd": 0.061731,
-      "mae_pp": 1.98618,
-      "pearson_r": 0.961789,
+      "surveys": 101,
+      "questions": 250,
+      "tvd": 0.062174,
+      "mae_pp": 2.005835,
+      "pearson_r": 0.961496,
       "ordinal_questions": 105,
       "wasserstein": 0.017381
     },
@@ -94,11 +94,11 @@
     },
     "by_evidence_type": {
       "attitude": {
-        "surveys": 67,
-        "questions": 173,
-        "tvd": 0.045798,
-        "mae_pp": 1.951379,
-        "pearson_r": 0.982631,
+        "surveys": 68,
+        "questions": 174,
+        "tvd": 0.046526,
+        "mae_pp": 1.979819,
+        "pearson_r": 0.982101,
         "ordinal_questions": 92,
         "wasserstein": 0.016924
       },
@@ -246,10 +246,10 @@
       }
     },
     "approximation": {
-      "value": 0.958374,
+      "value": 0.95835,
       "series": 66,
-      "surveys": 109,
-      "questions": 258,
+      "surveys": 110,
+      "questions": 259,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
@@ -278,10 +278,10 @@
     "attitude": {
       "research-1": {
         "overall": {
-          "n": 177,
-          "n_distribution": 177,
-          "tvd": 0.13039,
-          "mae_pp": 5.080725,
+          "n": 178,
+          "n_distribution": 178,
+          "tvd": 0.130626,
+          "mae_pp": 5.090945,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -295,10 +295,10 @@
           "mae_pp": 7.239019
         },
         "all": {
-          "n": 577,
-          "n_distribution": 577,
-          "tvd": 0.112313,
-          "mae_pp": 6.576943,
+          "n": 578,
+          "n_distribution": 578,
+          "tvd": 0.112417,
+          "mae_pp": 6.577502,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -55396,9 +55396,9 @@
         "label": "GameFAQs voters"
       },
       "wave": "Poll 10502, opened 2026-12-19",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -55406,7 +55406,7 @@
       ],
       "cutoff_utc": "2026-12-20T05:00:00Z",
       "first_lock_utc": "2026-12-19T05:07:16Z",
-      "released_at": null,
+      "released_at": "2026-12-19T10:00:00Z",
       "publication_url": "https://gamefaqs.gamespot.com/poll/10502-x",
       "forecasts_count": 1,
       "variants": [
@@ -55415,7 +55415,7 @@
       "forecasts": {
         "mosaic": "forecasts/readerpoll-gamefaqs-10502/mosaic.json"
       },
-      "results": null,
+      "results": "results/readerpoll-gamefaqs-10502.json",
       "batches": [
         {
           "batch_id": "readerpoll-gamefaqs-10502__20261219T050716348332Z__s8232",
@@ -55431,7 +55431,33 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "attitude",
+          "scope": "overall",
+          "bucket": "4-6",
+          "questions": 1,
+          "accuracy_sum": 0.931,
+          "sums": {
+            "tvd": 0.1725
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 5,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.2110575,
+            "syy": 0.21962602,
+            "sxy": 0.20024635
+          }
+        }
+      ],
+      "series": "readerpoll-gamefaqs"
     },
     {
       "target_id": "netflix-global-english-films-2026-12-27-rolling-v3",
@@ -59712,8 +59738,8 @@
   "arena": {
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
-    "source_generated_at": "2026-12-19T21:19:20+00:00",
-    "checked_at": "2026-12-20T05:05:13.910582+00:00",
+    "source_generated_at": "2026-12-20T05:01:51+00:00",
+    "checked_at": "2026-12-20T06:05:30.915816+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,

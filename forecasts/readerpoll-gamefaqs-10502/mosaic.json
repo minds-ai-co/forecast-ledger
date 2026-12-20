@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "GameFAQs Poll of the Day voters (self-selected one-click online poll; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "5d96556469f7c1545adc3e42506fcb8c305798c161b10135ad08db95cdf6aa2a",
       "seq": 8232,
       "batch_id": "readerpoll-gamefaqs-10502__20261219T050716348332Z__s8232",
-      "locked_at": "2026-12-19T05:07:16Z"
+      "locked_at": "2026-12-19T05:07:16Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "How much time do you get off of school or work for the holidays?",
+        "type": "categorical",
+        "options": [
+          "Two or more weeks, it's a nice long break",
+          "At least one full week, plenty of time to relax",
+          "A few days, enough time to celebrate and recover",
+          "Just one or two days, then it's back to work",
+          "None at all, I'm busy on Christmas and New Year's"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.23399999999999999,
+        0.247,
+        0.22799999999999998,
+        0.1675,
+        0.1235
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
