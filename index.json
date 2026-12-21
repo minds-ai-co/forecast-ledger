@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-21T01:15:09Z",
+  "as_of": "2026-12-21T04:28:28Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-21T01:09:26Z",
-  "chain_head_sha256": "15a45cbdef622e878d3421844c616c45716dc03b519b968ca336ed44a612f4b2",
+  "latest_event_at": "2026-12-21T04:28:17Z",
+  "chain_head_sha256": "035d3b7cf7e372af0a3e7d90f22af42fec5f5e6e71bcdb04cdf53857f20a7439",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 519,
+    "targets": 520,
     "targets_scored": 110,
-    "targets_pending": 333,
+    "targets_pending": 334,
     "targets_not_scoreable": 76,
-    "entries": 8275,
-    "batches": 985,
+    "entries": 8276,
+    "batches": 986,
     "entries_scored": 2723,
-    "entries_pending": 5206,
+    "entries_pending": 5207,
     "entries_not_scoreable": 346,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3116,
+    "forecasts_locked": 3117,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 6530,
     "stated_intent": 910,
-    "behaviour": 835
+    "behaviour": 836
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -59534,6 +59534,74 @@
       ]
     },
     {
+      "target_id": "us-tsa-checkpoint-travelers-week-2027-01-03",
+      "survey": "US air travel: TSA checkpoint travelers, week 28 Dec to 03 Jan 2027",
+      "publisher": "US Transportation Security Administration (TSA checkpoint travel numbers)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/tsa.png",
+          "alt": "Transportation Security Administration",
+          "width": 48,
+          "height": 48
+        }
+      ],
+      "display": {
+        "label": "US Air Travelers, week to 3 Jan",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Travel",
+        "source": "TSA",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "People screened at TSA airport security checkpoints in the US",
+        "n": null,
+        "field_period": "2026-12-28 to 2027-01-03 (local days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "US air travelers"
+      },
+      "wave": "2026-12-28 to 2027-01-03",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-28T04:00:00Z",
+      "first_lock_utc": "2026-12-21T04:28:17Z",
+      "released_at": null,
+      "publication_url": "https://www.tsa.gov/travel/passenger-volumes",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/us-tsa-checkpoint-travelers-week-2027-01-03/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-tsa-checkpoint-travelers-week-2027-01-03__20261221T042817782289Z__s8625",
+          "locked_at": "2026-12-21T04:28:17Z",
+          "entries": 1,
+          "merkle_root": "d40b73118a1e3694eb4f0210b88324740149fd84a8636a308512daf132bfa0f7",
+          "manifest": "proofs/batches/us-tsa-checkpoint-travelers-week-2027-01-03__20261221T042817782289Z__s8625.json",
+          "manifest_sha256": "9e963d3bc0ed3cbe9a8bd8775d874bfc60e474a8fb43e01259ad80eee65c9925",
+          "ots_proof": "proofs/batches/us-tsa-checkpoint-travelers-week-2027-01-03__20261221T042817782289Z__s8625.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-androidauthority-3743447",
       "survey": "Android Authority reader poll",
       "publisher": "Android Authority",
@@ -60234,7 +60302,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-20T21:39:05+00:00",
-    "checked_at": "2026-12-21T01:05:52.922646+00:00",
+    "checked_at": "2026-12-21T04:05:24.928993+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,
