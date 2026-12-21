@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-20T20:15:01Z",
+  "as_of": "2026-12-21T00:27:20Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-20T16:08:08Z",
-  "chain_head_sha256": "f010422dd384ea6ee1151b951e9af7b5fdaf4dc6fb15b84f9ef737fc60ca4ebc",
+  "latest_event_at": "2026-12-21T00:25:21Z",
+  "chain_head_sha256": "5ea68d612fc8c8d87c0361634d783c7db0e9b5c8b628158b330cc4e85e456516",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 512,
+    "targets": 513,
     "targets_scored": 110,
-    "targets_pending": 326,
+    "targets_pending": 327,
     "targets_not_scoreable": 76,
-    "entries": 8249,
-    "batches": 977,
+    "entries": 8259,
+    "batches": 978,
     "entries_scored": 2723,
-    "entries_pending": 5180,
+    "entries_pending": 5190,
     "entries_not_scoreable": 346,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3090,
+    "forecasts_locked": 3100,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 6525,
     "stated_intent": 910,
-    "behaviour": 814
+    "behaviour": 824
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -56009,6 +56009,74 @@
       ]
     },
     {
+      "target_id": "mkt-netflix-weekly-2026-12-21",
+      "survey": "Netflix Top 10 weekly, market-open forecast (week 21 to 27 December 2026)",
+      "publisher": "Netflix",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/netflix.png",
+          "alt": "Netflix",
+          "width": 64,
+          "height": 64
+        }
+      ],
+      "display": {
+        "label": "Netflix Top 10, week of 21 Dec",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Film & TV",
+        "source": "Netflix",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Netflix members worldwide and in the United States (Netflix Top 10 weekly lists)",
+        "n": null,
+        "field_period": "2026-12-21 to 2026-12-27 (Monday to Sunday)",
+        "composition": [],
+        "subgroups": [],
+        "label": "Global Netflix viewers"
+      },
+      "wave": "2026-12-21",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-21T12:00:00Z",
+      "first_lock_utc": "2026-12-21T00:25:21Z",
+      "released_at": null,
+      "publication_url": "https://www.netflix.com/tudum/top10",
+      "forecasts_count": 10,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/mkt-netflix-weekly-2026-12-21/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "mkt-netflix-weekly-2026-12-21__20261221T002521267127Z__s8599",
+          "locked_at": "2026-12-21T00:25:21Z",
+          "entries": 10,
+          "merkle_root": "19766aee1c87cedf2f928b0c07662a72447ace5dbd2538a5f57268f40614d375",
+          "manifest": "proofs/batches/mkt-netflix-weekly-2026-12-21__20261221T002521267127Z__s8599.json",
+          "manifest_sha256": "f241736e700f910f6f90514875e1447c06438eb9e3574f6a8b83ab3f61b71eb7",
+          "ots_proof": "proofs/batches/mkt-netflix-weekly-2026-12-21__20261221T002521267127Z__s8599.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-yahoo-jp-79300",
       "survey": "Yahoo! News Japan poll",
       "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
@@ -59743,8 +59811,8 @@
   "arena": {
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
-    "source_generated_at": "2026-12-20T17:23:10+00:00",
-    "checked_at": "2026-12-20T20:05:23.252437+00:00",
+    "source_generated_at": "2026-12-20T21:39:05+00:00",
+    "checked_at": "2026-12-21T00:05:09.433771+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,
