@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Android Authority readers voting in its reader polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,35 @@
       "entry_sha256": "cac05a7f219103bebe6b4339733cfd5175be26ca8edd2a9e44595fe8a886be57",
       "seq": 3643,
       "batch_id": "readerpoll-androidauthority-3741350__20261130T171151218714Z__s3643",
-      "locked_at": "2026-11-30T17:11:51Z"
+      "locked_at": "2026-11-30T17:11:51Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "Does your Pixel struggle with or fail to deliver notifications from Gmail?",
+        "type": "categorical",
+        "options": [
+          "Yes",
+          "No, it works fine",
+          "Not Gmail, but for another app",
+          "Anything else"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.48,
+        0.365,
+        0.10500000000000001,
+        0.05
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
