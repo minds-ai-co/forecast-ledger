@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-21T17:56:09Z",
+  "as_of": "2026-12-21T18:28:14Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-21T17:07:37Z",
+  "latest_event_at": "2026-12-21T18:28:11Z",
   "chain_head_sha256": "c81a9760d813e8daf9f6b4c7814bacb52cc310317be2629aa930df33f5dcc999",
   "proof_only_entries": 350,
   "counts": {
     "targets": 521,
-    "targets_scored": 111,
-    "targets_pending": 328,
+    "targets_scored": 112,
+    "targets_pending": 327,
     "targets_not_scoreable": 82,
     "entries": 8277,
     "batches": 987,
-    "entries_scored": 2724,
-    "entries_pending": 5201,
+    "entries_scored": 2725,
+    "entries_pending": 5200,
     "entries_not_scoreable": 352,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -246,10 +246,10 @@
       }
     },
     "approximation": {
-      "value": 0.958362,
-      "series": 66,
-      "surveys": 111,
-      "questions": 260,
+      "value": 0.958454,
+      "series": 67,
+      "surveys": 112,
+      "questions": 261,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
@@ -662,14 +662,14 @@
     "behaviour": {
       "research-1": {
         "overall": {
-          "n": 33,
+          "n": 34,
           "n_distribution": 32,
           "tvd": 0.235587,
           "mae_pp": 5.276549,
           "numeric": {
-            "n": 1,
-            "abs_error": 1445061.0,
-            "pct_error": 9.309647
+            "n": 2,
+            "abs_error": 771742.0,
+            "pct_error": 6.429697
           }
         },
         "subgroups": {
@@ -679,14 +679,14 @@
           "mae_pp": 10.647276
         },
         "all": {
-          "n": 129,
+          "n": 130,
           "n_distribution": 128,
           "tvd": 0.168294,
           "mae_pp": 9.304595,
           "numeric": {
-            "n": 1,
-            "abs_error": 1445061.0,
-            "pct_error": 9.309647
+            "n": 2,
+            "abs_error": 771742.0,
+            "pct_error": 6.429697
           }
         }
       },
@@ -53903,9 +53903,9 @@
         "label": "US air travelers"
       },
       "wave": "2026-12-18",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -53913,7 +53913,7 @@
       ],
       "cutoff_utc": "2026-12-18T04:00:00Z",
       "first_lock_utc": "2026-12-11T04:28:18Z",
-      "released_at": null,
+      "released_at": "2026-12-21T18:28:00Z",
       "publication_url": "https://www.tsa.gov/travel/passenger-volumes",
       "forecasts_count": 1,
       "variants": [
@@ -53922,7 +53922,7 @@
       "forecasts": {
         "mosaic": "forecasts/us-tsa-checkpoint-travelers-day-2026-12-18/mosaic.json"
       },
-      "results": null,
+      "results": "results/us-tsa-checkpoint-travelers-day-2026-12-18.json",
       "batches": [
         {
           "batch_id": "us-tsa-checkpoint-travelers-day-2026-12-18__20261211T042818265976Z__s6594",
@@ -53938,7 +53938,27 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.964502537,
+          "sums": {
+            "crps": 82947.4,
+            "error": 98423.0
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        }
+      ],
+      "series": "us-tsa-checkpoint-travelers-day"
     },
     {
       "target_id": "us-economist-yougov-2026-12-18",
@@ -60402,7 +60422,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-21T15:15:28+00:00",
-    "checked_at": "2026-12-21T17:05:08.691941+00:00",
+    "checked_at": "2026-12-21T18:05:01.051096+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,
