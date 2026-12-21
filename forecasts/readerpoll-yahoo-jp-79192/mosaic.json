@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "cb93c1d16a146b994446c32a2463837e979b9a2c0da25014dd51877d7f8f6e05",
       "seq": 7651,
       "batch_id": "readerpoll-yahoo-jp-79192__20261214T010857961522Z__s7651",
-      "locked_at": "2026-12-14T01:08:57Z"
+      "locked_at": "2026-12-14T01:08:57Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "自治体や議会の海外視察、何を最も重視しますか？",
+        "type": "categorical",
+        "options": [
+          "福岡県議 視察中ピラミッド観光か（Yahoo!ニュース）\n視察の目的や必要性の明確化",
+          "日程や行動の透明性の確保",
+          "経費や予算の適正な管理",
+          "視察で得た成果の公表",
+          "その他/分からない"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.455,
+        0.08499999999999999,
+        0.15,
+        0.245,
+        0.065
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

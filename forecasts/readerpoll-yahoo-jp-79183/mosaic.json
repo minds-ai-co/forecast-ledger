@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "3290057ff0b96737015b99436b6af50c100020b77931ab070fb691c67115906d",
       "seq": 7648,
       "batch_id": "readerpoll-yahoo-jp-79183__20261214T010744894507Z__s7648",
-      "locked_at": "2026-12-14T01:07:44Z"
+      "locked_at": "2026-12-14T01:07:44Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "さくらももこさん息子の作家デビュー、どう感じますか？",
+        "type": "categorical",
+        "options": [
+          "さくらももこ氏息子 作家デビュー（Yahoo!ニュース）\n137人が投票中\n今後の活躍を応援したい",
+          "どんな作品か気になる",
+          "その他/分からない",
+          "表現の世界が楽しみ",
+          "実際に読んでみたい"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.5255000000000001,
+        0.217,
+        0.11449999999999999,
+        0.08,
+        0.063
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "c59063e157978ff60014647409b336a69899f13b07f5ab8cd2a435869b0ff05e",
       "seq": 7650,
       "batch_id": "readerpoll-yahoo-jp-79189__20261214T010826672665Z__s7650",
-      "locked_at": "2026-12-14T01:08:26Z"
+      "locked_at": "2026-12-14T01:08:26Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "高齢者の住まい確保、何を最も重視しますか？",
+        "type": "categorical",
+        "options": [
+          "孤独死懸念 高齢者入居拒否相次ぐ（Yahoo!ニュース）\n見守りサービスの充実",
+          "相談しやすい窓口づくり",
+          "貸す側の不安を減らす支援",
+          "その他/分からない",
+          "地域での支え合い"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.22999999999999998,
+        0.08,
+        0.575,
+        0.05,
+        0.065
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

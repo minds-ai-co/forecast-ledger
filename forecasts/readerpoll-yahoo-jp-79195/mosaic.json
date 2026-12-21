@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "d6c4b604bd40532a7ef5e7dbf3c19d06dd590f89009743e9c4ed049fb058cb00",
       "seq": 7652,
       "batch_id": "readerpoll-yahoo-jp-79195__20261214T010920475867Z__s7652",
-      "locked_at": "2026-12-14T01:09:20Z"
+      "locked_at": "2026-12-14T01:09:20Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "地方選挙の候補者、普段どう選びますか？",
+        "type": "categorical",
+        "options": [
+          "茨城県議選 自民は10人が落選（Yahoo!ニュース）\n選挙公報やチラシを読む",
+          "政党や推薦の有無で決める",
+          "その他/分からない",
+          "家族や周囲の意見も聞く",
+          "ニュースや報道を参考にする"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.58,
+        0.22,
+        0.08,
+        0.03,
+        0.09
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
