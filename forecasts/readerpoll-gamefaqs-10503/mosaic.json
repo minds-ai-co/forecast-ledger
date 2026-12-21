@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "GameFAQs Poll of the Day voters (self-selected one-click online poll; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "678838d667fc3d0c00550e09cd5862fc715a1bc49c8f71a0a62905d944169b65",
       "seq": 8598,
       "batch_id": "readerpoll-gamefaqs-10503__20261220T050723002078Z__s8598",
-      "locked_at": "2026-12-20T05:07:23Z"
+      "locked_at": "2026-12-20T05:07:23Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "How do you feel about Christmas music?",
+        "type": "categorical",
+        "options": [
+          "I love it, it puts me in a great mood, and I listen to it all the time",
+          "I like it, I'll listen to some now and then to brighten my day",
+          "I'm indifferent, I really don't even notice unless someone points it out",
+          "I'm over it, it was fine initially but I'm sick of hearing it now",
+          "I can't stand it, I'm going to snap if I hear one more Christmas song"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.095,
+        0.33999999999999997,
+        0.2425,
+        0.16749999999999998,
+        0.155
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
