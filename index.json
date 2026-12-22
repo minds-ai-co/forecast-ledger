@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-22T16:16:00Z",
+  "as_of": "2026-12-22T17:17:15Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-22T16:08:26Z",
-  "chain_head_sha256": "22731be3b23b808d0727df129a4a3e2f898a8d7dc06dfad516971c2e258a295e",
+  "latest_event_at": "2026-12-22T17:13:11Z",
+  "chain_head_sha256": "2af25fd4a733aa9f35c7bed460c66a73cbbadd21d1b6b8e3c08328278f18e6d1",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 527,
+    "targets": 528,
     "targets_scored": 116,
-    "targets_pending": 324,
+    "targets_pending": 325,
     "targets_not_scoreable": 87,
-    "entries": 8283,
-    "batches": 993,
+    "entries": 8313,
+    "batches": 996,
     "entries_scored": 2729,
-    "entries_pending": 5197,
+    "entries_pending": 5227,
     "entries_not_scoreable": 357,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3124,
+    "forecasts_locked": 3134,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 2429,
+        "forecasts_locked": 2439,
         "scored": {
           "surveys": 49,
           "questions": 190,
@@ -176,7 +176,7 @@
       },
       "research-3": {
         "label": "Additional research forecast 3",
-        "forecasts_locked": 978,
+        "forecasts_locked": 988,
         "scored": {
           "surveys": 10,
           "questions": 65,
@@ -270,8 +270,8 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 6537,
-    "stated_intent": 910,
+    "attitude": 6564,
+    "stated_intent": 913,
     "behaviour": 836
   },
   "results_by_evidence_type": {
@@ -57302,6 +57302,143 @@
       ]
     },
     {
+      "target_id": "fr-ec-insee-consumer-survey-2027-01",
+      "survey": "European Commission Joint Harmonised Consumer Survey, France (INSEE (enquete CAMME)), monthly questions Q1-Q8, Q11, Q12, January 2027",
+      "publisher": "European Commission, DG ECFIN (Business and Consumer Surveys); France partner institute INSEE (enquete CAMME)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/european-commission.png",
+          "alt": "European Commission",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Consumer Confidence",
+        "country": "France",
+        "country_code": "fr",
+        "topic": "Economy",
+        "source": "European Commission",
+        "categories": [
+          "Attitude",
+          "Stated intent"
+        ]
+      },
+      "audience": {
+        "sample": "INSEE (enquete CAMME) monthly consumer survey in France for the European Commission (DG ECFIN) Joint Harmonised EU Consumer Survey; mode: Telephone interview - Computer-Assisted Telephone Interviewing (CATI); population: The target population is private households and all persons composing these households (frame used here: ages 18+; metadata: private households, one adult respondent per household); January 2027 wave, expected fieldwork from about 2026-12-25 to about 2027-01-15 or later",
+        "n": 1670,
+        "field_period": null,
+        "composition": [
+          {
+            "label": "Sex (APPROXIMATION, Eurostat population 18+, 1 Jan 2025)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.4784
+              },
+              {
+                "label": "Female",
+                "share": 0.5216
+              }
+            ]
+          },
+          {
+            "label": "Age (APPROXIMATION, Eurostat population 18+, 1 Jan 2025)",
+            "values": [
+              {
+                "label": "18-29",
+                "share": 0.1741
+              },
+              {
+                "label": "30-49",
+                "share": 0.3093
+              },
+              {
+                "label": "50-64",
+                "share": 0.242
+              },
+              {
+                "label": "65+",
+                "share": 0.2745
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "French adults"
+      },
+      "wave": "January 2027 France consumer survey wave (expected fieldwork from about 2026-12-25), EC country answer shares scheduled 2027-01-28T10:00:00Z",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude",
+        "stated_intent"
+      ],
+      "cutoff_utc": "2026-12-22T23:00:00Z",
+      "first_lock_utc": "2026-12-22T17:11:57Z",
+      "released_at": null,
+      "publication_url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/download-business-and-consumer-survey-data/time-series_en",
+      "forecasts_count": 30,
+      "variants": [
+        "research-1",
+        "mosaic",
+        "research-3"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/fr-ec-insee-consumer-survey-2027-01/research-1.json",
+        "mosaic": "forecasts/fr-ec-insee-consumer-survey-2027-01/mosaic.json",
+        "research-3": "forecasts/fr-ec-insee-consumer-survey-2027-01/research-3.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "fr-ec-insee-consumer-survey-2027-01__anchored3__20261222T171157922557Z__s8633",
+          "locked_at": "2026-12-22T17:11:57Z",
+          "entries": 10,
+          "merkle_root": "cebfdc3e8ae48122d446183ace84e9b503c4ee5e2e7760afdfbd86c202387231",
+          "manifest": "proofs/batches/fr-ec-insee-consumer-survey-2027-01__anchored3__20261222T171157922557Z__s8633.json",
+          "manifest_sha256": "07d8f2919edb3f4d7ee2e2db2bd205899a43c2f0b4b712b2b76e1cba6c1128e6",
+          "ots_proof": "proofs/batches/fr-ec-insee-consumer-survey-2027-01__anchored3__20261222T171157922557Z__s8633.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "fr-ec-insee-consumer-survey-2027-01__20261222T171259789649Z__s8643",
+          "locked_at": "2026-12-22T17:12:59Z",
+          "entries": 10,
+          "merkle_root": "9c135fca3e345cf78f610c6c6f6bdc87a7f51fe5052dc7a9e9915ce8da5536f1",
+          "manifest": "proofs/batches/fr-ec-insee-consumer-survey-2027-01__20261222T171259789649Z__s8643.json",
+          "manifest_sha256": "4c079c85beb6b614ad9eb59cbf8608285e1250f31f3337e3d4433fc58165b982",
+          "ots_proof": "proofs/batches/fr-ec-insee-consumer-survey-2027-01__20261222T171259789649Z__s8643.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "fr-ec-insee-consumer-survey-2027-01__blend__20261222T171311755960Z__s8653",
+          "locked_at": "2026-12-22T17:13:11Z",
+          "entries": 10,
+          "merkle_root": "ae36a21c20fbc82c5f71d335d9047db33cebcf79b34d119406f3fa02ca2d7f5f",
+          "manifest": "proofs/batches/fr-ec-insee-consumer-survey-2027-01__blend__20261222T171311755960Z__s8653.json",
+          "manifest_sha256": "c0e97ac4f96fffbfba537717512c45e2b900760ff2d1c5ac285bdde5f7153d48",
+          "ots_proof": "proofs/batches/fr-ec-insee-consumer-survey-2027-01__blend__20261222T171311755960Z__s8653.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "us-tsa-checkpoint-travelers-day-2026-12-23",
       "survey": "US air travel: TSA checkpoint travelers, 23 Dec 2026",
       "publisher": "US Transportation Security Administration (TSA checkpoint travel numbers)",
@@ -60927,7 +61064,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-22T14:02:55+00:00",
-    "checked_at": "2026-12-22T16:05:32.931724+00:00",
+    "checked_at": "2026-12-22T17:05:43.922669+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,
