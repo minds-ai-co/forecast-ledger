@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "People screened at TSA airport security checkpoints in the US",
     "n": null,
@@ -19,7 +19,51 @@
       "entry_sha256": "ff74074426fa954d7a43529ed46252c712be93569141b7b28c11ab0042454e4b",
       "seq": 6398,
       "batch_id": "us-tsa-checkpoint-travelers-week-2026-12-20__20261207T042816264579Z__s6398",
-      "locked_at": "2026-12-07T04:28:16Z"
+      "locked_at": "2026-12-07T04:28:16Z",
+      "state": "scored",
+      "question": {
+        "id": "travelers_screened",
+        "text": "Travelers screened at TSA checkpoints in the week",
+        "type": "ordinal",
+        "options": [
+          "Under 15.0 million",
+          "15.0 to 15.49 million",
+          "15.5 to 15.99 million",
+          "16.0 to 16.49 million",
+          "16.5 to 16.99 million",
+          "17.0 to 17.49 million",
+          "17.5 to 17.99 million",
+          "18.0 to 18.49 million",
+          "18.5 to 18.99 million",
+          "19.0 to 19.49 million",
+          "19.5 to 19.99 million",
+          "20.0 million or more"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.0035,
+        0.0045000000000000005,
+        0.0095,
+        0.0225,
+        0.06,
+        0.14,
+        0.275,
+        0.28,
+        0.135,
+        0.05,
+        0.015,
+        0.005
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
