@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-22T08:15:00Z",
+  "as_of": "2026-12-22T08:28:15Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-22T06:07:42Z",
+  "latest_event_at": "2026-12-22T08:28:12Z",
   "chain_head_sha256": "22731be3b23b808d0727df129a4a3e2f898a8d7dc06dfad516971c2e258a295e",
   "proof_only_entries": 350,
   "counts": {
     "targets": 527,
-    "targets_scored": 114,
-    "targets_pending": 331,
+    "targets_scored": 115,
+    "targets_pending": 330,
     "targets_not_scoreable": 82,
     "entries": 8283,
     "batches": 993,
-    "entries_scored": 2727,
-    "entries_pending": 5204,
+    "entries_scored": 2728,
+    "entries_pending": 5203,
     "entries_not_scoreable": 352,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -246,10 +246,10 @@
       }
     },
     "approximation": {
-      "value": 0.958812,
+      "value": 0.95855,
       "series": 67,
-      "surveys": 114,
-      "questions": 263,
+      "surveys": 115,
+      "questions": 264,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
@@ -662,14 +662,14 @@
     "behaviour": {
       "research-1": {
         "overall": {
-          "n": 35,
+          "n": 36,
           "n_distribution": 32,
           "tvd": 0.235587,
           "mae_pp": 5.276549,
           "numeric": {
-            "n": 3,
-            "abs_error": 779974.333333,
-            "pct_error": 5.835213
+            "n": 4,
+            "abs_error": 631410.5,
+            "pct_error": 6.142081
           }
         },
         "subgroups": {
@@ -679,14 +679,14 @@
           "mae_pp": 10.647276
         },
         "all": {
-          "n": 131,
+          "n": 132,
           "n_distribution": 128,
           "tvd": 0.168294,
           "mae_pp": 9.304595,
           "numeric": {
-            "n": 3,
-            "abs_error": 779974.333333,
-            "pct_error": 5.835213
+            "n": 4,
+            "abs_error": 631410.5,
+            "pct_error": 6.142081
           }
         }
       },
@@ -55373,9 +55373,9 @@
         "label": "US air travelers"
       },
       "wave": "2026-12-20",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -55383,7 +55383,7 @@
       ],
       "cutoff_utc": "2026-12-20T04:00:00Z",
       "first_lock_utc": "2026-12-13T04:28:21Z",
-      "released_at": null,
+      "released_at": "2026-12-22T08:28:00Z",
       "publication_url": "https://www.tsa.gov/travel/passenger-volumes",
       "forecasts_count": 1,
       "variants": [
@@ -55392,7 +55392,7 @@
       "forecasts": {
         "mosaic": "forecasts/us-tsa-checkpoint-travelers-day-2026-12-20/mosaic.json"
       },
-      "results": null,
+      "results": "results/us-tsa-checkpoint-travelers-day-2026-12-20.json",
       "batches": [
         {
           "batch_id": "us-tsa-checkpoint-travelers-day-2026-12-20__20261213T042821125242Z__s7153",
@@ -55408,7 +55408,27 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "number",
+          "family": "number",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "",
+          "questions": 1,
+          "accuracy_sum": 0.929373159,
+          "sums": {
+            "crps": 127432.58,
+            "error": 185719.0
+          },
+          "counts": {
+            "crps": 1,
+            "error": 1
+          }
+        }
+      ],
+      "series": "us-tsa-checkpoint-travelers-day"
     },
     {
       "target_id": "readerpoll-gamefaqs-10502",
