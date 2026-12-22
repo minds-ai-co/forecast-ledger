@@ -1,6 +1,6 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-22T20:15:01Z",
+  "as_of": "2026-12-22T20:46:29Z",
   "model": "Minds Mosaic",
   "latest_event_at": "2026-12-22T19:55:21Z",
   "chain_head_sha256": "2af25fd4a733aa9f35c7bed460c66a73cbbadd21d1b6b8e3c08328278f18e6d1",
@@ -62,11 +62,11 @@
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
-      "surveys": 104,
-      "questions": 253,
-      "tvd": 0.062111,
-      "mae_pp": 2.005609,
-      "pearson_r": 0.961591,
+      "surveys": 105,
+      "questions": 254,
+      "tvd": 0.063831,
+      "mae_pp": 2.03343,
+      "pearson_r": 0.959964,
       "ordinal_questions": 105,
       "wasserstein": 0.017381
     },
@@ -84,11 +84,11 @@
       "pairs_total": 19
     },
     "locked_before_fieldwork": {
-      "surveys": 43,
-      "questions": 111,
-      "tvd": 0.058574,
-      "mae_pp": 1.73061,
-      "pearson_r": 0.955754,
+      "surveys": 44,
+      "questions": 112,
+      "tvd": 0.062506,
+      "mae_pp": 1.796161,
+      "pearson_r": 0.952828,
       "ordinal_questions": 27,
       "wasserstein": 0.020743
     },
@@ -112,11 +112,11 @@
         "wasserstein": 0.02374
       },
       "behaviour": {
-        "surveys": 25,
-        "questions": 36,
-        "tvd": 0.177569,
-        "mae_pp": 3.34911,
-        "pearson_r": 0.905148,
+        "surveys": 26,
+        "questions": 37,
+        "tvd": 0.186256,
+        "mae_pp": 3.50379,
+        "pearson_r": 0.901303,
         "ordinal_questions": 2,
         "wasserstein": 0.003436
       }
@@ -246,10 +246,10 @@
       }
     },
     "approximation": {
-      "value": 0.958784,
-      "series": 68,
-      "surveys": 116,
-      "questions": 265,
+      "value": 0.958067,
+      "series": 69,
+      "surveys": 117,
+      "questions": 266,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
@@ -662,10 +662,10 @@
     "behaviour": {
       "research-1": {
         "overall": {
-          "n": 36,
-          "n_distribution": 32,
-          "tvd": 0.235587,
-          "mae_pp": 5.276549,
+          "n": 37,
+          "n_distribution": 33,
+          "tvd": 0.243569,
+          "mae_pp": 5.391571,
           "numeric": {
             "n": 4,
             "abs_error": 631410.5,
@@ -679,10 +679,10 @@
           "mae_pp": 10.647276
         },
         "all": {
-          "n": 132,
-          "n_distribution": 128,
-          "tvd": 0.168294,
-          "mae_pp": 9.304595,
+          "n": 133,
+          "n_distribution": 129,
+          "tvd": 0.170858,
+          "mae_pp": 9.302794,
           "numeric": {
             "n": 4,
             "abs_error": 631410.5,
@@ -35315,11 +35315,18 @@
     },
     {
       "target_id": "netflix-global-english-films-2026-12-20-rolling-v3",
-      "survey": "Withheld for review",
-      "publisher": null,
-      "source_logos": [],
+      "survey": "Netflix global English films (volume shares; measurement v2)",
+      "publisher": "Netflix Tudum",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/netflix.png",
+          "alt": "Netflix",
+          "width": 64,
+          "height": 64
+        }
+      ],
       "display": {
-        "label": "Withheld for review",
+        "label": "Streaming Rankings",
         "country": "Global",
         "country_code": "global",
         "topic": "Film & TV",
@@ -35329,13 +35336,17 @@
         ]
       },
       "audience": {
-        "label": "Withheld for review",
-        "sample": "Withheld for review"
+        "sample": "Netflix global English-language film views",
+        "n": null,
+        "field_period": "2026-12-14 to 2026-12-20",
+        "composition": [],
+        "subgroups": [],
+        "label": "Global Netflix viewers"
       },
-      "wave": null,
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "withheld for review: the export check flagged this target; its forecasts stay sealed (hashes only)",
+      "wave": "2026-12-20",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -35343,8 +35354,8 @@
       ],
       "cutoff_utc": "2026-12-13T09:00:00Z",
       "first_lock_utc": "2026-11-30T07:47:50Z",
-      "released_at": null,
-      "publication_url": null,
+      "released_at": "2026-12-22T19:55:14Z",
+      "publication_url": "https://www.netflix.com/tudum/top10?week=2026-12-20",
       "forecasts_count": 1,
       "variants": [
         "mosaic"
@@ -35352,7 +35363,7 @@
       "forecasts": {
         "mosaic": "forecasts/netflix-global-english-films-2026-12-20-rolling-v3/mosaic.json"
       },
-      "results": null,
+      "results": "results/netflix-global-english-films-2026-12-20-rolling-v3.json",
       "batches": [
         {
           "batch_id": "netflix-global-english-films-2026-12-20-rolling-v3__20261130T074750974164Z__s3486",
@@ -35368,7 +35379,33 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "behaviour",
+          "scope": "overall",
+          "bucket": "7+",
+          "questions": 1,
+          "accuracy_sum": 0.909277389,
+          "sums": {
+            "tvd": 0.498974359
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 11,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.17095,
+            "syy": 0.582344247,
+            "sxy": 0.274574359
+          }
+        }
+      ],
+      "series": "netflix-global-english-films-2026-12-20-rolling-v3"
     },
     {
       "target_id": "readerpoll-yahoo-jp-77806",
