@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "GameFAQs Poll of the Day voters (self-selected one-click online poll; no published composition)",
     "n": null,
@@ -19,7 +19,39 @@
       "entry_sha256": "bf7e2d50cf4fc341e1ef6cc0c69ecd84c54ff0a2e0bc924bc93e8bc66e04266d",
       "seq": 8626,
       "batch_id": "readerpoll-gamefaqs-10504__20261221T050754955795Z__s8626",
-      "locked_at": "2026-12-21T05:07:54Z"
+      "locked_at": "2026-12-21T05:07:54Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "Are you traveling for the holidays this year?",
+        "type": "categorical",
+        "options": [
+          "Yes, I'm going to stay with family for the holidays",
+          "Yes, I'm going to go spend it with friends this year",
+          "Yes, but I'm taking a vacation over the break, not visiting anybody",
+          "No, but my family or friends are coming to stay with me",
+          "No, I have time off, but I'm not going anywhere or seeing anybody",
+          "No, I'm working all through the holidays, no break at all"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.22,
+        0.0275,
+        0.0275,
+        0.15000000000000002,
+        0.435,
+        0.14
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
