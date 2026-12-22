@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-22T08:28:15Z",
+  "as_of": "2026-12-22T10:07:51Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-22T08:28:12Z",
+  "latest_event_at": "2026-12-22T10:07:45Z",
   "chain_head_sha256": "22731be3b23b808d0727df129a4a3e2f898a8d7dc06dfad516971c2e258a295e",
   "proof_only_entries": 350,
   "counts": {
     "targets": 527,
-    "targets_scored": 115,
-    "targets_pending": 330,
+    "targets_scored": 116,
+    "targets_pending": 329,
     "targets_not_scoreable": 82,
     "entries": 8283,
     "batches": 993,
-    "entries_scored": 2728,
-    "entries_pending": 5203,
+    "entries_scored": 2729,
+    "entries_pending": 5202,
     "entries_not_scoreable": 352,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -62,11 +62,11 @@
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
-      "surveys": 103,
-      "questions": 252,
-      "tvd": 0.062053,
-      "mae_pp": 2.003439,
-      "pearson_r": 0.961582,
+      "surveys": 104,
+      "questions": 253,
+      "tvd": 0.062111,
+      "mae_pp": 2.005609,
+      "pearson_r": 0.961591,
       "ordinal_questions": 105,
       "wasserstein": 0.017381
     },
@@ -94,11 +94,11 @@
     },
     "by_evidence_type": {
       "attitude": {
-        "surveys": 70,
-        "questions": 176,
-        "tvd": 0.046532,
-        "mae_pp": 1.976685,
-        "pearson_r": 0.982109,
+        "surveys": 71,
+        "questions": 177,
+        "tvd": 0.046702,
+        "mae_pp": 1.979937,
+        "pearson_r": 0.982068,
         "ordinal_questions": 92,
         "wasserstein": 0.016924
       },
@@ -246,10 +246,10 @@
       }
     },
     "approximation": {
-      "value": 0.95855,
-      "series": 67,
-      "surveys": 115,
-      "questions": 264,
+      "value": 0.958784,
+      "series": 68,
+      "surveys": 116,
+      "questions": 265,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
@@ -278,10 +278,10 @@
     "attitude": {
       "research-1": {
         "overall": {
-          "n": 180,
-          "n_distribution": 180,
-          "tvd": 0.129697,
-          "mae_pp": 5.053312,
+          "n": 181,
+          "n_distribution": 181,
+          "tvd": 0.129404,
+          "mae_pp": 5.039495,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -295,10 +295,10 @@
           "mae_pp": 7.239019
         },
         "all": {
-          "n": 580,
-          "n_distribution": 580,
-          "tvd": 0.112192,
-          "mae_pp": 6.560696,
+          "n": 581,
+          "n_distribution": 581,
+          "tvd": 0.112131,
+          "mae_pp": 6.553797,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -60362,9 +60362,9 @@
         "label": "Android Authority readers"
       },
       "wave": "Poll 3746348, opened 2026-12-14",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -60372,8 +60372,8 @@
       ],
       "cutoff_utc": "2027-01-04T18:16:31Z",
       "first_lock_utc": "2026-12-14T21:07:51Z",
-      "released_at": null,
-      "publication_url": "https://www.androidauthority.com/android-auto-dolby-atmos-3746240/",
+      "released_at": "2026-12-21T10:00:00Z",
+      "publication_url": "https://www.androidauthority.com/spotify-youtube-music-car-poll-results-3749034/",
       "forecasts_count": 1,
       "variants": [
         "mosaic"
@@ -60381,7 +60381,7 @@
       "forecasts": {
         "mosaic": "forecasts/readerpoll-androidauthority-3746348/mosaic.json"
       },
-      "results": null,
+      "results": "results/readerpoll-androidauthority-3746348.json",
       "batches": [
         {
           "batch_id": "readerpoll-androidauthority-3746348__20261214T210751569094Z__s7676",
@@ -60397,7 +60397,33 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "attitude",
+          "scope": "overall",
+          "bucket": "4-6",
+          "questions": 1,
+          "accuracy_sum": 0.974476719,
+          "sums": {
+            "tvd": 0.076569843
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 6,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.31685,
+            "syy": 0.269131381,
+            "sxy": 0.289471553
+          }
+        }
+      ],
+      "series": "readerpoll-androidauthority"
     },
     {
       "target_id": "mkt-umich-ics-2027-01",
@@ -60896,7 +60922,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-22T00:38:40+00:00",
-    "checked_at": "2026-12-22T08:05:36.425461+00:00",
+    "checked_at": "2026-12-22T10:05:52.416869+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,

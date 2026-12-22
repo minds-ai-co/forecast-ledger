@@ -49,7 +49,7 @@
   "charts": {
     "all": {
       "label": "All topics",
-      "surveys": 103,
+      "surveys": 104,
       "target_ids": [
         "at-ec-ipsos-consumer-survey-2026-10",
         "ch-gfsbern-srgtrend-2026-11-04",
@@ -92,6 +92,7 @@
         "readerpoll-aaii-2026-12-02",
         "readerpoll-aaii-2026-12-09",
         "readerpoll-aaii-2026-12-16",
+        "readerpoll-androidauthority-3746348",
         "readerpoll-gamefaqs-10479",
         "readerpoll-gamefaqs-10480",
         "readerpoll-gamefaqs-10481",
@@ -155,7 +156,7 @@
         "us-reuters-ipsos-2026-10-26",
         "us-voter-poll-ssrs-2026"
       ],
-      "counts": "103 surveys; Behaviour 25, Attitude 70, Stated intent 29",
+      "counts": "104 surveys; Behaviour 25, Attitude 71, Stated intent 29",
       "props": {
         "locale": "en-GB",
         "missingValueLabel": "no surveys yet",
@@ -441,7 +442,7 @@
                   "id": "2026-12-21",
                   "x": 20808,
                   "label": "21 Dec",
-                  "value": 0.096623
+                  "value": 0.09643
                 }
               ],
               "emphasis": "primary"
@@ -964,7 +965,7 @@
                   "id": "2026-12-21",
                   "x": 20808,
                   "label": "21 Dec",
-                  "value": 0.067681
+                  "value": 0.067807
                 }
               ]
             },
@@ -3002,11 +3003,12 @@
     },
     "Technology": {
       "label": "Technology",
-      "surveys": 1,
+      "surveys": 2,
       "target_ids": [
-        "eu-eurostat-ict-ai-2026"
+        "eu-eurostat-ict-ai-2026",
+        "readerpoll-androidauthority-3746348"
       ],
-      "counts": "1 survey; Behaviour 1",
+      "counts": "2 surveys; Behaviour 1, Attitude 1",
       "props": {
         "locale": "en-GB",
         "missingValueLabel": "no surveys yet",
@@ -3016,7 +3018,7 @@
           "unit": "number",
           "scaleRange": [
             0,
-            0.04
+            0.12
           ],
           "data": [],
           "series": [
@@ -3029,6 +3031,12 @@
                   "x": 20804,
                   "label": "17 Dec",
                   "value": 0.022933
+                },
+                {
+                  "id": "2026-12-21",
+                  "x": 20808,
+                  "label": "21 Dec",
+                  "value": 0.049752
                 }
               ],
               "emphasis": "primary"
@@ -3042,6 +3050,24 @@
                   "x": 20804,
                   "label": "17 Dec",
                   "value": 0.022933
+                },
+                {
+                  "id": "2026-12-21",
+                  "x": 20808,
+                  "label": "21 Dec",
+                  "value": 0.022933
+                }
+              ]
+            },
+            {
+              "id": "attitude",
+              "label": "Attitude",
+              "data": [
+                {
+                  "id": "2026-12-21",
+                  "x": 20808,
+                  "label": "21 Dec",
+                  "value": 0.07657
                 }
               ]
             }
