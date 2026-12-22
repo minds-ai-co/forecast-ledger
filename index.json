@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-22T00:55:05Z",
+  "as_of": "2026-12-22T01:09:56Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-22T00:55:02Z",
-  "chain_head_sha256": "c81a9760d813e8daf9f6b4c7814bacb52cc310317be2629aa930df33f5dcc999",
+  "latest_event_at": "2026-12-22T01:09:39Z",
+  "chain_head_sha256": "e3073e4858343e70a9a759f57fb91d7012e5145df626930d45b79a940b85f3b4",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 521,
+    "targets": 526,
     "targets_scored": 112,
-    "targets_pending": 327,
+    "targets_pending": 332,
     "targets_not_scoreable": 82,
-    "entries": 8277,
-    "batches": 987,
+    "entries": 8282,
+    "batches": 992,
     "entries_scored": 2725,
-    "entries_pending": 5200,
+    "entries_pending": 5205,
     "entries_not_scoreable": 352,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3118,
+    "forecasts_locked": 3123,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 6531,
+    "attitude": 6536,
     "stated_intent": 910,
     "behaviour": 836
   },
@@ -59790,6 +59790,346 @@
       ]
     },
     {
+      "target_id": "readerpoll-yahoo-jp-79957",
+      "survey": "Yahoo! News Japan poll",
+      "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yahoo-news-japan.png",
+          "alt": "Yahoo! News Japan",
+          "width": 412,
+          "height": 68
+        }
+      ],
+      "display": {
+        "label": "Yahoo! News Japan Poll",
+        "country": "Japan",
+        "country_code": "jp",
+        "topic": "Society",
+        "source": "Yahoo! News Japan",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-12-22",
+        "composition": [],
+        "subgroups": [],
+        "label": "Yahoo! News Japan readers"
+      },
+      "wave": "Poll 79957, opened 2026-12-22",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-28T15:00:00Z",
+      "first_lock_utc": "2026-12-22T01:07:37Z",
+      "released_at": null,
+      "publication_url": "https://news.yahoo.co.jp/polls/79957",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-yahoo-jp-79957/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-yahoo-jp-79957__20261222T010737251328Z__s8627",
+          "locked_at": "2026-12-22T01:07:37Z",
+          "entries": 1,
+          "merkle_root": "3dc2fa1ac7a2f152d4389ac868a5d2d6ebb388b3657e5cf797ec0bb0956fd597",
+          "manifest": "proofs/batches/readerpoll-yahoo-jp-79957__20261222T010737251328Z__s8627.json",
+          "manifest_sha256": "24e437c431028688ee31cb398a243990de875c54c98387d7a203703a315d10ee",
+          "ots_proof": "proofs/batches/readerpoll-yahoo-jp-79957__20261222T010737251328Z__s8627.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "readerpoll-yahoo-jp-79960",
+      "survey": "Yahoo! News Japan poll",
+      "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yahoo-news-japan.png",
+          "alt": "Yahoo! News Japan",
+          "width": 412,
+          "height": 68
+        }
+      ],
+      "display": {
+        "label": "Yahoo! News Japan Poll",
+        "country": "Japan",
+        "country_code": "jp",
+        "topic": "Society",
+        "source": "Yahoo! News Japan",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-12-22",
+        "composition": [],
+        "subgroups": [],
+        "label": "Yahoo! News Japan readers"
+      },
+      "wave": "Poll 79960, opened 2026-12-22",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-28T15:00:00Z",
+      "first_lock_utc": "2026-12-22T01:08:16Z",
+      "released_at": null,
+      "publication_url": "https://news.yahoo.co.jp/polls/79960",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-yahoo-jp-79960/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-yahoo-jp-79960__20261222T010816938176Z__s8628",
+          "locked_at": "2026-12-22T01:08:16Z",
+          "entries": 1,
+          "merkle_root": "d50ad78d42e8bf1968a37b7430233772a22b45f5e590049ebade35bb67fe9306",
+          "manifest": "proofs/batches/readerpoll-yahoo-jp-79960__20261222T010816938176Z__s8628.json",
+          "manifest_sha256": "19ce106be3dec57fffd916d02ada0fcf7056e43f9f599b595717de7c240d0262",
+          "ots_proof": "proofs/batches/readerpoll-yahoo-jp-79960__20261222T010816938176Z__s8628.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "readerpoll-yahoo-jp-79963",
+      "survey": "Yahoo! News Japan poll",
+      "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yahoo-news-japan.png",
+          "alt": "Yahoo! News Japan",
+          "width": 412,
+          "height": 68
+        }
+      ],
+      "display": {
+        "label": "Yahoo! News Japan Poll",
+        "country": "Japan",
+        "country_code": "jp",
+        "topic": "Society",
+        "source": "Yahoo! News Japan",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-12-22",
+        "composition": [],
+        "subgroups": [],
+        "label": "Yahoo! News Japan readers"
+      },
+      "wave": "Poll 79963, opened 2026-12-22",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-28T15:00:00Z",
+      "first_lock_utc": "2026-12-22T01:08:54Z",
+      "released_at": null,
+      "publication_url": "https://news.yahoo.co.jp/polls/79963",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-yahoo-jp-79963/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-yahoo-jp-79963__20261222T010854479351Z__s8629",
+          "locked_at": "2026-12-22T01:08:54Z",
+          "entries": 1,
+          "merkle_root": "ea9043a87c8ae29796a83beaeb4e0b3fd9a19ec776e553c2e7ba6a96595ae72f",
+          "manifest": "proofs/batches/readerpoll-yahoo-jp-79963__20261222T010854479351Z__s8629.json",
+          "manifest_sha256": "e94a51e2cf3a536559e7cd5206045aad170e6a2215ad29e3736e7380ca0d971b",
+          "ots_proof": "proofs/batches/readerpoll-yahoo-jp-79963__20261222T010854479351Z__s8629.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "readerpoll-yahoo-jp-79966",
+      "survey": "Yahoo! News Japan poll",
+      "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yahoo-news-japan.png",
+          "alt": "Yahoo! News Japan",
+          "width": 412,
+          "height": 68
+        }
+      ],
+      "display": {
+        "label": "Yahoo! News Japan Poll",
+        "country": "Japan",
+        "country_code": "jp",
+        "topic": "Society",
+        "source": "Yahoo! News Japan",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-12-22",
+        "composition": [],
+        "subgroups": [],
+        "label": "Yahoo! News Japan readers"
+      },
+      "wave": "Poll 79966, opened 2026-12-22",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-28T15:00:00Z",
+      "first_lock_utc": "2026-12-22T01:09:17Z",
+      "released_at": null,
+      "publication_url": "https://news.yahoo.co.jp/polls/79966",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-yahoo-jp-79966/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-yahoo-jp-79966__20261222T010917419207Z__s8630",
+          "locked_at": "2026-12-22T01:09:17Z",
+          "entries": 1,
+          "merkle_root": "0e92af61fd2a93782cec93b4e293377e647b7fae53bb05c79eec6aff3cca46d5",
+          "manifest": "proofs/batches/readerpoll-yahoo-jp-79966__20261222T010917419207Z__s8630.json",
+          "manifest_sha256": "f340371762ac4bd170ff9a4dc6e116cd97840ab31ed47cfe438f458ddfcc984a",
+          "ots_proof": "proofs/batches/readerpoll-yahoo-jp-79966__20261222T010917419207Z__s8630.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "readerpoll-yahoo-jp-79969",
+      "survey": "Yahoo! News Japan poll",
+      "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yahoo-news-japan.png",
+          "alt": "Yahoo! News Japan",
+          "width": 412,
+          "height": 68
+        }
+      ],
+      "display": {
+        "label": "Yahoo! News Japan Poll",
+        "country": "Japan",
+        "country_code": "jp",
+        "topic": "Society",
+        "source": "Yahoo! News Japan",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-12-22",
+        "composition": [],
+        "subgroups": [],
+        "label": "Yahoo! News Japan readers"
+      },
+      "wave": "Poll 79969, opened 2026-12-22",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-28T15:00:00Z",
+      "first_lock_utc": "2026-12-22T01:09:39Z",
+      "released_at": null,
+      "publication_url": "https://news.yahoo.co.jp/polls/79969",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-yahoo-jp-79969/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-yahoo-jp-79969__20261222T010939936850Z__s8631",
+          "locked_at": "2026-12-22T01:09:39Z",
+          "entries": 1,
+          "merkle_root": "4958912ca16567cf8027cc6f7c0444d92db22a9cba78cc2c8c149be1d55150e5",
+          "manifest": "proofs/batches/readerpoll-yahoo-jp-79969__20261222T010939936850Z__s8631.json",
+          "manifest_sha256": "039b88a2c091d141532671ac078c1e96f808065823e8bba071e7cf0c364c28d9",
+          "ots_proof": "proofs/batches/readerpoll-yahoo-jp-79969__20261222T010939936850Z__s8631.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-androidauthority-3743805",
       "survey": "Android Authority reader poll",
       "publisher": "Android Authority",
@@ -60421,8 +60761,8 @@
   "arena": {
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
-    "source_generated_at": "2026-12-21T15:15:28+00:00",
-    "checked_at": "2026-12-22T00:05:05.848824+00:00",
+    "source_generated_at": "2026-12-22T00:38:40+00:00",
+    "checked_at": "2026-12-22T01:05:26.921448+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,
