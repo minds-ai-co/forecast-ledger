@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "b425e3ed9cd5d8c858a278e7af462552d6ba49af6c9091a154d5ff1532bb1781",
       "seq": 7680,
       "batch_id": "readerpoll-yahoo-jp-79309__20261215T010933173193Z__s7680",
-      "locked_at": "2026-12-15T01:09:33Z"
+      "locked_at": "2026-12-15T01:09:33Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "年賀状の準備、どのように進めますか？",
+        "type": "categorical",
+        "options": [
+          "年賀状引き受け12/20から 注意を（Yahoo!ニュース）\n年賀状は準備しない",
+          "期限を意識して計画的に進める",
+          "直前にまとめて用意する",
+          "引受日を確認して早めに用意する",
+          "その他/分からない"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.72,
+        0.105,
+        0.095,
+        0.060000000000000005,
+        0.02
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

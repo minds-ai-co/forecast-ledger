@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "75deec2653502f9783afb85846f51baa4917874089de7cdce43ae5911461a955",
       "seq": 7677,
       "batch_id": "readerpoll-yahoo-jp-79300__20261215T010757913902Z__s7677",
-      "locked_at": "2026-12-15T01:07:57Z"
+      "locked_at": "2026-12-15T01:07:57Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "映画「1リットルの涙」、何に最も期待しますか？",
+        "type": "categorical",
+        "options": [
+          "その他/分からない",
+          "作品が伝えるメッセージ",
+          "新キャストの演技や存在感",
+          "物語の描き方や演出",
+          "登場人物同士の掛け合い"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.53,
+        0.2,
+        0.14,
+        0.095,
+        0.035
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

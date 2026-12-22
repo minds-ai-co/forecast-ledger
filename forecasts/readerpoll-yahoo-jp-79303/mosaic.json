@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "8706e8d28276f47f97dbf30073c22150d9007a99de75f5c56a1d68d53dea71a6",
       "seq": 7678,
       "batch_id": "readerpoll-yahoo-jp-79303__20261215T010829418716Z__s7678",
-      "locked_at": "2026-12-15T01:08:29Z"
+      "locked_at": "2026-12-15T01:08:29Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "「VIVANT」の何に最も魅力を感じますか？",
+        "type": "categorical",
+        "options": [
+          "その他/分からない",
+          "先が読めないストーリー展開",
+          "俳優陣の演技や掛け合い",
+          "考察を楽しめる謎の多さ",
+          "迫力ある映像やスケール感"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.135,
+        0.34,
+        0.21500000000000002,
+        0.13,
+        0.18
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
