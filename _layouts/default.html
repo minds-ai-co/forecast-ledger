@@ -6,7 +6,7 @@
 <meta name="forecast-ledger-version" content="eff5efde7493e60f">
 <title>{{ site.title }}</title>
 <meta name="description" content="{{ site.description }}">
-{% if page.robots %}<meta name="robots" content="{{ page.robots }}">{% endif %}
+{% if page.robots %}<meta name="robots" content="{{ page.robots }}">{% else %}<link rel="canonical" href="https://forecasts.getminds.ai/">{% endif %}
 <link rel="icon" href="{{ '/assets/favicon-light.svg' | relative_url }}" type="image/svg+xml">
 <link rel="stylesheet" href="{{ '/assets/css/minds.css' | relative_url }}?v=eff5efde7493e60f">
 <script type="module" src="{{ '/assets/js/timeline.js' | relative_url }}?v=eff5efde7493e60f"></script>
