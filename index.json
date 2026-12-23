@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-23T09:22:43Z",
+  "as_of": "2026-12-23T12:08:06Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-23T09:21:11Z",
-  "chain_head_sha256": "ba10173d91537fab72822e8ad83ac0e93828d7769fe8f0fbbbbe2cff79f39b4d",
+  "latest_event_at": "2026-12-23T12:07:46Z",
+  "chain_head_sha256": "cce35e7b0805baf2f02f8ebe28ce7ad9e80666baa4703afd12f556fe6f2e0c24",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 535,
+    "targets": 536,
     "targets_scored": 120,
-    "targets_pending": 328,
+    "targets_pending": 329,
     "targets_not_scoreable": 87,
-    "entries": 8320,
-    "batches": 1003,
+    "entries": 8321,
+    "batches": 1004,
     "entries_scored": 3181,
-    "entries_pending": 4764,
+    "entries_pending": 4765,
     "entries_not_scoreable": 375,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3141,
+    "forecasts_locked": 3142,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 6571,
+    "attitude": 6572,
     "stated_intent": 913,
     "behaviour": 836
   },
@@ -61174,6 +61174,74 @@
       ]
     },
     {
+      "target_id": "readerpoll-minutos20-8000",
+      "survey": "20minutos reader poll",
+      "publisher": "20minutos",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/20minutos.png",
+          "alt": "20minutos",
+          "width": 192,
+          "height": 192
+        }
+      ],
+      "display": {
+        "label": "20minutos Reader Poll",
+        "country": "Spain",
+        "country_code": "es",
+        "topic": "Society",
+        "source": "20minutos",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "20minutos readers voting in its online polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-12-23",
+        "composition": [],
+        "subgroups": [],
+        "label": "20minutos readers"
+      },
+      "wave": "Poll 8000, opened 2026-12-23",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-30T10:25:00Z",
+      "first_lock_utc": "2026-12-23T12:07:46Z",
+      "released_at": null,
+      "publication_url": "https://www.20minutos.es/television/estas-acuerdo-con-que-espana-renuncie-nuevo-eurovision_8000_7.html",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-minutos20-8000/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-minutos20-8000__20261223T120746159527Z__s8670",
+          "locked_at": "2026-12-23T12:07:46Z",
+          "entries": 1,
+          "merkle_root": "b99da18454ebc5377eb5689a962a801506a613c95b88cd61494e0021767d3ebf",
+          "manifest": "proofs/batches/readerpoll-minutos20-8000__20261223T120746159527Z__s8670.json",
+          "manifest_sha256": "7d2c187983b68e8de3ffd40155b204aee8c718acdbed978df951da8be0055499",
+          "ots_proof": "proofs/batches/readerpoll-minutos20-8000__20261223T120746159527Z__s8670.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-androidauthority-3746348",
       "survey": "Android Authority reader poll",
       "publisher": "Android Authority",
@@ -61832,7 +61900,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-23T06:05:19+00:00",
-    "checked_at": "2026-12-23T09:05:05.671593+00:00",
+    "checked_at": "2026-12-23T12:05:12.677755+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,
