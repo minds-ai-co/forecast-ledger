@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-23T09:10:43Z",
+  "as_of": "2026-12-23T09:21:51Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-23T09:07:49Z",
+  "latest_event_at": "2026-12-23T09:21:11Z",
   "chain_head_sha256": "ba10173d91537fab72822e8ad83ac0e93828d7769fe8f0fbbbbe2cff79f39b4d",
   "proof_only_entries": 350,
   "counts": {
     "targets": 535,
-    "targets_scored": 119,
-    "targets_pending": 329,
+    "targets_scored": 120,
+    "targets_pending": 328,
     "targets_not_scoreable": 87,
     "entries": 8320,
     "batches": 1003,
-    "entries_scored": 2821,
-    "entries_pending": 5124,
+    "entries_scored": 3181,
+    "entries_pending": 4764,
     "entries_not_scoreable": 375,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -62,11 +62,11 @@
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
-      "surveys": 107,
-      "questions": 260,
-      "tvd": 0.063123,
-      "mae_pp": 2.009978,
-      "pearson_r": 0.960661,
+      "surveys": 108,
+      "questions": 266,
+      "tvd": 0.062046,
+      "mae_pp": 1.986136,
+      "pearson_r": 0.961539,
       "ordinal_questions": 108,
       "wasserstein": 0.017179
     },
@@ -84,30 +84,30 @@
       "pairs_total": 19
     },
     "locked_before_fieldwork": {
-      "surveys": 45,
-      "questions": 117,
-      "tvd": 0.060951,
-      "mae_pp": 1.754862,
-      "pearson_r": 0.954312,
+      "surveys": 46,
+      "questions": 123,
+      "tvd": 0.058728,
+      "mae_pp": 1.715746,
+      "pearson_r": 0.956217,
       "ordinal_questions": 30,
       "wasserstein": 0.019681
     },
     "by_evidence_type": {
       "attitude": {
-        "surveys": 73,
-        "questions": 183,
-        "tvd": 0.046258,
-        "mae_pp": 1.948371,
-        "pearson_r": 0.982598,
+        "surveys": 74,
+        "questions": 188,
+        "tvd": 0.045376,
+        "mae_pp": 1.923414,
+        "pearson_r": 0.983079,
         "ordinal_questions": 95,
         "wasserstein": 0.016709
       },
       "stated_intent": {
-        "surveys": 29,
-        "questions": 40,
-        "tvd": 0.026384,
-        "mae_pp": 0.910056,
-        "pearson_r": 0.994208,
+        "surveys": 30,
+        "questions": 41,
+        "tvd": 0.026392,
+        "mae_pp": 0.90415,
+        "pearson_r": 0.994258,
         "ordinal_questions": 11,
         "wasserstein": 0.02374
       },
@@ -126,11 +126,11 @@
         "label": "Additional research forecast 1",
         "forecasts_locked": 2439,
         "scored": {
-          "surveys": 50,
-          "questions": 195,
-          "tvd": 0.101562,
-          "mae_pp": 4.352149,
-          "pearson_r": 0.943506,
+          "surveys": 51,
+          "questions": 201,
+          "tvd": 0.100755,
+          "mae_pp": 4.405143,
+          "pearson_r": 0.944011,
           "ordinal_questions": 109,
           "wasserstein": 0.04913
         }
@@ -178,11 +178,11 @@
         "label": "Additional research forecast 3",
         "forecasts_locked": 988,
         "scored": {
-          "surveys": 11,
-          "questions": 70,
-          "tvd": 0.054975,
-          "mae_pp": 2.495799,
-          "pearson_r": 0.984986,
+          "surveys": 12,
+          "questions": 76,
+          "tvd": 0.053866,
+          "mae_pp": 2.56071,
+          "pearson_r": 0.985286,
           "ordinal_questions": 47,
           "wasserstein": 0.025663
         }
@@ -246,17 +246,17 @@
       }
     },
     "approximation": {
-      "value": 0.958096,
+      "value": 0.958102,
       "series": 69,
-      "surveys": 119,
-      "questions": 272,
+      "surveys": 120,
+      "questions": 278,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
-      "value": 0.97919,
+      "value": 0.979236,
       "series": 11,
-      "surveys": 19,
-      "questions": 759,
+      "surveys": 20,
+      "questions": 873,
       "weighting": "each series weighted equally; questions averaged within a series"
     }
   },
@@ -278,10 +278,10 @@
     "attitude": {
       "research-1": {
         "overall": {
-          "n": 187,
-          "n_distribution": 187,
-          "tvd": 0.128758,
-          "mae_pp": 5.0146,
+          "n": 192,
+          "n_distribution": 192,
+          "tvd": 0.127436,
+          "mae_pp": 5.068039,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -289,16 +289,16 @@
           }
         },
         "subgroups": {
-          "n": 425,
-          "n_distribution": 425,
-          "tvd": 0.10509,
-          "mae_pp": 7.068816
+          "n": 520,
+          "n_distribution": 520,
+          "tvd": 0.103288,
+          "mae_pp": 7.35962
         },
         "all": {
-          "n": 612,
-          "n_distribution": 612,
-          "tvd": 0.112322,
-          "mae_pp": 6.441139,
+          "n": 712,
+          "n_distribution": 712,
+          "tvd": 0.1098,
+          "mae_pp": 6.741666,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -308,10 +308,10 @@
       },
       "mosaic": {
         "overall": {
-          "n": 151,
-          "n_distribution": 151,
-          "tvd": 0.071762,
-          "mae_pp": 2.318208,
+          "n": 156,
+          "n_distribution": 156,
+          "tvd": 0.069881,
+          "mae_pp": 2.276278,
           "numeric": {
             "n": 8,
             "abs_error": 0.763328,
@@ -319,16 +319,16 @@
           }
         },
         "subgroups": {
-          "n": 520,
-          "n_distribution": 520,
-          "tvd": 0.036869,
-          "mae_pp": 2.432558
+          "n": 615,
+          "n_distribution": 615,
+          "tvd": 0.03534,
+          "mae_pp": 2.421422
         },
         "all": {
-          "n": 671,
-          "n_distribution": 671,
-          "tvd": 0.044721,
-          "mae_pp": 2.406825,
+          "n": 771,
+          "n_distribution": 771,
+          "tvd": 0.042329,
+          "mae_pp": 2.392055,
           "numeric": {
             "n": 8,
             "abs_error": 0.763328,
@@ -368,22 +368,22 @@
       },
       "research-3": {
         "overall": {
-          "n": 58,
-          "n_distribution": 58,
-          "tvd": 0.053948,
-          "mae_pp": 2.471844
+          "n": 63,
+          "n_distribution": 63,
+          "tvd": 0.053004,
+          "mae_pp": 2.57765
         },
         "subgroups": {
-          "n": 240,
-          "n_distribution": 240,
-          "tvd": 0.059068,
-          "mae_pp": 4.434197
+          "n": 335,
+          "n_distribution": 335,
+          "tvd": 0.057353,
+          "mae_pp": 4.551237
         },
         "all": {
-          "n": 298,
-          "n_distribution": 298,
-          "tvd": 0.058071,
-          "mae_pp": 4.052262
+          "n": 398,
+          "n_distribution": 398,
+          "tvd": 0.056665,
+          "mae_pp": 4.238835
         }
       },
       "research-5": {
@@ -480,42 +480,42 @@
     "stated_intent": {
       "research-1": {
         "overall": {
-          "n": 38,
-          "n_distribution": 38,
-          "tvd": 0.079295,
-          "mae_pp": 3.087021
+          "n": 39,
+          "n_distribution": 39,
+          "tvd": 0.07873,
+          "mae_pp": 3.044569
         },
         "subgroups": {
-          "n": 104,
-          "n_distribution": 104,
-          "tvd": 0.169798,
-          "mae_pp": 9.344208
+          "n": 123,
+          "n_distribution": 123,
+          "tvd": 0.158569,
+          "mae_pp": 8.275801
         },
         "all": {
-          "n": 142,
-          "n_distribution": 142,
-          "tvd": 0.145579,
-          "mae_pp": 7.66975
+          "n": 162,
+          "n_distribution": 162,
+          "tvd": 0.139349,
+          "mae_pp": 7.01643
         }
       },
       "mosaic": {
         "overall": {
-          "n": 40,
-          "n_distribution": 40,
-          "tvd": 0.026384,
-          "mae_pp": 0.910056
+          "n": 41,
+          "n_distribution": 41,
+          "tvd": 0.026392,
+          "mae_pp": 0.90415
         },
         "subgroups": {
-          "n": 127,
-          "n_distribution": 127,
-          "tvd": 0.04812,
-          "mae_pp": 1.772297
+          "n": 146,
+          "n_distribution": 146,
+          "tvd": 0.048812,
+          "mae_pp": 1.715505
         },
         "all": {
-          "n": 167,
-          "n_distribution": 167,
-          "tvd": 0.042914,
-          "mae_pp": 1.565772
+          "n": 187,
+          "n_distribution": 187,
+          "tvd": 0.043896,
+          "mae_pp": 1.537614
         }
       },
       "research-4e71fe": {
@@ -550,22 +550,22 @@
       },
       "research-3": {
         "overall": {
-          "n": 11,
-          "n_distribution": 11,
-          "tvd": 0.056115,
-          "mae_pp": 2.230821
+          "n": 12,
+          "n_distribution": 12,
+          "tvd": 0.054382,
+          "mae_pp": 2.1185
         },
         "subgroups": {
-          "n": 62,
-          "n_distribution": 62,
-          "tvd": 0.094237,
-          "mae_pp": 4.620124
+          "n": 81,
+          "n_distribution": 81,
+          "tvd": 0.0882,
+          "mae_pp": 3.938082
         },
         "all": {
-          "n": 73,
-          "n_distribution": 73,
-          "tvd": 0.088493,
-          "mae_pp": 4.260092
+          "n": 93,
+          "n_distribution": 93,
+          "tvd": 0.083836,
+          "mae_pp": 3.703297
         }
       },
       "research-5": {
@@ -55375,9 +55375,9 @@
         "label": "GB adults"
       },
       "wave": "Weekly wave expected 20-21 December 2026 (B0: 13-14 December 2026, the latest published wave at build time)",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "pre_fieldwork",
       "evidence_types": [
@@ -55386,8 +55386,8 @@
       ],
       "cutoff_utc": "2026-12-19T18:00:00Z",
       "first_lock_utc": "2026-12-19T12:15:11Z",
-      "released_at": null,
-      "publication_url": "https://yougov.com/en-gb/trackers/government-approval",
+      "released_at": "2026-12-23T09:20:07Z",
+      "publication_url": "https://api-test.yougov.com/public-data/v5/uk/trackers/government-approval/download/",
       "forecasts_count": 360,
       "variants": [
         "research-1",
@@ -55399,7 +55399,7 @@
         "mosaic": "forecasts/gb-yougov-trackers-2026-12-20/mosaic.json",
         "research-3": "forecasts/gb-yougov-trackers-2026-12-20/research-3.json"
       },
-      "results": null,
+      "results": "results/gb-yougov-trackers-2026-12-20.json",
       "batches": [
         {
           "batch_id": "gb-yougov-trackers-2026-12-20__anchored3__20261219T121511943797Z__s8233",
@@ -55443,7 +55443,102 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "attitude",
+          "scope": "overall",
+          "bucket": "2-3",
+          "questions": 5,
+          "accuracy_sum": 4.9495,
+          "sums": {
+            "tvd": 0.0655
+          },
+          "counts": {
+            "tvd": 5
+          },
+          "pearson": {
+            "n": 11,
+            "sx": 5.0,
+            "sy": 5.0,
+            "sxx": 2.5535905,
+            "syy": 2.577,
+            "sxy": 2.56348
+          }
+        },
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "stated_intent",
+          "scope": "overall",
+          "bucket": "7+",
+          "questions": 1,
+          "accuracy_sum": 0.993321,
+          "sums": {
+            "tvd": 0.026716
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 8,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.1869885,
+            "syy": 0.190503485,
+            "sxy": 0.188534224
+          }
+        },
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "attitude",
+          "scope": "subgroup",
+          "bucket": "2-3",
+          "questions": 95,
+          "accuracy_sum": 92.757553322,
+          "sums": {
+            "tvd": 2.562670016
+          },
+          "counts": {
+            "tvd": 95
+          },
+          "pearson": {
+            "n": 209,
+            "sx": 95.0,
+            "sy": 95.0,
+            "sxx": 49.7289945,
+            "syy": 50.331391618,
+            "sxy": 49.930924916
+          }
+        },
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "stated_intent",
+          "scope": "subgroup",
+          "bucket": "7+",
+          "questions": 19,
+          "accuracy_sum": 18.746180755,
+          "sums": {
+            "tvd": 1.015276979
+          },
+          "counts": {
+            "tvd": 19
+          },
+          "pearson": {
+            "n": 152,
+            "sx": 19.0,
+            "sy": 19.0,
+            "sxx": 4.81081,
+            "syy": 4.724151512,
+            "sxy": 4.739591463
+          }
+        }
+      ],
+      "series": "gb-yougov-trackers"
     },
     {
       "target_id": "global-worldwide-gross-wikipedia-the-angry-birds-movie-3-2027-01-11",
