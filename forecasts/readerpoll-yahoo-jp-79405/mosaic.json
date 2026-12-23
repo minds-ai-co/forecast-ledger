@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,39 @@
       "entry_sha256": "b1a5fe56573cde52af5086ace73a549616ab159f8f2677c1aa29466f52cfa4e2",
       "seq": 7684,
       "batch_id": "readerpoll-yahoo-jp-79405__20261216T010803441816Z__s7684",
-      "locked_at": "2026-12-16T01:08:03Z"
+      "locked_at": "2026-12-16T01:08:03Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "四ツ谷駅の「除草ヤギ」、知っていましたか？",
+        "type": "categorical",
+        "options": [
+          "実際に見に行った",
+          "駅で偶然見かけた",
+          "SNSなどで知っていた",
+          "知らなかったが、見に行ってみたい",
+          "今回初めて知った",
+          "その他/分からない"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.02,
+        0.030000000000000002,
+        0.175,
+        0.195,
+        0.5625,
+        0.0175
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

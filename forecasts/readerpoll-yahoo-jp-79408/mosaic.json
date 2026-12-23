@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "3a9bf1037f2be7d8ac4ab4c0fee4e882386a15a1256c3261f9e63248c97026a2",
       "seq": 7685,
       "batch_id": "readerpoll-yahoo-jp-79408__20261216T010837731052Z__s7685",
-      "locked_at": "2026-12-16T01:08:37Z"
+      "locked_at": "2026-12-16T01:08:37Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "『ろくでなしBLUES』外伝連載、どのように受け止めましたか？",
+        "type": "categorical",
+        "options": [
+          "懐かしくうれしい気持ち",
+          "その他/分からない",
+          "とても楽しみになった",
+          "読んでみたいと感じた",
+          "本編を読み返したくなった"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.355,
+        0.15,
+        0.16,
+        0.19,
+        0.14500000000000002
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "47f4a7c1fe82ef8f13f8980317d84cffc0a4a8c0afdeb0a3cefa27be91668bd9",
       "seq": 7687,
       "batch_id": "readerpoll-yahoo-jp-79414__20261216T010928008554Z__s7687",
-      "locked_at": "2026-12-16T01:09:28Z"
+      "locked_at": "2026-12-16T01:09:28Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "野球に対して、どのような印象を持っていますか？",
+        "type": "categorical",
+        "options": [
+          "野球の競技人口が減少 募る危機感（Yahoo!ニュース）\n親しみやすい国民的な競技",
+          "あまり身近に感じない競技",
+          "その他/分からない",
+          "チームワークが学べる競技",
+          "始めるハードルが高い競技"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.19,
+        0.11,
+        0.035,
+        0.07,
+        0.595
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

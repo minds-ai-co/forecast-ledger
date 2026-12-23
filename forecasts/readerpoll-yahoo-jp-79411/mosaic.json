@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "041d1149a60077bfbe1cefa45a87187e470e06e86cfa77c56c41cba78499862d",
       "seq": 7686,
       "batch_id": "readerpoll-yahoo-jp-79411__20261216T010859272179Z__s7686",
-      "locked_at": "2026-12-16T01:08:59Z"
+      "locked_at": "2026-12-16T01:08:59Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "満員でバスに乗れなかった経験、ありますか？",
+        "type": "categorical",
+        "options": [
+          "何度も経験がある",
+          "1〜2回ほどある",
+          "見かけたことはある",
+          "経験はない",
+          "その他/分からない"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.3675,
+        0.27249999999999996,
+        0.0875,
+        0.2525,
+        0.02
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
