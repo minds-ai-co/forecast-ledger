@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "GameFAQs Poll of the Day voters (self-selected one-click online poll; no published composition)",
     "n": null,
@@ -19,7 +19,41 @@
       "entry_sha256": "9ad38f0b228ea514ca382fddc86d7e0fe5beed641a291c8aeeec32014ef394c9",
       "seq": 8632,
       "batch_id": "readerpoll-gamefaqs-10505__20261222T050727323719Z__s8632",
-      "locked_at": "2026-12-22T05:07:27Z"
+      "locked_at": "2026-12-22T05:07:27Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "Do you have Christmas lights on your home?",
+        "type": "categorical",
+        "options": [
+          "Yes, it's an amazing display of light and sound",
+          "Yes, we've got a pretty nice display",
+          "Yes, with just the basics",
+          "No, because I live in an apartment/condo/dorm",
+          "No, it's just too much work each year",
+          "No, but nobody puts up lights where I live",
+          "No, we don't celebrate Christmas"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.0165,
+        0.0835,
+        0.215,
+        0.1875,
+        0.305,
+        0.0625,
+        0.13
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
