@@ -1,20 +1,20 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-24T08:15:01Z",
+  "as_of": "2026-12-24T11:08:33Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-24T07:07:44Z",
-  "chain_head_sha256": "98c4772950943630bff7fc4807c57457be418aad0651d2a2f6b209458950a885",
+  "latest_event_at": "2026-12-24T11:08:27Z",
+  "chain_head_sha256": "1b9c4a861459a3dc95b234d7aa04c19245a492aeca98167779e115217bcafcd3",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 543,
-    "targets_scored": 121,
-    "targets_pending": 330,
-    "targets_not_scoreable": 92,
-    "entries": 8328,
-    "batches": 1011,
-    "entries_scored": 3182,
-    "entries_pending": 4766,
-    "entries_not_scoreable": 380,
+    "targets": 544,
+    "targets_scored": 122,
+    "targets_pending": 329,
+    "targets_not_scoreable": 93,
+    "entries": 8329,
+    "batches": 1012,
+    "entries_scored": 3183,
+    "entries_pending": 4765,
+    "entries_not_scoreable": 381,
     "entries_refused": 0,
     "entries_superseded": 0
   },
@@ -58,15 +58,15 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3149,
+    "forecasts_locked": 3150,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
-      "surveys": 109,
-      "questions": 267,
-      "tvd": 0.062115,
-      "mae_pp": 1.988735,
-      "pearson_r": 0.961539,
+      "surveys": 110,
+      "questions": 268,
+      "tvd": 0.062211,
+      "mae_pp": 2.003163,
+      "pearson_r": 0.961487,
       "ordinal_questions": 108,
       "wasserstein": 0.017179
     },
@@ -94,11 +94,11 @@
     },
     "by_evidence_type": {
       "attitude": {
-        "surveys": 75,
-        "questions": 189,
-        "tvd": 0.045561,
-        "mae_pp": 1.927417,
-        "pearson_r": 0.983023,
+        "surveys": 76,
+        "questions": 190,
+        "tvd": 0.045784,
+        "mae_pp": 1.948091,
+        "pearson_r": 0.982865,
         "ordinal_questions": 95,
         "wasserstein": 0.016709
       },
@@ -246,10 +246,10 @@
       }
     },
     "approximation": {
-      "value": 0.958106,
+      "value": 0.958039,
       "series": 69,
-      "surveys": 121,
-      "questions": 279,
+      "surveys": 122,
+      "questions": 280,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 6579,
+    "attitude": 6580,
     "stated_intent": 913,
     "behaviour": 836
   },
@@ -278,10 +278,10 @@
     "attitude": {
       "research-1": {
         "overall": {
-          "n": 193,
-          "n_distribution": 193,
-          "tvd": 0.127192,
-          "mae_pp": 5.055666,
+          "n": 194,
+          "n_distribution": 194,
+          "tvd": 0.126989,
+          "mae_pp": 5.059788,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -295,10 +295,10 @@
           "mae_pp": 7.35962
         },
         "all": {
-          "n": 713,
-          "n_distribution": 713,
-          "tvd": 0.109758,
-          "mae_pp": 6.735969,
+          "n": 714,
+          "n_distribution": 714,
+          "tvd": 0.109728,
+          "mae_pp": 6.734736,
           "numeric": {
             "n": 8,
             "abs_error": 1.28575,
@@ -58378,9 +58378,9 @@
         "label": "AAII members"
       },
       "wave": "Week ending 2026-12-23, opened 2026-12-17",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -58388,8 +58388,8 @@
       ],
       "cutoff_utc": "2026-12-24T04:59:00Z",
       "first_lock_utc": "2026-12-17T06:07:28Z",
-      "released_at": null,
-      "publication_url": "https://www.aaii.com/sentimentsurvey",
+      "released_at": "2026-12-24T04:59:00Z",
+      "publication_url": "https://www.aaii.com/sentimentsurvey/sent_results",
       "forecasts_count": 1,
       "variants": [
         "mosaic"
@@ -58397,7 +58397,7 @@
       "forecasts": {
         "mosaic": "forecasts/readerpoll-aaii-2026-12-23/mosaic.json"
       },
-      "results": null,
+      "results": "results/readerpoll-aaii-2026-12-23.json",
       "batches": [
         {
           "batch_id": "readerpoll-aaii-2026-12-23__20261217T060728596571Z__s7986",
@@ -58413,7 +58413,33 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "attitude",
+          "scope": "overall",
+          "bucket": "2-3",
+          "questions": 1,
+          "accuracy_sum": 0.941445554,
+          "sums": {
+            "tvd": 0.087831668
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 3,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.3602235,
+            "syy": 0.34627211,
+            "sxy": 0.347392607
+          }
+        }
+      ],
+      "series": "readerpoll-aaii"
     },
     {
       "target_id": "readerpoll-gamefaqs-10506",
@@ -58540,9 +58566,9 @@
         "label": "Android Authority readers"
       },
       "wave": "Poll 3741662, opened 2026-12-03",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "not_scoreable",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -58550,7 +58576,7 @@
       ],
       "cutoff_utc": "2026-12-24T11:00:58Z",
       "first_lock_utc": "2026-12-03T11:07:59Z",
-      "released_at": null,
+      "released_at": "2026-12-24T11:08:11Z",
       "publication_url": "https://www.androidauthority.com/android-button-navigation-vs-gestures-2026-3741661/",
       "forecasts_count": 1,
       "variants": [
@@ -58559,7 +58585,7 @@
       "forecasts": {
         "mosaic": "forecasts/readerpoll-androidauthority-3741662/mosaic.json"
       },
-      "results": null,
+      "results": "results/readerpoll-androidauthority-3741662.json",
       "batches": [
         {
           "batch_id": "readerpoll-androidauthority-3741662__20261203T110759622998Z__s5898",
@@ -58575,7 +58601,8 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "series": "readerpoll-androidauthority"
     },
     {
       "target_id": "readerpoll-yahoo-jp-78979",
@@ -62183,6 +62210,74 @@
       ]
     },
     {
+      "target_id": "readerpoll-androidauthority-3747628",
+      "survey": "Android Authority reader poll",
+      "publisher": "Android Authority",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/android-authority.png",
+          "alt": "Android Authority",
+          "width": 48,
+          "height": 48
+        }
+      ],
+      "display": {
+        "label": "Android Authority Reader Poll",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Technology",
+        "source": "Android Authority",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Android Authority readers voting in its reader polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-12-24",
+        "composition": [],
+        "subgroups": [],
+        "label": "Android Authority readers"
+      },
+      "wave": "Poll 3747628, opened 2026-12-24",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2027-01-14T11:00:49Z",
+      "first_lock_utc": "2026-12-24T11:08:02Z",
+      "released_at": null,
+      "publication_url": "https://www.androidauthority.com/how-to-check-ai-generated-photos-3747604/",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-androidauthority-3747628/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-androidauthority-3747628__20261224T110802576029Z__s8678",
+          "locked_at": "2026-12-24T11:08:02Z",
+          "entries": 1,
+          "merkle_root": "45b5ae01d7aa5481f669086eab1fa6fa90d825a521a7861e0c69221806ffa750",
+          "manifest": "proofs/batches/readerpoll-androidauthority-3747628__20261224T110802576029Z__s8678.json",
+          "manifest_sha256": "7c5874fe974569450b4d44b2a9de15be851bd75dcfda293ace6f52842deff633",
+          "ots_proof": "proofs/batches/readerpoll-androidauthority-3747628__20261224T110802576029Z__s8678.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-yahoo-jp-79645",
       "survey": "Yahoo! News Japan poll",
       "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
@@ -62407,7 +62502,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-24T06:05:39+00:00",
-    "checked_at": "2026-12-24T08:05:12.443426+00:00",
+    "checked_at": "2026-12-24T11:05:02.202607+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,

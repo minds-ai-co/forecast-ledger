@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Android Authority readers voting in its reader polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,35 @@
       "entry_sha256": "c2bd3e2dedc8356049a2ee1c609b75e95b35883f017bc563dafc432cd5fad9e5",
       "seq": 5898,
       "batch_id": "readerpoll-androidauthority-3741662__20261203T110759622998Z__s5898",
-      "locked_at": "2026-12-03T11:07:59Z"
+      "locked_at": "2026-12-03T11:07:59Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "Which Android navigation method do you use right now?",
+        "type": "categorical",
+        "options": [
+          "Gesture navigation.",
+          "Button navigation.",
+          "Button navigation with some gestures (like One Hand Operation Plus).",
+          "Something else (elaborate in the comments)."
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.5825,
+        0.3225,
+        0.0775,
+        0.0175
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
