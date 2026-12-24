@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-24T01:10:23Z",
+  "as_of": "2026-12-24T01:11:37Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-24T01:10:14Z",
-  "chain_head_sha256": "cc372a4b62d1268572894d5d17da5ed1ca49665203f61db4f2b826f586290d05",
+  "latest_event_at": "2026-12-24T01:11:04Z",
+  "chain_head_sha256": "7a33345ff7588c4403b591fd392964e520cdf50512219e874f0e9911b2234197",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 540,
+    "targets": 541,
     "targets_scored": 120,
-    "targets_pending": 328,
+    "targets_pending": 329,
     "targets_not_scoreable": 92,
-    "entries": 8325,
-    "batches": 1008,
+    "entries": 8326,
+    "batches": 1009,
     "entries_scored": 3181,
-    "entries_pending": 4764,
+    "entries_pending": 4765,
     "entries_not_scoreable": 380,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3146,
+    "forecasts_locked": 3147,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 6576,
+    "attitude": 6577,
     "stated_intent": 913,
     "behaviour": 836
   },
@@ -61510,6 +61510,74 @@
           "manifest": "proofs/batches/readerpoll-yahoo-jp-80221__20261224T011014864050Z__s8674.json",
           "manifest_sha256": "cecbd21a7ac6929ec70daf3ec08541b958410c25c0347d8e0bef0108c74462a9",
           "ots_proof": "proofs/batches/readerpoll-yahoo-jp-80221__20261224T011014864050Z__s8674.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "readerpoll-yahoo-jp-80224",
+      "survey": "Yahoo! News Japan poll",
+      "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yahoo-news-japan.png",
+          "alt": "Yahoo! News Japan",
+          "width": 412,
+          "height": 68
+        }
+      ],
+      "display": {
+        "label": "Yahoo! News Japan Poll",
+        "country": "Japan",
+        "country_code": "jp",
+        "topic": "Society",
+        "source": "Yahoo! News Japan",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-12-24",
+        "composition": [],
+        "subgroups": [],
+        "label": "Yahoo! News Japan readers"
+      },
+      "wave": "Poll 80224, opened 2026-12-24",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-30T15:00:00Z",
+      "first_lock_utc": "2026-12-24T01:11:04Z",
+      "released_at": null,
+      "publication_url": "https://news.yahoo.co.jp/polls/80224",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-yahoo-jp-80224/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-yahoo-jp-80224__20261224T011104109101Z__s8675",
+          "locked_at": "2026-12-24T01:11:04Z",
+          "entries": 1,
+          "merkle_root": "9d2ee7d70f8983032e20ecba3d5ac7e7f52b10e2f8f8f91034ee704e3b14d3c1",
+          "manifest": "proofs/batches/readerpoll-yahoo-jp-80224__20261224T011104109101Z__s8675.json",
+          "manifest_sha256": "3669cc4df09f14ee02f29bc7c994a3b47eb99db82eba4d87c965b39d230bea3c",
+          "ots_proof": "proofs/batches/readerpoll-yahoo-jp-80224__20261224T011104109101Z__s8675.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
