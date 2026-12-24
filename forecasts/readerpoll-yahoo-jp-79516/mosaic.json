@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "cdfb38db3b4b79214103b6ef173d73a13c36c01c95364868ea53059c794e9b40",
       "seq": 7980,
       "batch_id": "readerpoll-yahoo-jp-79516__20261216T230738968398Z__s7980",
-      "locked_at": "2026-12-16T23:07:38Z"
+      "locked_at": "2026-12-16T23:07:38Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "織田翔希投手の決断、どう感じましたか？",
+        "type": "categorical",
+        "options": [
+          "本人の決断を尊重し、応援したい",
+          "日本球界での活躍が見られるならうれしい",
+          "進路を巡る報道に驚いた",
+          "その他／分からない",
+          "今後の成長や活躍が楽しみ"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.35,
+        0.1,
+        0.26,
+        0.195,
+        0.095
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "2afc7a4ee117a290fd5d70609cc157627bf5ac40aa850047706cbe7805205932",
       "seq": 7982,
       "batch_id": "readerpoll-yahoo-jp-79522__20261217T010824109718Z__s7982",
-      "locked_at": "2026-12-17T01:08:24Z"
+      "locked_at": "2026-12-17T01:08:24Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "これからの国際社会、何に最も期待しますか？",
+        "type": "categorical",
+        "options": [
+          "極端な10年 グテレス氏最後の会見（Yahoo!ニュース）\n平和に向けた対話の広がり",
+          "その他/分からない",
+          "地球環境を守る取り組み",
+          "暮らしや経済の安定",
+          "国同士の協力や助け合い"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.30000000000000004,
+        0.1,
+        0.07,
+        0.405,
+        0.125
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

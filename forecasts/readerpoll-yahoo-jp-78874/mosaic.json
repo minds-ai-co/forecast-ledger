@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "7f1107b1be757dd8c8a2d5732d437407a9f48e586a5b5c20d72d4f4052959460",
       "seq": 6465,
       "batch_id": "readerpoll-yahoo-jp-78874__20261210T010810166723Z__s6465",
-      "locked_at": "2026-12-10T01:08:10Z"
+      "locked_at": "2026-12-10T01:08:10Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "防衛と暮らしの両立で、何を最も大切にしたいですか？",
+        "type": "categorical",
+        "options": [
+          "税金などの負担を抑える",
+          "景気や経済の立て直し",
+          "必要な防衛費の見極め",
+          "国民への丁寧な説明",
+          "その他/分からない"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.39249999999999996,
+        0.2875,
+        0.2,
+        0.10250000000000001,
+        0.0175
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
