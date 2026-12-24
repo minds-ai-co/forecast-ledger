@@ -1,0 +1,75 @@
+{
+  "target_id": "us-tsa-checkpoint-travelers-day-2026-12-23",
+  "survey": "US air travel: TSA checkpoint travelers, 23 Dec 2026",
+  "status": "scored",
+  "released_at": "2026-12-24T21:28:00Z",
+  "source_url": "https://www.tsa.gov/travel/passenger-volumes",
+  "scored_at": "2026-12-24T21:28:11Z",
+  "results_sha256": "118efd804beaf28958a935b36d477b1f189d771527d8a46edbcfc16ee98d414a",
+  "released_values_public": true,
+  "licence_note": "Source: U.S. Transportation Security Administration, TSA checkpoint travel numbers. Source linked. Minds forecasts are independent estimates.",
+  "publication": {
+    "status": "journalistic_publication",
+    "reviewed_on": "2026-11-29",
+    "source_url": "https://www.tsa.gov/travel/passenger-volumes",
+    "credit": "Source: U.S. Transportation Security Administration, TSA checkpoint travel numbers. Source linked. Minds forecasts are independent estimates.",
+    "terms": [
+      {
+        "label": "tsa.gov robots.txt (the passenger-volumes path is not disallowed)",
+        "url": "https://www.tsa.gov/robots.txt"
+      }
+    ],
+    "note": "Behaviour series amendment 1, TSA. US government work (public domain). Read through the Exa contents API because tsa.gov's edge bot protection blocks direct requests from this machine; robots.txt allows the path and no TSA term forbids automated reading. Owner standing rule (29 Nov 2026): public research sources publish without asking. Covers every target of this source; a target-specific record still overrides it.",
+    "decision_basis": "Publication of observed US government statistics (public domain) with attribution and a source link, for journalistic research comparison under the owner's standing rule for public research sources."
+  },
+  "summary": {},
+  "summary_by_evidence_type": {
+    "behaviour": {
+      "mosaic": {
+        "overall": {
+          "n": 1,
+          "n_distribution": 0,
+          "tvd": null,
+          "mae_pp": null,
+          "numeric": {
+            "n": 1,
+            "abs_error": 138605.0,
+            "pct_error": 4.854638
+          }
+        },
+        "subgroups": null,
+        "all": {
+          "n": 1,
+          "n_distribution": 0,
+          "tvd": null,
+          "mae_pp": null,
+          "numeric": {
+            "n": 1,
+            "abs_error": 138605.0,
+            "pct_error": 4.854638
+          }
+        }
+      }
+    }
+  },
+  "items": [
+    {
+      "entry_id": "us-tsa-checkpoint-travelers-day-2026-12-23__travelers_screened__overall__r1",
+      "entry_sha256": "c98b4b0a4e4cd71217fc817d5d702aea0f42ef886c65b49c9529752d098499d6",
+      "variant": "mosaic",
+      "question_id": "travelers_screened",
+      "group_id": "overall",
+      "counted": true,
+      "status": "scored_numeric",
+      "evidence_type": "behaviour",
+      "numeric": {
+        "unit": "travelers screened",
+        "point": 2716500.0,
+        "abs_error": 138605.0,
+        "pct_error": 4.854638,
+        "actual": 2855105.0
+      },
+      "released_values_public": true
+    }
+  ]
+}
