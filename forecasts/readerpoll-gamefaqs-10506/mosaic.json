@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "GameFAQs Poll of the Day voters (self-selected one-click online poll; no published composition)",
     "n": null,
@@ -19,7 +19,39 @@
       "entry_sha256": "e1dca474b7d933765b27817aa259f70ba7b84afbe426c0e1485c3062269c85e9",
       "seq": 8668,
       "batch_id": "readerpoll-gamefaqs-10506__20261223T050743590609Z__s8668",
-      "locked_at": "2026-12-23T05:07:43Z"
+      "locked_at": "2026-12-23T05:07:43Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "Do you have a Christmas tree in your home?",
+        "type": "categorical",
+        "options": [
+          "Yes, a real full-size tree",
+          "Yes, a fake full-sized one",
+          "Yes, one or more smaller ones",
+          "Not yet, but we'll have one up before Christmas",
+          "No, although we still celebrate Christmas",
+          "No, because we don't celebrate Christmas"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.1125,
+        0.34,
+        0.1325,
+        0.0175,
+        0.27249999999999996,
+        0.125
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
