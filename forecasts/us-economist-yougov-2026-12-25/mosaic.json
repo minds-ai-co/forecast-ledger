@@ -1,0 +1,866 @@
+{
+  "target_id": "us-economist-yougov-2026-12-25",
+  "variant": "mosaic",
+  "variant_label": "Minds Mosaic",
+  "arm": "primary",
+  "disclosure": "hashes_only",
+  "model": null,
+  "audience": {
+    "sample": "YouGov online opt-in panel, matched sampling (stratified by gender, age, race, education, region and voter registration) and weighting to US adult citizens; Economist/YouGov Poll, December 2026",
+    "n": 1583,
+    "field_period": "December 25-28, 2026 (expected from the published pattern; not announced)",
+    "composition": [
+      {
+        "label": "Sex",
+        "values": [
+          {
+            "label": "Male",
+            "share": 0.48
+          },
+          {
+            "label": "Female",
+            "share": 0.52
+          }
+        ]
+      },
+      {
+        "label": "Age",
+        "values": [
+          {
+            "label": "Under 30",
+            "share": 0.2
+          },
+          {
+            "label": "30-44",
+            "share": 0.25
+          },
+          {
+            "label": "45-64",
+            "share": 0.31
+          },
+          {
+            "label": "65+",
+            "share": 0.24
+          }
+        ]
+      },
+      {
+        "label": "Race/ethnicity",
+        "values": [
+          {
+            "label": "White",
+            "share": 0.64
+          },
+          {
+            "label": "Black",
+            "share": 0.12
+          },
+          {
+            "label": "Hispanic",
+            "share": 0.14
+          },
+          {
+            "label": "Other",
+            "share": 0.09
+          }
+        ]
+      }
+    ],
+    "subgroups": [
+      "Democrats (Party ID crosstab column)",
+      "Independents (Party ID crosstab column)",
+      "Republicans (Party ID crosstab column)",
+      "Age 18-29",
+      "Age 65+",
+      "Men",
+      "Women",
+      "White",
+      "Black",
+      "Hispanic",
+      "Age 30-44",
+      "Age 45-64",
+      "No four-year college degree",
+      "Four-year college graduates",
+      "Registered voters",
+      "2024 Harris voters",
+      "2024 Trump voters",
+      "Liberals",
+      "Moderates",
+      "Conservatives",
+      "MAGA supporters"
+    ],
+    "label": "US adults"
+  },
+  "entries": [
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__direction__overall__r1",
+      "entry_sha256": "1b3c9fa3d7a88bda0077e90cb7e80e25ce22a20cbf8e9b5c3439d143ee89ddc3",
+      "seq": 8681,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__direction__party_dem__r1",
+      "entry_sha256": "9f68b9f7d76dd4fe78ce8ed3e99b7ccb22c89a93009be8716ff087b0e3bf3fcd",
+      "seq": 8682,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__direction__party_ind__r1",
+      "entry_sha256": "b5896c869baaa6d2776e2e31500152a9e62f06b8e05db661aa27308c828a39db",
+      "seq": 8683,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__direction__party_rep__r1",
+      "entry_sha256": "dae3bbf147a4916186ed30f1f43cfcea1b1adefeef65aa7f0579bcfa16297372",
+      "seq": 8684,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__direction__age_18_29__r1",
+      "entry_sha256": "ca494b20c7a51f917f5f38449ce3445238fd634d7b4a6c95f7c06f6618cc4e4d",
+      "seq": 8685,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__direction__age_65_plus__r1",
+      "entry_sha256": "e12bac01020634c70768bc5fdb27f2cca5bf97ed2f2a5988c11f40406108562f",
+      "seq": 8686,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__direction__sex_male__r1",
+      "entry_sha256": "bcda86ec9f66e36627dcee08c239df14f38442eaf2da51524d54a36df7e0cf48",
+      "seq": 8687,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__direction__sex_female__r1",
+      "entry_sha256": "05e2bd7c341e4b4ff6181299ea12c73aeee2fe92e2830743e40494f860664308",
+      "seq": 8688,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__direction__race_white__r1",
+      "entry_sha256": "3a50658b011c102fb44415d89575ed48a469e4befafa7f3265d5c0baedcafa9d",
+      "seq": 8689,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__direction__race_black__r1",
+      "entry_sha256": "61a21494de949c60ebd05494c248a393396a6a8f39070557e381b738162fdff2",
+      "seq": 8690,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__direction__race_hispanic__r1",
+      "entry_sha256": "fce68f8074f3c4ec6b1ce8552f6f2a0cd0a0670f919d64dba9040ead74d7a76f",
+      "seq": 8691,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__direction__age_30_44__r1",
+      "entry_sha256": "a27b5ae84affa7f52a556e8a15954be1be08743f7275cfe56c29c6a61a112198",
+      "seq": 8692,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__direction__age_45_64__r1",
+      "entry_sha256": "d2b88ffacc2c2375db85f04b2959c009583e8da3e3d486338da6492e17250779",
+      "seq": 8693,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__direction__educ_no_degree__r1",
+      "entry_sha256": "5e84fcea62c8b89bf3c107b17975ea92bf096c5c8a479438c798b274162df153",
+      "seq": 8694,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__direction__educ_college_grad__r1",
+      "entry_sha256": "4428ae3dd541612156f48525c9dbc4f5c61319c2eb893c806f58adf8b7cff896",
+      "seq": 8695,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__direction__registered__r1",
+      "entry_sha256": "5b96bbaa3b689dc0cdc1f0f7c315ac4c05d0fda1027b636664ee2e7a6bec5966",
+      "seq": 8696,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__direction__vote_harris__r1",
+      "entry_sha256": "975d7e2b9e68392b4ace203c39f9ac4a635e575e8d2fbe28a45ad89a1e5f4c0b",
+      "seq": 8697,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__direction__vote_trump__r1",
+      "entry_sha256": "1ab92a7c59be219415d0ca1cdb7aabf4781483d33ba3c8d95d2891f292b16476",
+      "seq": 8698,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__direction__ideo_lib__r1",
+      "entry_sha256": "08b4dffd0e0cceb34d88ecce70bf0049b45f1f367f5dbe0d5ef1b8ebcb5ea909",
+      "seq": 8699,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__direction__ideo_mod__r1",
+      "entry_sha256": "b65cca77cf363b6ec408f6d03333139f601ba971dc8ef44777de6ece710d4599",
+      "seq": 8700,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__direction__ideo_con__r1",
+      "entry_sha256": "6b201eea844d434c3c699a92ecd733b1f1ce6143c65792e8f1ca80a7ef7c8345",
+      "seq": 8701,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__direction__maga__r1",
+      "entry_sha256": "c834ded66bff2cf1c0cc2bbe9b9b8715887d98de65f64aa35dc8a9e64fc9e948",
+      "seq": 8702,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__trump_job_approval__overall__r1",
+      "entry_sha256": "3f58a5f4f64d53fe759e106bcfa7ca0ad81077c48bf10b443f89f6b8a406146a",
+      "seq": 8703,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__trump_job_approval__party_dem__r1",
+      "entry_sha256": "1a883b9fc186e867560897bf18f1c63a7e53341dd12a849a982df0851e90bd93",
+      "seq": 8704,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__trump_job_approval__party_ind__r1",
+      "entry_sha256": "378936c173096bce4ed3a87fe25630145187b778950815bb6f4175cb1cea1972",
+      "seq": 8705,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__trump_job_approval__party_rep__r1",
+      "entry_sha256": "05c0a7ec003cb4dadc174af73bcce1501ca6e7a60d949da9461b9739da3048fc",
+      "seq": 8706,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__trump_job_approval__age_18_29__r1",
+      "entry_sha256": "b76cc3e1a3a17a109bfdc0c243fec64e663853569aefcf84d7286e1d8203aff6",
+      "seq": 8707,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__trump_job_approval__age_65_plus__r1",
+      "entry_sha256": "77d0e4f769d19710e1c9aac902b3f09ecabba8460d463119514009ee5f843067",
+      "seq": 8708,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__trump_job_approval__sex_male__r1",
+      "entry_sha256": "94a9598c5bc58a2f9d03e788c644f1e2705c591e8b15c75615e669f20e002e2a",
+      "seq": 8709,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__trump_job_approval__sex_female__r1",
+      "entry_sha256": "957395ddee50c32885dc88997ba52eaa7c3a4bcea41e398ffc9b54c9f9025384",
+      "seq": 8710,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__trump_job_approval__race_white__r1",
+      "entry_sha256": "3df69edf46dc57d7a951b6ea253ef6e181da393f82a524d47790cf9c26fdf14e",
+      "seq": 8711,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__trump_job_approval__race_black__r1",
+      "entry_sha256": "c8c17fcd1e3f1f6ae0e7dabb6ad3986db3f153e22768e75023f769e1cdfd043e",
+      "seq": 8712,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__trump_job_approval__race_hispanic__r1",
+      "entry_sha256": "ad2583432f68b51b07fe79b25b4c527bb5548dd026cda7c007636c927a59d123",
+      "seq": 8713,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__trump_job_approval__age_30_44__r1",
+      "entry_sha256": "24a839b8956eb70cbb4c5d170db19656afc4b061b457a0b6a541f87fe39326f0",
+      "seq": 8714,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__trump_job_approval__age_45_64__r1",
+      "entry_sha256": "8fa8a9635c82236408e65ad1e8a783a2e5b7813112040eac44b76c97c39fb3f3",
+      "seq": 8715,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__trump_job_approval__educ_no_degree__r1",
+      "entry_sha256": "717226ce0baa365a7d5954b9bd14b8a2f22a0ea24380ae4724f2840c68f4440a",
+      "seq": 8716,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__trump_job_approval__educ_college_grad__r1",
+      "entry_sha256": "d6536bda98a0f011d957b8e57c117f79126130247b3e99275d2c40cc92697c78",
+      "seq": 8717,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__trump_job_approval__registered__r1",
+      "entry_sha256": "a00b6e9bd1aafd8945db39b2bd96d0c79fe59b8a0069d65f0dc78ad4f9f12713",
+      "seq": 8718,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__trump_job_approval__vote_harris__r1",
+      "entry_sha256": "1625062ccaa78419bf1ec49be00f7fda3fa4675e57c13b0633c79faccab902b1",
+      "seq": 8719,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__trump_job_approval__vote_trump__r1",
+      "entry_sha256": "4c7945fc19a1371128c079e91baa4c28dd49947f0db8d3f7260651419b94c298",
+      "seq": 8720,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__trump_job_approval__ideo_lib__r1",
+      "entry_sha256": "3f8c406f276f0a9e0630c21ef673b3e66b6498bdff18d22ad7922c49ba4a849d",
+      "seq": 8721,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__trump_job_approval__ideo_mod__r1",
+      "entry_sha256": "9df404a990015958098022c05e057856cd4d1b907b8b240edfa0231daa0ad7c4",
+      "seq": 8722,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__trump_job_approval__ideo_con__r1",
+      "entry_sha256": "ce8e504fb0fb13edf49c9e9152833595a3cc07b2161d74b1d24dda8a9e79e082",
+      "seq": 8723,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__trump_job_approval__maga__r1",
+      "entry_sha256": "b942063ce54ae91abec78ae9f00e4346175c765632497e37d03f218597cd9b76",
+      "seq": 8724,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_state__overall__r1",
+      "entry_sha256": "441614d9eee09a3016eadbd47a69b8e3d92136682ddad616b1c5d3bf6bfd1272",
+      "seq": 8725,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_state__party_dem__r1",
+      "entry_sha256": "6b86bc64161e3904618d9a1d740163a8d262af11a9270df58863f1696a69fc34",
+      "seq": 8726,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_state__party_ind__r1",
+      "entry_sha256": "dc7637a5b6b720945e82eb0978cf871217e2093a4daeaef882800548aecfed82",
+      "seq": 8727,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_state__party_rep__r1",
+      "entry_sha256": "d004729c78450db1b4c74d80c56669d17df94fa5f6b68758f06472d6d997a6e5",
+      "seq": 8728,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_state__age_18_29__r1",
+      "entry_sha256": "70f1d6396df999177eef04c1b672caf4aa5c4912bb4438ce136ae26dccd903fb",
+      "seq": 8729,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_state__age_65_plus__r1",
+      "entry_sha256": "caafbf23c33c7f115da15940c1a356ff8ff899c368baf8045ed0d47577b2a895",
+      "seq": 8730,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_state__sex_male__r1",
+      "entry_sha256": "ddddea76887418c823e937f1e344d23a2a0e4c36b19da9bdaa28552b76ed8088",
+      "seq": 8731,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_state__sex_female__r1",
+      "entry_sha256": "d4c2515524cc2a4a23ad5505fe11bbf2a33107a82dea4344482f6e0352c5a91c",
+      "seq": 8732,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_state__race_white__r1",
+      "entry_sha256": "3070254f7f2a5620bab3f70dabe2665d4ee0ff7c1a096cf892017c72fbfa5862",
+      "seq": 8733,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_state__race_black__r1",
+      "entry_sha256": "5195057d321f0f5e1c680411023e2981271c31a571629c1aef024ac61610f8ef",
+      "seq": 8734,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_state__race_hispanic__r1",
+      "entry_sha256": "bf688a73527e5a623f212880c90d1dcb7174c80562178a77babc53f567bbcd09",
+      "seq": 8735,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_state__age_30_44__r1",
+      "entry_sha256": "67cc64f6e7d960471835541acd5cf84350311230d5d8655fb5d1453a0f7dbf0a",
+      "seq": 8736,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_state__age_45_64__r1",
+      "entry_sha256": "516a1509627d61919b9f6be72d2bcae12ff8cff3f8e1fb033602e4c2acfd7c1e",
+      "seq": 8737,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_state__educ_no_degree__r1",
+      "entry_sha256": "445e15ffeae411f608ad7feffd09ac78ea5da655ec9af12dd0c953a5c525e834",
+      "seq": 8738,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_state__educ_college_grad__r1",
+      "entry_sha256": "e1e07d21df9a6801fe78bfb16e3eb48fa0c8805f5f33992dc51ab8081de06d14",
+      "seq": 8739,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_state__registered__r1",
+      "entry_sha256": "7b7dcf705735471b2dceb31f6367e693e6af6d73e0b9ec32f6f71bfdf5e20c0e",
+      "seq": 8740,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_state__vote_harris__r1",
+      "entry_sha256": "2dc732075d501866604b7fd77305d0dc75ea9e9d297b849cc53b8ee94b1ff85b",
+      "seq": 8741,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_state__vote_trump__r1",
+      "entry_sha256": "dcf1a594a800af0819f59f166494b63d87fb1313f36b8d9cd8895971ed7a9d52",
+      "seq": 8742,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_state__ideo_lib__r1",
+      "entry_sha256": "9aee18573e8645d81a57d821ead864aadee33b884e8fc990962d86aa16d3d87c",
+      "seq": 8743,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_state__ideo_mod__r1",
+      "entry_sha256": "8f0108c30c2b6db98667306be0ea77fe43e7d1b425112fc884b67db88c491d9c",
+      "seq": 8744,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_state__ideo_con__r1",
+      "entry_sha256": "d766ad7f9546db9c6e95455799fdee011522b27a6cd037822773a9558aeb2e01",
+      "seq": 8745,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_state__maga__r1",
+      "entry_sha256": "75b248e8998a992657c41884036df4625b54ab6d84b6025845ab0e4ecfd3a254",
+      "seq": 8746,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_trend__overall__r1",
+      "entry_sha256": "790f48c74ecaa28e39f1c38b784caeec55c11ea96b024a200776507ff38bd9a1",
+      "seq": 8747,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_trend__party_dem__r1",
+      "entry_sha256": "d95f72322ba085956ba58073da356f53726a9abb9d74b13afeb92a33582f8775",
+      "seq": 8748,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_trend__party_ind__r1",
+      "entry_sha256": "857b54bba85e44d69294e1f9fd569fd489f98fd19d9e61d5dbb8d7f5129e3d69",
+      "seq": 8749,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_trend__party_rep__r1",
+      "entry_sha256": "641356cb4e2fa7e2baddcd9677567285c6b1df45fce3aaf19c3184b43a740a85",
+      "seq": 8750,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_trend__age_18_29__r1",
+      "entry_sha256": "7ed4d51edc231c41ba6f6119e8ca29254304bba3ffaac6627c2cdb410f956170",
+      "seq": 8751,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_trend__age_65_plus__r1",
+      "entry_sha256": "20be782d1d85cad1715e450c5fa0d3aeaf712f75a05f79f950fad355cd0e2eff",
+      "seq": 8752,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_trend__sex_male__r1",
+      "entry_sha256": "42b94b21c99c62ccd4d999a52775404870941e76580b1fc9a85699a9e6997817",
+      "seq": 8753,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_trend__sex_female__r1",
+      "entry_sha256": "c0b3dffce1b3dceecb32989dafb08296d5095cc8e4238dd1a00a75f0e4df08a3",
+      "seq": 8754,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_trend__race_white__r1",
+      "entry_sha256": "4b2d20292fe0a23aaa63904b227159cfa1c8910bdb064388cece4bcafa5b0703",
+      "seq": 8755,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_trend__race_black__r1",
+      "entry_sha256": "aa089664a6812463622e8c64cfb17a7449339c4cf8850b5666b5e0dab6b83818",
+      "seq": 8756,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_trend__race_hispanic__r1",
+      "entry_sha256": "f2a937e01fc52bc698ff13c033c2ea146de6f63c71fe10924ef619bf78a3ec35",
+      "seq": 8757,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_trend__age_30_44__r1",
+      "entry_sha256": "a2c8c59b456c019fd1ce0f2a320eec4e2bf9f60042d231163413e2057380ef2a",
+      "seq": 8758,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_trend__age_45_64__r1",
+      "entry_sha256": "209a037d5a3a10e6ab3ba6d4f81bee77dd774aabec5dd612f955590cd96e2d70",
+      "seq": 8759,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_trend__educ_no_degree__r1",
+      "entry_sha256": "4c4a90d550faebd531f76b99b5301b5af128d01d3a1a7bf126a2d1bc0a341cd8",
+      "seq": 8760,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_trend__educ_college_grad__r1",
+      "entry_sha256": "a0d50a82acb13807f95e69d1d8dc058cb5113bd06728ff54b839c4d7247d42a8",
+      "seq": 8761,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_trend__registered__r1",
+      "entry_sha256": "de5f484d95597438d30d456248ed61a848a6dcf9a7a0e285b22e7e519be31928",
+      "seq": 8762,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_trend__vote_harris__r1",
+      "entry_sha256": "7d159b4dcdf441357f0579744ca49848a9b96c10ad3ad4132da6f1fbed49e322",
+      "seq": 8763,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_trend__vote_trump__r1",
+      "entry_sha256": "89c13da51810bbee64a6e4469a98ee54040c9d7342e1c7269387e3085dc3048d",
+      "seq": 8764,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_trend__ideo_lib__r1",
+      "entry_sha256": "a7ce48bf40250b1540058c30fa3cc5d6d0cd06b062bcbf1563b3cdcee4e5e741",
+      "seq": 8765,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_trend__ideo_mod__r1",
+      "entry_sha256": "9061ab495edadc29ef587040dd7967d677b042d50149f3a04844b996c92747ff",
+      "seq": 8766,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_trend__ideo_con__r1",
+      "entry_sha256": "5b03a5c62f9b55cc64904ba67beeaa11fedb7423b0752c934d090f897eb0bab5",
+      "seq": 8767,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__economy_trend__maga__r1",
+      "entry_sha256": "00104d9ca2f8ed043466fa33569f24aae576cc00d7c3262a49fb34a4f5425275",
+      "seq": 8768,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__most_important_issue__overall__r1",
+      "entry_sha256": "98c6cd39ee6781f50bd6b81a874e2cff08bf76ebb54cae697880db98914dc0f2",
+      "seq": 8769,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__most_important_issue__party_dem__r1",
+      "entry_sha256": "5dd7c26153535f8b8570fc3b6a4f9b097356e884c402d10487b373ff83ade908",
+      "seq": 8770,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__most_important_issue__party_ind__r1",
+      "entry_sha256": "dde2c274a07f682989d854b517e40e5f27b60b343be06d217707df1b59415ffe",
+      "seq": 8771,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__most_important_issue__party_rep__r1",
+      "entry_sha256": "9118c7a075c539e4d4ff83f5b622c0649855fd70d105f82ee81cdc042e6f7392",
+      "seq": 8772,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__most_important_issue__age_18_29__r1",
+      "entry_sha256": "213f544d98d03a0616fb3eb783bc56c7142054c53555c75de025218f27622f45",
+      "seq": 8773,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__most_important_issue__age_65_plus__r1",
+      "entry_sha256": "d59bfcd0f6c9725135122330f0bde9eb94f66f7bacbc8ae030a2b1fd9fbc7330",
+      "seq": 8774,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__most_important_issue__sex_male__r1",
+      "entry_sha256": "23e5571b3415c03a9ba385314fec2181f04ff50ea7bbb2823588b8e2563fad5a",
+      "seq": 8775,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__most_important_issue__sex_female__r1",
+      "entry_sha256": "6cd7629f62d17aabff1ef84f88a152ccefc6cf2fe13e41566ddddb1f15144754",
+      "seq": 8776,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__most_important_issue__race_white__r1",
+      "entry_sha256": "9623f819cabb36aae56924118800136fe7d1910fe874d1c86cb2ca561f4e9ecf",
+      "seq": 8777,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__most_important_issue__race_black__r1",
+      "entry_sha256": "eb258e69010b523ed8f7d9ba970fd3bb8c2671454b1dd9146d2bd90c5acf20c8",
+      "seq": 8778,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__most_important_issue__race_hispanic__r1",
+      "entry_sha256": "8a58daa7c18c8998ce1b28e36fb5cdb32dca1e43f4285aa74b447432ccbc098b",
+      "seq": 8779,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__most_important_issue__age_30_44__r1",
+      "entry_sha256": "fd7a154994d534ea19e406d3a8045a3b10508b60d7a9bd427090f4a6d4a3bf9f",
+      "seq": 8780,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__most_important_issue__age_45_64__r1",
+      "entry_sha256": "4025160296044784ac377b4a2bbffb103c94c3c68ec2c75a38b17039481c8e8e",
+      "seq": 8781,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__most_important_issue__educ_no_degree__r1",
+      "entry_sha256": "aba6255e56f8a09c485e5370cb93c27d4e7478b6591a9cce5cce14aa8a9f78f0",
+      "seq": 8782,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__most_important_issue__educ_college_grad__r1",
+      "entry_sha256": "45df3b71eeb7ffe1d7fee6d75ee82bd75e5a47756b3476e65b69bef4ec915cc3",
+      "seq": 8783,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__most_important_issue__registered__r1",
+      "entry_sha256": "9ad4fbbb17ff34d6c3894de5dad7ef81c70f8cda39a51d00399ce21f0986364b",
+      "seq": 8784,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__most_important_issue__vote_harris__r1",
+      "entry_sha256": "771afc39ce0160521a72798286e2035566423b20f83df70ba091cd13dc6de641",
+      "seq": 8785,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__most_important_issue__vote_trump__r1",
+      "entry_sha256": "c91c55f1cb8b202c7fee40c321ac2275f6b58a0457d92812003d26ff3dbf1708",
+      "seq": 8786,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__most_important_issue__ideo_lib__r1",
+      "entry_sha256": "9917433d5aef11301f26b431e8bfefe642ddb94b1c8c4e01cb3fc8702c382206",
+      "seq": 8787,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__most_important_issue__ideo_mod__r1",
+      "entry_sha256": "f8247810bab184609d92af3496e34b6998196605c45665a592a11af449d566c6",
+      "seq": 8788,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__most_important_issue__ideo_con__r1",
+      "entry_sha256": "b77ff32e5910e6f4ddafe58c49d6f07c12bbf3d4353458dac4e4bbac842c2be4",
+      "seq": 8789,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    },
+    {
+      "entry_id": "us-economist-yougov-2026-12-25__anchored3__most_important_issue__maga__r1",
+      "entry_sha256": "b85b841ed383ef230460cac391f8cfac0442f25a85776415b4fc0cc0b0d6d537",
+      "seq": 8790,
+      "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+      "locked_at": "2026-12-24T22:43:58Z"
+    }
+  ]
+}

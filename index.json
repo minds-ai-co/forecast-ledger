@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-24T21:28:14Z",
+  "as_of": "2026-12-24T22:57:23Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-24T21:28:11Z",
-  "chain_head_sha256": "54f6ac88a4e7b72aabcb359c5f0ea60343544e4e1ff754f27ce975481c49ac51",
+  "latest_event_at": "2026-12-24T22:57:12Z",
+  "chain_head_sha256": "61fe4789dda350a9fac2dff7c35f871b4857c3f4d85321b692c3e5864bf5d574",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 545,
+    "targets": 546,
     "targets_scored": 126,
-    "targets_pending": 322,
+    "targets_pending": 323,
     "targets_not_scoreable": 97,
-    "entries": 8331,
-    "batches": 1014,
+    "entries": 8661,
+    "batches": 1017,
     "entries_scored": 3187,
-    "entries_pending": 4759,
+    "entries_pending": 5089,
     "entries_not_scoreable": 385,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3152,
+    "forecasts_locked": 3262,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 2439,
+        "forecasts_locked": 2549,
         "scored": {
           "surveys": 51,
           "questions": 201,
@@ -176,7 +176,7 @@
       },
       "research-3": {
         "label": "Additional research forecast 3",
-        "forecasts_locked": 988,
+        "forecasts_locked": 1098,
         "scored": {
           "surveys": 12,
           "questions": 76,
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 6582,
+    "attitude": 6912,
     "stated_intent": 913,
     "behaviour": 836
   },
@@ -59369,6 +59369,184 @@
       ]
     },
     {
+      "target_id": "us-economist-yougov-2026-12-25",
+      "survey": "The Economist/YouGov Poll (weekly, US adult citizens)",
+      "publisher": "YouGov for The Economist",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yougov.png",
+          "alt": "YouGov",
+          "width": 128,
+          "height": 128
+        }
+      ],
+      "display": {
+        "label": "Political Opinions",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Politics",
+        "source": "The Economist / YouGov",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "YouGov online opt-in panel, matched sampling (stratified by gender, age, race, education, region and voter registration) and weighting to US adult citizens; Economist/YouGov Poll, December 2026",
+        "n": 1583,
+        "field_period": "December 25-28, 2026 (expected from the published pattern; not announced)",
+        "composition": [
+          {
+            "label": "Sex",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.48
+              },
+              {
+                "label": "Female",
+                "share": 0.52
+              }
+            ]
+          },
+          {
+            "label": "Age",
+            "values": [
+              {
+                "label": "Under 30",
+                "share": 0.2
+              },
+              {
+                "label": "30-44",
+                "share": 0.25
+              },
+              {
+                "label": "45-64",
+                "share": 0.31
+              },
+              {
+                "label": "65+",
+                "share": 0.24
+              }
+            ]
+          },
+          {
+            "label": "Race/ethnicity",
+            "values": [
+              {
+                "label": "White",
+                "share": 0.64
+              },
+              {
+                "label": "Black",
+                "share": 0.12
+              },
+              {
+                "label": "Hispanic",
+                "share": 0.14
+              },
+              {
+                "label": "Other",
+                "share": 0.09
+              }
+            ]
+          }
+        ],
+        "subgroups": [
+          "Democrats (Party ID crosstab column)",
+          "Independents (Party ID crosstab column)",
+          "Republicans (Party ID crosstab column)",
+          "Age 18-29",
+          "Age 65+",
+          "Men",
+          "Women",
+          "White",
+          "Black",
+          "Hispanic",
+          "Age 30-44",
+          "Age 45-64",
+          "No four-year college degree",
+          "Four-year college graduates",
+          "Registered voters",
+          "2024 Harris voters",
+          "2024 Trump voters",
+          "Liberals",
+          "Moderates",
+          "Conservatives",
+          "MAGA supporters"
+        ],
+        "label": "US adults"
+      },
+      "wave": "First weekly wave whose fieldwork starts within 3 days of December 25, 2026 (expected December 25-28, 2026; dates not announced)",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-25T04:30:00Z",
+      "first_lock_utc": "2026-12-24T22:43:58Z",
+      "released_at": null,
+      "publication_url": "https://yougov.com/en-us/content/the-economist",
+      "forecasts_count": 330,
+      "variants": [
+        "research-1",
+        "mosaic",
+        "research-3"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/us-economist-yougov-2026-12-25/research-1.json",
+        "mosaic": "forecasts/us-economist-yougov-2026-12-25/mosaic.json",
+        "research-3": "forecasts/us-economist-yougov-2026-12-25/research-3.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681",
+          "locked_at": "2026-12-24T22:43:58Z",
+          "entries": 110,
+          "merkle_root": "1d2e50accedaf31301336f053c7cc042305dd2311e824dde572cf3451c94ced7",
+          "manifest": "proofs/batches/us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681.json",
+          "manifest_sha256": "0c5d893ced11ad6b496a76ad5ff67ce385814ccbbb9176c98f7ab8a003043a8d",
+          "ots_proof": "proofs/batches/us-economist-yougov-2026-12-25__anchored3__20261224T224358474874Z__s8681.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "us-economist-yougov-2026-12-25__20261224T225651238996Z__s8791",
+          "locked_at": "2026-12-24T22:56:51Z",
+          "entries": 110,
+          "merkle_root": "6af90c156a60a2b2d0239183b7be8b63e5515461953e5d5a82fcd4900013ac57",
+          "manifest": "proofs/batches/us-economist-yougov-2026-12-25__20261224T225651238996Z__s8791.json",
+          "manifest_sha256": "d1f67307d32ac7b19130fd880e7f14a612f0e2a305d253d382d2dc82839fe310",
+          "ots_proof": "proofs/batches/us-economist-yougov-2026-12-25__20261224T225651238996Z__s8791.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "us-economist-yougov-2026-12-25__blend__20261224T225712410047Z__s8901",
+          "locked_at": "2026-12-24T22:57:12Z",
+          "entries": 110,
+          "merkle_root": "b3776e342ced61d8008a518f123fd671d870cabecab9cacbf3da74c6e9dd91a7",
+          "manifest": "proofs/batches/us-economist-yougov-2026-12-25__blend__20261224T225712410047Z__s8901.json",
+          "manifest_sha256": "4ae908229eee3652f0022ad81da91534a5a674ff96c37723fd971da96c5367e9",
+          "ots_proof": "proofs/batches/us-economist-yougov-2026-12-25__blend__20261224T225712410047Z__s8901.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-gamefaqs-10507",
       "survey": "GameFAQs Poll of the Day",
       "publisher": "GameFAQs (GameSpot)",
@@ -62679,7 +62857,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-24T13:53:19+00:00",
-    "checked_at": "2026-12-24T21:05:29.678417+00:00",
+    "checked_at": "2026-12-24T22:05:11.673285+00:00",
     "stale": false,
     "ranking_available": false,
     "overall": null,
