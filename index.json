@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-25T16:12:06Z",
+  "as_of": "2026-12-25T17:15:25Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-25T16:08:43Z",
-  "chain_head_sha256": "364d172575ec877fba11b858b7fa74b6262d0e121921ed07077633bd1f427db4",
+  "latest_event_at": "2026-12-25T17:15:09Z",
+  "chain_head_sha256": "264d704904a03383547c1e7f39c7278a8d049eac3defc3047c9048fd7d14504a",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 554,
+    "targets": 555,
     "targets_scored": 145,
-    "targets_pending": 307,
+    "targets_pending": 308,
     "targets_not_scoreable": 102,
-    "entries": 8677,
-    "batches": 1026,
+    "entries": 8707,
+    "batches": 1029,
     "entries_scored": 3212,
-    "entries_pending": 5075,
+    "entries_pending": 5105,
     "entries_not_scoreable": 390,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3278,
+    "forecasts_locked": 3288,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 2549,
+        "forecasts_locked": 2559,
         "scored": {
           "surveys": 51,
           "questions": 201,
@@ -176,7 +176,7 @@
       },
       "research-3": {
         "label": "Additional research forecast 3",
-        "forecasts_locked": 1098,
+        "forecasts_locked": 1108,
         "scored": {
           "surveys": 12,
           "questions": 76,
@@ -270,8 +270,8 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 6918,
-    "stated_intent": 913,
+    "attitude": 6945,
+    "stated_intent": 916,
     "behaviour": 846
   },
   "results_by_evidence_type": {
@@ -60748,6 +60748,143 @@
       ]
     },
     {
+      "target_id": "dk-ec-dst-consumer-survey-2027-01",
+      "survey": "European Commission Joint Harmonised Consumer Survey, Denmark (Statistics Denmark (Danmarks Statistik)), monthly questions Q1-Q8, Q11, Q12, January 2027",
+      "publisher": "European Commission, DG ECFIN (Business and Consumer Surveys); Denmark partner institute Statistics Denmark (Danmarks Statistik)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/european-commission.png",
+          "alt": "European Commission",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Consumer Confidence",
+        "country": "Denmark",
+        "country_code": "dk",
+        "topic": "Economy",
+        "source": "European Commission",
+        "categories": [
+          "Attitude",
+          "Stated intent"
+        ]
+      },
+      "audience": {
+        "sample": "Statistics Denmark (Danmarks Statistik) monthly consumer survey in Denmark for the European Commission (DG ECFIN) Joint Harmonised EU Consumer Survey; mode: Online interview - Computer-Assisted Web Interviewing (CAWI); population: Persons age 16-74 (frame used here: ages 16-74; metadata: persons aged 16-74); January 2027 wave, expected fieldwork from about 2026-12-28 to about 2027-01-18 or later",
+        "n": 1100,
+        "field_period": null,
+        "composition": [
+          {
+            "label": "Sex (APPROXIMATION, Eurostat population 16-74, 1 Jan 2025)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.5016
+              },
+              {
+                "label": "Female",
+                "share": 0.4984
+              }
+            ]
+          },
+          {
+            "label": "Age (APPROXIMATION, Eurostat population 16-74, 1 Jan 2025)",
+            "values": [
+              {
+                "label": "16-29",
+                "share": 0.2446
+              },
+              {
+                "label": "30-49",
+                "share": 0.3416
+              },
+              {
+                "label": "50-64",
+                "share": 0.2707
+              },
+              {
+                "label": "65-74",
+                "share": 0.1431
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "Denmark adults"
+      },
+      "wave": "January 2027 Denmark consumer survey wave (expected fieldwork from about 2026-12-28), EC country answer shares scheduled 2027-01-28T10:00:00Z",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude",
+        "stated_intent"
+      ],
+      "cutoff_utc": "2026-12-25T23:00:00Z",
+      "first_lock_utc": "2026-12-25T17:13:20Z",
+      "released_at": null,
+      "publication_url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/download-business-and-consumer-survey-data/time-series_en",
+      "forecasts_count": 30,
+      "variants": [
+        "research-1",
+        "mosaic",
+        "research-3"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/dk-ec-dst-consumer-survey-2027-01/research-1.json",
+        "mosaic": "forecasts/dk-ec-dst-consumer-survey-2027-01/mosaic.json",
+        "research-3": "forecasts/dk-ec-dst-consumer-survey-2027-01/research-3.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "dk-ec-dst-consumer-survey-2027-01__anchored3__20261225T171320607182Z__s9027",
+          "locked_at": "2026-12-25T17:13:20Z",
+          "entries": 10,
+          "merkle_root": "62fb6bd17ac0e304163fd4db016d22951bfeb6eb42e421e1d3e05a034f1e2e7f",
+          "manifest": "proofs/batches/dk-ec-dst-consumer-survey-2027-01__anchored3__20261225T171320607182Z__s9027.json",
+          "manifest_sha256": "8365df392130316f93cc07d60cbc7d049dc743625d91d86dff099c9afe110d6f",
+          "ots_proof": "proofs/batches/dk-ec-dst-consumer-survey-2027-01__anchored3__20261225T171320607182Z__s9027.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "dk-ec-dst-consumer-survey-2027-01__20261225T171452785853Z__s9037",
+          "locked_at": "2026-12-25T17:14:52Z",
+          "entries": 10,
+          "merkle_root": "2916419af490981b1e1ed0c010a5ef291cd365a68d64f4dadc88fb83cbbf477d",
+          "manifest": "proofs/batches/dk-ec-dst-consumer-survey-2027-01__20261225T171452785853Z__s9037.json",
+          "manifest_sha256": "30edc76138484318ff60c5d702041ca564ed7f59002b7e552ffd3766936114b1",
+          "ots_proof": "proofs/batches/dk-ec-dst-consumer-survey-2027-01__20261225T171452785853Z__s9037.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "dk-ec-dst-consumer-survey-2027-01__blend__20261225T171509338897Z__s9047",
+          "locked_at": "2026-12-25T17:15:09Z",
+          "entries": 10,
+          "merkle_root": "49e56a50a03a1eb71152b989f326aa36b37a5ac77e504bea3e10eef72388c67b",
+          "manifest": "proofs/batches/dk-ec-dst-consumer-survey-2027-01__blend__20261225T171509338897Z__s9047.json",
+          "manifest_sha256": "cf3fd290790e3027d8608c3973b9048c6d060aad3d8c058f04caa30737ecbe0e",
+          "ots_proof": "proofs/batches/dk-ec-dst-consumer-survey-2027-01__blend__20261225T171509338897Z__s9047.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-gamefaqs-10508",
       "survey": "GameFAQs Poll of the Day",
       "publisher": "GameFAQs (GameSpot)",
@@ -64058,7 +64195,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-25T13:44:34+00:00",
-    "checked_at": "2026-12-25T16:05:44.718804+00:00",
+    "checked_at": "2026-12-25T17:05:10.755585+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
