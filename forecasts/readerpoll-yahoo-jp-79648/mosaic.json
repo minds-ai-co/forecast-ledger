@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "34cabcc02860dc67989af01be99ab79d1e674d3c69a277bd9098c27b43036148",
       "seq": 8222,
       "batch_id": "readerpoll-yahoo-jp-79648__20261218T010909231274Z__s8222",
-      "locked_at": "2026-12-18T01:09:09Z"
+      "locked_at": "2026-12-18T01:09:09Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "おもちゃを購入する際、どんな点を最も重視しますか？",
+        "type": "categorical",
+        "options": [
+          "玩具商戦「キダルト」層に存在感（Yahoo!ニュース）\n3人が投票中\nその他/分からない",
+          "価格の手頃さや買いやすさ",
+          "見た目のデザインや造形",
+          "懐かしさや思い出",
+          "遊びごたえや機能性"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.16,
+        0.14,
+        0.34,
+        0.185,
+        0.175
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

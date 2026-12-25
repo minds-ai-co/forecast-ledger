@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "584484522f1230466cf4c2dca117baceb0979f751d5cfcfd0bd5b905b4840f9c",
       "seq": 8220,
       "batch_id": "readerpoll-yahoo-jp-79642__20261218T010740323889Z__s8220",
-      "locked_at": "2026-12-18T01:07:40Z"
+      "locked_at": "2026-12-18T01:07:40Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "赤荻歩アナのどんな点に最も魅力を感じますか？",
+        "type": "categorical",
+        "options": [
+          "好きな男性アナ1位にTBS赤荻アナ（Yahoo!ニュース）\nその他/分からない",
+          "安定した進行や対応力",
+          "親しみやすい人柄や笑顔",
+          "機転の利いたコメント力",
+          "聞き取りやすい話し方や声"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.35,
+        0.295,
+        0.19,
+        0.09,
+        0.07500000000000001
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

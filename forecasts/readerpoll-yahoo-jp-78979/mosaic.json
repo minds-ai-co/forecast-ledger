@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,39 @@
       "entry_sha256": "fb72f5c0e2478e487b02a80272ff2063f924565d17e8780275e258ea7250c24f",
       "seq": 6589,
       "batch_id": "readerpoll-yahoo-jp-78979__20261211T010754905536Z__s6589",
-      "locked_at": "2026-12-11T01:07:54Z"
+      "locked_at": "2026-12-11T01:07:54Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "芥川賞の候補作の中で、どの作品に最も注目していますか？",
+        "type": "categorical",
+        "options": [
+          "その他／分からない",
+          "『まぶしい放物線』（有賀未来）",
+          "『天狗』（グレゴリー・ケズナジャット）",
+          "『つめたい星』（小池水音）",
+          "『愛は（たどり着か）ない』（日比野コレコ）",
+          "『現在代行形』（村雲菜月）"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.63,
+        0.07,
+        0.12000000000000001,
+        0.055,
+        0.065,
+        0.060000000000000005
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "ddd59dd6368547b1934ce7287d8a0067c351a30446e67813087ec1cce4f8f19a",
       "seq": 8223,
       "batch_id": "readerpoll-yahoo-jp-79651__20261218T010941100033Z__s8223",
-      "locked_at": "2026-12-18T01:09:41Z"
+      "locked_at": "2026-12-18T01:09:41Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "ホテルのぬいぐるみ専用ベッド、どう思いますか？",
+        "type": "categorical",
+        "options": [
+          "その他/分からない",
+          "ホテルの遊び心が面白い",
+          "旅の思い出が楽しくなりそう",
+          "ぬいぐるみ好きにはうれしい",
+          "SNSに写真を載せたくなる"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.16,
+        0.35,
+        0.14,
+        0.28,
+        0.07
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
