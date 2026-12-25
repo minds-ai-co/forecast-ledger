@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Panel of UK advertising effectiveness researchers, brand strategists and media planners, each asked for their best single estimate of the published figure",
     "n": 300,
@@ -37,7 +37,45 @@
       "entry_sha256": "1d26b538c22e84c50ab13a21fa39638fd78245071c86535757f37f7b08e31a90",
       "seq": 2440,
       "batch_id": "gb-system1-xmas-2026-amazon__anchored3__20261105T200811540342Z__s2440",
-      "locked_at": "2026-11-05T20:08:11Z"
+      "locked_at": "2026-11-05T20:08:11Z",
+      "state": "scored",
+      "question": {
+        "id": "star_rating",
+        "text": "System1 star rating of the ad",
+        "type": "ordinal",
+        "options": [
+          "1.0 to 1.9 stars",
+          "2.0 to 2.9 stars",
+          "3.0 to 3.4 stars",
+          "3.5 to 3.9 stars",
+          "4.0 to 4.4 stars",
+          "4.5 to 4.9 stars",
+          "5.0 to 5.4 stars",
+          "5.5 to 5.7 stars",
+          "5.8 or 5.9 stars"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.004,
+        0.0135,
+        0.0325,
+        0.07,
+        0.14250000000000002,
+        0.2375,
+        0.2675,
+        0.1525,
+        0.08
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

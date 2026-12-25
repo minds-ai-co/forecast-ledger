@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "US adults 18+ taking part in System1's nationally representative online ad test (150 per ad); composition: US Census Bureau Vintage 2025 population estimates, ages 18+",
     "n": 150,
@@ -62,7 +62,41 @@
       "entry_sha256": "cb2e9b2f6d5a776a501c00dbc9dbe772ef99af74ee87189cf2302649be439375",
       "seq": 2675,
       "batch_id": "us-system1-xmas-2026-chewy-consumer__20261122T194508470681Z__s2675",
-      "locked_at": "2026-11-22T19:45:08Z"
+      "locked_at": "2026-11-22T19:45:08Z",
+      "state": "scored",
+      "question": {
+        "id": "feeling",
+        "text": "How did this ad make you feel?",
+        "type": "categorical",
+        "options": [
+          "Happy",
+          "Surprised",
+          "Neutral, no particular feeling",
+          "Sad",
+          "Afraid",
+          "Disgusted",
+          "Contemptuous"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.68,
+        0.0525,
+        0.22999999999999998,
+        0.01,
+        0.005,
+        0.009000000000000001,
+        0.0135
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "US adults 18+ taking part in System1's nationally representative online ad test (150 per ad); composition: US Census Bureau Vintage 2025 population estimates, ages 18+",
     "n": 150,
@@ -62,7 +62,41 @@
       "entry_sha256": "712fc1f27f59b31ea902d2a34db2c3d1ecf0cd0e6fb9d8fc4d1688eb0de6dbc1",
       "seq": 2692,
       "batch_id": "us-system1-xmas-2026-hobby-lobby-consumer__20261122T204048608633Z__s2692",
-      "locked_at": "2026-11-22T20:40:48Z"
+      "locked_at": "2026-11-22T20:40:48Z",
+      "state": "scored",
+      "question": {
+        "id": "feeling",
+        "text": "How did this ad make you feel?",
+        "type": "categorical",
+        "options": [
+          "Happy",
+          "Surprised",
+          "Neutral, no particular feeling",
+          "Sad",
+          "Afraid",
+          "Disgusted",
+          "Contemptuous"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.715,
+        0.0475,
+        0.1575,
+        0.045,
+        0.006,
+        0.0115,
+        0.0175
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

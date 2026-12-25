@@ -3,8 +3,8 @@
   "variant": "research-1",
   "variant_label": "Additional research forecast 1",
   "arm": "additional_research",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Panel of US advertising effectiveness researchers, brand strategists and media planners, each asked for their best single estimate of the published figure",
     "n": 300,
@@ -37,7 +37,45 @@
       "entry_sha256": "2df193bf9289aa8a09c6730db92c55621402db3417e7c64badca5443a7994449",
       "seq": 2445,
       "batch_id": "us-system1-xmas-2026-lego__20261105T201440730900Z__s2445",
-      "locked_at": "2026-11-05T20:14:40Z"
+      "locked_at": "2026-11-05T20:14:40Z",
+      "state": "scored",
+      "question": {
+        "id": "star_rating",
+        "text": "System1 star rating of the ad",
+        "type": "ordinal",
+        "options": [
+          "1.0 to 1.9 stars",
+          "2.0 to 2.9 stars",
+          "3.0 to 3.4 stars",
+          "3.5 to 3.9 stars",
+          "4.0 to 4.4 stars",
+          "4.5 to 4.9 stars",
+          "5.0 to 5.4 stars",
+          "5.5 to 5.7 stars",
+          "5.8 or 5.9 stars"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.0085,
+        0.03,
+        0.0865,
+        0.185,
+        0.2825,
+        0.24,
+        0.1225,
+        0.035,
+        0.01
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
