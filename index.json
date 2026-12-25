@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-25T01:10:46Z",
+  "as_of": "2026-12-25T02:08:04Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-25T01:09:06Z",
-  "chain_head_sha256": "1952ff2f47129fc15677adf94b926e3dce6a3d30ff844ce723ddc400e22e931d",
+  "latest_event_at": "2026-12-25T02:07:47Z",
+  "chain_head_sha256": "cff6d428a7e9b88748e511fa7a8295a2b226e896da19dc73a3338f018cb26f7e",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 552,
+    "targets": 553,
     "targets_scored": 126,
-    "targets_pending": 329,
+    "targets_pending": 330,
     "targets_not_scoreable": 97,
-    "entries": 8675,
-    "batches": 1024,
+    "entries": 8676,
+    "batches": 1025,
     "entries_scored": 3187,
-    "entries_pending": 5103,
+    "entries_pending": 5104,
     "entries_not_scoreable": 385,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3276,
+    "forecasts_locked": 3277,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 6916,
+    "attitude": 6917,
     "stated_intent": 913,
     "behaviour": 846
   },
@@ -62553,6 +62553,74 @@
       ]
     },
     {
+      "target_id": "readerpoll-yahoo-jp-80335",
+      "survey": "Yahoo! News Japan poll",
+      "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yahoo-news-japan.png",
+          "alt": "Yahoo! News Japan",
+          "width": 412,
+          "height": 68
+        }
+      ],
+      "display": {
+        "label": "Yahoo! News Japan Poll",
+        "country": "Japan",
+        "country_code": "jp",
+        "topic": "Society",
+        "source": "Yahoo! News Japan",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-12-25",
+        "composition": [],
+        "subgroups": [],
+        "label": "Yahoo! News Japan readers"
+      },
+      "wave": "Poll 80335, opened 2026-12-25",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-31T15:00:00Z",
+      "first_lock_utc": "2026-12-25T02:07:47Z",
+      "released_at": null,
+      "publication_url": "https://news.yahoo.co.jp/polls/80335",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-yahoo-jp-80335/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-yahoo-jp-80335__20261225T020747306788Z__s9025",
+          "locked_at": "2026-12-25T02:07:47Z",
+          "entries": 1,
+          "merkle_root": "125e5adddaff4e1682115bf0fbe866c8a82cf8f9ff3d2d2cec18fb34b9eaf3da",
+          "manifest": "proofs/batches/readerpoll-yahoo-jp-80335__20261225T020747306788Z__s9025.json",
+          "manifest_sha256": "07379ac24a3782be435b25243241cdefbcef66baa51653a557dc406366c555e1",
+          "ots_proof": "proofs/batches/readerpoll-yahoo-jp-80335__20261225T020747306788Z__s9025.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-androidauthority-3746348",
       "survey": "Android Authority reader poll",
       "publisher": "Android Authority",
@@ -63279,7 +63347,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-24T23:03:45+00:00",
-    "checked_at": "2026-12-25T01:05:56.175386+00:00",
+    "checked_at": "2026-12-25T02:05:38.434134+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
