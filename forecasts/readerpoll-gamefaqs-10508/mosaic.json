@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "GameFAQs Poll of the Day voters (self-selected one-click online poll; no published composition)",
     "n": null,
@@ -19,7 +19,43 @@
       "entry_sha256": "ef24c71acd413386258b238cc8179543e7b9bbedd8b145654941e91567127760",
       "seq": 9026,
       "batch_id": "readerpoll-gamefaqs-10508__20261225T050732849579Z__s9026",
-      "locked_at": "2026-12-25T05:07:32Z"
+      "locked_at": "2026-12-25T05:07:32Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "What did you get for Christmas (or another December holiday)?",
+        "type": "categorical",
+        "options": [
+          "A PlayStation 5/Pro",
+          "A Switch 2",
+          "An Xbox Series S/X",
+          "A new smartphone or tablet",
+          "A new gaming-class PC",
+          "Another older gaming system",
+          "Just some games or game store gift cards",
+          "Nothing gaming-related at all this year"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.022,
+        0.048,
+        0.008,
+        0.025,
+        0.0185,
+        0.014499999999999999,
+        0.2565,
+        0.6074999999999999
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
