@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "26e7b65d24d08abe586dafdfe0efa39490fc81bd4e85ef2ad13f6f05dc07b50d",
       "seq": 8229,
       "batch_id": "readerpoll-yahoo-jp-79759__20261219T030733773233Z__s8229",
-      "locked_at": "2026-12-19T03:07:33Z"
+      "locked_at": "2026-12-19T03:07:33Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "江夏豊さんの追悼試合実施に向け、どんな思いを寄せますか？",
+        "type": "categorical",
+        "options": [
+          "阪神 江夏豊さん追悼試合を実施へ（Yahoo!ニュース）\n記憶に残る名場面を思い出す",
+          "その他／分からない",
+          "これまでの功績をたたえたい",
+          "追悼の気持ちを届けたい",
+          "ファンや球団の思いに共感する"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.16,
+        0.06,
+        0.52,
+        0.16,
+        0.1
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

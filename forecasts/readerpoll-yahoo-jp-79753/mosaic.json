@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "2a8f9e2a4ee5dd621b86e675b1bfd9a50cd2c1702ee012ca5b46b7982a7a8cb2",
       "seq": 8227,
       "batch_id": "readerpoll-yahoo-jp-79753__20261219T020829737512Z__s8227",
-      "locked_at": "2026-12-19T02:08:29Z"
+      "locked_at": "2026-12-19T02:08:29Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "九里亜蓮選手について、最も期待することは何ですか？",
+        "type": "categorical",
+        "options": [
+          "オリ 九里亜蓮に異例3年契約準備（Yahoo!ニュース）\nその他／分からない",
+          "豊富な経験を生かした安定した活躍",
+          "精神的支柱としてのチーム牽引",
+          "若手選手への助言や良い手本",
+          "第一線で長く活躍し続ける姿"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.425,
+        0.28500000000000003,
+        0.12,
+        0.1,
+        0.07
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

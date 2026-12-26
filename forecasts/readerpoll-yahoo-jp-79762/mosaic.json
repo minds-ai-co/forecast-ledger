@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "38769d4335c26608e6761d250eaa0ef9b009eb06344fe0cb6bb108d1f98a7b73",
       "seq": 8230,
       "batch_id": "readerpoll-yahoo-jp-79762__20261219T030758241761Z__s8230",
-      "locked_at": "2026-12-19T03:07:58Z"
+      "locked_at": "2026-12-19T03:07:58Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "11年ぶりの『こち亀』新アニメと主題歌で、最も期待する点は何ですか？",
+        "type": "categorical",
+        "options": [
+          "こち亀 新アニメOP主題歌はALI（Yahoo!ニュース）\nその他／分からない",
+          "新作ならではのストーリーや展開",
+          "おなじみのキャラクターたちの活躍",
+          "ALIによるOP主題歌の仕上がり",
+          "新しい映像表現や演出"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.355,
+        0.28,
+        0.265,
+        0.055,
+        0.045
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

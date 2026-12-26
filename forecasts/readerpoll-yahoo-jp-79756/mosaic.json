@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "e8314e51c05499c45c4a8edfb12c593632ce852410684feaab9f5c2823b95a68",
       "seq": 8228,
       "batch_id": "readerpoll-yahoo-jp-79756__20261219T020853455664Z__s8228",
-      "locked_at": "2026-12-19T02:08:53Z"
+      "locked_at": "2026-12-19T02:08:53Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "藤原竜也がうっかりネタバレ、どう感じますか？",
+        "type": "categorical",
+        "options": [
+          "藤原竜也がネタバレ 周囲が慌てる（Yahoo!ニュース）\n人柄が伝わってきて好感が持てる",
+          "愛嬌があってほほえましい",
+          "つい話してしまう気持ちも分かる",
+          "その他／分からない",
+          "本編が気になってくる"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.345,
+        0.28500000000000003,
+        0.08499999999999999,
+        0.215,
+        0.07
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
