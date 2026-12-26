@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-26T02:10:34Z",
+  "as_of": "2026-12-26T05:08:10Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-26T02:10:18Z",
-  "chain_head_sha256": "7cf9dd709d4b9cec194883cd165e16e102076e54a15659140b078d5f80d8e8f4",
+  "latest_event_at": "2026-12-26T05:07:36Z",
+  "chain_head_sha256": "94546813bec9aa2bfcc63c78acf01674017bb4f84b513af8b838cdb381ddb5bd",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 560,
+    "targets": 561,
     "targets_scored": 145,
-    "targets_pending": 313,
+    "targets_pending": 314,
     "targets_not_scoreable": 102,
-    "entries": 8712,
-    "batches": 1034,
+    "entries": 8713,
+    "batches": 1035,
     "entries_scored": 3212,
-    "entries_pending": 5110,
+    "entries_pending": 5111,
     "entries_not_scoreable": 390,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3293,
+    "forecasts_locked": 3294,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 6950,
+    "attitude": 6951,
     "stated_intent": 916,
     "behaviour": 846
   },
@@ -61361,6 +61361,74 @@
       ]
     },
     {
+      "target_id": "readerpoll-gamefaqs-10509",
+      "survey": "GameFAQs Poll of the Day",
+      "publisher": "GameFAQs (GameSpot)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/gamefaqs.png",
+          "alt": "GameFAQs",
+          "width": 180,
+          "height": 50
+        }
+      ],
+      "display": {
+        "label": "GameFAQs Poll of the Day",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Gaming",
+        "source": "GameFAQs",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "GameFAQs Poll of the Day voters (self-selected one-click online poll; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-12-26",
+        "composition": [],
+        "subgroups": [],
+        "label": "GameFAQs voters"
+      },
+      "wave": "Poll 10509, opened 2026-12-26",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-27T05:00:00Z",
+      "first_lock_utc": "2026-12-26T05:07:36Z",
+      "released_at": null,
+      "publication_url": "https://gamefaqs.gamespot.com/poll/10509-x",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-gamefaqs-10509/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-gamefaqs-10509__20261226T050736072404Z__s9062",
+          "locked_at": "2026-12-26T05:07:36Z",
+          "entries": 1,
+          "merkle_root": "1b7f1c0f81da3a62b72a4d100e21a6dc0b91c86108dc178440bdfe60926ccad0",
+          "manifest": "proofs/batches/readerpoll-gamefaqs-10509__20261226T050736072404Z__s9062.json",
+          "manifest_sha256": "75ec9e5218c505ffe960e7ad83728b940fec1ac05cc4e40823aad4519f19f475",
+          "ots_proof": "proofs/batches/readerpoll-gamefaqs-10509__20261226T050736072404Z__s9062.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "netflix-global-english-films-2027-01-03-rolling-v3",
       "survey": "Netflix global English films (volume shares; measurement v2)",
       "publisher": "Netflix Tudum",
@@ -64535,7 +64603,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-25T22:56:23+00:00",
-    "checked_at": "2026-12-26T02:05:41.417474+00:00",
+    "checked_at": "2026-12-26T05:05:20.171667+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
