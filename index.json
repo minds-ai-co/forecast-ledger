@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-26T07:50:53Z",
+  "as_of": "2026-12-26T07:51:55Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-26T07:50:36Z",
-  "chain_head_sha256": "d6b90ec6679cfe06db2cb85814492ac4c34ee83b488e475ed0f3cb6f4e545bd4",
+  "latest_event_at": "2026-12-26T07:51:13Z",
+  "chain_head_sha256": "64e1875bc9460a99b4c4f994b10c8f97e922bb754ebed369c9674172be0f02da",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 562,
+    "targets": 563,
     "targets_scored": 146,
-    "targets_pending": 314,
+    "targets_pending": 315,
     "targets_not_scoreable": 102,
-    "entries": 8714,
-    "batches": 1036,
+    "entries": 8715,
+    "batches": 1037,
     "entries_scored": 3213,
-    "entries_pending": 5111,
+    "entries_pending": 5112,
     "entries_not_scoreable": 390,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3295,
+    "forecasts_locked": 3296,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 6951,
     "stated_intent": 916,
-    "behaviour": 847
+    "behaviour": 848
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -63665,6 +63665,74 @@
           "manifest": "proofs/batches/spotify-de-listeners-weekly-2027-01-07__20261226T075036290514Z__s9063.json",
           "manifest_sha256": "5f795bba5304a5747478dacba4ae69c40922789f62e4fcd66f3a87b465953486",
           "ots_proof": "proofs/batches/spotify-de-listeners-weekly-2027-01-07__20261226T075036290514Z__s9063.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "spotify-de-weekly-2027-01-07-rolling-v3",
+      "survey": "Spotify DE weekly top ten (volume shares; measurement v2)",
+      "publisher": "Spotify Charts via Kworb mirror",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/spotify.png",
+          "alt": "Spotify",
+          "width": 939,
+          "height": 940
+        }
+      ],
+      "display": {
+        "label": "Music Streams",
+        "country": "Germany",
+        "country_code": "de",
+        "topic": "Music",
+        "source": "Spotify",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Spotify chart-eligible streams in DE",
+        "n": null,
+        "field_period": "2027-01-01 to 2027-01-07",
+        "composition": [],
+        "subgroups": [],
+        "label": "German Spotify listeners"
+      },
+      "wave": "2027-01-07",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-31T23:00:00Z",
+      "first_lock_utc": "2026-12-26T07:51:13Z",
+      "released_at": null,
+      "publication_url": "https://kworb.net/spotify/country/de_weekly.html",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/spotify-de-weekly-2027-01-07-rolling-v3/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "spotify-de-weekly-2027-01-07-rolling-v3__20261226T075113575040Z__s9064",
+          "locked_at": "2026-12-26T07:51:13Z",
+          "entries": 1,
+          "merkle_root": "54a450a3d888508ca0c04bbd8ab5ef80b9933b16cb4783c9afc1bfb2609af695",
+          "manifest": "proofs/batches/spotify-de-weekly-2027-01-07-rolling-v3__20261226T075113575040Z__s9064.json",
+          "manifest_sha256": "fc40267e73e0fc098e0d16cf5b86f892ff71ddbbc862c83e6acf1c9567902499",
+          "ots_proof": "proofs/batches/spotify-de-weekly-2027-01-07-rolling-v3__20261226T075113575040Z__s9064.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
