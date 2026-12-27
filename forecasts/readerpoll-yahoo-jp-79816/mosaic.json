@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "1b24cf7020679b46e9d12a1525a6d46452b251acccd2db02d1b211e8dfe26da8",
       "seq": 8595,
       "batch_id": "readerpoll-yahoo-jp-79816__20261220T040752251840Z__s8595",
-      "locked_at": "2026-12-20T04:07:52Z"
+      "locked_at": "2026-12-20T04:07:52Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "篠田麻里子さんの「ドロドロ系」出演で、注目したい点は何ですか？",
+        "type": "categorical",
+        "options": [
+          "篠田麻里子 あえてドロドロ系出演（Yahoo!ニュース）\nその他／分からない",
+          "難しい役柄にあえて挑む前向きな姿勢",
+          "これまでと異なる新しい演技や表情",
+          "物語を盛り上げる緊迫感のある展開",
+          "作品全体の話題性や共演者との掛け合い"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.76,
+        0.095,
+        0.055,
+        0.045,
+        0.045
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

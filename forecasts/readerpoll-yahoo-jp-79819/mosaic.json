@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "0889ea8da665cc13de0187f97879da7fbba5a81cda4ea4841264f9d0e553b547",
       "seq": 8596,
       "batch_id": "readerpoll-yahoo-jp-79819__20261220T040831875510Z__s8596",
-      "locked_at": "2026-12-20T04:08:31Z"
+      "locked_at": "2026-12-20T04:08:31Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "松木玖生の勝利貢献を受けて、今後最も期待することは何ですか？",
+        "type": "categorical",
+        "options": [
+          "松木玖生 強烈ヘッド弾で勝利貢献（Yahoo!ニュース）\nその他／分からない",
+          "さらなる得点やゴールへの絡み",
+          "持ち味を生かした積極的なプレー",
+          "チームを勢いづける勝利への貢献",
+          "安定した出場機会とさらなる成長"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.04,
+        0.19,
+        0.245,
+        0.12,
+        0.405
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

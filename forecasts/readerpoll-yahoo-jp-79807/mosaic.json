@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "d48d5840eb36e0cf2291c0d3ef5b9f252ab3d1e9c739c90fa2ae99358cb60c1e",
       "seq": 8593,
       "batch_id": "readerpoll-yahoo-jp-79807__20261220T020745548158Z__s8593",
-      "locked_at": "2026-12-20T02:07:45Z"
+      "locked_at": "2026-12-20T02:07:45Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "趣里さんと杉野さんの「救命病棟24時」カメオ出演で、最も楽しみなことは何ですか？",
+        "type": "categorical",
+        "options": [
+          "その他／分からない",
+          "物語や作品がさらに盛り上がること",
+          "短い登場でも印象に残る演技や存在感",
+          "意外性のある登場シーンや演出",
+          "豪華な俳優陣の共演が見られること"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.5,
+        0.135,
+        0.14,
+        0.11,
+        0.115
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,39 @@
       "entry_sha256": "d2b67c458557a08ab554088ce10156657d76809337e3ee994e5621c8bac6e24f",
       "seq": 8594,
       "batch_id": "readerpoll-yahoo-jp-79810__20261220T030734538023Z__s8594",
-      "locked_at": "2026-12-20T03:07:34Z"
+      "locked_at": "2026-12-20T03:07:34Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "「千と千尋の神隠し」の舞台を見てみたいと思いましたか？",
+        "type": "categorical",
+        "options": [
+          "湯婆婆役の安達祐実 台湾の客称賛（Yahoo!ニュース）\n機会があれば見てみたいと思った",
+          "その他／分からない",
+          "ぜひ会場で見てみたいと思った",
+          "話題やニュースとして関心がある",
+          "過去に観劇したことがある／また見たい",
+          "スレッドに返信する…"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.4,
+        0.265,
+        0.16,
+        0.11000000000000001,
+        0.065,
+        0.0
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
