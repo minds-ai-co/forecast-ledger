@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "GameFAQs Poll of the Day voters (self-selected one-click online poll; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "e25d12c4db6844e0db7f7953d5c5959cb87d6409404e05282ec7f1b4cc31a6a5",
       "seq": 9432,
       "batch_id": "readerpoll-gamefaqs-10510__20261227T050724187539Z__s9432",
-      "locked_at": "2026-12-27T05:07:24Z"
+      "locked_at": "2026-12-27T05:07:24Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "Got Switch 2?",
+        "type": "categorical",
+        "options": [
+          "Yes, I just got one as a present",
+          "Yes, I've had mine for a few months now",
+          "Not yet, but I plan to get one in the next few months",
+          "No, but I might pick one up eventually",
+          "No, I don't have any interest in buying one"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.028,
+        0.31499999999999995,
+        0.087,
+        0.31499999999999995,
+        0.255
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
