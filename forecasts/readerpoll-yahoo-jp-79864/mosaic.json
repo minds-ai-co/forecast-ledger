@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "1ab501ad88281b9988d9643f1ea1a761086ae4ee57c7549123b57d5dd6136a5d",
       "seq": 8623,
       "batch_id": "readerpoll-yahoo-jp-79864__20261221T010851819085Z__s8623",
-      "locked_at": "2026-12-21T01:08:51Z"
+      "locked_at": "2026-12-21T01:08:51Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "チームの監督に最も求めることは何ですか？",
+        "type": "categorical",
+        "options": [
+          "前田大然所属クラブの監督 解任（Yahoo!ニュース）\n戦術や戦略の確かさ",
+          "選手との信頼関係",
+          "その他/分からない",
+          "若手を育てる力",
+          "ピンチでの決断力"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.405,
+        0.29500000000000004,
+        0.08,
+        0.12000000000000001,
+        0.1
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
