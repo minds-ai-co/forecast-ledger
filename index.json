@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-28T01:10:54Z",
+  "as_of": "2026-12-28T04:29:40Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-28T01:09:42Z",
-  "chain_head_sha256": "26ce98ef6aa857f68eae78ba8f261d95ac9edb6c190399e1f4ec9b97ed66d0b4",
+  "latest_event_at": "2026-12-28T04:29:26Z",
+  "chain_head_sha256": "65dc117c62cd8a5806e3774c1955f29736077a5bdb825b3bde1135c2d69df03d",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 578,
+    "targets": 580,
     "targets_scored": 150,
-    "targets_pending": 316,
+    "targets_pending": 318,
     "targets_not_scoreable": 112,
-    "entries": 9108,
-    "batches": 1055,
+    "entries": 9111,
+    "batches": 1058,
     "entries_scored": 3217,
-    "entries_pending": 5491,
+    "entries_pending": 5494,
     "entries_not_scoreable": 400,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3449,
+    "forecasts_locked": 3451,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 2679,
+        "forecasts_locked": 2680,
         "scored": {
           "surveys": 51,
           "questions": 201,
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 7262,
     "stated_intent": 976,
-    "behaviour": 870
+    "behaviour": 873
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -65212,6 +65212,158 @@
       ]
     },
     {
+      "target_id": "us-tsa-checkpoint-travelers-day-2027-01-04",
+      "survey": "US air travel: TSA checkpoint travelers, 04 Jan 2027",
+      "publisher": "US Transportation Security Administration (TSA checkpoint travel numbers)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/tsa.png",
+          "alt": "Transportation Security Administration",
+          "width": 48,
+          "height": 48
+        }
+      ],
+      "display": {
+        "label": "US Air Travelers, 4 Jan",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Travel",
+        "source": "TSA",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "People screened at TSA airport security checkpoints in the US",
+        "n": null,
+        "field_period": "2027-01-04 (local day)",
+        "composition": [],
+        "subgroups": [],
+        "label": "US air travelers"
+      },
+      "wave": "2027-01-04",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2027-01-04T04:00:00Z",
+      "first_lock_utc": "2026-12-28T04:28:27Z",
+      "released_at": null,
+      "publication_url": "https://www.tsa.gov/travel/passenger-volumes",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/us-tsa-checkpoint-travelers-day-2027-01-04/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-tsa-checkpoint-travelers-day-2027-01-04__20261228T042827783208Z__s9458",
+          "locked_at": "2026-12-28T04:28:27Z",
+          "entries": 1,
+          "merkle_root": "926b339b4c74cc8527d3c7c3d519f568082ef306f4677ba14fdce419fc5d8066",
+          "manifest": "proofs/batches/us-tsa-checkpoint-travelers-day-2027-01-04__20261228T042827783208Z__s9458.json",
+          "manifest_sha256": "e60ae8a38b8c43efb4e4accb52e8e321d1ac79079ef03df7791c78514e15f78c",
+          "ots_proof": "proofs/batches/us-tsa-checkpoint-travelers-day-2027-01-04__20261228T042827783208Z__s9458.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "us-tsa-checkpoint-travelers-week-2027-01-10",
+      "survey": "US air travel: TSA checkpoint travelers, week 04 Jan to 10 Jan 2027",
+      "publisher": "US Transportation Security Administration (TSA checkpoint travel numbers)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/tsa.png",
+          "alt": "Transportation Security Administration",
+          "width": 48,
+          "height": 48
+        }
+      ],
+      "display": {
+        "label": "US Air Travelers, week to 10 Jan",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Travel",
+        "source": "TSA",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "People screened at TSA airport security checkpoints in the US",
+        "n": null,
+        "field_period": "2027-01-04 to 2027-01-10 (local days)",
+        "composition": [],
+        "subgroups": [],
+        "label": "US air travelers"
+      },
+      "wave": "2027-01-04 to 2027-01-10",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2027-01-04T04:00:00Z",
+      "first_lock_utc": "2026-12-28T04:28:58Z",
+      "released_at": null,
+      "publication_url": "https://www.tsa.gov/travel/passenger-volumes",
+      "forecasts_count": 2,
+      "variants": [
+        "research-1",
+        "mosaic"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/us-tsa-checkpoint-travelers-week-2027-01-10/research-1.json",
+        "mosaic": "forecasts/us-tsa-checkpoint-travelers-week-2027-01-10/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-tsa-checkpoint-travelers-week-2027-01-10__anchored3__20261228T042858109546Z__s9459",
+          "locked_at": "2026-12-28T04:28:58Z",
+          "entries": 1,
+          "merkle_root": "385f1d775c280ae03287e8191012d6bf8283f99a5704e064d4d7c3e1e351040d",
+          "manifest": "proofs/batches/us-tsa-checkpoint-travelers-week-2027-01-10__anchored3__20261228T042858109546Z__s9459.json",
+          "manifest_sha256": "eacbed92559e3426185931974ff97c3bd47d671c0b8ad2e5140512a0d57efcf3",
+          "ots_proof": "proofs/batches/us-tsa-checkpoint-travelers-week-2027-01-10__anchored3__20261228T042858109546Z__s9459.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "us-tsa-checkpoint-travelers-week-2027-01-10__20261228T042926344111Z__s9460",
+          "locked_at": "2026-12-28T04:29:26Z",
+          "entries": 1,
+          "merkle_root": "b29e693cc40b0a3cc2c5844c5db289b77cea0564db928074b66946989d7c9abc",
+          "manifest": "proofs/batches/us-tsa-checkpoint-travelers-week-2027-01-10__20261228T042926344111Z__s9460.json",
+          "manifest_sha256": "24f4ea98f3d8436a68d18ca0d6c114f84d762e18bfd3953098a44341fc7a99a4",
+          "ots_proof": "proofs/batches/us-tsa-checkpoint-travelers-week-2027-01-10__20261228T042926344111Z__s9460.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-androidauthority-3746348",
       "survey": "Android Authority reader poll",
       "publisher": "Android Authority",
@@ -66074,7 +66226,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-27T22:16:49+00:00",
-    "checked_at": "2026-12-28T01:05:20.431955+00:00",
+    "checked_at": "2026-12-28T04:05:50.676029+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
