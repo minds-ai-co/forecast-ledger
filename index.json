@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-28T17:12:56Z",
+  "as_of": "2026-12-28T17:17:55Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-28T17:12:05Z",
-  "chain_head_sha256": "643000612fc3a4674612705781e9ca03aa9adf0dd8d17fa4d1e57882a3ba1fb1",
+  "latest_event_at": "2026-12-28T17:17:38Z",
+  "chain_head_sha256": "7b1156a0ab58bd3ace102d17bc9dc5e39547dc41db54176295e79c90606f884b",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 582,
+    "targets": 583,
     "targets_scored": 151,
-    "targets_pending": 313,
+    "targets_pending": 314,
     "targets_not_scoreable": 118,
-    "entries": 9122,
-    "batches": 1060,
+    "entries": 9172,
+    "batches": 1065,
     "entries_scored": 3218,
-    "entries_pending": 5498,
+    "entries_pending": 5548,
     "entries_not_scoreable": 406,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3462,
+    "forecasts_locked": 3472,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 2680,
+        "forecasts_locked": 2700,
         "scored": {
           "surveys": 51,
           "questions": 201,
@@ -176,7 +176,7 @@
       },
       "research-3": {
         "label": "Additional research forecast 3",
-        "forecasts_locked": 1228,
+        "forecasts_locked": 1248,
         "scored": {
           "surveys": 12,
           "questions": 76,
@@ -270,8 +270,8 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 7272,
-    "stated_intent": 977,
+    "attitude": 7317,
+    "stated_intent": 982,
     "behaviour": 873
   },
   "results_by_evidence_type": {
@@ -62900,12 +62900,16 @@
       "first_lock_utc": "2026-12-28T17:12:05Z",
       "released_at": null,
       "publication_url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/download-business-and-consumer-survey-data/time-series_en",
-      "forecasts_count": 10,
+      "forecasts_count": 30,
       "variants": [
-        "mosaic"
+        "research-1",
+        "mosaic",
+        "research-3"
       ],
       "forecasts": {
-        "mosaic": "forecasts/de-ec-gfk-consumer-survey-2027-01/mosaic.json"
+        "research-1": "forecasts/de-ec-gfk-consumer-survey-2027-01/research-1.json",
+        "mosaic": "forecasts/de-ec-gfk-consumer-survey-2027-01/mosaic.json",
+        "research-3": "forecasts/de-ec-gfk-consumer-survey-2027-01/research-3.json"
       },
       "results": null,
       "batches": [
@@ -62917,6 +62921,171 @@
           "manifest": "proofs/batches/de-ec-gfk-consumer-survey-2027-01__anchored3__20261228T171205631057Z__s9462.json",
           "manifest_sha256": "eb63003995b61e1c2bff1fc86836cec3607abde63dadced1dcd6af248369994f",
           "ots_proof": "proofs/batches/de-ec-gfk-consumer-survey-2027-01__anchored3__20261228T171205631057Z__s9462.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "de-ec-gfk-consumer-survey-2027-01__20261228T171401660137Z__s9472",
+          "locked_at": "2026-12-28T17:14:01Z",
+          "entries": 10,
+          "merkle_root": "307b0920d2c009362fb6e0bcc587672665edb3b965e92a46accb465e65f9abf9",
+          "manifest": "proofs/batches/de-ec-gfk-consumer-survey-2027-01__20261228T171401660137Z__s9472.json",
+          "manifest_sha256": "8280df3f55fa9add52ee734ac52efe0af0adb7bb4dc0d33539fad9f4c08d63d0",
+          "ots_proof": "proofs/batches/de-ec-gfk-consumer-survey-2027-01__20261228T171401660137Z__s9472.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "de-ec-gfk-consumer-survey-2027-01__blend__20261228T171420276605Z__s9482",
+          "locked_at": "2026-12-28T17:14:20Z",
+          "entries": 10,
+          "merkle_root": "a8d59c41dc4ccd5d9d1de109b2dea223865391b6ee8d48579a1e963e143527bd",
+          "manifest": "proofs/batches/de-ec-gfk-consumer-survey-2027-01__blend__20261228T171420276605Z__s9482.json",
+          "manifest_sha256": "f72f31de17e9ae1c148db069a5bd9803e83fe06a9a0a7367d45a41313d9e3b2d",
+          "ots_proof": "proofs/batches/de-ec-gfk-consumer-survey-2027-01__blend__20261228T171420276605Z__s9482.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "es-ec-gfk-consumer-survey-2027-01",
+      "survey": "European Commission Joint Harmonised Consumer Survey, Spain (GfK GmbH / NIQ), monthly questions Q1-Q8, Q11, Q12, January 2027",
+      "publisher": "European Commission, DG ECFIN (Business and Consumer Surveys); Spain partner institute GfK GmbH / NIQ",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/european-commission.png",
+          "alt": "European Commission",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Consumer Confidence",
+        "country": "Spain",
+        "country_code": "es",
+        "topic": "Economy",
+        "source": "European Commission",
+        "categories": [
+          "Attitude",
+          "Stated intent"
+        ]
+      },
+      "audience": {
+        "sample": "GfK GmbH / NIQ monthly consumer survey in Spain for the European Commission (DG ECFIN) Joint Harmonised EU Consumer Survey; mode: Online interview - Computer-Assisted Web Interviewing (CAWI); population: Spanish speaking population aged 18-74 years (frame used here: ages 18-74; metadata: Spanish speaking population aged 18-74); January 2027 wave, expected fieldwork from about 2026-12-31 to about 2027-01-11 or later",
+        "n": 2020,
+        "field_period": null,
+        "composition": [
+          {
+            "label": "Sex (APPROXIMATION, Eurostat population 18-74, 1 Jan 2025)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.4972
+              },
+              {
+                "label": "Female",
+                "share": 0.5028
+              }
+            ]
+          },
+          {
+            "label": "Age (APPROXIMATION, Eurostat population 18-74, 1 Jan 2025)",
+            "values": [
+              {
+                "label": "18-29",
+                "share": 0.1791
+              },
+              {
+                "label": "30-49",
+                "share": 0.3756
+              },
+              {
+                "label": "50-64",
+                "share": 0.303
+              },
+              {
+                "label": "65-74",
+                "share": 0.1423
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "Spanish adults"
+      },
+      "wave": "January 2027 Spain consumer survey wave (expected fieldwork from about 2026-12-31), EC country answer shares scheduled 2027-01-28T10:00:00Z",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude",
+        "stated_intent"
+      ],
+      "cutoff_utc": "2026-12-28T23:00:00Z",
+      "first_lock_utc": "2026-12-28T17:14:48Z",
+      "released_at": null,
+      "publication_url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/download-business-and-consumer-survey-data/time-series_en",
+      "forecasts_count": 30,
+      "variants": [
+        "research-1",
+        "mosaic",
+        "research-3"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/es-ec-gfk-consumer-survey-2027-01/research-1.json",
+        "mosaic": "forecasts/es-ec-gfk-consumer-survey-2027-01/mosaic.json",
+        "research-3": "forecasts/es-ec-gfk-consumer-survey-2027-01/research-3.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "es-ec-gfk-consumer-survey-2027-01__anchored3__20261228T171448450547Z__s9492",
+          "locked_at": "2026-12-28T17:14:48Z",
+          "entries": 10,
+          "merkle_root": "d8355d87836c8511800e9eec17542905213f1a8516eca535d29a99da492c90b6",
+          "manifest": "proofs/batches/es-ec-gfk-consumer-survey-2027-01__anchored3__20261228T171448450547Z__s9492.json",
+          "manifest_sha256": "b893c664d7cceb80a5a336e2edf4d1d3ef072a08cf6d1a0fb235f4eb3116aa69",
+          "ots_proof": "proofs/batches/es-ec-gfk-consumer-survey-2027-01__anchored3__20261228T171448450547Z__s9492.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "es-ec-gfk-consumer-survey-2027-01__20261228T171717731125Z__s9502",
+          "locked_at": "2026-12-28T17:17:17Z",
+          "entries": 10,
+          "merkle_root": "8917563f69a5d5ad919719a72171ba59e10ee74721e33fa1e1323e046f1e7a2c",
+          "manifest": "proofs/batches/es-ec-gfk-consumer-survey-2027-01__20261228T171717731125Z__s9502.json",
+          "manifest_sha256": "da3ffd6fd6a94ed404c593da3f3d9b0d33c72fc2cc3f788d94a43885a3c95465",
+          "ots_proof": "proofs/batches/es-ec-gfk-consumer-survey-2027-01__20261228T171717731125Z__s9502.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "es-ec-gfk-consumer-survey-2027-01__blend__20261228T171738721176Z__s9512",
+          "locked_at": "2026-12-28T17:17:38Z",
+          "entries": 10,
+          "merkle_root": "883ea0de0afe7e0566c8c486e96e8f1bb417534e39338f966a45693ef11dfd8b",
+          "manifest": "proofs/batches/es-ec-gfk-consumer-survey-2027-01__blend__20261228T171738721176Z__s9512.json",
+          "manifest_sha256": "502f7629b57cebaf0bbb9d0e31bddd55cc22bd5c2b0660183939f21e123c8ef2",
+          "ots_proof": "proofs/batches/es-ec-gfk-consumer-survey-2027-01__blend__20261228T171738721176Z__s9512.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
