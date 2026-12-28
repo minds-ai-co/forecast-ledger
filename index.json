@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-28T16:11:31Z",
+  "as_of": "2026-12-28T17:12:56Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-28T16:08:38Z",
-  "chain_head_sha256": "6173db9087439a2eadfc85a284179def41fadc8f15bf6c72323afd7ee68d0221",
+  "latest_event_at": "2026-12-28T17:12:05Z",
+  "chain_head_sha256": "643000612fc3a4674612705781e9ca03aa9adf0dd8d17fa4d1e57882a3ba1fb1",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 581,
+    "targets": 582,
     "targets_scored": 151,
-    "targets_pending": 312,
+    "targets_pending": 313,
     "targets_not_scoreable": 118,
-    "entries": 9112,
-    "batches": 1059,
+    "entries": 9122,
+    "batches": 1060,
     "entries_scored": 3218,
-    "entries_pending": 5488,
+    "entries_pending": 5498,
     "entries_not_scoreable": 406,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3452,
+    "forecasts_locked": 3462,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -270,8 +270,8 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 7263,
-    "stated_intent": 976,
+    "attitude": 7272,
+    "stated_intent": 977,
     "behaviour": 873
   },
   "results_by_evidence_type": {
@@ -62821,6 +62821,111 @@
       ]
     },
     {
+      "target_id": "de-ec-gfk-consumer-survey-2027-01",
+      "survey": "European Commission Joint Harmonised Consumer Survey, Germany (GfK GmbH / NIQ), monthly questions Q1-Q8, Q11, Q12, January 2027",
+      "publisher": "European Commission, DG ECFIN (Business and Consumer Surveys); Germany partner institute GfK GmbH / NIQ",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/european-commission.png",
+          "alt": "European Commission",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Consumer Confidence",
+        "country": "Germany",
+        "country_code": "de",
+        "topic": "Economy",
+        "source": "European Commission",
+        "categories": [
+          "Attitude",
+          "Stated intent"
+        ]
+      },
+      "audience": {
+        "sample": "GfK GmbH / NIQ monthly consumer survey in Germany for the European Commission (DG ECFIN) Joint Harmonised EU Consumer Survey; mode: Online interview - Computer-Assisted Web Interviewing (CAWI); population: German speaking population aged 18-74 years (frame used here: ages 18-74; metadata: German speaking population aged 18-74); January 2027 wave, expected fieldwork from about 2026-12-31 to about 2027-01-11 or later",
+        "n": 2020,
+        "field_period": null,
+        "composition": [
+          {
+            "label": "Sex (APPROXIMATION, Eurostat population 18-74, 1 Jan 2025)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.5018
+              },
+              {
+                "label": "Female",
+                "share": 0.4982
+              }
+            ]
+          },
+          {
+            "label": "Age (APPROXIMATION, Eurostat population 18-74, 1 Jan 2025)",
+            "values": [
+              {
+                "label": "18-29",
+                "share": 0.1815
+              },
+              {
+                "label": "30-49",
+                "share": 0.3533
+              },
+              {
+                "label": "50-64",
+                "share": 0.3034
+              },
+              {
+                "label": "65-74",
+                "share": 0.1619
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "German adults"
+      },
+      "wave": "January 2027 Germany consumer survey wave (expected fieldwork from about 2026-12-31), EC country answer shares scheduled 2027-01-28T10:00:00Z",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude",
+        "stated_intent"
+      ],
+      "cutoff_utc": "2026-12-28T23:00:00Z",
+      "first_lock_utc": "2026-12-28T17:12:05Z",
+      "released_at": null,
+      "publication_url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/download-business-and-consumer-survey-data/time-series_en",
+      "forecasts_count": 10,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/de-ec-gfk-consumer-survey-2027-01/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "de-ec-gfk-consumer-survey-2027-01__anchored3__20261228T171205631057Z__s9462",
+          "locked_at": "2026-12-28T17:12:05Z",
+          "entries": 10,
+          "merkle_root": "dfa5549cd2eb0845dd8cc9a2f644885426349ffde6c9b3e7d2018c56ae3baf96",
+          "manifest": "proofs/batches/de-ec-gfk-consumer-survey-2027-01__anchored3__20261228T171205631057Z__s9462.json",
+          "manifest_sha256": "eb63003995b61e1c2bff1fc86836cec3607abde63dadced1dcd6af248369994f",
+          "ots_proof": "proofs/batches/de-ec-gfk-consumer-survey-2027-01__anchored3__20261228T171205631057Z__s9462.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-gamefaqs-10511",
       "survey": "GameFAQs Poll of the Day",
       "publisher": "GameFAQs (GameSpot)",
@@ -66326,7 +66431,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-28T06:23:19+00:00",
-    "checked_at": "2026-12-28T16:05:57.933699+00:00",
+    "checked_at": "2026-12-28T17:05:02.672904+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
