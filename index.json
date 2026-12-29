@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-29T16:23:43Z",
+  "as_of": "2026-12-29T16:24:42Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-29T16:22:59Z",
-  "chain_head_sha256": "5bdb6c80a46581279d976a38845535d2296a24aff0baf998b4e1e8b9222e6b8b",
+  "latest_event_at": "2026-12-29T16:23:45Z",
+  "chain_head_sha256": "fbf6aa564618477e71284e1fe95ebcf26f54105b700b9b0ce610376c0a61e497",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 593,
+    "targets": 594,
     "targets_scored": 154,
-    "targets_pending": 315,
+    "targets_pending": 316,
     "targets_not_scoreable": 124,
-    "entries": 9298,
-    "batches": 1083,
+    "entries": 9308,
+    "batches": 1084,
     "entries_scored": 3221,
-    "entries_pending": 5665,
+    "entries_pending": 5675,
     "entries_not_scoreable": 412,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3518,
+    "forecasts_locked": 3528,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -270,8 +270,8 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 7431,
-    "stated_intent": 994,
+    "attitude": 7440,
+    "stated_intent": 995,
     "behaviour": 873
   },
   "results_by_evidence_type": {
@@ -64114,6 +64114,107 @@
           "manifest": "proofs/batches/fi-ec-statistics-finland-consumer-survey-2027-01__blend__20261229T162259186173Z__s9638.json",
           "manifest_sha256": "8d1fc845e76180b2edf3421fda1ecb99e32f3b4619704725e81e8ad8df9031ab",
           "ots_proof": "proofs/batches/fi-ec-statistics-finland-consumer-survey-2027-01__blend__20261229T162259186173Z__s9638.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "gr-ec-iobe-consumer-survey-2027-01",
+      "survey": "European Commission Joint Harmonised Consumer Survey, Greece (IOBE, Foundation for Economic and Industrial Research), monthly questions Q1-Q8, Q11, Q12, January 2027",
+      "publisher": "European Commission, DG ECFIN (Business and Consumer Surveys); Greece partner institute IOBE, Foundation for Economic and Industrial Research",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/european-commission.png",
+          "alt": "European Commission",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Consumer Confidence",
+        "country": "Country not specified",
+        "country_code": "gr",
+        "topic": "Economy",
+        "source": "European Commission",
+        "categories": [
+          "Attitude",
+          "Stated intent"
+        ]
+      },
+      "audience": {
+        "sample": "IOBE, Foundation for Economic and Industrial Research monthly consumer survey in Greece for the European Commission (DG ECFIN) Joint Harmonised EU Consumer Survey; mode: Telephone interview - Computer-Assisted Telephone Interviewing (CATI); population: Adult population 18 - 64 y.o. (frame used here: ages 18-64; metadata: adult population 18-64); January 2027 wave, expected fieldwork from about 2027-01-01 to about 2027-01-20 or later",
+        "n": 1500,
+        "field_period": null,
+        "composition": [
+          {
+            "label": "Sex (APPROXIMATION, Eurostat population 18-64, 1 Jan 2025)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.5034
+              },
+              {
+                "label": "Female",
+                "share": 0.4966
+              }
+            ]
+          },
+          {
+            "label": "Age (APPROXIMATION, Eurostat population 18-64, 1 Jan 2025)",
+            "values": [
+              {
+                "label": "18-29",
+                "share": 0.2051
+              },
+              {
+                "label": "30-49",
+                "share": 0.4298
+              },
+              {
+                "label": "50-64",
+                "share": 0.3651
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "Country not specified adults"
+      },
+      "wave": "January 2027 Greece consumer survey wave (expected fieldwork from about 2027-01-01), EC country answer shares scheduled 2027-01-28T10:00:00Z",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude",
+        "stated_intent"
+      ],
+      "cutoff_utc": "2026-12-29T22:00:00Z",
+      "first_lock_utc": "2026-12-29T16:23:45Z",
+      "released_at": null,
+      "publication_url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/download-business-and-consumer-survey-data/time-series_en",
+      "forecasts_count": 10,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/gr-ec-iobe-consumer-survey-2027-01/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "gr-ec-iobe-consumer-survey-2027-01__anchored3__20261229T162345508091Z__s9648",
+          "locked_at": "2026-12-29T16:23:45Z",
+          "entries": 10,
+          "merkle_root": "3c0b33e0c1f0ce7b43b0959553ee3af2e9808e56917b7765e0d846202761a878",
+          "manifest": "proofs/batches/gr-ec-iobe-consumer-survey-2027-01__anchored3__20261229T162345508091Z__s9648.json",
+          "manifest_sha256": "b634b3f6391176ee51ec4814c5923d4de644ffac7e9a0fd4370a393f11ef35fd",
+          "ots_proof": "proofs/batches/gr-ec-iobe-consumer-survey-2027-01__anchored3__20261229T162345508091Z__s9648.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
