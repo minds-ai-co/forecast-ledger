@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-29T04:28:16Z",
+  "as_of": "2026-12-29T05:08:09Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-29T04:28:13Z",
-  "chain_head_sha256": "52f9fceff4a950971f4a05d9b3223c0ecc32ea35692fcc3a41e58489c91d21d8",
+  "latest_event_at": "2026-12-29T05:07:33Z",
+  "chain_head_sha256": "bd5f9afbaee24a81f3094f26866244b1a46d6efb72d07a1be2814f1bb47c6be7",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 588,
+    "targets": 589,
     "targets_scored": 153,
-    "targets_pending": 317,
+    "targets_pending": 318,
     "targets_not_scoreable": 118,
-    "entries": 9177,
-    "batches": 1070,
+    "entries": 9178,
+    "batches": 1071,
     "entries_scored": 3220,
-    "entries_pending": 5551,
+    "entries_pending": 5552,
     "entries_not_scoreable": 406,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3477,
+    "forecasts_locked": 3478,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 7322,
+    "attitude": 7323,
     "stated_intent": 982,
     "behaviour": 873
   },
@@ -63543,6 +63543,74 @@
       ]
     },
     {
+      "target_id": "readerpoll-gamefaqs-10512",
+      "survey": "GameFAQs Poll of the Day",
+      "publisher": "GameFAQs (GameSpot)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/gamefaqs.png",
+          "alt": "GameFAQs",
+          "width": 180,
+          "height": 50
+        }
+      ],
+      "display": {
+        "label": "GameFAQs Poll of the Day",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Gaming",
+        "source": "GameFAQs",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "GameFAQs Poll of the Day voters (self-selected one-click online poll; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-12-29",
+        "composition": [],
+        "subgroups": [],
+        "label": "GameFAQs voters"
+      },
+      "wave": "Poll 10512, opened 2026-12-29",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-30T05:00:00Z",
+      "first_lock_utc": "2026-12-29T05:07:33Z",
+      "released_at": null,
+      "publication_url": "https://gamefaqs.gamespot.com/poll/10512-x",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-gamefaqs-10512/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-gamefaqs-10512__20261229T050733410011Z__s9527",
+          "locked_at": "2026-12-29T05:07:33Z",
+          "entries": 1,
+          "merkle_root": "d77fa07c6827b1de689a3bbe3ed3a70be2efa64e3f32dfa658ad123d36b44adc",
+          "manifest": "proofs/batches/readerpoll-gamefaqs-10512__20261229T050733410011Z__s9527.json",
+          "manifest_sha256": "5476690235cc6e5bdba35358bda4015146943ae3dc985d23c45418c75df23835",
+          "ots_proof": "proofs/batches/readerpoll-gamefaqs-10512__20261229T050733410011Z__s9527.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-minutos20-7999",
       "survey": "20minutos reader poll",
       "publisher": "20minutos",
@@ -66980,7 +67048,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-29T01:58:49+00:00",
-    "checked_at": "2026-12-29T04:05:17.431310+00:00",
+    "checked_at": "2026-12-29T05:05:23.183144+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
