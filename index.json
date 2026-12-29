@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-29T16:22:35Z",
+  "as_of": "2026-12-29T16:23:43Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-29T16:21:13Z",
-  "chain_head_sha256": "2d0af1becf6e838faaf7fad35c62a20b63be873bd59a7256657a28b0a9659da3",
+  "latest_event_at": "2026-12-29T16:22:59Z",
+  "chain_head_sha256": "5bdb6c80a46581279d976a38845535d2296a24aff0baf998b4e1e8b9222e6b8b",
   "proof_only_entries": 350,
   "counts": {
     "targets": 593,
     "targets_scored": 154,
     "targets_pending": 315,
     "targets_not_scoreable": 124,
-    "entries": 9278,
-    "batches": 1081,
+    "entries": 9298,
+    "batches": 1083,
     "entries_scored": 3221,
-    "entries_pending": 5645,
+    "entries_pending": 5665,
     "entries_not_scoreable": 412,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 2730,
+        "forecasts_locked": 2740,
         "scored": {
           "surveys": 51,
           "questions": 201,
@@ -176,7 +176,7 @@
       },
       "research-3": {
         "label": "Additional research forecast 3",
-        "forecasts_locked": 1278,
+        "forecasts_locked": 1288,
         "scored": {
           "surveys": 12,
           "questions": 76,
@@ -270,8 +270,8 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 7413,
-    "stated_intent": 992,
+    "attitude": 7431,
+    "stated_intent": 994,
     "behaviour": 873
   },
   "results_by_evidence_type": {
@@ -64065,12 +64065,16 @@
       "first_lock_utc": "2026-12-29T16:21:13Z",
       "released_at": null,
       "publication_url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/download-business-and-consumer-survey-data/time-series_en",
-      "forecasts_count": 10,
+      "forecasts_count": 30,
       "variants": [
-        "mosaic"
+        "research-1",
+        "mosaic",
+        "research-3"
       ],
       "forecasts": {
-        "mosaic": "forecasts/fi-ec-statistics-finland-consumer-survey-2027-01/mosaic.json"
+        "research-1": "forecasts/fi-ec-statistics-finland-consumer-survey-2027-01/research-1.json",
+        "mosaic": "forecasts/fi-ec-statistics-finland-consumer-survey-2027-01/mosaic.json",
+        "research-3": "forecasts/fi-ec-statistics-finland-consumer-survey-2027-01/research-3.json"
       },
       "results": null,
       "batches": [
@@ -64082,6 +64086,34 @@
           "manifest": "proofs/batches/fi-ec-statistics-finland-consumer-survey-2027-01__anchored3__20261229T162113282307Z__s9618.json",
           "manifest_sha256": "a3067184022225cc10fc0f421c195489fbfbf70115d7b8493e066809c0e8cdf1",
           "ots_proof": "proofs/batches/fi-ec-statistics-finland-consumer-survey-2027-01__anchored3__20261229T162113282307Z__s9618.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "fi-ec-statistics-finland-consumer-survey-2027-01__20261229T162244274886Z__s9628",
+          "locked_at": "2026-12-29T16:22:44Z",
+          "entries": 10,
+          "merkle_root": "d4b3bb404a715c3af288c09af83ec8f883b10b15a0601df274f5d78f666d0f2e",
+          "manifest": "proofs/batches/fi-ec-statistics-finland-consumer-survey-2027-01__20261229T162244274886Z__s9628.json",
+          "manifest_sha256": "050938f6902b3ee1828f0a098fa697cb3922f517656bfea6fde48ed3b8afa16b",
+          "ots_proof": "proofs/batches/fi-ec-statistics-finland-consumer-survey-2027-01__20261229T162244274886Z__s9628.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "fi-ec-statistics-finland-consumer-survey-2027-01__blend__20261229T162259186173Z__s9638",
+          "locked_at": "2026-12-29T16:22:59Z",
+          "entries": 10,
+          "merkle_root": "a8ae6bb1b06e1ec28bc77e6a9ef378593b3d395da401495ea1b4ca3fd6c58ee3",
+          "manifest": "proofs/batches/fi-ec-statistics-finland-consumer-survey-2027-01__blend__20261229T162259186173Z__s9638.json",
+          "manifest_sha256": "8d1fc845e76180b2edf3421fda1ecb99e32f3b4619704725e81e8ad8df9031ab",
+          "ots_proof": "proofs/batches/fi-ec-statistics-finland-consumer-survey-2027-01__blend__20261229T162259186173Z__s9638.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
