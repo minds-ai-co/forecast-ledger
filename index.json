@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-29T16:24:42Z",
+  "as_of": "2026-12-29T16:29:21Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-29T16:23:45Z",
-  "chain_head_sha256": "fbf6aa564618477e71284e1fe95ebcf26f54105b700b9b0ce610376c0a61e497",
+  "latest_event_at": "2026-12-29T16:29:01Z",
+  "chain_head_sha256": "23023e21992fcfe1144787f2a9822057625b78bf553456e5b3a0ee9d9cbf0076",
   "proof_only_entries": 350,
   "counts": {
     "targets": 594,
     "targets_scored": 154,
     "targets_pending": 316,
     "targets_not_scoreable": 124,
-    "entries": 9308,
-    "batches": 1084,
+    "entries": 9328,
+    "batches": 1086,
     "entries_scored": 3221,
-    "entries_pending": 5675,
+    "entries_pending": 5695,
     "entries_not_scoreable": 412,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 2740,
+        "forecasts_locked": 2750,
         "scored": {
           "surveys": 51,
           "questions": 201,
@@ -176,7 +176,7 @@
       },
       "research-3": {
         "label": "Additional research forecast 3",
-        "forecasts_locked": 1288,
+        "forecasts_locked": 1298,
         "scored": {
           "surveys": 12,
           "questions": 76,
@@ -270,8 +270,8 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 7440,
-    "stated_intent": 995,
+    "attitude": 7458,
+    "stated_intent": 997,
     "behaviour": 873
   },
   "results_by_evidence_type": {
@@ -64198,12 +64198,16 @@
       "first_lock_utc": "2026-12-29T16:23:45Z",
       "released_at": null,
       "publication_url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/download-business-and-consumer-survey-data/time-series_en",
-      "forecasts_count": 10,
+      "forecasts_count": 30,
       "variants": [
-        "mosaic"
+        "research-1",
+        "mosaic",
+        "research-3"
       ],
       "forecasts": {
-        "mosaic": "forecasts/gr-ec-iobe-consumer-survey-2027-01/mosaic.json"
+        "research-1": "forecasts/gr-ec-iobe-consumer-survey-2027-01/research-1.json",
+        "mosaic": "forecasts/gr-ec-iobe-consumer-survey-2027-01/mosaic.json",
+        "research-3": "forecasts/gr-ec-iobe-consumer-survey-2027-01/research-3.json"
       },
       "results": null,
       "batches": [
@@ -64215,6 +64219,34 @@
           "manifest": "proofs/batches/gr-ec-iobe-consumer-survey-2027-01__anchored3__20261229T162345508091Z__s9648.json",
           "manifest_sha256": "b634b3f6391176ee51ec4814c5923d4de644ffac7e9a0fd4370a393f11ef35fd",
           "ots_proof": "proofs/batches/gr-ec-iobe-consumer-survey-2027-01__anchored3__20261229T162345508091Z__s9648.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "gr-ec-iobe-consumer-survey-2027-01__20261229T162828449104Z__s9658",
+          "locked_at": "2026-12-29T16:28:28Z",
+          "entries": 10,
+          "merkle_root": "ef51b33a25ed02d401332b0b5bdeb33c7b125c419e70439ee2a3eb7536ad7234",
+          "manifest": "proofs/batches/gr-ec-iobe-consumer-survey-2027-01__20261229T162828449104Z__s9658.json",
+          "manifest_sha256": "8cee8025ed016fe668872fd856c52b2d7caff4c93891e3048366e5a23b8fb1fb",
+          "ots_proof": "proofs/batches/gr-ec-iobe-consumer-survey-2027-01__20261229T162828449104Z__s9658.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "gr-ec-iobe-consumer-survey-2027-01__blend__20261229T162901798106Z__s9668",
+          "locked_at": "2026-12-29T16:29:01Z",
+          "entries": 10,
+          "merkle_root": "4a6ed4f3d6057a8eb3a75f777d7f3bdb19c76e160da5eea9f2640e72d627bf37",
+          "manifest": "proofs/batches/gr-ec-iobe-consumer-survey-2027-01__blend__20261229T162901798106Z__s9668.json",
+          "manifest_sha256": "72f5d6533c86eba412ab7b98c77c3f5a9084ca795f98ec25fb51eb6880f41a54",
+          "ots_proof": "proofs/batches/gr-ec-iobe-consumer-survey-2027-01__blend__20261229T162901798106Z__s9668.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
