@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "4f5b43425f49086ef73d2ef3017128bd4a7d0a9b3cb3cd9c611c14f446c31086",
       "seq": 8628,
       "batch_id": "readerpoll-yahoo-jp-79960__20261222T010816938176Z__s8628",
-      "locked_at": "2026-12-22T01:08:16Z"
+      "locked_at": "2026-12-22T01:08:16Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "小林悠さんの指導、何に最も期待しますか？",
+        "type": "categorical",
+        "options": [
+          "その他/分からない",
+          "経験の還元",
+          "若手選手の育成",
+          "チームを盛り上げる力",
+          "攻撃面での助言"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.055,
+        0.28,
+        0.37,
+        0.125,
+        0.16999999999999998
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

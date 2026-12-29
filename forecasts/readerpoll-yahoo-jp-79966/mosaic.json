@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "a722a7515065d2f9a2c0517e617a67895f3af1018a0162ae9bfc2b329c45d65b",
       "seq": 8630,
       "batch_id": "readerpoll-yahoo-jp-79966__20261222T010917419207Z__s8630",
-      "locked_at": "2026-12-22T01:09:17Z"
+      "locked_at": "2026-12-22T01:09:17Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "「有吉の壁」発のドラマ、何に最も期待しますか？",
+        "type": "categorical",
+        "options": [
+          "有吉の壁発ドラマに伊藤健太郎ら（Yahoo!ニュース）\nその他/分からない",
+          "ストーリーの展開",
+          "伊藤健太郎さんの演技",
+          "笑いのある演出",
+          "ほかの出演者の顔ぶれ"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.6875,
+        0.08249999999999999,
+        0.0675,
+        0.11000000000000001,
+        0.052500000000000005
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

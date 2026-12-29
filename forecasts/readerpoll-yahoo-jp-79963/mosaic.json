@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "78187f82140e90d2c971a34895d04a44bcc2dc82b6ec76e75b88779a75c848da",
       "seq": 8629,
       "batch_id": "readerpoll-yahoo-jp-79963__20261222T010854479351Z__s8629",
-      "locked_at": "2026-12-22T01:08:54Z"
+      "locked_at": "2026-12-22T01:08:54Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "カズレーザーさんの魅力、何だと思いますか？",
+        "type": "categorical",
+        "options": [
+          "知識の豊富さと博学さ",
+          "その他/分からない",
+          "わかりやすい解説",
+          "ユーモアのある発言",
+          "番組を盛り上げる姿"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.375,
+        0.225,
+        0.155,
+        0.18,
+        0.065
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
