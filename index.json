@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-29T16:12:41Z",
+  "as_of": "2026-12-29T16:22:35Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-29T16:12:21Z",
-  "chain_head_sha256": "04b853fa0408e01313ca1f9018b8caaad5502165fb089b5f92657dde0c2dbc7f",
+  "latest_event_at": "2026-12-29T16:21:13Z",
+  "chain_head_sha256": "2d0af1becf6e838faaf7fad35c62a20b63be873bd59a7256657a28b0a9659da3",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 590,
+    "targets": 593,
     "targets_scored": 154,
-    "targets_pending": 312,
+    "targets_pending": 315,
     "targets_not_scoreable": 124,
-    "entries": 9188,
-    "batches": 1072,
+    "entries": 9278,
+    "batches": 1081,
     "entries_scored": 3221,
-    "entries_pending": 5555,
+    "entries_pending": 5645,
     "entries_not_scoreable": 412,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3488,
+    "forecasts_locked": 3518,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 2700,
+        "forecasts_locked": 2730,
         "scored": {
           "surveys": 51,
           "questions": 201,
@@ -176,7 +176,7 @@
       },
       "research-3": {
         "label": "Additional research forecast 3",
-        "forecasts_locked": 1248,
+        "forecasts_locked": 1278,
         "scored": {
           "surveys": 12,
           "questions": 76,
@@ -270,8 +270,8 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 7332,
-    "stated_intent": 983,
+    "attitude": 7413,
+    "stated_intent": 992,
     "behaviour": 873
   },
   "results_by_evidence_type": {
@@ -63654,12 +63654,16 @@
       "first_lock_utc": "2026-12-29T16:12:21Z",
       "released_at": null,
       "publication_url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/download-business-and-consumer-survey-data/time-series_en",
-      "forecasts_count": 10,
+      "forecasts_count": 30,
       "variants": [
-        "mosaic"
+        "research-1",
+        "mosaic",
+        "research-3"
       ],
       "forecasts": {
-        "mosaic": "forecasts/bg-ec-logo-consumer-survey-2027-01/mosaic.json"
+        "research-1": "forecasts/bg-ec-logo-consumer-survey-2027-01/research-1.json",
+        "mosaic": "forecasts/bg-ec-logo-consumer-survey-2027-01/mosaic.json",
+        "research-3": "forecasts/bg-ec-logo-consumer-survey-2027-01/research-3.json"
       },
       "results": null,
       "batches": [
@@ -63671,6 +63675,413 @@
           "manifest": "proofs/batches/bg-ec-logo-consumer-survey-2027-01__anchored3__20261229T161221630598Z__s9528.json",
           "manifest_sha256": "ccb0af6efdfb536dc791924c5ca285f71e1e6d72d27bfd08c98cc4683a0a5869",
           "ots_proof": "proofs/batches/bg-ec-logo-consumer-survey-2027-01__anchored3__20261229T161221630598Z__s9528.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "bg-ec-logo-consumer-survey-2027-01__20261229T161336488893Z__s9538",
+          "locked_at": "2026-12-29T16:13:36Z",
+          "entries": 10,
+          "merkle_root": "027dcf5d4716e8d457348f319373297621f33453f84232d48d9d080b97240585",
+          "manifest": "proofs/batches/bg-ec-logo-consumer-survey-2027-01__20261229T161336488893Z__s9538.json",
+          "manifest_sha256": "e2db78f079aa4884cd3181f71826e583c2aba8d695cac858bddb9acb1380686c",
+          "ots_proof": "proofs/batches/bg-ec-logo-consumer-survey-2027-01__20261229T161336488893Z__s9538.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "bg-ec-logo-consumer-survey-2027-01__blend__20261229T161353495332Z__s9548",
+          "locked_at": "2026-12-29T16:13:53Z",
+          "entries": 10,
+          "merkle_root": "25764d5c89aa48f9e3b5ccfe1e3e47f4ca246edd62e76e708b0cd82f240f29ef",
+          "manifest": "proofs/batches/bg-ec-logo-consumer-survey-2027-01__blend__20261229T161353495332Z__s9548.json",
+          "manifest_sha256": "56e53cf75d9afd8539284fdd707404afce6bfc9cc498634777a78de13df30239",
+          "ots_proof": "proofs/batches/bg-ec-logo-consumer-survey-2027-01__blend__20261229T161353495332Z__s9548.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "cy-ec-ucy-consumer-survey-2027-01",
+      "survey": "European Commission Joint Harmonised Consumer Survey, Cyprus (University of Cyprus Economics Research Centre with RAI Consultants), monthly questions Q1-Q8, Q11, Q12, January 2027",
+      "publisher": "European Commission, DG ECFIN (Business and Consumer Surveys); Cyprus partner institute University of Cyprus Economics Research Centre with RAI Consultants",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/european-commission.png",
+          "alt": "European Commission",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Consumer Confidence",
+        "country": "Cyprus",
+        "country_code": "cy",
+        "topic": "Economy",
+        "source": "European Commission",
+        "categories": [
+          "Attitude",
+          "Stated intent"
+        ]
+      },
+      "audience": {
+        "sample": "University of Cyprus Economics Research Centre with RAI Consultants monthly consumer survey in Cyprus for the European Commission (DG ECFIN) Joint Harmonised EU Consumer Survey; mode: Telephone interview - Computer-Assisted Telephone Interviewing (CATI); population: Persons aged 18 or older (frame used here: ages 18+; metadata: persons aged 18 or older); January 2027 wave, expected fieldwork from about 2027-01-01 to about 2027-01-14 or later",
+        "n": 600,
+        "field_period": null,
+        "composition": [
+          {
+            "label": "Sex (APPROXIMATION, Eurostat population 18+, 1 Jan 2025)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.4872
+              },
+              {
+                "label": "Female",
+                "share": 0.5128
+              }
+            ]
+          },
+          {
+            "label": "Age (APPROXIMATION, Eurostat population 18+, 1 Jan 2025)",
+            "values": [
+              {
+                "label": "18-29",
+                "share": 0.1716
+              },
+              {
+                "label": "30-49",
+                "share": 0.3806
+              },
+              {
+                "label": "50-64",
+                "share": 0.2248
+              },
+              {
+                "label": "65+",
+                "share": 0.2231
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "Cyprus adults"
+      },
+      "wave": "January 2027 Cyprus consumer survey wave (expected fieldwork from about 2027-01-01), EC country answer shares scheduled 2027-01-28T10:00:00Z",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude",
+        "stated_intent"
+      ],
+      "cutoff_utc": "2026-12-29T22:00:00Z",
+      "first_lock_utc": "2026-12-29T16:14:20Z",
+      "released_at": null,
+      "publication_url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/download-business-and-consumer-survey-data/time-series_en",
+      "forecasts_count": 30,
+      "variants": [
+        "research-1",
+        "mosaic",
+        "research-3"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/cy-ec-ucy-consumer-survey-2027-01/research-1.json",
+        "mosaic": "forecasts/cy-ec-ucy-consumer-survey-2027-01/mosaic.json",
+        "research-3": "forecasts/cy-ec-ucy-consumer-survey-2027-01/research-3.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "cy-ec-ucy-consumer-survey-2027-01__anchored3__20261229T161420053165Z__s9558",
+          "locked_at": "2026-12-29T16:14:20Z",
+          "entries": 10,
+          "merkle_root": "38398a0d395d3a85df5aea3feb85da851c7565fbe12ba4e16e713d56debcf29f",
+          "manifest": "proofs/batches/cy-ec-ucy-consumer-survey-2027-01__anchored3__20261229T161420053165Z__s9558.json",
+          "manifest_sha256": "033b38a95e4a975781ec0f254605f0dc9b702556b46366469bfdbea1feb9e902",
+          "ots_proof": "proofs/batches/cy-ec-ucy-consumer-survey-2027-01__anchored3__20261229T161420053165Z__s9558.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "cy-ec-ucy-consumer-survey-2027-01__20261229T161705069931Z__s9568",
+          "locked_at": "2026-12-29T16:17:05Z",
+          "entries": 10,
+          "merkle_root": "f940dad49ece9b02130af2789eda94b3f877d1c985c364c5d7ff812d043ed00a",
+          "manifest": "proofs/batches/cy-ec-ucy-consumer-survey-2027-01__20261229T161705069931Z__s9568.json",
+          "manifest_sha256": "b582997185277896beca4a2717a297f221029a512d26d9f1ba38b53cfd7c931f",
+          "ots_proof": "proofs/batches/cy-ec-ucy-consumer-survey-2027-01__20261229T161705069931Z__s9568.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "cy-ec-ucy-consumer-survey-2027-01__blend__20261229T161737482485Z__s9578",
+          "locked_at": "2026-12-29T16:17:37Z",
+          "entries": 10,
+          "merkle_root": "8af97509ded564c019a04f4e660d282b9c158e38937571aad8a7c84909b9a5b1",
+          "manifest": "proofs/batches/cy-ec-ucy-consumer-survey-2027-01__blend__20261229T161737482485Z__s9578.json",
+          "manifest_sha256": "b25191b89827c8a85ed5c7561c1f96818cfd7d4ebf3cdd07440986723c292068",
+          "ots_proof": "proofs/batches/cy-ec-ucy-consumer-survey-2027-01__blend__20261229T161737482485Z__s9578.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "ee-ec-statistics-estonia-consumer-survey-2027-01",
+      "survey": "European Commission Joint Harmonised Consumer Survey, Estonia (Statistics Estonia), monthly questions Q1-Q8, Q11, Q12, January 2027",
+      "publisher": "European Commission, DG ECFIN (Business and Consumer Surveys); Estonia partner institute Statistics Estonia",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/european-commission.png",
+          "alt": "European Commission",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Consumer Confidence",
+        "country": "Estonia",
+        "country_code": "ee",
+        "topic": "Economy",
+        "source": "European Commission",
+        "categories": [
+          "Attitude",
+          "Stated intent"
+        ]
+      },
+      "audience": {
+        "sample": "Statistics Estonia monthly consumer survey in Estonia for the European Commission (DG ECFIN) Joint Harmonised EU Consumer Survey; mode: Online interview - Computer-Assisted Web Interviewing (CAWI); population: Persons older than 18 (frame used here: ages 18+; metadata: persons older than 18); January 2027 wave, expected fieldwork from about 2027-01-01 to about 2027-01-14 or later",
+        "n": 800,
+        "field_period": null,
+        "composition": [
+          {
+            "label": "Sex (APPROXIMATION, Eurostat population 18+, 1 Jan 2025)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.4653
+              },
+              {
+                "label": "Female",
+                "share": 0.5347
+              }
+            ]
+          },
+          {
+            "label": "Age (APPROXIMATION, Eurostat population 18+, 1 Jan 2025)",
+            "values": [
+              {
+                "label": "18-29",
+                "share": 0.15
+              },
+              {
+                "label": "30-49",
+                "share": 0.3535
+              },
+              {
+                "label": "50-64",
+                "share": 0.2378
+              },
+              {
+                "label": "65+",
+                "share": 0.2587
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "Estonia adults"
+      },
+      "wave": "January 2027 Estonia consumer survey wave (expected fieldwork from about 2027-01-01), EC country answer shares scheduled 2027-01-28T10:00:00Z",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude",
+        "stated_intent"
+      ],
+      "cutoff_utc": "2026-12-29T22:00:00Z",
+      "first_lock_utc": "2026-12-29T16:18:14Z",
+      "released_at": null,
+      "publication_url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/download-business-and-consumer-survey-data/time-series_en",
+      "forecasts_count": 30,
+      "variants": [
+        "research-1",
+        "mosaic",
+        "research-3"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/ee-ec-statistics-estonia-consumer-survey-2027-01/research-1.json",
+        "mosaic": "forecasts/ee-ec-statistics-estonia-consumer-survey-2027-01/mosaic.json",
+        "research-3": "forecasts/ee-ec-statistics-estonia-consumer-survey-2027-01/research-3.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "ee-ec-statistics-estonia-consumer-survey-2027-01__anchored3__20261229T161814058655Z__s9588",
+          "locked_at": "2026-12-29T16:18:14Z",
+          "entries": 10,
+          "merkle_root": "f71a48d4a88b83826c1d606428f1a3856df1b59815e9485ac7f1d9b597eb0d90",
+          "manifest": "proofs/batches/ee-ec-statistics-estonia-consumer-survey-2027-01__anchored3__20261229T161814058655Z__s9588.json",
+          "manifest_sha256": "afa8dec53916dd5d6f48e3636dde4b7c72c6a1ee8cd7390b7238de1265d5d4d7",
+          "ots_proof": "proofs/batches/ee-ec-statistics-estonia-consumer-survey-2027-01__anchored3__20261229T161814058655Z__s9588.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "ee-ec-statistics-estonia-consumer-survey-2027-01__20261229T162012043545Z__s9598",
+          "locked_at": "2026-12-29T16:20:12Z",
+          "entries": 10,
+          "merkle_root": "bba923cabe73d3968f0cf3f6c00df3ec9c3ad28d2f9faa1396c30cb973ce6da9",
+          "manifest": "proofs/batches/ee-ec-statistics-estonia-consumer-survey-2027-01__20261229T162012043545Z__s9598.json",
+          "manifest_sha256": "4a967ed26e352072c3230827c56aa54de8dff36689d6e58bd1414e05a4605b33",
+          "ots_proof": "proofs/batches/ee-ec-statistics-estonia-consumer-survey-2027-01__20261229T162012043545Z__s9598.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "ee-ec-statistics-estonia-consumer-survey-2027-01__blend__20261229T162043663573Z__s9608",
+          "locked_at": "2026-12-29T16:20:43Z",
+          "entries": 10,
+          "merkle_root": "530d847af22025f5a146f36cde6a40ec39becd806f691b5afecd2913df207747",
+          "manifest": "proofs/batches/ee-ec-statistics-estonia-consumer-survey-2027-01__blend__20261229T162043663573Z__s9608.json",
+          "manifest_sha256": "2d0bba0ff29ed0ea005fe0a3c503e3234da96cd581cccee108a4150c28998e54",
+          "ots_proof": "proofs/batches/ee-ec-statistics-estonia-consumer-survey-2027-01__blend__20261229T162043663573Z__s9608.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "fi-ec-statistics-finland-consumer-survey-2027-01",
+      "survey": "European Commission Joint Harmonised Consumer Survey, Finland (Statistics Finland), monthly questions Q1-Q8, Q11, Q12, January 2027",
+      "publisher": "European Commission, DG ECFIN (Business and Consumer Surveys); Finland partner institute Statistics Finland",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/european-commission.png",
+          "alt": "European Commission",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "display": {
+        "label": "Consumer Confidence",
+        "country": "Finland",
+        "country_code": "fi",
+        "topic": "Economy",
+        "source": "European Commission",
+        "categories": [
+          "Attitude",
+          "Stated intent"
+        ]
+      },
+      "audience": {
+        "sample": "Statistics Finland monthly consumer survey in Finland for the European Commission (DG ECFIN) Joint Harmonised EU Consumer Survey; mode: Mixed mode (Web questionnaire 80%, telephone interview (CATI) 20%); population: 18 to 74 year-old persons living in Finland (frame used here: ages 18-74; metadata: persons aged 18-74 living in Finland); January 2027 wave, expected fieldwork from about 2027-01-01 to about 2027-01-17 or later",
+        "n": 990,
+        "field_period": null,
+        "composition": [
+          {
+            "label": "Sex (APPROXIMATION, Eurostat population 18-74, 1 Jan 2025)",
+            "values": [
+              {
+                "label": "Male",
+                "share": 0.5046
+              },
+              {
+                "label": "Female",
+                "share": 0.4954
+              }
+            ]
+          },
+          {
+            "label": "Age (APPROXIMATION, Eurostat population 18-74, 1 Jan 2025)",
+            "values": [
+              {
+                "label": "18-29",
+                "share": 0.1964
+              },
+              {
+                "label": "30-49",
+                "share": 0.3742
+              },
+              {
+                "label": "50-64",
+                "share": 0.2591
+              },
+              {
+                "label": "65-74",
+                "share": 0.1703
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "Finland adults"
+      },
+      "wave": "January 2027 Finland consumer survey wave (expected fieldwork from about 2027-01-01), EC country answer shares scheduled 2027-01-28T10:00:00Z",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude",
+        "stated_intent"
+      ],
+      "cutoff_utc": "2026-12-29T22:00:00Z",
+      "first_lock_utc": "2026-12-29T16:21:13Z",
+      "released_at": null,
+      "publication_url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/download-business-and-consumer-survey-data/time-series_en",
+      "forecasts_count": 10,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/fi-ec-statistics-finland-consumer-survey-2027-01/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "fi-ec-statistics-finland-consumer-survey-2027-01__anchored3__20261229T162113282307Z__s9618",
+          "locked_at": "2026-12-29T16:21:13Z",
+          "entries": 10,
+          "merkle_root": "794566e1941e959a2f19154928d3866c1bc941abd442ce9d3bb0f0743e4292ea",
+          "manifest": "proofs/batches/fi-ec-statistics-finland-consumer-survey-2027-01__anchored3__20261229T162113282307Z__s9618.json",
+          "manifest_sha256": "a3067184022225cc10fc0f421c195489fbfbf70115d7b8493e066809c0e8cdf1",
+          "ots_proof": "proofs/batches/fi-ec-statistics-finland-consumer-survey-2027-01__anchored3__20261229T162113282307Z__s9618.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
