@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "542d79d74aabf5174349e3fb667dae246a08144b523b82f664e6218a864bfc01",
       "seq": 8667,
       "batch_id": "readerpoll-yahoo-jp-80068__20261223T010954289803Z__s8667",
-      "locked_at": "2026-12-23T01:09:54Z"
+      "locked_at": "2026-12-23T01:09:54Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "神木隆之介さんと中井貴一さんの共演、何に最も期待しますか？",
+        "type": "categorical",
+        "options": [
+          "神木隆之介＆中井貴一13年ぶり共演（Yahoo!ニュース）\n6人が投票中\nその他/分からない",
+          "2人の掛け合いや演技",
+          "13年ぶりの成長や変化",
+          "作品の世界観や物語",
+          "新たな魅力の発見"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.345,
+        0.35,
+        0.14,
+        0.11,
+        0.055
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
