@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-30T08:15:01Z",
+  "as_of": "2026-12-30T09:08:07Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-30T07:53:29Z",
+  "latest_event_at": "2026-12-30T09:07:59Z",
   "chain_head_sha256": "23023e21992fcfe1144787f2a9822057625b78bf553456e5b3a0ee9d9cbf0076",
   "proof_only_entries": 350,
   "counts": {
     "targets": 594,
-    "targets_scored": 156,
-    "targets_pending": 314,
+    "targets_scored": 157,
+    "targets_pending": 313,
     "targets_not_scoreable": 124,
     "entries": 9328,
     "batches": 1086,
-    "entries_scored": 3223,
-    "entries_pending": 5693,
+    "entries_scored": 3224,
+    "entries_pending": 5692,
     "entries_not_scoreable": 412,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -62,11 +62,11 @@
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
-      "surveys": 123,
-      "questions": 281,
-      "tvd": 0.06663,
-      "mae_pp": 2.122662,
-      "pearson_r": 0.956142,
+      "surveys": 124,
+      "questions": 282,
+      "tvd": 0.066536,
+      "mae_pp": 2.124642,
+      "pearson_r": 0.956446,
       "ordinal_questions": 108,
       "wasserstein": 0.017179
     },
@@ -94,11 +94,11 @@
     },
     "by_evidence_type": {
       "attitude": {
-        "surveys": 85,
-        "questions": 199,
-        "tvd": 0.049311,
-        "mae_pp": 2.07402,
-        "pearson_r": 0.979759,
+        "surveys": 86,
+        "questions": 200,
+        "tvd": 0.049266,
+        "mae_pp": 2.077055,
+        "pearson_r": 0.979966,
         "ordinal_questions": 95,
         "wasserstein": 0.016709
       },
@@ -246,10 +246,10 @@
       }
     },
     "approximation": {
-      "value": 0.936951,
+      "value": 0.936968,
       "series": 90,
-      "surveys": 156,
-      "questions": 314,
+      "surveys": 157,
+      "questions": 315,
       "weighting": "each series weighted equally; questions averaged within a series"
     },
     "subgroup_approximation": {
@@ -278,10 +278,10 @@
     "attitude": {
       "research-1": {
         "overall": {
-          "n": 221,
-          "n_distribution": 210,
-          "tvd": 0.153707,
-          "mae_pp": 5.567949,
+          "n": 222,
+          "n_distribution": 211,
+          "tvd": 0.153169,
+          "mae_pp": 5.554267,
           "numeric": {
             "n": 26,
             "abs_error": 0.972682,
@@ -295,10 +295,10 @@
           "mae_pp": 7.35962
         },
         "all": {
-          "n": 741,
-          "n_distribution": 730,
-          "tvd": 0.117792,
-          "mae_pp": 6.844208,
+          "n": 742,
+          "n_distribution": 731,
+          "tvd": 0.117686,
+          "mae_pp": 6.838513,
           "numeric": {
             "n": 26,
             "abs_error": 0.972682,
@@ -64406,9 +64406,9 @@
         "label": "20minutos readers"
       },
       "wave": "Poll 7999, opened 2026-12-23",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "scored",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -64416,8 +64416,8 @@
       ],
       "cutoff_utc": "2026-12-30T08:33:00Z",
       "first_lock_utc": "2026-12-23T09:07:49Z",
-      "released_at": null,
-      "publication_url": "https://www.20minutos.es/nacional/encuesta-crees-que-deberian-eliminarse-los-pinganillos-congreso_7999_7.html",
+      "released_at": "2026-12-30T09:07:47Z",
+      "publication_url": "https://www.20minutos.es/nacional/encuesta-crees-que-deberian-eliminarse-los-pinganillos-congreso_7999_7.html/resultados",
       "forecasts_count": 1,
       "variants": [
         "mosaic"
@@ -64425,7 +64425,7 @@
       "forecasts": {
         "mosaic": "forecasts/readerpoll-minutos20-7999/mosaic.json"
       },
-      "results": null,
+      "results": "results/readerpoll-minutos20-7999.json",
       "batches": [
         {
           "batch_id": "readerpoll-minutos20-7999__20261223T090749678665Z__s8669",
@@ -64441,7 +64441,33 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "metric_blocks": [
+        {
+          "type": "shares",
+          "family": "shares",
+          "evidence_type": "attitude",
+          "scope": "overall",
+          "bucket": "2-3",
+          "questions": 1,
+          "accuracy_sum": 0.973188819,
+          "sums": {
+            "tvd": 0.040216772
+          },
+          "counts": {
+            "tvd": 1
+          },
+          "pearson": {
+            "n": 3,
+            "sx": 1.0,
+            "sy": 1.0,
+            "sxx": 0.7434125,
+            "syy": 0.688805384,
+            "sxy": 0.71450345
+          }
+        }
+      ],
+      "series": "readerpoll-minutos20"
     },
     {
       "target_id": "readerpoll-minutos20-8000",
@@ -67813,7 +67839,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-30T06:25:16+00:00",
-    "checked_at": "2026-12-30T08:05:27.935524+00:00",
+    "checked_at": "2026-12-30T09:05:06.187745+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
