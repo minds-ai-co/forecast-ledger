@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Netflix global English-language film views",
     "n": null,
@@ -19,7 +19,49 @@
       "entry_sha256": "17830ea6fa14edce92460353f78cdc6cd3c4bc4f3913acc79c99bc74e351a257",
       "seq": 6400,
       "batch_id": "netflix-global-english-films-2026-12-27-rolling-v3__20261207T075039293863Z__s6400",
-      "locked_at": "2026-12-07T07:50:39Z"
+      "locked_at": "2026-12-07T07:50:39Z",
+      "state": "scored",
+      "question": {
+        "id": "top10_volume_share",
+        "text": "Share of the top ten's weekly views",
+        "type": "categorical",
+        "options": [
+          "Steps",
+          "Guarding Stars",
+          "The Mosquito Bowl",
+          "Spider-Man: Brand New Day",
+          "Dr. Seuss' The Grinch",
+          "All for Christmas",
+          "Rob Lowe: The Outsider",
+          "Heartland",
+          "Despicable Me 4",
+          "Insidious: Out of the Further",
+          "All other titles in the published top ten"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.14,
+        0.13,
+        0.14,
+        0.125,
+        0.09,
+        0.055,
+        0.045,
+        0.060000000000000005,
+        0.045,
+        0.045,
+        0.125
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
