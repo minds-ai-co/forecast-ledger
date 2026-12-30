@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "GameFAQs Poll of the Day voters (self-selected one-click online poll; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "7e56f166b65a842fec87b9832616198c5eb6e8e5f97a7dc5fba9ed61b1f076e4",
       "seq": 9527,
       "batch_id": "readerpoll-gamefaqs-10512__20261229T050733410011Z__s9527",
-      "locked_at": "2026-12-29T05:07:33Z"
+      "locked_at": "2026-12-29T05:07:33Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "Got Xbox Series S or X?",
+        "type": "categorical",
+        "options": [
+          "Yes, an Xbox Series X",
+          "Yes, an Xbox Series S",
+          "Not yet, but I plan to get one in the next year",
+          "No, I'm waiting for a price drop or a new model",
+          "No, and I don't have any plans to get one"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.165,
+        0.065,
+        0.015,
+        0.045,
+        0.71
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
