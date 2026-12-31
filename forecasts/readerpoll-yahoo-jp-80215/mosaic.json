@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "625fe35747cec769ebda21bcbeaef2af9b6e10f722964805406893782fa19d48",
       "seq": 8672,
       "batch_id": "readerpoll-yahoo-jp-80215__20261224T010900690206Z__s8672",
-      "locked_at": "2026-12-24T01:09:00Z"
+      "locked_at": "2026-12-24T01:09:00Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "「ハットリくん」と聞いて、何を最も思い出しますか？",
+        "type": "categorical",
+        "options": [
+          "ミセス若井「ハットリくん」主演（Yahoo!ニュース）\nアニメの主題歌や名セリフ",
+          "主人公の見た目や口ぐせ",
+          "その他/分からない",
+          "家族や友人と見た記憶",
+          "以前の実写版や映画"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.405,
+        0.33,
+        0.125,
+        0.08,
+        0.060000000000000005
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

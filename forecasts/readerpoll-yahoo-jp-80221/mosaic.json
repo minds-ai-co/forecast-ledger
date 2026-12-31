@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "f385d166e3b690714e3dd01b985381c0d8bb95b94cbac7df7547b324c80cad29",
       "seq": 8674,
       "batch_id": "readerpoll-yahoo-jp-80221__20261224T011014864050Z__s8674",
-      "locked_at": "2026-12-24T01:10:14Z"
+      "locked_at": "2026-12-24T01:10:14Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "クワガタなどの昆虫を育てたことはありますか？",
+        "type": "categorical",
+        "options": [
+          "ミヤマクワガタ352日生存 日本新（Yahoo!ニュース）\n今も育てている",
+          "過去に育てたことがある",
+          "今後育ててみたい",
+          "育てたことはない",
+          "その他/分からない"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.0875,
+        0.7424999999999999,
+        0.0135,
+        0.14150000000000001,
+        0.015
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

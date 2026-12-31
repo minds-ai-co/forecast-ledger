@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "8c37d48cbf863267552664798a3d1d077ab016f41e5f283bd5c212de1424f064",
       "seq": 8671,
       "batch_id": "readerpoll-yahoo-jp-80212__20261224T010811047567Z__s8671",
-      "locked_at": "2026-12-24T01:08:11Z"
+      "locked_at": "2026-12-24T01:08:11Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "上地雄輔さんと板尾創路さんの「相棒」出演をどう感じますか？",
+        "type": "categorical",
+        "options": [
+          "上地&板尾「相棒」SPゲスト出演（Yahoo!ニュース）\n37人が投票中\n放送がとても楽しみだ",
+          "普段あまり見ない番組だ",
+          "その他/分からない",
+          "意外な人選で興味深い",
+          "2人の演技が合いそうだ"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.3507,
+        0.24659999999999999,
+        0.1511,
+        0.14255,
+        0.10905000000000001
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

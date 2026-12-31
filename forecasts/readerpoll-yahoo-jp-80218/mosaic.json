@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "e2e7a709f986b0775664a467f65bee0f8721618f93548c5c9324aae03c883f27",
       "seq": 8673,
       "batch_id": "readerpoll-yahoo-jp-80218__20261224T010935503415Z__s8673",
-      "locked_at": "2026-12-24T01:09:35Z"
+      "locked_at": "2026-12-24T01:09:35Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "サンタクロース出発のニュースをどう感じますか？",
+        "type": "categorical",
+        "options": [
+          "サンタクロース 北欧から出発（Yahoo!ニュース）\n24人が投票中\n子どもたちが喜びそうだ",
+          "クリスマス気分が高まる",
+          "子どもの頃を思い出す",
+          "毎年恒例でほっとする",
+          "その他/分からない"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.245,
+        0.16,
+        0.07,
+        0.36,
+        0.16499999999999998
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
