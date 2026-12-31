@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-31T07:42:23Z",
+  "as_of": "2026-12-31T07:52:03Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-31T06:14:43Z",
-  "chain_head_sha256": "404336d5e7436346faa750a0615b251769bd35be8a0a69256ab7c3d9c04b8e67",
+  "latest_event_at": "2026-12-31T07:51:35Z",
+  "chain_head_sha256": "8aee9b1e41dac36e3636acd1c40feaf9863acf3fff188f96b1e0e10b8f22ee4a",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 602,
+    "targets": 603,
     "targets_scored": 158,
-    "targets_pending": 316,
+    "targets_pending": 317,
     "targets_not_scoreable": 128,
-    "entries": 9380,
-    "batches": 1096,
+    "entries": 9381,
+    "batches": 1097,
     "entries_scored": 3225,
-    "entries_pending": 5739,
+    "entries_pending": 5740,
     "entries_not_scoreable": 416,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3550,
+    "forecasts_locked": 3551,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 7465,
     "stated_intent": 997,
-    "behaviour": 918
+    "behaviour": 919
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -66352,6 +66352,74 @@
           "manifest": "proofs/batches/us-tsa-checkpoint-travelers-day-2027-01-03__20261227T042813519914Z__s9431.json",
           "manifest_sha256": "ae1de5df0583857cf57c4c4c404ad17bab7143014c0a7198fc1c89bdaf71d330",
           "ots_proof": "proofs/batches/us-tsa-checkpoint-travelers-day-2027-01-03__20261227T042813519914Z__s9431.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "netflix-global-english-films-2027-01-10-rolling-v3",
+      "survey": "Netflix global English films (volume shares; measurement v2)",
+      "publisher": "Netflix Tudum",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/netflix.png",
+          "alt": "Netflix",
+          "width": 64,
+          "height": 64
+        }
+      ],
+      "display": {
+        "label": "Streaming Rankings",
+        "country": "Global",
+        "country_code": "global",
+        "topic": "Film & TV",
+        "source": "Netflix",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Netflix global English-language film views",
+        "n": null,
+        "field_period": "2027-01-04 to 2027-01-10",
+        "composition": [],
+        "subgroups": [],
+        "label": "Global Netflix viewers"
+      },
+      "wave": "2027-01-10",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2027-01-03T09:00:00Z",
+      "first_lock_utc": "2026-12-31T07:51:35Z",
+      "released_at": null,
+      "publication_url": "https://www.netflix.com/tudum/top10",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/netflix-global-english-films-2027-01-10-rolling-v3/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "netflix-global-english-films-2027-01-10-rolling-v3__20261231T075135617919Z__s9730",
+          "locked_at": "2026-12-31T07:51:35Z",
+          "entries": 1,
+          "merkle_root": "78a89ddf0b06b78e5e2022fb3f384ce5dd8e6b270aa4efa7243e405adbb22671",
+          "manifest": "proofs/batches/netflix-global-english-films-2027-01-10-rolling-v3__20261231T075135617919Z__s9730.json",
+          "manifest_sha256": "272cacb3bead8570fa158196ee24dccfdee642694ba476c2a612246cca0c360d",
+          "ots_proof": "proofs/batches/netflix-global-english-films-2027-01-10-rolling-v3__20261231T075135617919Z__s9730.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
