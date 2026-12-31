@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-31T12:14:41Z",
+  "as_of": "2026-12-31T14:08:03Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-31T12:13:08Z",
-  "chain_head_sha256": "3f3cf19ebd5ebe1e67029af9e9c9b12a0603578c2c9d206b90e10a19c9bfbddb",
+  "latest_event_at": "2026-12-31T14:07:38Z",
+  "chain_head_sha256": "3120b20fea10c1f4812b37aaec2d26be6fa728a42b9804eff7c99e291ede74f5",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 604,
+    "targets": 605,
     "targets_scored": 159,
-    "targets_pending": 317,
+    "targets_pending": 318,
     "targets_not_scoreable": 128,
-    "entries": 9383,
-    "batches": 1099,
+    "entries": 9384,
+    "batches": 1100,
     "entries_scored": 3226,
-    "entries_pending": 5741,
+    "entries_pending": 5742,
     "entries_not_scoreable": 416,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3553,
+    "forecasts_locked": 3554,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 7467,
+    "attitude": 7468,
     "stated_intent": 997,
     "behaviour": 919
   },
@@ -68204,6 +68204,74 @@
       ]
     },
     {
+      "target_id": "readerpoll-minutos20-8001",
+      "survey": "20minutos reader poll",
+      "publisher": "20minutos",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/20minutos.png",
+          "alt": "20minutos",
+          "width": 192,
+          "height": 192
+        }
+      ],
+      "display": {
+        "label": "20minutos Reader Poll",
+        "country": "Spain",
+        "country_code": "es",
+        "topic": "Society",
+        "source": "20minutos",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "20minutos readers voting in its online polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-12-31",
+        "composition": [],
+        "subgroups": [],
+        "label": "20minutos readers"
+      },
+      "wave": "Poll 8001, opened 2026-12-31",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2027-01-07T13:02:00Z",
+      "first_lock_utc": "2026-12-31T14:07:38Z",
+      "released_at": null,
+      "publication_url": "https://www.20minutos.es/television/que-cadena-vas-seguir-las-campanadas_8001_7.html",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-minutos20-8001/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-minutos20-8001__20261231T140738018654Z__s9733",
+          "locked_at": "2026-12-31T14:07:38Z",
+          "entries": 1,
+          "merkle_root": "afd7d36c852c66f3ac674077f5c80075ec105acd258122065f2bff7c363a37ac",
+          "manifest": "proofs/batches/readerpoll-minutos20-8001__20261231T140738018654Z__s9733.json",
+          "manifest_sha256": "ced891cfc93225f607186625d0677d52913d4bcc995756a501c8e5e3d96dc0b7",
+          "ots_proof": "proofs/batches/readerpoll-minutos20-8001__20261231T140738018654Z__s9733.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-yahoo-jp-80521",
       "survey": "Yahoo! News Japan poll",
       "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
@@ -68632,7 +68700,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-31T07:20:13+00:00",
-    "checked_at": "2026-12-31T12:05:10.178798+00:00",
+    "checked_at": "2026-12-31T14:05:44.549463+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
