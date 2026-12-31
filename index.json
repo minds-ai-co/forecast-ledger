@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-31T16:09:25Z",
+  "as_of": "2026-12-31T16:12:47Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-31T16:08:39Z",
-  "chain_head_sha256": "962364cd56f6dae4ee3e8bf12607d4730c2a69c5036e7f014e291bc6500afffe",
+  "latest_event_at": "2026-12-31T16:12:16Z",
+  "chain_head_sha256": "85845f2b84610c7c4bbd687e5cb33f3caaf6d3ffd30655d9b6ab87f184d48315",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 606,
+    "targets": 607,
     "targets_scored": 159,
-    "targets_pending": 315,
+    "targets_pending": 316,
     "targets_not_scoreable": 132,
-    "entries": 9429,
-    "batches": 1103,
+    "entries": 9459,
+    "batches": 1105,
     "entries_scored": 3226,
-    "entries_pending": 5783,
+    "entries_pending": 5813,
     "entries_not_scoreable": 420,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3569,
+    "forecasts_locked": 3584,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 2780,
+        "forecasts_locked": 2795,
         "scored": {
           "surveys": 51,
           "questions": 201,
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 7468,
     "stated_intent": 997,
-    "behaviour": 964
+    "behaviour": 994
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -65648,6 +65648,108 @@
           "manifest": "proofs/batches/de-yougov-advertisers-2027-01__blend__20261231T160839523929Z__s9764.json",
           "manifest_sha256": "7eef8dfa7b64951dfe8a1e70d9c4b02be040794c326d431b764acdf75dcc9a77",
           "ots_proof": "proofs/batches/de-yougov-advertisers-2027-01__blend__20261231T160839523929Z__s9764.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "es-yougov-advertisers-2027-01",
+      "survey": "YouGov Advertisers of the Month, Spain, January 2027 (Top 10 by Ad Awareness increase)",
+      "publisher": "YouGov (public monthly Advertisers of the Month article, BrandIndex based)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yougov.png",
+          "alt": "YouGov",
+          "width": 128,
+          "height": 128
+        }
+      ],
+      "display": {
+        "label": "Political Opinions",
+        "country": "Spain",
+        "country_code": "es",
+        "topic": "Politics",
+        "source": "YouGov",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Panel of Spain advertising, media-planning and brand-tracking analysts, each asked for their best single judgement of the published outcome",
+        "n": 300,
+        "field_period": "YouGov BrandIndex daily fieldwork 2027-01-01 to 2027-01-31 (Europe/Madrid); monthly average compared with the December 2026 average",
+        "composition": [
+          {
+            "label": "Panel role (design)",
+            "values": [
+              {
+                "label": "Media planners and buyers",
+                "share": 0.4
+              },
+              {
+                "label": "Brand-tracking researchers",
+                "share": 0.35
+              },
+              {
+                "label": "Brand strategists",
+                "share": 0.25
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "Spanish ad experts"
+      },
+      "wave": "2027-01",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-31T22:00:00Z",
+      "first_lock_utc": "2026-12-31T16:09:38Z",
+      "released_at": null,
+      "publication_url": "https://yougov.com/es-es/articulos/53997-yougov-espana-anunciante-del-mes",
+      "forecasts_count": 30,
+      "variants": [
+        "research-1",
+        "mosaic"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/es-yougov-advertisers-2027-01/research-1.json",
+        "mosaic": "forecasts/es-yougov-advertisers-2027-01/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "es-yougov-advertisers-2027-01__anchored3__20261231T160938075993Z__s9779",
+          "locked_at": "2026-12-31T16:09:38Z",
+          "entries": 15,
+          "merkle_root": "2eab23c4f81c158c56e89d858d792465cba16aa54f0b62fa0b62f27c742385cd",
+          "manifest": "proofs/batches/es-yougov-advertisers-2027-01__anchored3__20261231T160938075993Z__s9779.json",
+          "manifest_sha256": "7caed14ae271e2b26dda20f8e9e95374ce6ab245093a625c67f291e054f12997",
+          "ots_proof": "proofs/batches/es-yougov-advertisers-2027-01__anchored3__20261231T160938075993Z__s9779.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "es-yougov-advertisers-2027-01__20261231T161216727888Z__s9794",
+          "locked_at": "2026-12-31T16:12:16Z",
+          "entries": 15,
+          "merkle_root": "0ae68f4da3dc6b0ff98aaefa10a63e42b6c51c6792d317ffe1a383b3050da26c",
+          "manifest": "proofs/batches/es-yougov-advertisers-2027-01__20261231T161216727888Z__s9794.json",
+          "manifest_sha256": "457c115529dd9097b7d014a547ce31a80542e90e96ffbb92782a0e3f69c8d1b2",
+          "ots_proof": "proofs/batches/es-yougov-advertisers-2027-01__20261231T161216727888Z__s9794.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
