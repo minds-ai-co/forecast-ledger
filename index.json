@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-31T05:10:57Z",
+  "as_of": "2026-12-31T06:08:03Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-31T05:09:43Z",
-  "chain_head_sha256": "46de3d481030e14211c6b83c60d180ebfea872df438b44fe2bcbc028402cc43c",
+  "latest_event_at": "2026-12-31T06:07:18Z",
+  "chain_head_sha256": "d177cd8e8963e5c45ffb05ff96f55808c1ae932b11d50faea3593f5dd4f10515",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 600,
+    "targets": 601,
     "targets_scored": 158,
-    "targets_pending": 314,
+    "targets_pending": 315,
     "targets_not_scoreable": 128,
-    "entries": 9334,
-    "batches": 1092,
+    "entries": 9335,
+    "batches": 1093,
     "entries_scored": 3225,
-    "entries_pending": 5693,
+    "entries_pending": 5694,
     "entries_not_scoreable": 416,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3534,
+    "forecasts_locked": 3535,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 7464,
+    "attitude": 7465,
     "stated_intent": 997,
     "behaviour": 873
   },
@@ -67781,6 +67781,74 @@
       ]
     },
     {
+      "target_id": "readerpoll-aaii-2027-01-06",
+      "survey": "AAII Sentiment Survey",
+      "publisher": "American Association of Individual Investors (AAII)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/aaii.png",
+          "alt": "AAII",
+          "width": 512,
+          "height": 518
+        }
+      ],
+      "display": {
+        "label": "AAII Investor Sentiment",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Economy",
+        "source": "AAII",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "AAII members answering the weekly Sentiment Survey (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2026-12-31",
+        "composition": [],
+        "subgroups": [],
+        "label": "AAII members"
+      },
+      "wave": "Week ending 2027-01-06, opened 2026-12-31",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2027-01-07T04:59:00Z",
+      "first_lock_utc": "2026-12-31T06:07:18Z",
+      "released_at": null,
+      "publication_url": "https://www.aaii.com/sentimentsurvey",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-aaii-2027-01-06/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-aaii-2027-01-06__20261231T060718076516Z__s9684",
+          "locked_at": "2026-12-31T06:07:18Z",
+          "entries": 1,
+          "merkle_root": "6dcc833f3fd30b8cf7b470c1218c6cee21edbcd7fb5aa128d65f42e8e9c6b5e9",
+          "manifest": "proofs/batches/readerpoll-aaii-2027-01-06__20261231T060718076516Z__s9684.json",
+          "manifest_sha256": "b0b620e4e13d69b81204ffb56c792f230f02b8496d44fdfa54594fd87a52ce49",
+          "ots_proof": "proofs/batches/readerpoll-aaii-2027-01-06__20261231T060718076516Z__s9684.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-androidauthority-3747583",
       "survey": "Android Authority reader poll",
       "publisher": "Android Authority",
@@ -68277,7 +68345,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-30T23:41:59+00:00",
-    "checked_at": "2026-12-31T05:05:18.426528+00:00",
+    "checked_at": "2026-12-31T06:05:07.934565+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
