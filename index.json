@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-31T16:08:30Z",
+  "as_of": "2026-12-31T16:09:25Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-31T16:08:19Z",
-  "chain_head_sha256": "80a29796afdcabdb90c2166c88a1b1f570307c6e66ca48203642146c0b211e13",
+  "latest_event_at": "2026-12-31T16:08:39Z",
+  "chain_head_sha256": "962364cd56f6dae4ee3e8bf12607d4730c2a69c5036e7f014e291bc6500afffe",
   "proof_only_entries": 350,
   "counts": {
     "targets": 606,
     "targets_scored": 159,
     "targets_pending": 315,
     "targets_not_scoreable": 132,
-    "entries": 9399,
-    "batches": 1101,
+    "entries": 9429,
+    "batches": 1103,
     "entries_scored": 3226,
-    "entries_pending": 5753,
+    "entries_pending": 5783,
     "entries_not_scoreable": 420,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 2765,
+        "forecasts_locked": 2780,
         "scored": {
           "surveys": 51,
           "questions": 201,
@@ -176,7 +176,7 @@
       },
       "research-3": {
         "label": "Additional research forecast 3",
-        "forecasts_locked": 1313,
+        "forecasts_locked": 1328,
         "scored": {
           "surveys": 12,
           "questions": 76,
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 7468,
     "stated_intent": 997,
-    "behaviour": 934
+    "behaviour": 964
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -65599,12 +65599,16 @@
       "first_lock_utc": "2026-12-31T16:06:06Z",
       "released_at": null,
       "publication_url": "https://yougov.com/de-de/artikel/53993-yougov-deutschland-advertiser-of-the-month",
-      "forecasts_count": 15,
+      "forecasts_count": 45,
       "variants": [
-        "mosaic"
+        "research-1",
+        "mosaic",
+        "research-3"
       ],
       "forecasts": {
-        "mosaic": "forecasts/de-yougov-advertisers-2027-01/mosaic.json"
+        "research-1": "forecasts/de-yougov-advertisers-2027-01/research-1.json",
+        "mosaic": "forecasts/de-yougov-advertisers-2027-01/mosaic.json",
+        "research-3": "forecasts/de-yougov-advertisers-2027-01/research-3.json"
       },
       "results": null,
       "batches": [
@@ -65616,6 +65620,34 @@
           "manifest": "proofs/batches/de-yougov-advertisers-2027-01__anchored3__20261231T160606281868Z__s9734.json",
           "manifest_sha256": "588e20224ad3d653e94738204733138edbaa4a6de8602aa027d4c945afc3aa19",
           "ots_proof": "proofs/batches/de-yougov-advertisers-2027-01__anchored3__20261231T160606281868Z__s9734.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "de-yougov-advertisers-2027-01__20261231T160823662533Z__s9749",
+          "locked_at": "2026-12-31T16:08:23Z",
+          "entries": 15,
+          "merkle_root": "ea8ad7e29a772dacd3ee31067cdf15ff76b7f83ea5dfa11047a831a01e6674bb",
+          "manifest": "proofs/batches/de-yougov-advertisers-2027-01__20261231T160823662533Z__s9749.json",
+          "manifest_sha256": "1243967f55d4a0ba66367e5681992afcda8040509a703808f8ac6dcf12c236bf",
+          "ots_proof": "proofs/batches/de-yougov-advertisers-2027-01__20261231T160823662533Z__s9749.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "de-yougov-advertisers-2027-01__blend__20261231T160839523929Z__s9764",
+          "locked_at": "2026-12-31T16:08:39Z",
+          "entries": 15,
+          "merkle_root": "ca13fdd63115f9b51a801ec6c842ec7c4dfca0dd4634c6056b8bb1743f65fb73",
+          "manifest": "proofs/batches/de-yougov-advertisers-2027-01__blend__20261231T160839523929Z__s9764.json",
+          "manifest_sha256": "7eef8dfa7b64951dfe8a1e70d9c4b02be040794c326d431b764acdf75dcc9a77",
+          "ots_proof": "proofs/batches/de-yougov-advertisers-2027-01__blend__20261231T160839523929Z__s9764.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
