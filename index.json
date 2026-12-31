@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-31T11:07:43Z",
+  "as_of": "2026-12-31T12:14:41Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-31T11:07:36Z",
-  "chain_head_sha256": "8aee9b1e41dac36e3636acd1c40feaf9863acf3fff188f96b1e0e10b8f22ee4a",
+  "latest_event_at": "2026-12-31T12:13:08Z",
+  "chain_head_sha256": "3f3cf19ebd5ebe1e67029af9e9c9b12a0603578c2c9d206b90e10a19c9bfbddb",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 603,
+    "targets": 604,
     "targets_scored": 159,
-    "targets_pending": 316,
+    "targets_pending": 317,
     "targets_not_scoreable": 128,
-    "entries": 9381,
-    "batches": 1097,
+    "entries": 9383,
+    "batches": 1099,
     "entries_scored": 3226,
-    "entries_pending": 5739,
+    "entries_pending": 5741,
     "entries_not_scoreable": 416,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3551,
+    "forecasts_locked": 3553,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 7465,
+    "attitude": 7467,
     "stated_intent": 997,
     "behaviour": 919
   },
@@ -65460,6 +65460,81 @@
       ]
     },
     {
+      "target_id": "mkt-approval-average-2027-01-08",
+      "survey": "RealClearPolling presidential approval average on 2027-01-08, market-open forecast",
+      "publisher": "RealClearPolling",
+      "source_logos": [],
+      "display": {
+        "label": "Trump approval average, 8 Jan",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Politics",
+        "source": "RealClearPolling",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "US adults and voters in the public polls that make up the RealClearPolling average",
+        "n": null,
+        "field_period": "polls added to the average up to 2027-01-08T16:00:00Z",
+        "composition": [],
+        "subgroups": [],
+        "label": "US poll respondents"
+      },
+      "wave": "2027-01-08",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2026-12-31T18:00:00Z",
+      "first_lock_utc": "2026-12-31T12:12:20Z",
+      "released_at": null,
+      "publication_url": "https://www.realclearpolling.com/polls/approval/donald-trump/approval-rating",
+      "forecasts_count": 2,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/mkt-approval-average-2027-01-08/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "mkt-approval-average-2027-01-08__20261231T121220362938Z__s9731",
+          "locked_at": "2026-12-31T12:12:20Z",
+          "entries": 1,
+          "merkle_root": "8175f307b016f1f39b4e634337c706f23e866ecfbfe8b8ad41f62f5ba0e476c5",
+          "manifest": "proofs/batches/mkt-approval-average-2027-01-08__20261231T121220362938Z__s9731.json",
+          "manifest_sha256": "f3bbda7492d01bc803247bd5a31b99580d27c03516325ed080997c9ca5707adc",
+          "ots_proof": "proofs/batches/mkt-approval-average-2027-01-08__20261231T121220362938Z__s9731.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "mkt-approval-average-2027-01-08__20261231T121308152707Z__s9732",
+          "locked_at": "2026-12-31T12:13:08Z",
+          "entries": 1,
+          "merkle_root": "c61e90b89ecab913d3ce75c4a9368aa9a76ebc9d11aa0a8c87f4e3dd998269c6",
+          "manifest": "proofs/batches/mkt-approval-average-2027-01-08__20261231T121308152707Z__s9732.json",
+          "manifest_sha256": "4ff35b877b872bded705f87a07aed97ccb80b00f742b120518a377d592f830d0",
+          "ots_proof": "proofs/batches/mkt-approval-average-2027-01-08__20261231T121308152707Z__s9732.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "spotify-de-listeners-weekly-2027-01-07",
       "survey": "Spotify DE weekly top ten (volume shares), simulated with the listeners' published makeup",
       "publisher": "Spotify Charts via Kworb mirror",
@@ -68557,7 +68632,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-31T07:20:13+00:00",
-    "checked_at": "2026-12-31T11:05:07.684332+00:00",
+    "checked_at": "2026-12-31T12:05:10.178798+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
