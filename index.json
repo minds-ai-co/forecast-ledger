@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-31T20:15:01Z",
+  "as_of": "2026-12-31T22:08:46Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-31T17:15:34Z",
-  "chain_head_sha256": "7a6d7e9a7c10fe85a64a98e90c6505ce74aa109219046146d07e27dc2e23bf47",
+  "latest_event_at": "2026-12-31T22:08:36Z",
+  "chain_head_sha256": "66af3c53170d4fb218a2f5e3e598785254536b410d400e58855c6379a9dcd895",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 612,
+    "targets": 613,
     "targets_scored": 159,
-    "targets_pending": 320,
+    "targets_pending": 321,
     "targets_not_scoreable": 133,
-    "entries": 9612,
-    "batches": 1121,
+    "entries": 9657,
+    "batches": 1124,
     "entries_scored": 3226,
-    "entries_pending": 5965,
+    "entries_pending": 6010,
     "entries_not_scoreable": 421,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3630,
+    "forecasts_locked": 3645,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 2841,
+        "forecasts_locked": 2856,
         "scored": {
           "surveys": 51,
           "questions": 201,
@@ -176,7 +176,7 @@
       },
       "research-3": {
         "label": "Additional research forecast 3",
-        "forecasts_locked": 1389,
+        "forecasts_locked": 1404,
         "scored": {
           "surveys": 12,
           "questions": 76,
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 7516,
     "stated_intent": 997,
-    "behaviour": 1099
+    "behaviour": 1144
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -66559,6 +66559,124 @@
       ]
     },
     {
+      "target_id": "us-yougov-advertisers-2027-01",
+      "survey": "YouGov Advertisers of the Month, the United States, January 2027 (Top 10 by Ad Awareness increase)",
+      "publisher": "YouGov (public monthly Advertisers of the Month article, BrandIndex based)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yougov.png",
+          "alt": "YouGov",
+          "width": 128,
+          "height": 128
+        }
+      ],
+      "display": {
+        "label": "Political Opinions",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Politics",
+        "source": "YouGov",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Panel of the United States advertising, media-planning and brand-tracking analysts, each asked for their best single judgement of the published outcome",
+        "n": 300,
+        "field_period": "YouGov BrandIndex daily fieldwork 2027-01-01 to 2027-01-31 (America/New_York); monthly average compared with the December 2026 average",
+        "composition": [
+          {
+            "label": "Panel role (design)",
+            "values": [
+              {
+                "label": "Media planners and buyers",
+                "share": 0.4
+              },
+              {
+                "label": "Brand-tracking researchers",
+                "share": 0.35
+              },
+              {
+                "label": "Brand strategists",
+                "share": 0.25
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "US ad experts"
+      },
+      "wave": "2027-01",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2027-01-01T04:00:00Z",
+      "first_lock_utc": "2026-12-31T22:05:52Z",
+      "released_at": null,
+      "publication_url": "https://yougov.com/en-us/articles/53979-us-advertisers-of-the-month",
+      "forecasts_count": 45,
+      "variants": [
+        "research-1",
+        "mosaic",
+        "research-3"
+      ],
+      "forecasts": {
+        "research-1": "forecasts/us-yougov-advertisers-2027-01/research-1.json",
+        "mosaic": "forecasts/us-yougov-advertisers-2027-01/mosaic.json",
+        "research-3": "forecasts/us-yougov-advertisers-2027-01/research-3.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "us-yougov-advertisers-2027-01__anchored3__20261231T220552996435Z__s9962",
+          "locked_at": "2026-12-31T22:05:52Z",
+          "entries": 15,
+          "merkle_root": "c0c8dfb4b0459a29be5edb174326cb19130cd4211732992e2f1e4b1c573290ed",
+          "manifest": "proofs/batches/us-yougov-advertisers-2027-01__anchored3__20261231T220552996435Z__s9962.json",
+          "manifest_sha256": "c0edaae46599eb9d5e17897d066de1ac19c2e71c39aa26d58331508759bba5d0",
+          "ots_proof": "proofs/batches/us-yougov-advertisers-2027-01__anchored3__20261231T220552996435Z__s9962.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "us-yougov-advertisers-2027-01__20261231T220816488521Z__s9977",
+          "locked_at": "2026-12-31T22:08:16Z",
+          "entries": 15,
+          "merkle_root": "0e040ffa36d4561ddf30e059a4d5e0d50a594d812ae27ebe1ca4820f8665eae2",
+          "manifest": "proofs/batches/us-yougov-advertisers-2027-01__20261231T220816488521Z__s9977.json",
+          "manifest_sha256": "60a678868494bd8410b5ee555a168af347d0bb1f3591b953a932391dbc4bfcc8",
+          "ots_proof": "proofs/batches/us-yougov-advertisers-2027-01__20261231T220816488521Z__s9977.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "us-yougov-advertisers-2027-01__blend__20261231T220836224319Z__s9992",
+          "locked_at": "2026-12-31T22:08:36Z",
+          "entries": 15,
+          "merkle_root": "5ba87cb845ccf3a56d722a75b959e98f507f6bf8aea1a30c6b5c9bf09d6beee9",
+          "manifest": "proofs/batches/us-yougov-advertisers-2027-01__blend__20261231T220836224319Z__s9992.json",
+          "manifest_sha256": "6bbddcc6f143d202e9cf94c18ac78b3d2957441702de955110ab96f7732abc4d",
+          "ots_proof": "proofs/batches/us-yougov-advertisers-2027-01__blend__20261231T220836224319Z__s9992.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-gamefaqs-10514",
       "survey": "GameFAQs Poll of the Day",
       "publisher": "GameFAQs (GameSpot)",
@@ -69477,7 +69595,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2026-12-31T14:44:31+00:00",
-    "checked_at": "2026-12-31T20:05:34.429515+00:00",
+    "checked_at": "2026-12-31T22:05:10.927957+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
