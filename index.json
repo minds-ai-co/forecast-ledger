@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-31T16:12:47Z",
+  "as_of": "2026-12-31T16:13:46Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-31T16:12:16Z",
-  "chain_head_sha256": "85845f2b84610c7c4bbd687e5cb33f3caaf6d3ffd30655d9b6ab87f184d48315",
+  "latest_event_at": "2026-12-31T16:13:18Z",
+  "chain_head_sha256": "7eda2ece41cba89b4978c43b591dc88aa976d86fe7821bab0eaf9266c47db715",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 607,
+    "targets": 608,
     "targets_scored": 159,
-    "targets_pending": 316,
+    "targets_pending": 317,
     "targets_not_scoreable": 132,
-    "entries": 9459,
-    "batches": 1105,
+    "entries": 9489,
+    "batches": 1107,
     "entries_scored": 3226,
-    "entries_pending": 5813,
+    "entries_pending": 5843,
     "entries_not_scoreable": 420,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3584,
+    "forecasts_locked": 3599,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -176,7 +176,7 @@
       },
       "research-3": {
         "label": "Additional research forecast 3",
-        "forecasts_locked": 1328,
+        "forecasts_locked": 1343,
         "scored": {
           "surveys": 12,
           "questions": 76,
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 7468,
     "stated_intent": 997,
-    "behaviour": 994
+    "behaviour": 1024
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -65717,14 +65717,16 @@
       "first_lock_utc": "2026-12-31T16:09:38Z",
       "released_at": null,
       "publication_url": "https://yougov.com/es-es/articulos/53997-yougov-espana-anunciante-del-mes",
-      "forecasts_count": 30,
+      "forecasts_count": 45,
       "variants": [
         "research-1",
-        "mosaic"
+        "mosaic",
+        "research-3"
       ],
       "forecasts": {
         "research-1": "forecasts/es-yougov-advertisers-2027-01/research-1.json",
-        "mosaic": "forecasts/es-yougov-advertisers-2027-01/mosaic.json"
+        "mosaic": "forecasts/es-yougov-advertisers-2027-01/mosaic.json",
+        "research-3": "forecasts/es-yougov-advertisers-2027-01/research-3.json"
       },
       "results": null,
       "batches": [
@@ -65750,6 +65752,106 @@
           "manifest": "proofs/batches/es-yougov-advertisers-2027-01__20261231T161216727888Z__s9794.json",
           "manifest_sha256": "457c115529dd9097b7d014a547ce31a80542e90e96ffbb92782a0e3f69c8d1b2",
           "ots_proof": "proofs/batches/es-yougov-advertisers-2027-01__20261231T161216727888Z__s9794.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "es-yougov-advertisers-2027-01__blend__20261231T161235417119Z__s9809",
+          "locked_at": "2026-12-31T16:12:35Z",
+          "entries": 15,
+          "merkle_root": "cc48d9dbfc6a640e9e6742d37c71d1870ad9ea555e5e1b685cd8cba973de813d",
+          "manifest": "proofs/batches/es-yougov-advertisers-2027-01__blend__20261231T161235417119Z__s9809.json",
+          "manifest_sha256": "d4af6c53efef62dc60888e449dee2167d7f15e13a622bcbd9c86e7a5bb2c4b0f",
+          "ots_proof": "proofs/batches/es-yougov-advertisers-2027-01__blend__20261231T161235417119Z__s9809.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "fr-yougov-advertisers-2027-01",
+      "survey": "YouGov Advertisers of the Month, France, January 2027 (Top 10 by Ad Awareness increase)",
+      "publisher": "YouGov (public monthly Advertisers of the Month article, BrandIndex based)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yougov.png",
+          "alt": "YouGov",
+          "width": 128,
+          "height": 128
+        }
+      ],
+      "display": {
+        "label": "Political Opinions",
+        "country": "France",
+        "country_code": "fr",
+        "topic": "Politics",
+        "source": "YouGov",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Panel of France advertising, media-planning and brand-tracking analysts, each asked for their best single judgement of the published outcome",
+        "n": 300,
+        "field_period": "YouGov BrandIndex daily fieldwork 2027-01-01 to 2027-01-31 (Europe/Paris); monthly average compared with the December 2026 average",
+        "composition": [
+          {
+            "label": "Panel role (design)",
+            "values": [
+              {
+                "label": "Media planners and buyers",
+                "share": 0.4
+              },
+              {
+                "label": "Brand-tracking researchers",
+                "share": 0.35
+              },
+              {
+                "label": "Brand strategists",
+                "share": 0.25
+              }
+            ]
+          }
+        ],
+        "subgroups": [],
+        "label": "French ad experts"
+      },
+      "wave": "2027-01",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2026-12-31T22:00:00Z",
+      "first_lock_utc": "2026-12-31T16:13:18Z",
+      "released_at": null,
+      "publication_url": "https://yougov.com/fr-fr/articles/53994-yougov-france-annonceur-du-mois",
+      "forecasts_count": 15,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/fr-yougov-advertisers-2027-01/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "fr-yougov-advertisers-2027-01__anchored3__20261231T161318868461Z__s9824",
+          "locked_at": "2026-12-31T16:13:18Z",
+          "entries": 15,
+          "merkle_root": "fa08022e3a9ef33e5b43bbe77a864316a5ad2cea286bf78be9416fd4655177ee",
+          "manifest": "proofs/batches/fr-yougov-advertisers-2027-01__anchored3__20261231T161318868461Z__s9824.json",
+          "manifest_sha256": "dee77f4385470c6ff9d73a989de3e2a50e49b5e880eeb4f8f1f02c5ff4a90108",
+          "ots_proof": "proofs/batches/fr-yougov-advertisers-2027-01__anchored3__20261231T161318868461Z__s9824.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,
