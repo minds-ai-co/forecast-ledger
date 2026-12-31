@@ -1,20 +1,20 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2026-12-31T16:13:46Z",
+  "as_of": "2026-12-31T16:19:06Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2026-12-31T16:13:18Z",
-  "chain_head_sha256": "7eda2ece41cba89b4978c43b591dc88aa976d86fe7821bab0eaf9266c47db715",
+  "latest_event_at": "2026-12-31T16:18:53Z",
+  "chain_head_sha256": "c67f5c9a7a5bb6ebde66a9d74c116ad3e6d84fb0285e0ae893b6603185061e14",
   "proof_only_entries": 350,
   "counts": {
     "targets": 608,
     "targets_scored": 159,
-    "targets_pending": 317,
-    "targets_not_scoreable": 132,
-    "entries": 9489,
-    "batches": 1107,
+    "targets_pending": 316,
+    "targets_not_scoreable": 133,
+    "entries": 9519,
+    "batches": 1109,
     "entries_scored": 3226,
-    "entries_pending": 5843,
-    "entries_not_scoreable": 420,
+    "entries_pending": 5872,
+    "entries_not_scoreable": 421,
     "entries_refused": 0,
     "entries_superseded": 0
   },
@@ -124,7 +124,7 @@
     "additional_research": {
       "research-1": {
         "label": "Additional research forecast 1",
-        "forecasts_locked": 2795,
+        "forecasts_locked": 2810,
         "scored": {
           "surveys": 51,
           "questions": 201,
@@ -176,7 +176,7 @@
       },
       "research-3": {
         "label": "Additional research forecast 3",
-        "forecasts_locked": 1343,
+        "forecasts_locked": 1358,
         "scored": {
           "surveys": 12,
           "questions": 76,
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 7468,
     "stated_intent": 997,
-    "behaviour": 1024
+    "behaviour": 1054
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -64874,9 +64874,9 @@
         "label": "Yahoo! News Japan readers"
       },
       "wave": "Poll 80224, opened 2026-12-24",
-      "status": "pending",
-      "disclosure": "hashes_only",
-      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "status": "not_scoreable",
+      "disclosure": "full",
+      "disclosure_note": null,
       "live": false,
       "evidence_class": "before_release",
       "evidence_types": [
@@ -64884,7 +64884,7 @@
       ],
       "cutoff_utc": "2026-12-30T15:00:00Z",
       "first_lock_utc": "2026-12-24T01:11:04Z",
-      "released_at": null,
+      "released_at": "2026-12-30T10:00:00Z",
       "publication_url": "https://news.yahoo.co.jp/polls/80224",
       "forecasts_count": 1,
       "variants": [
@@ -64893,7 +64893,7 @@
       "forecasts": {
         "mosaic": "forecasts/readerpoll-yahoo-jp-80224/mosaic.json"
       },
-      "results": null,
+      "results": "results/readerpoll-yahoo-jp-80224.json",
       "batches": [
         {
           "batch_id": "readerpoll-yahoo-jp-80224__20261224T011104109101Z__s8675",
@@ -64909,7 +64909,8 @@
           "bitcoin_block_hash": null,
           "bitcoin_block_merkle_root": null
         }
-      ]
+      ],
+      "series": "readerpoll-yahoo-jp"
     },
     {
       "target_id": "readerpoll-aaii-2026-12-30",
@@ -65835,12 +65836,16 @@
       "first_lock_utc": "2026-12-31T16:13:18Z",
       "released_at": null,
       "publication_url": "https://yougov.com/fr-fr/articles/53994-yougov-france-annonceur-du-mois",
-      "forecasts_count": 15,
+      "forecasts_count": 45,
       "variants": [
-        "mosaic"
+        "research-1",
+        "mosaic",
+        "research-3"
       ],
       "forecasts": {
-        "mosaic": "forecasts/fr-yougov-advertisers-2027-01/mosaic.json"
+        "research-1": "forecasts/fr-yougov-advertisers-2027-01/research-1.json",
+        "mosaic": "forecasts/fr-yougov-advertisers-2027-01/mosaic.json",
+        "research-3": "forecasts/fr-yougov-advertisers-2027-01/research-3.json"
       },
       "results": null,
       "batches": [
@@ -65852,6 +65857,34 @@
           "manifest": "proofs/batches/fr-yougov-advertisers-2027-01__anchored3__20261231T161318868461Z__s9824.json",
           "manifest_sha256": "dee77f4385470c6ff9d73a989de3e2a50e49b5e880eeb4f8f1f02c5ff4a90108",
           "ots_proof": "proofs/batches/fr-yougov-advertisers-2027-01__anchored3__20261231T161318868461Z__s9824.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "fr-yougov-advertisers-2027-01__20261231T161549845809Z__s9839",
+          "locked_at": "2026-12-31T16:15:49Z",
+          "entries": 15,
+          "merkle_root": "fc10757aa0c5bd1e2aad9bc0e2d4c0ba961c92e8be96f1438db9b2713a478ae6",
+          "manifest": "proofs/batches/fr-yougov-advertisers-2027-01__20261231T161549845809Z__s9839.json",
+          "manifest_sha256": "286556210673d37c1a257f0ec5f07129d95c1a607aa70e6163c002e7ff7c2156",
+          "ots_proof": "proofs/batches/fr-yougov-advertisers-2027-01__20261231T161549845809Z__s9839.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        },
+        {
+          "batch_id": "fr-yougov-advertisers-2027-01__blend__20261231T161615368711Z__s9854",
+          "locked_at": "2026-12-31T16:16:15Z",
+          "entries": 15,
+          "merkle_root": "aa4745e2f1493364033ad3e287bfba22e9d919eee638b094f5f6b879d6a28e92",
+          "manifest": "proofs/batches/fr-yougov-advertisers-2027-01__blend__20261231T161615368711Z__s9854.json",
+          "manifest_sha256": "d1cf163bc298ad22812b7395894f86d7fbcc44c370767231b5fa2b2f672992ee",
+          "ots_proof": "proofs/batches/fr-yougov-advertisers-2027-01__blend__20261231T161615368711Z__s9854.json.ots",
           "ots_status": "pending",
           "bitcoin_block_height": null,
           "bitcoin_block_time_utc": null,

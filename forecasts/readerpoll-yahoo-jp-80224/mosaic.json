@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "a0be66228aa3c2b3d20ec3c5b12f1aefd76ec3eef396db7054df0dc190c07ded",
       "seq": 8675,
       "batch_id": "readerpoll-yahoo-jp-80224__20261224T011104109101Z__s8675",
-      "locked_at": "2026-12-24T01:11:04Z"
+      "locked_at": "2026-12-24T01:11:04Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "誰もが安心して過ごせる学校づくりに、最も必要なことは何だと思いますか？",
+        "type": "categorical",
+        "options": [
+          "教師への暴力が問題の中学 説明会（Yahoo!ニュース）\n4人が投票中\n教員の負担軽減や心のケア",
+          "相談窓口や専門家による支援の充実",
+          "その他/分からない",
+          "いじめや暴力などを防ぐ取り組み",
+          "保護者や地域との連携強化"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.33999999999999997,
+        0.09,
+        0.095,
+        0.385,
+        0.09
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
