@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "208ff02bf0804000007a3c8984167993d3c4db56c35381e6cba1ea26995bb4cf",
       "seq": 9021,
       "batch_id": "readerpoll-yahoo-jp-80323__20261225T010745395709Z__s9021",
-      "locked_at": "2026-12-25T01:07:45Z"
+      "locked_at": "2026-12-25T01:07:45Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "丸山優真選手と高橋渚選手にどんな言葉を贈りたいですか？",
+        "type": "categorical",
+        "options": [
+          "陸上 丸山優真と高橋渚が結婚発表（Yahoo!ニュース）\n末永くお幸せに",
+          "その他/分からない",
+          "ご結婚おめでとう",
+          "今後の活躍を願います",
+          "これからも応援します"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.39,
+        0.23,
+        0.20500000000000002,
+        0.1,
+        0.07500000000000001
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "2ae7d0ec3529d75dd0e591e58de6741fc649430ed1cb798be355eacf6ce06784",
       "seq": 9025,
       "batch_id": "readerpoll-yahoo-jp-80335__20261225T020747306788Z__s9025",
-      "locked_at": "2026-12-25T02:07:47Z"
+      "locked_at": "2026-12-25T02:07:47Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "マツコ・デラックスさんのトーク、どんなところが好きですか？",
+        "type": "categorical",
+        "options": [
+          "Netflix「生マツコ」1月から配信（Yahoo!ニュース）\n16人が投票中\nその他/分からない",
+          "ズバリと言う本音",
+          "ユーモアのある表現",
+          "身近な話題の面白さ",
+          "親しみやすい語り口"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.285,
+        0.385,
+        0.15000000000000002,
+        0.105,
+        0.07500000000000001
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }

@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
     "n": null,
@@ -19,7 +19,37 @@
       "entry_sha256": "e2c9651b38c6fec6403d7a9ff2c9edad6c03bbcebbb3c4c29eb1f674ba66b4fb",
       "seq": 9022,
       "batch_id": "readerpoll-yahoo-jp-80326__20261225T010808108782Z__s9022",
-      "locked_at": "2026-12-25T01:08:08Z"
+      "locked_at": "2026-12-25T01:08:08Z",
+      "state": "not_scoreable",
+      "question": {
+        "id": "poll",
+        "text": "ちいかわの新作アニメ、何に最も期待しますか？",
+        "type": "categorical",
+        "options": [
+          "その他/分からない",
+          "かわいらしい動き",
+          "ほっとする時間",
+          "新しいエピソード",
+          "キャラクターの活躍"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.22499999999999998,
+        0.25,
+        0.14,
+        0.215,
+        0.16999999999999998
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
