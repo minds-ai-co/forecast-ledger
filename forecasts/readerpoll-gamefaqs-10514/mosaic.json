@@ -3,8 +3,8 @@
   "variant": "mosaic",
   "variant_label": "Minds Mosaic",
   "arm": "primary",
-  "disclosure": "hashes_only",
-  "model": null,
+  "disclosure": "full",
+  "model": "Minds Mosaic",
   "audience": {
     "sample": "GameFAQs Poll of the Day voters (self-selected one-click online poll; no published composition)",
     "n": null,
@@ -19,7 +19,39 @@
       "entry_sha256": "52a2cfe71ef0bf282bfeadbe32251bb21ede2b89958ea1788a3b266c5a39b038",
       "seq": 9678,
       "batch_id": "readerpoll-gamefaqs-10514__20261231T050718523276Z__s9678",
-      "locked_at": "2026-12-31T05:07:18Z"
+      "locked_at": "2026-12-31T05:07:18Z",
+      "state": "scored",
+      "question": {
+        "id": "poll",
+        "text": "How do you plan to celebrate New Year's Eve?",
+        "type": "categorical",
+        "options": [
+          "At a big public event, ringing in the new year with hundreds or even thousands",
+          "At a bar or restaurant, festive but not too crowded",
+          "At a small private party, having fun with friends and acquaintances",
+          "At home, with friends and/or family, just hanging out",
+          "At home, alone, but at least I'll be awake for it",
+          "In bed, asleep"
+        ]
+      },
+      "group": {
+        "id": "overall",
+        "label": "Overall"
+      },
+      "forecast": [
+        0.014499999999999999,
+        0.03,
+        0.078,
+        0.35750000000000004,
+        0.325,
+        0.195
+      ],
+      "repetitions": 2,
+      "model": "Minds Mosaic",
+      "revision": 1,
+      "supersedes": null,
+      "raw_entry_file": null,
+      "raw_entry_withheld": "the file embeds publisher data and underlying model identifiers covered by its hash"
     }
   ]
 }
