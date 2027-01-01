@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2027-01-01T19:53:24Z",
+  "as_of": "2027-01-01T20:15:00Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2027-01-01T16:08:25Z",
-  "chain_head_sha256": "1a961a237f24c9575b53225d9914c81a478bdc6a65152c35a5958b02d01ae618",
+  "latest_event_at": "2027-01-01T19:53:13Z",
+  "chain_head_sha256": "41b98a88892d78cff31980a667141692fd650aa915631d11eb676e0920fbc41d",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 622,
+    "targets": 623,
     "targets_scored": 160,
-    "targets_pending": 324,
+    "targets_pending": 325,
     "targets_not_scoreable": 138,
-    "entries": 10003,
-    "batches": 1136,
+    "entries": 10004,
+    "batches": 1137,
     "entries_scored": 3227,
-    "entries_pending": 6350,
+    "entries_pending": 6351,
     "entries_not_scoreable": 426,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3771,
+    "forecasts_locked": 3772,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 7852,
     "stated_intent": 997,
-    "behaviour": 1154
+    "behaviour": 1155
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -69798,6 +69798,74 @@
       ]
     },
     {
+      "target_id": "spotify-us-weekly-2027-01-14-rolling-v3",
+      "survey": "Spotify US weekly top ten (volume shares; measurement v2)",
+      "publisher": "Spotify Charts via Kworb mirror",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/spotify.png",
+          "alt": "Spotify",
+          "width": 939,
+          "height": 940
+        }
+      ],
+      "display": {
+        "label": "Music Streams",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Music",
+        "source": "Spotify",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Spotify chart-eligible streams in US",
+        "n": null,
+        "field_period": "2027-01-08 to 2027-01-14",
+        "composition": [],
+        "subgroups": [],
+        "label": "US Spotify listeners"
+      },
+      "wave": "2027-01-14",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2027-01-07T23:00:00Z",
+      "first_lock_utc": "2027-01-01T19:53:13Z",
+      "released_at": null,
+      "publication_url": "https://kworb.net/spotify/country/us_weekly.html",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/spotify-us-weekly-2027-01-14-rolling-v3/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "spotify-us-weekly-2027-01-14-rolling-v3__20270101T195313682091Z__s10353",
+          "locked_at": "2027-01-01T19:53:13Z",
+          "entries": 1,
+          "merkle_root": "74657a7b22115f6613c4b1f85c47825a67aef8a5b1832386845e37d0652f0510",
+          "manifest": "proofs/batches/spotify-us-weekly-2027-01-14-rolling-v3__20270101T195313682091Z__s10353.json",
+          "manifest_sha256": "0daa07c80ba4722b922a8db5f8ac622433b1489214786d65a545e5202f14cae0",
+          "ots_proof": "proofs/batches/spotify-us-weekly-2027-01-14-rolling-v3__20270101T195313682091Z__s10353.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-minutos20-8002",
       "survey": "20minutos reader poll",
       "publisher": "20minutos",
@@ -70361,15 +70429,15 @@
   "arena": {
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
-    "source_generated_at": "2027-01-01T06:53:38+00:00",
-    "checked_at": "2027-01-01T19:05:42.181633+00:00",
+    "source_generated_at": "2027-01-01T19:52:51+00:00",
+    "checked_at": "2027-01-01T20:05:37.181188+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
       "rank": 21,
-      "methods": 26,
-      "answered": 34,
-      "scored_questions": 196
+      "methods": 27,
+      "answered": 40,
+      "scored_questions": 202
     },
     "profiles": [
       {
