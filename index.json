@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2027-01-02T04:14:19Z",
+  "as_of": "2027-01-02T05:09:02Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2027-01-02T04:14:05Z",
-  "chain_head_sha256": "f388dd7db27d50bdc5b18ce05c829b5530a3bdb4a278ef9e7c94ab15f02b9ad8",
+  "latest_event_at": "2027-01-02T05:08:41Z",
+  "chain_head_sha256": "8c6205b9b981276f3a8ae09778d1dec52ac42790ac109bdd5d6315db1c10e5dd",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 624,
+    "targets": 628,
     "targets_scored": 160,
-    "targets_pending": 326,
+    "targets_pending": 330,
     "targets_not_scoreable": 138,
-    "entries": 10160,
-    "batches": 1140,
+    "entries": 10164,
+    "batches": 1144,
     "entries_scored": 3227,
-    "entries_pending": 6507,
+    "entries_pending": 6511,
     "entries_not_scoreable": 426,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3824,
+    "forecasts_locked": 3828,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -270,7 +270,7 @@
     "behaviour": "what people actually did: votes cast, turnout, sales, spending, box office"
   },
   "counts_by_evidence_type": {
-    "attitude": 7852,
+    "attitude": 7856,
     "stated_intent": 1075,
     "behaviour": 1233
   },
@@ -67912,6 +67912,74 @@
       ]
     },
     {
+      "target_id": "readerpoll-gamefaqs-10516",
+      "survey": "GameFAQs Poll of the Day",
+      "publisher": "GameFAQs (GameSpot)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/gamefaqs.png",
+          "alt": "GameFAQs",
+          "width": 180,
+          "height": 50
+        }
+      ],
+      "display": {
+        "label": "GameFAQs Poll of the Day",
+        "country": "United States",
+        "country_code": "us",
+        "topic": "Gaming",
+        "source": "GameFAQs",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "GameFAQs Poll of the Day voters (self-selected one-click online poll; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2027-01-02",
+        "composition": [],
+        "subgroups": [],
+        "label": "GameFAQs voters"
+      },
+      "wave": "Poll 10516, opened 2027-01-02",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2027-01-03T05:00:00Z",
+      "first_lock_utc": "2027-01-02T05:07:16Z",
+      "released_at": null,
+      "publication_url": "https://gamefaqs.gamespot.com/poll/10516-x",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-gamefaqs-10516/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-gamefaqs-10516__20270102T050716476103Z__s10510",
+          "locked_at": "2027-01-02T05:07:16Z",
+          "entries": 1,
+          "merkle_root": "430e4f25661947c148d529f4cb028a1d0fd77cae5750e9ad369874a47089e572",
+          "manifest": "proofs/batches/readerpoll-gamefaqs-10516__20270102T050716476103Z__s10510.json",
+          "manifest_sha256": "44ca7bc85376cdbedb732bf78bf137d008db96e5a1ca0f15804d0cbf5768d78e",
+          "ots_proof": "proofs/batches/readerpoll-gamefaqs-10516__20270102T050716476103Z__s10510.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "netflix-global-english-films-2027-01-10-rolling-v3",
       "survey": "Netflix global English films (volume shares; measurement v2)",
       "publisher": "Netflix Tudum",
@@ -70062,6 +70130,210 @@
       ]
     },
     {
+      "target_id": "readerpoll-yahoo-jp-80896",
+      "survey": "Yahoo! News Japan poll",
+      "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yahoo-news-japan.png",
+          "alt": "Yahoo! News Japan",
+          "width": 412,
+          "height": 68
+        }
+      ],
+      "display": {
+        "label": "Yahoo! News Japan Poll",
+        "country": "Japan",
+        "country_code": "jp",
+        "topic": "Society",
+        "source": "Yahoo! News Japan",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2027-01-02",
+        "composition": [],
+        "subgroups": [],
+        "label": "Yahoo! News Japan readers"
+      },
+      "wave": "Poll 80896, opened 2027-01-02",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2027-01-08T15:00:00Z",
+      "first_lock_utc": "2027-01-02T05:07:56Z",
+      "released_at": null,
+      "publication_url": "https://news.yahoo.co.jp/polls/80896",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-yahoo-jp-80896/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-yahoo-jp-80896__20270102T050756321878Z__s10511",
+          "locked_at": "2027-01-02T05:07:56Z",
+          "entries": 1,
+          "merkle_root": "63daf9aef79bbddb6d480eb9bcbc4ac735420b76a9f8e47f0817cd6c03924908",
+          "manifest": "proofs/batches/readerpoll-yahoo-jp-80896__20270102T050756321878Z__s10511.json",
+          "manifest_sha256": "60f31f529d2645a229e663ca579fda687f18f1039b7e5ef30dca4af96892b6c7",
+          "ots_proof": "proofs/batches/readerpoll-yahoo-jp-80896__20270102T050756321878Z__s10511.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "readerpoll-yahoo-jp-80899",
+      "survey": "Yahoo! News Japan poll",
+      "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yahoo-news-japan.png",
+          "alt": "Yahoo! News Japan",
+          "width": 412,
+          "height": 68
+        }
+      ],
+      "display": {
+        "label": "Yahoo! News Japan Poll",
+        "country": "Japan",
+        "country_code": "jp",
+        "topic": "Society",
+        "source": "Yahoo! News Japan",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2027-01-02",
+        "composition": [],
+        "subgroups": [],
+        "label": "Yahoo! News Japan readers"
+      },
+      "wave": "Poll 80899, opened 2027-01-02",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2027-01-08T15:00:00Z",
+      "first_lock_utc": "2027-01-02T05:08:20Z",
+      "released_at": null,
+      "publication_url": "https://news.yahoo.co.jp/polls/80899",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-yahoo-jp-80899/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-yahoo-jp-80899__20270102T050820082625Z__s10512",
+          "locked_at": "2027-01-02T05:08:20Z",
+          "entries": 1,
+          "merkle_root": "26b8b9c14c08d1cf0af25c208554be2992fd3824fb2071281e198bc81c315688",
+          "manifest": "proofs/batches/readerpoll-yahoo-jp-80899__20270102T050820082625Z__s10512.json",
+          "manifest_sha256": "b5b9194ed796722f05f2b24a5f3a1bcd31d8f7188c7b150de02a663a657faf14",
+          "ots_proof": "proofs/batches/readerpoll-yahoo-jp-80899__20270102T050820082625Z__s10512.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
+      "target_id": "readerpoll-yahoo-jp-80902",
+      "survey": "Yahoo! News Japan poll",
+      "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/yahoo-news-japan.png",
+          "alt": "Yahoo! News Japan",
+          "width": 412,
+          "height": 68
+        }
+      ],
+      "display": {
+        "label": "Yahoo! News Japan Poll",
+        "country": "Japan",
+        "country_code": "jp",
+        "topic": "Society",
+        "source": "Yahoo! News Japan",
+        "categories": [
+          "Attitude"
+        ]
+      },
+      "audience": {
+        "sample": "Yahoo! News Japan readers voting in its みんなの意見 polls (self-selected; no published composition)",
+        "n": null,
+        "field_period": "Poll opened 2027-01-02",
+        "composition": [],
+        "subgroups": [],
+        "label": "Yahoo! News Japan readers"
+      },
+      "wave": "Poll 80902, opened 2027-01-02",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "before_release",
+      "evidence_types": [
+        "attitude"
+      ],
+      "cutoff_utc": "2027-01-08T15:00:00Z",
+      "first_lock_utc": "2027-01-02T05:08:41Z",
+      "released_at": null,
+      "publication_url": "https://news.yahoo.co.jp/polls/80902",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/readerpoll-yahoo-jp-80902/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "readerpoll-yahoo-jp-80902__20270102T050841659972Z__s10513",
+          "locked_at": "2027-01-02T05:08:41Z",
+          "entries": 1,
+          "merkle_root": "eb296f5fb8d94b1bac0877d9fdbbf5993f37b5445cafc5093938e8b5d43e4908",
+          "manifest": "proofs/batches/readerpoll-yahoo-jp-80902__20270102T050841659972Z__s10513.json",
+          "manifest_sha256": "d73242f666a68ef760d8921fe5e173362a0dd19b3dfd0ddffe721107aa355e15",
+          "ots_proof": "proofs/batches/readerpoll-yahoo-jp-80902__20270102T050841659972Z__s10513.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "readerpoll-yahoo-jp-80521",
       "survey": "Yahoo! News Japan poll",
       "publisher": "Yahoo! News Japan (Yahoo!ニュース みんなの意見)",
@@ -70558,7 +70830,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2027-01-01T19:52:51+00:00",
-    "checked_at": "2027-01-02T04:05:52.678114+00:00",
+    "checked_at": "2027-01-02T05:05:28.428836+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
