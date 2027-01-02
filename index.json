@@ -1,19 +1,19 @@
 {
   "format": "forecast-ledger-public.v1",
-  "as_of": "2027-01-02T07:52:15Z",
+  "as_of": "2027-01-02T08:15:01Z",
   "model": "Minds Mosaic",
-  "latest_event_at": "2027-01-02T07:50:54Z",
-  "chain_head_sha256": "9897605fb4078eaac5caa60e67824a21cb8de6ccbcf17c2fd2a1d8b0c830c3ca",
+  "latest_event_at": "2027-01-02T07:52:03Z",
+  "chain_head_sha256": "fe32e5d29ebb58d5bdeb5584200583568a37408f513b197dba213e6d77e9703b",
   "proof_only_entries": 350,
   "counts": {
-    "targets": 629,
+    "targets": 630,
     "targets_scored": 161,
-    "targets_pending": 330,
+    "targets_pending": 331,
     "targets_not_scoreable": 138,
-    "entries": 10165,
-    "batches": 1145,
+    "entries": 10166,
+    "batches": 1146,
     "entries_scored": 3228,
-    "entries_pending": 6511,
+    "entries_pending": 6512,
     "entries_not_scoreable": 426,
     "entries_refused": 0,
     "entries_superseded": 0
@@ -58,7 +58,7 @@
   "headline": {
     "label": "Minds Mosaic",
     "variant": "mosaic",
-    "forecasts_locked": 3829,
+    "forecasts_locked": 3830,
     "scope": "full-population questions of every scored survey",
     "includes_hashes_only_surveys": 0,
     "all": {
@@ -272,7 +272,7 @@
   "counts_by_evidence_type": {
     "attitude": 7856,
     "stated_intent": 1075,
-    "behaviour": 1234
+    "behaviour": 1235
   },
   "results_by_evidence_type": {
     "attitude": {
@@ -70131,6 +70131,74 @@
       ]
     },
     {
+      "target_id": "spotify-de-weekly-2027-01-14-rolling-v3",
+      "survey": "Spotify DE weekly top ten (volume shares; measurement v2)",
+      "publisher": "Spotify Charts via Kworb mirror",
+      "source_logos": [
+        {
+          "src": "/assets/source-logos/spotify.png",
+          "alt": "Spotify",
+          "width": 939,
+          "height": 940
+        }
+      ],
+      "display": {
+        "label": "Music Streams",
+        "country": "Germany",
+        "country_code": "de",
+        "topic": "Music",
+        "source": "Spotify",
+        "categories": [
+          "Behaviour"
+        ]
+      },
+      "audience": {
+        "sample": "Spotify chart-eligible streams in DE",
+        "n": null,
+        "field_period": "2027-01-08 to 2027-01-14",
+        "composition": [],
+        "subgroups": [],
+        "label": "German Spotify listeners"
+      },
+      "wave": "2027-01-14",
+      "status": "pending",
+      "disclosure": "hashes_only",
+      "disclosure_note": "pending: forecasts sealed until the result is released",
+      "live": false,
+      "evidence_class": "pre_fieldwork",
+      "evidence_types": [
+        "behaviour"
+      ],
+      "cutoff_utc": "2027-01-07T23:00:00Z",
+      "first_lock_utc": "2027-01-02T07:52:03Z",
+      "released_at": null,
+      "publication_url": "https://kworb.net/spotify/country/de_weekly.html",
+      "forecasts_count": 1,
+      "variants": [
+        "mosaic"
+      ],
+      "forecasts": {
+        "mosaic": "forecasts/spotify-de-weekly-2027-01-14-rolling-v3/mosaic.json"
+      },
+      "results": null,
+      "batches": [
+        {
+          "batch_id": "spotify-de-weekly-2027-01-14-rolling-v3__20270102T075203596270Z__s10515",
+          "locked_at": "2027-01-02T07:52:03Z",
+          "entries": 1,
+          "merkle_root": "4e5d8e743e31abed2e0bfc0aa287574403f6f240cc411a1f38a0631fc7961a5d",
+          "manifest": "proofs/batches/spotify-de-weekly-2027-01-14-rolling-v3__20270102T075203596270Z__s10515.json",
+          "manifest_sha256": "f2c31c3a49e789813090ce39621aa14984a28136d954493c41511dbfca56e856",
+          "ots_proof": "proofs/batches/spotify-de-weekly-2027-01-14-rolling-v3__20270102T075203596270Z__s10515.json.ots",
+          "ots_status": "pending",
+          "bitcoin_block_height": null,
+          "bitcoin_block_time_utc": null,
+          "bitcoin_block_hash": null,
+          "bitcoin_block_merkle_root": null
+        }
+      ]
+    },
+    {
       "target_id": "spotify-us-weekly-2027-01-14-rolling-v3",
       "survey": "Spotify US weekly top ten (volume shares; measurement v2)",
       "publisher": "Spotify Charts via Kworb mirror",
@@ -70967,7 +71035,7 @@
     "available": true,
     "source_url": "https://social-simulation-arena.com/data.json",
     "source_generated_at": "2027-01-02T06:10:22+00:00",
-    "checked_at": "2027-01-02T07:05:23.675604+00:00",
+    "checked_at": "2027-01-02T08:05:03.707904+00:00",
     "stale": false,
     "ranking_available": true,
     "overall": {
